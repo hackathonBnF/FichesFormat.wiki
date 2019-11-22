@@ -1,0 +1,28 @@
+# Structure des fiches Format
+## Description
+Cette entrée décrit le standard d’encodage et de compression d’images JPEG ainsi que son format conteneur JFIF, dans sa version 1.02.
+L’algorithme JPEG n’est applicable qu’aux images en couleurs vraies ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format n’est donc adapté qu’à un usage de diffusion.
+## Sociabilité
+Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en ligne. À la date de publication de ce document (2019), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
+## Versions
+Il existe une méthode de compression sans perte décrite dans la norme ISO/IEC 14495, mais son usage est très limité.
+## Documents de référence
+Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 15/03/2019).
+La méthode de compression JPEG est décrite par les normes ISO/IEC 10918 et ISO/IEC 14495 (compression sans perte).
+## Identifiants
+On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/) et [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ .
+
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q26329975](https://www.wikidata.org/wiki/Q26329975)    |
+|   Bibliothèque du Congrès  |    [fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)   |
+| PRONOM        |   [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44)     |
+## Caractéristiques techniques
+Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
+Il est fortement recommandé d’y intégrer le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
+## Métadonnées internes
+Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, IPTC ET XMP).
+## Outils d’analyse
+Caractérisation et validation : [JHOVE](http://jhove.openpreservation.org/)  à partir de sa version ??.
+## Formats de métadonnées techniques
+[Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
