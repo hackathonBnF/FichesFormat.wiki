@@ -13,6 +13,7 @@ Pour un format conteneur, s’il embarque des fichiers d’autres formats.
 Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/) et [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ .
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
