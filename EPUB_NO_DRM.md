@@ -28,5 +28,7 @@ Présence éventuelle de DRM : à éviter si possible.
 Le format EPUB 3 est normalisé sous la référence ISO/IEC TS 30135.
 ## Outils d’analyse
 [Epubcheck](https://github.com/w3c/epubcheck) (version 3 et 4)
+
+La version accessible (successeur des formats Daisy) d’EPUB peut être partiellement contrôlée par l’outil [ACE (Accessibility Checker for EPUB)](https://daisy.github.io/ace/).
 ## Format(s) de métadonnées techniques 
 Format recommandé : XMP, documentMD ?
