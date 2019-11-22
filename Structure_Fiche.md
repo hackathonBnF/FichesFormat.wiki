@@ -13,8 +13,15 @@ Pour un format conteneur, s’il embarque des fichiers d’autres formats.
 Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/) et [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ .
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
+|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
+| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+## Métadonnées internes
+Lorsque le format peut embarquer des métadonnées internes, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils d’analyse
 Outils recommandés par la BnF pour réaliser la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes) et la validation (la conformité à la spécification) du format. S’il en existe plusieurs, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
 ## Formats de métadonnées techniques
