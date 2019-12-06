@@ -8,3 +8,5 @@ Fiches format
   * [EPUB sans DRM](EPUB_NO_DRM)
 * Son numérique
   * [Native FLAC](Native-FLAC)
+* Formats de métadonnées
+  * [IPTC](IPTC)
