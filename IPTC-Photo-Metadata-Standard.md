@@ -6,7 +6,7 @@ Le modèle de données a été décliné sous deux expressions distinctes ; l'un
 ## Sociabilité
 L'expression traditionnelle du format (IIM) tend à être progressivement remplacée par l'expression [XMP](XMP).
 ## Versions
-S’il a différentes versions ayant un impact significatif sur la durabilité des données.
+IPTC définit deux ensembles : [IPTC Core](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata#iptc-core-schema-1-2-specifications) et [IPTC Extended](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata#iptc-extension-schema-1-4-specifications).
 ## Documents de référence
 IPTC est maintenu par l'_International Press Telecommunications Council_. Son site officiel est [https://iptc.org/standards/photo-metadata/iptc-standard/](https://iptc.org/standards/photo-metadata/iptc-standard/).
 ## Identifiants
