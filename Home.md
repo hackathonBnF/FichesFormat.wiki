@@ -9,4 +9,4 @@ Fiches format
 * Son numérique
   * [Native FLAC](Native-FLAC)
 * Formats de métadonnées
-  * [IPTC](IPTC)
+  * [IPTC](IPTC-Photo-Metadata-Standard)
