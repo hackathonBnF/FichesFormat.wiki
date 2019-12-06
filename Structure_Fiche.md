@@ -1,4 +1,5 @@
 # Structure des fiches Format
+_Statut : validée_
 ## Description
 Une présentation succincte de l’usage du format et de ses principales caractéristiques.
 ## Sociabilité
