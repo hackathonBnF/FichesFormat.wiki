@@ -21,7 +21,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
 Il est fortement recommandé d’y intégrer le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
 ## Métadonnées internes
-Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, IPTC ET XMP).
+Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils d’analyse
 Caractérisation et validation : [JHOVE](http://jhove.openpreservation.org/)  à partir de sa version ??.
 ## Formats de métadonnées techniques
