@@ -1,5 +1,10 @@
-# Structure des fiches Format
-_Statut : validée_
+# Structure des fiches Format ![Statut](https://img.shields.io/badge/-validée-success)
+
+Positionner l'un des statut d'avancement à côté du titre en recopiant le code fourni :
+* ![Statut](https://img.shields.io/badge/-en_cours-yellow) `![Statut](https://img.shields.io/badge/-en_cours-yellow)`
+* ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
+* ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
+
 ## Description
 Une présentation succincte de l’usage du format et de ses principales caractéristiques.
 ## Sociabilité
