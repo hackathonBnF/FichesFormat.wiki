@@ -30,7 +30,12 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
-## Outils d’analyse
-Outils recommandés par la BnF pour réaliser la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes) et la validation (la conformité à la spécification) du format. S’il en existe plusieurs, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
+## Outils
+Outils recommandés par la BnF pour réaliser
+- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
+- la validation (la conformité à la spécification) du format,
+- et, le cas échéant, la production ou la conversion.
+
+S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
 ## Formats de métadonnées techniques
 Formalisme standard pour exprimer les métadonnées signifiantes. Note : les outils mentionnés ne proposent pas toujours une sortie dans le formalisme souhaité. Il est dans ce cas nécessaire d’opérer une conversion.
