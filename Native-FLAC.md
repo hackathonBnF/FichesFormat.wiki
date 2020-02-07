@@ -6,7 +6,6 @@ Il s’agit d’un format adapté à une diffusion de type « streaming » qui e
 ### Sociabilité
 Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date à partir de laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 ### Contenu
-Un flux audio FLAC peut également être embarqué dans un format conteneur OGG. Une autre option, plus rare, est de l'embarquer dans un format conteneur Matroska.
 ### Organisme de maintenance et documentation de référence
 Le format FLAC est maintenu par la fondation à but non lucratif Xiph.org.
 Le site web officiel du format est https://xiph.org/flac/.
