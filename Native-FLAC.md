@@ -8,7 +8,7 @@ Le format FLAC est très largement géré par les logiciels et matériels audiov
 ### Contenu
 ### Organisme de maintenance et documentation de référence
 Le format FLAC est maintenu par la fondation à but non lucratif Xiph.org.
-Le site web officiel du format est https://xiph.org/flac/.
+Le site web officiel du format est https://xiph.org/flac/ (documentation accessible sur https://xiph.org/flac/format.html).
 En outre, le projet [CELLAR](https://datatracker.ietf.org/wg/cellar/charter/) vise à normaliser un format audiovisuel utilisant Matroska comme format conteneur, FFV1 comme codec vidéo et FLAC comme codec audio.
 ### Identifiants
 |  Registre   |   Identifiant    |
