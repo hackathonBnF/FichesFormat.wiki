@@ -1,6 +1,5 @@
-* ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
 
-## Native FLAC
+## Native FLAC ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ### Description
 Le format FLAC (*Free Lossless Audio Codec*) est à la fois un format conteneur et un codec audio ouverts permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_).
 Il s’agit d’un format adapté à une diffusion de type « streaming » qui est donc résilient aux altérations grâce à une structure en blocs. Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
