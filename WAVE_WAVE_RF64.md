@@ -7,7 +7,7 @@ Le format WAVE est très largement géré par les logiciels et matériels audiov
 
 L'emploi du format WAV est standardisé sous Windows, Linux ; son pendant sous la plate-forme Apple est l'AIFF/AIFC.
 
-Par ailleurs, plusieurs nouveaux blocs de données ont été standardisés par l'EBU avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
+Aussi, plusieurs nouveaux blocs de données ont été standardisés par l'EBU avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
 
 Certains logiciels limitent les fichiers WAVE à 2 Go, le format WAVE est en réalité limité à une taille de fichier de 4 Go, ce qui peut être problématique dans certains domaines. Cette limite de 4 Go a été repoussée avec le format RF64, qui l'étend jusqu'à 2048 pébioctets. Le format RF64, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible, et nécessite par conséquent un lecteur adapté.
 
@@ -27,11 +27,13 @@ La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * New Multimedia Data Types and Data Techniques (voir pages 12-22). <https://web.archive.org/web/20060216051416/https://www.microsoft.com/whdc/device/audio/multichaud.mspx>
 * Multiple Channel Audio Data and WAVE Files. <http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html>
 ## Identifiants
+On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q217570](https://www.wikidata.org/wiki/Q217570) pour le format de fichier RIFF/WAVE<br>[Q3241497](https://www.wikidata.org/wiki/Q3241497) pour le codec LPCM    |
+| Wikidata   |     [Q217570](https://www.wikidata.org/wiki/Q217570) pour le format de fichier RIFF/WAVE<br>[Q3241497](https://www.wikidata.org/wiki/Q3241497) pour le codec LPCM<br>[Q3928266](https://www.wikidata.org/wiki/Q3928266) pour le format de fichier WAVE RF64    |
 |   Bibliothèque du Congrès  |    [fdd000001](http://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml) pour le format de fichier RIFF/WAVE<br>[fdd000011](http://www.loc.gov/preservation/digital/formats/fdd/fdd000011.shtml) pour le codec LPCM  |
-| PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)     |
+| PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)  pour le format RIFF/WAVE<br>[fmt/712](https://www.nationalarchives.gov.uk/PRONOM/fmt/712)  pour le format RF64   |
 | Just Solve the File Format Problem      |   [WAVE](http://fileformats.archiveteam.org/wiki/WAVE)     |
 ## Caractéristiques techniques
 Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur 1 ou 2 canaux. A partir de Windows 2000, le format supporte le multi-canal.
@@ -40,6 +42,6 @@ Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RI
 ## Outils
 L'outil d'analyse et d'extraction de métadonnées techniques est MediaInfo.
 
-L'outil de validation du format RIFF/WAVE est le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/)
+L'outil de validation du format RIFF/WAVE est le [module WAVE du logiciel JHOVE](http://jhove.openpreservation.org/modules/wave/)
 ## Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format WAVE. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
