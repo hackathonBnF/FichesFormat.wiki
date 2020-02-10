@@ -20,7 +20,7 @@ Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits.
 
 La BnF préconise l'emploi du codage LPCM pour le flux audio avec des paramètres de 24 bits et 96 kHz.
 
-Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio est nommé DXD. Ce standard est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
+Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
 ## Organisme de maintenance et documentation de référence
 La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * Multimedia Programming Interface and Data Specifications 1.0 (voir pages 56-65). <http://www.tactilemedia.com/info/MCI_Control_Info.html>
