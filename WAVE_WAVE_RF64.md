@@ -1,7 +1,7 @@
 # WAVE / WAVE RF64 ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
-Le format WAVE (_Waveform Audio File Format_) ou WAV en rapport avec son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991. Le format WAVE est construit conformément à la structure _Resource Interchange File Format_, c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
+Le format WAVE (_Waveform Audio File Format_) ou WAV en rapport avec son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure _Resource Interchange File Format_, c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
 ## Sociabilité
 Le format WAVE est très largement géré par les logiciels et matériels audiovisuels. Il est devenu de facto un « standard » et demeure aujourd'hui encore le format de prédilection en production musicale, audiovisuelle broadcast et l’archivage du son (cf. les [Recommandations pour la production et la conservation des objets audionumériques produites par l'IASA TC-04](https://www.iasa-web.org/tc04-fr/2-cl%C3%A9s-du-num%C3%A9rique-principes)).
 
