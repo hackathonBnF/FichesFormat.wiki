@@ -30,5 +30,5 @@ La fondation Xiph.org développe également l’outil en ligne de commande [`fla
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Métadonnées internes
 Le format FLAC permet d'embarquer des métadonnées internes aux formats Vorbis et ID3. L'outil [`metaflac`](https://xiph.org/flac/documentation_tools_metaflac.html) permet d'éditer ces métadonnées. 
-### Formats de métadonnées techniques
+### Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format FLAC. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
