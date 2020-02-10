@@ -3,6 +3,7 @@ Fiches format
 
 * [Structure des fiches](Structure_Fiche) ![Statut](https://img.shields.io/badge/-validée-success)
 * Images fixes
+  * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [JPEG File Interchange Format (JPEG) RGB](JPEG_File_Interchange_Format_RGB) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Contenu textuel
   * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
