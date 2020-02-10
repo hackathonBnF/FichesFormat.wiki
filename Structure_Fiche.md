@@ -8,7 +8,7 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 ## Description
 Une présentation succincte de l’usage du format et de ses principales caractéristiques.
 ## Sociabilité
-Pour les formats d’utilisation limitée, une évaluation du niveau d’adoption du format.
+Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
 ## Versions
