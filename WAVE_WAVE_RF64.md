@@ -1,4 +1,4 @@
-# WAVE / WAVE RF64 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# WAVE / WAVE RF64 ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Le format WAVE (_Waveform Audio File Format_) ou WAV en rapport avec son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991. Le format WAVE est construit conformément à la structure _Resource Interchange File Format_, c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
@@ -40,8 +40,10 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 ## Caractéristiques techniques
 Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur 1 ou 2 canaux. A partir de Windows 2000, le format supporte le multi-canal.
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
-## Outils d’analyse
-Outils recommandés par la BnF pour réaliser la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes) et la validation (la conformité à la spécification) du format. S’il en existe plusieurs, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
-## Formats de métadonnées techniques
-Formalisme standard pour exprimer les métadonnées signifiantes. Note : les outils mentionnés ne proposent pas toujours une sortie dans le formalisme souhaité. Il est dans ce cas nécessaire d’opérer une conversion.
+Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html). La BnF recommande d'insérer dans les fichiers WAVE issus d'une numérisation des métadonnées minimales d'identification. On pourra pour les définir s'appuyer sur les [recommandations fournies par la _Federal Agencies Digitization Guidelines Initiative_](http://www.digitizationguidelines.gov/audio-visual/documents/Embed_Guideline_20120423.pdf). Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil `[BWF MetaEdit](https://mediaarea.net/BWFMetaEdit)`.
+## Outils
+L'outil d'analyse et d'extraction de métadonnées techniques est MediaInfo.
+
+L'outil de validation du format RIFF/WAVE est le [module WAVE du logiciel JHOVE](http://jhove.openpreservation.org/modules/wave/)
+## Format de métadonnées de caractérisation
+Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format WAVE. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
