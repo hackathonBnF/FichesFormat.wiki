@@ -15,7 +15,7 @@ Si le format est une extension, une restriction ou s’inspire simplement d’un
 S’il a différentes versions ayant un impact significatif sur la durabilité des données.
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats.
-## Documents de référence
+## Organisme de maintenance et documentation de référence
 Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
