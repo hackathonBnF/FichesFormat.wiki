@@ -7,7 +7,7 @@ Le format WAVE est très largement géré par les logiciels et matériels audiov
 
 L'emploi du format WAV est standardisé sous Windows et Linux ; son pendant sous la plate-forme Apple est l'AIFF/AIFC.
 
-Par ailleurs, plusieurs nouveaux blocs de données ont été standardisés par l'EBU avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
+Par ailleurs, plusieurs nouveaux blocs de données ont été standardisés par [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
 
 Certains logiciels limitent les fichiers WAVE à 2 Go, mais le format WAVE est en réalité limité à une taille de fichier de 4 Go, ce qui peut être problématique dans certains domaines. Cette limite de 4 Go a été repoussée avec le format RF64, qui l'étend jusqu'à 2048 pébioctets. Le format RF64, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible, et nécessite par conséquent un lecteur adapté.
 
