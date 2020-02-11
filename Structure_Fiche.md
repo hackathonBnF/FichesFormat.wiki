@@ -14,7 +14,7 @@ Si le format est une extension, une restriction ou s’inspire simplement d’un
 ## Versions
 S’il a différentes versions ayant un impact significatif sur la durabilité des données.
 ## Contenu
-Pour un format conteneur, s’il embarque des fichiers d’autres formats.
+Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
 ## Organisme de maintenance et documentation de référence
 Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
 ## Identifiants
