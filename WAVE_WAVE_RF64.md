@@ -5,7 +5,7 @@ Le format WAVE (_Waveform Audio File Format_) ou WAV en rapport avec son extensi
 ## Sociabilité
 Le format WAVE est très largement géré par les logiciels et matériels audiovisuels. Il est devenu de facto un « standard » et demeure aujourd'hui encore le format de prédilection pour la production musicale et audiovisuelle _broadcast_ et l’archivage du son (cf. les [Recommandations pour la production et la conservation des objets audionumériques produites par l'IASA TC-04](https://www.iasa-web.org/tc04-fr/2-cl%C3%A9s-du-num%C3%A9rique-principes)).
 
-L'emploi du format WAV est standardisé sous Windows, Linux ; son pendant sous la plate-forme Apple est l'AIFF/AIFC.
+L'emploi du format WAV est standardisé sous Windows et Linux ; son pendant sous la plate-forme Apple est l'AIFF/AIFC.
 
 Par ailleurs, plusieurs nouveaux blocs de données ont été standardisés par l'EBU avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
 
