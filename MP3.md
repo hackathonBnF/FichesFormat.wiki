@@ -1,4 +1,4 @@
-## MPEG 1-2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+## MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ### Description
 Le MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio du standard MPEG-1/MPEG-2. Il s'agit d'un format ouvert de compression audio avec perte permettant une réduction importante de la taille du flux de données audio, tout en conservant une qualité de restitution couramment jugée acceptable, donnant le choix du débit selon le compromis taille-qualité souhaité. C'est aussi l'un des formats de musique numérique les plus répandus
 ### Sociabilité
