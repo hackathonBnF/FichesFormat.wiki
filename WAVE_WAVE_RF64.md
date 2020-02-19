@@ -7,12 +7,12 @@ Le format WAVE est très largement géré par les logiciels et matériels audiov
 
 L'emploi du format WAV est standardisé sous Windows et Linux ; son pendant sous la plate-forme Apple est l'AIFF/AIFC.
 
-Par ailleurs, plusieurs nouveaux blocs de données ont été standardisés par [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) avec le [BWF (_Broadcast Wave Format_)](BWF), permettant d'ajouter aux fichiers WAVE diverses métadonnées comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
-
-Certains logiciels limitent les fichiers WAVE à 2 Go, mais le format WAVE est en réalité limité à une taille de fichier de 4 Go, ce qui peut être problématique dans certains domaines. Cette limite de 4 Go a été repoussée avec le format RF64, qui l'étend jusqu'à 2048 pébioctets. Le format RF64, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible, et nécessite par conséquent un lecteur adapté.
-
 ## Relations à d’autres formats
-_Attention : il existe [un format nommé "WAVE64"](http://fileformats.archiveteam.org/wiki/Sony_Wave64) qui a été développé par Sony et est propriétaire._
+**WAVE RF64** : le format WAVE est limité à une taille de fichier de 4 Go, ce qui peut être problématique dans certains domaines. Cette limite de 4 Go a été repoussée avec le format WAVE RF64, qui l'étend jusqu'à 2048 pébioctets. Le format RF64, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible et nécessite par conséquent un lecteur adapté.
+
+**[BWF (_Broadcast Wave Format_)](BWF)** : [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) a standardisé une extension du format WAVE qui lui ajoute plusieurs nouveaux blocs de données permettant de renseigner des métadonnées utiles à la production _broadcast_ comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
+
+**Sony WAVE64** : le nom parfois utilisé de ["WAVE64"](http://fileformats.archiveteam.org/wiki/Sony_Wave64) désigne une variante __propriétaire__ de WAVE développée par Sony.
 ## Contenu
 Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code modulation_) sans perte, mais il peut aussi contenir des flux audio compressés (avec perte) de type [MP3](https://fr.wikipedia.org/wiki/MP3), [AC-3](https://fr.wikipedia.org/wiki/Dolby_Digital), [ATRAC](https://fr.wikipedia.org/wiki/Adaptive_Transform_Acoustic_Coding) ou [ADPCM](https://fr.wikipedia.org/wiki/Adaptive_Differential_Pulse_Code_Modulation). 
 
