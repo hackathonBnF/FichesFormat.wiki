@@ -14,7 +14,7 @@ L'emploi du format WAV est standardisé sous Windows et Linux ; son pendant sou
 
 **Sony WAVE64** : le nom parfois utilisé de ["WAVE64"](http://fileformats.archiveteam.org/wiki/Sony_Wave64) désigne une variante __propriétaire__ de WAVE développée par Sony.
 ## Contenu
-Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code modulation_) sans perte, mais il peut aussi contenir des flux audio compressés (avec perte) de type [MP3](https://fr.wikipedia.org/wiki/MP3), [AC-3](https://fr.wikipedia.org/wiki/Dolby_Digital), [ATRAC](https://fr.wikipedia.org/wiki/Adaptive_Transform_Acoustic_Coding) ou [ADPCM](https://fr.wikipedia.org/wiki/Adaptive_Differential_Pulse_Code_Modulation). 
+Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code modulation_) sans perte, mais il peut aussi contenir des flux audio compressés (avec perte) de type [MP3](https://fr.wikipedia.org/wiki/MP3), [AC-3](https://fr.wikipedia.org/wiki/Dolby_Digital), [MQA](https://www.mqa.co.uk/), [ATRAC](https://fr.wikipedia.org/wiki/Adaptive_Transform_Acoustic_Coding) ou [ADPCM](https://fr.wikipedia.org/wiki/Adaptive_Differential_Pulse_Code_Modulation).
 
 Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux LPCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
 
