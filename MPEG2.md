@@ -6,7 +6,8 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 * ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
 
 ## Description
-Une présentation succincte de l’usage du format et de ses principales caractéristiques.
+MPEG-2 est largement utilisé comme format de signaux de télévision numérique. Il spécifie également le format des films et programmes distribués sur DVD et autres disques. Les chaînes de télévision, téléviseurs, lecteurs DVD et autres équipements sont souvent conçus selon cette norme. 
+Bien que MPEG-2 soit au cœur de la plupart des formats de télévision numérique et de DVD, il ne les spécifie pas complètement. Les institutions régionales peuvent l'adapter à leurs besoins en restreignant et en augmentant les aspects de la norme. 
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
@@ -16,7 +17,7 @@ S’il a différentes versions ayant un impact significatif sur la durabilité d
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
 ## Organisme de maintenance et documentation de référence
-Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
+MPEG-2 est la deuxième de plusieurs normes développées par le Moving Pictures Expert Group (MPEG) et est une norme internationale (ISO / IEC 13818). Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue respectif dans la série de recommandations UIT-T.
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
