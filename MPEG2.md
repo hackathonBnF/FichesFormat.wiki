@@ -29,6 +29,26 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+> MPEG-2 est une norme actuellement en 9 parties. Les trois premières parties de MPEG-2 ont atteint le statut de norme internationale, d'autres parties sont à différents niveaux d'achèvement :
+* ISO/IEC 13818-1:2000 Information technology -- Generic coding of moving pictures and associated audio information: Systems 
+* ISO/IEC 13818-2:2000 Information technology -- Generic coding of moving pictures and associated audio information: Video 
+* ISO/IEC 13818-3:1998 Information technology -- Generic coding of moving pictures and associated audio information -- Part 3: Audio 
+* ISO/IEC 13818-4:1998 Information technology -- Generic coding of moving pictures and associated audio information -- Part 4: Conformance testing 
+* ISO/IEC 13818-4:1998/Cor 2:1998 
+* ISO/IEC 13818-4:1998/Amd 1:1999 Advanced Audio Coding (AAC) conformance testing 
+* ISO/IEC 13818-4:1998/Amd 2:2000 System target decoder model 
+* ISO/IEC 13818-4:1998/Amd 3:2000 Additional audio conformance bitstreams 
+* ISO/IEC TR 13818-5:1997 Information technology -- Generic coding of moving pictures and associated audio information -- Part 5: Software simulation 
+* ISO/IEC TR 13818-5:1997/Amd 1:1999 Advanced Audio Coding (AAC) 
+* ISO/IEC 13818-6:1998 Information technology -- Generic coding of moving pictures and associated audio information -- Part 6: Extensions for DSM-CC 
+* ISO/IEC 13818-6:1998/Cor 1:1999 
+* ISO/IEC 13818-6:1998/Amd 1:2000 Additions to support data broadcasting 
+* ISO/IEC 13818-6:1998/Amd 2:2000 Additions to support synchronized download services, opportunistic data services and resource announcement in broadcast and interactive services 
+* ISO/IEC 13818-7:1997 Information technology -- Generic coding of moving pictures and associated audio information -- Part 7: Advanced Audio Coding (AAC) 
+* ISO/IEC 13818-7:1997/Cor 1:1998 
+* ISO/IEC 13818-9:1996 Information technology -- Generic coding of moving pictures and associated audio information -- Part 9: Extension for real time interface for systems decoders 
+* ISO/IEC 13818-10:1999 Information technology -- Generic coding of moving pictures and associated audio information -- Part 10: Conformance extensions for Digital Storage Media Command and Control (DSM-CC) 
+
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils
@@ -36,6 +56,9 @@ Outils recommandés par la BnF pour réaliser
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
 - la validation (la conformité à la spécification) du format,
 - et, le cas échéant, la production ou la conversion.
+
+??? **TS Analyser** est un logiciel gratuit qui permet l’analyse du contenu de transport streams (flux de transport) MPEG-2 de signaux de télévision numérique DVB.
+À partir d’un fichier au format .TS ou .MPG, le TSAnalyser permet de charger un transport stream et afficher sous forme d’arborescence les tables PSI/SI obligatoires définies par les normes DVB et MPEG-2, telles comme PAT, PMT, NIT, BAT, SDT, EIT …
 
 On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 
