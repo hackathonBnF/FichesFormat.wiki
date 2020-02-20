@@ -14,3 +14,4 @@ Fiches format
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats de métadonnées
   * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+* Image animée numérisée
