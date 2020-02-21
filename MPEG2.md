@@ -11,7 +11,7 @@ Bien que MPEG-2 soit au cœur de la plupart des formats de DVD, il ne les spéci
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique. Il spécifie également le format des films et programmes distribués sur DVD et autres disques. Les chaînes de télévision, téléviseurs, lecteurs DVD et autres équipements sont souvent conçus selon cette norme. 
-Les fichiers MPEG-2 sont conservés dans ce format pour le court terme par la Bibliothèque du Congrès, il est cependant question de migrations futures vers MXF_OP1a_JP2_LL, format actuellement utilisé par le Packard Campus.
+Les fichiers MPEG-2 sont conservés dans ce format pour le court terme par la Bibliothèque du Congrès, il était cependant question, en 2012, de migrations futures vers MXF_OP1a_JP2_LL, format actuellement utilisé par le Packard Campus.
 
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
