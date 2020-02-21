@@ -10,6 +10,8 @@ MPEG-2 est largement utilisé comme format de signaux de télévision numérique
 Bien que MPEG-2 soit au cœur de la plupart des formats de télévision numérique et de DVD, il ne les spécifie pas complètement. Les institutions régionales peuvent l'adapter à leurs besoins en restreignant et en augmentant les aspects de la norme. 
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
+Les fichiers MPEG-2 sont conservés dans ce format pour le court terme par la Bibliothèque du Congrès, il est cependant question de migrations futures vers MXF_OP1a_JP2_LL, format actuellement utilisé par le Packard Campus.
+
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
 ## Versions
