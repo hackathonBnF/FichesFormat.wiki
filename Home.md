@@ -17,3 +17,4 @@ Fiches format
 * Image animée numérisée
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * MPEG4 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * Apple ProRes ![Statut](https://img.shields.io/badge/-en_cours-yellow)
