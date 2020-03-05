@@ -22,7 +22,7 @@ Tous les visualiseurs n’étant pas à même de traiter correctement des fichie
 
 Il est fortement recommandé d’y intégrer le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
 
-Dans le cas où l'on utiliserait JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, la BnF applique l'indice de compression 100 _(?)_.
+Dans le cas où la BnF utilise JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, elle applique l'indice de compression 100 _(?)_.
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
