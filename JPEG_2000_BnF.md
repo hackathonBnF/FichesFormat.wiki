@@ -41,6 +41,7 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 ## Outils
 Les outils recommandés par la BnF sont
 - pour la production, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/), dans sa version 7.2.1 ou postérieure ;
+- pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible IIIF.
 - pour la caractérisation, l'outil [`JHOVE`](http://jhove.openpreservation.org/) ;
 - pour la validation, l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/), dans sa version 1.10.1 ou postérieure.
 
