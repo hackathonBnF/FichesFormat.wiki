@@ -3,7 +3,7 @@
 ## Description
 Le format TIFF (_Tag(ged) Image File Format_) est un format image ouvert et bien documenté permettant de conserver des flux image compressés ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe.
 ## Sociabilité
-Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
+Ce format bien éprouvé est largement utilisé, en particulier en numérisation.
 ## Relations à d’autres formats
 Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour des besoins spécifiques. On citera notamment
 * GeoTIFF pour les images géoréférencées.
@@ -18,32 +18,39 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q215106](https://www.wikidata.org/wiki/Q215106)    |
+|   Bibliothèque du Congrès  |    [fdd000022](http://www.digitalpreservation.gov/formats/fdd/fdd000022.shtml)   |
+| PRONOM        |   [fmt/353](https://www.nationalarchives.gov.uk/PRONOM/fmt/353)     |
+| Just Solve the File Format Problem      |   [TIFF](http://fileformats.archiveteam.org/wiki/TIFF)     |
 ## Caractéristiques techniques
-Référentiel BnF : section 4 du référentiel de numérisation des documents opaques.
 
-Les profondeurs de couleur recommandées sont soit 24 bits (couleurs vraies) ou 8 bits (niveaux de gris).
+Référentiel BnF : section 4 et annexe 1 du [référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf).
+
+Les profondeurs de couleur recommandées sont : 
+* soit 24 bits (pour les images en couleur) 
+* soit 8 bits (pour les images en niveaux de gris).
 
 Plusieurs méthodes de compression peuvent être utilisés pour le flux image contenu dans un conteneur TIFF :
-* ITU-T (CCITT) groupe 4
-* JPEG
 * LZW
+* JPEG
 * etc.
 
-La BnF recommande que le flux image contenu dans le fichier TIFF ne soit pas compressé. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible dans son intégralité.
+La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
 
-La BnF recommande fortement que les fichiers TIFF embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
+La BnF recommande fortement que les fichiers TIFF _en couleur_ embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
 
-Il existe une variante multi-pages, qui n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline . TIFF reader is not required to read any IFDs beyond the first one. »
+Il existe une variante multi-pages, qui n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
+
 ## Métadonnées internes
+
 Outre le flux image, le format TIFF permet d’embarquer des métadonnées internes de différents formats (EXIF, [IPTC](IPTC), XMP).
 
-Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes « tag TIFF ». On pourra s’inspirer des pratiques BnF décrites à la section ? du référentiel ?.
+Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes « tag TIFF ». On pourra s’inspirer des pratiques BnF décrites à l'annexe 1 du référentiel.
+
 ## Outils
-JHOVE (caractérisation et validation) (http://jhove.openpreservation.org/)  à partir de sa version 1.18.
+
+* Pour la caractérisation et validation, l'outil [JHOVE](http://jhove.openpreservation.org/)  à partir de sa version 1.18.
+
 ## Format(s) de métadonnées de caractérisation
 
 [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
