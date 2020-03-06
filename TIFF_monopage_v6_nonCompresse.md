@@ -37,7 +37,7 @@ Plusieurs méthodes de compression peuvent être utilisés pour le flux image co
 
 La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
 
-La BnF recommande fortement que les fichiers TIFF _en couleur_ embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
+La BnF recommande fortement que les fichiers TIFF _en couleur_ embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
 
 Il existe une variante multi-pages, qui n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
 
