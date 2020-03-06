@@ -48,5 +48,8 @@ Les outils recommandés par la BnF sont :
 - pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible [IIIF](https://fr.wikipedia.org/wiki/International_Image_Interoperability_Framework) (sous réserve que l'image soit diffusée par un serveur IIIF).
 - pour la caractérisation et la validation, l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/), dans sa version 2.0.0 ou postérieure.
 
-## Format(s) de métadonnées de caractérisation
-[Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
+## Format de métadonnées de caractérisation
+Les rapports techniques de l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/) sont convertis par la BnF vers le formalisme recommandé de métadonnées techniques pour les images : [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/).
+
+## Usage ou présence dans les collections de la BnF
+Le format JPEG 2000 a été adopté par la BnF comme format préférentiel pour la numérisation de documents plans à partir de l'année 2015, en remplacement progressif du format TIFF.
