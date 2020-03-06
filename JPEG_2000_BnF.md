@@ -4,16 +4,22 @@
 Cette entrée décrit le standard d’encodage et de compression d’images JPEG 2000 ainsi que son format conteneur dans son profil d’application BnF.
 
 L’encodage JPEG 2000 supporte une compression par ondelettes sélective (les zones identifiées comme moins riches en information seront davantage compressées).
+
 ## Sociabilité
 Bien que les appareils photographiques ne puissent produire des images JP2, et que les navigateurs ne gèrent pas nativement ce format, les institutions patrimoniales sont nombreuses à l’avoir choisi (BnF, _Library of Congress_, _Wellcome Library_, _British Library_, etc.). En outre, sa variante pour l’image animée, Motion JPEG 2000, a été plus largement adoptée et est souvent proposée par les caméras numériques comme format de sortie. 
+
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
+
 ## Versions
-S’il a différentes versions ayant un impact significatif sur la durabilité des données.
+La question des versions n'est pas pertinente pour ce format.
+
 ## Contenu
 Le format conteneur JP2 peut embarquer des flux complémentaires au flux image JPEG 2000 (transparence, informations sur le profil couleur et autres métadonnées).
+
 ## Organisme de maintenance et documentation de référence
-Le format JPEG 2000 est maintenu par le groupe de travail international _Joint Photographic Experts Group_. Il a fait l'objet de la norme ISO/IEC 15444. Cette dernière comprend 16 parties en 2019.
+Le format JPEG 2000 est maintenu par le groupe de travail international [_Joint Photographic Experts Group_](https://jpeg.org/index.html?langsel=fr). Il a fait l'objet de la norme ISO/IEC 15444. Cette dernière comprend 16 parties en 2019.
+
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
@@ -23,24 +29,23 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 |   Bibliothèque du Congrès  |    [fdd000143](http://www.loc.gov/preservation/digital/formats/fdd/fdd000143.shtml)   |
 | PRONOM        |   [x-fmt/392](https://www.nationalarchives.gov.uk/pronom/x-fmt/392), [fmt/463](https://www.nationalarchives.gov.uk/pronom/fmt/463)     |
 | Just Solve the File Format Problem      |   [JPEG 2000](http://fileformats.archiveteam.org/wiki/JPEG_2000)     |
+
 ## Caractéristiques techniques
 Deux types de compression existent (sans pertes/« _lossless_ » : RCT pour _Reversible Component Transfer_ / avec pertes/« _lossy_ » : ICT pour _Irreversible Component Transfer_), avec plusieurs niveaux de compression différents. La conversion sans pertes garantit une réduction conséquente du poids des données tout en restant **totalement** réversible. La conversion avec pertes est plus efficace que la compression JPEG ; elle permet de définir le taux de compression souhaité, ce qui devient un enjeu important et doit dépendre de la nature du document reproduit.
 
 Les taux utilisés par la BnF sont décrits dans le [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf). Ces taux ont été définis par une étude menée à la BnF fondée sur l’évaluation du « bruit » produit par les numériseurs. Il est fortement recommandé aux institutions patrimoniales souhaitant utiliser JPEG 2000 comme format de préservation de leurs numérisations de suivre strictement les exigences exprimées par la BnF dans ce référentiel, et notamment celles sur le taux de compression, ou à défaut de n'utiliser qu'une compression sans pertes.
 
-Il est également fortement recommandé d’intégrer aux JPEG 2000 couleur le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
+Il est nécessaire d’intégrer aux JPEG 2000 couleur le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
 
-« Le nombre de niveau de résolution requis est 10. » 
-
-Afin de rendre les fichiers JPEG 2000 résilients en cas d’altération, il est également fortement recommandé d’utiliser les marqueurs de reprise indiqués dans le [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf), section 2.7.
+Une des caractéristiques du JPEG 2000 est d'être résilient en cas d’altération, il est donc fortement recommandé pour cela d’utiliser les marqueurs de reprise indiqués dans le [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf), section 2.7.
 
 ## Métadonnées internes
 Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes au format [XMP](XMP). On pourra s’inspirer des pratiques BnF décrites à la section 4 du [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf).
 
 ## Outils
-Les outils recommandés par la BnF sont
+Les outils recommandés par la BnF sont :
 - pour la production, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/), dans sa version 7.2.1 ou postérieure ;
-- pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible IIIF.
+- pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible [IIIF](https://fr.wikipedia.org/wiki/International_Image_Interoperability_Framework) (sous réserve que l'image soit diffusée par un serveur IIIF).
 - pour la caractérisation et la validation, l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/), dans sa version 2.0.0 ou postérieure.
 
 ## Format(s) de métadonnées de caractérisation
