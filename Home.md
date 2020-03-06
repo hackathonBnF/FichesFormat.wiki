@@ -3,7 +3,7 @@ Fiches format
 
 * [Structure des fiches](Structure_Fiche) ![Statut](https://img.shields.io/badge/-validée-success)
 * Images fixes
-  * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [JPEG File Interchange Format (JPEG) RGB](JPEG_File_Interchange_Format_RGB) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [TIFF monopage v. 6.0 non compressé](TIFF_monopage_v6_nonCompresse) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu textuel
