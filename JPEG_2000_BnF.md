@@ -1,4 +1,4 @@
-# JPEG 2000 BnF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+## JPEG 2000 BnF ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Cette entrée décrit le standard d’encodage et de compression d’images JPEG 2000 ainsi que son format conteneur dans son profil d’application BnF.
