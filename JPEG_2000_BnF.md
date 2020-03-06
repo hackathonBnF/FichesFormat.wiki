@@ -9,7 +9,7 @@ L’encodage JPEG 2000 supporte une compression par ondelettes sélective (les z
 Bien que les appareils photographiques ne puissent produire des images JP2, et que les navigateurs ne gèrent pas nativement ce format, les institutions patrimoniales sont nombreuses à l’avoir choisi (BnF, _Library of Congress_, _Wellcome Library_, _British Library_, etc.). En outre, sa variante pour l’image animée, Motion JPEG 2000, a été plus largement adoptée et est souvent proposée par les caméras numériques comme format de sortie. 
 
 ## Relations à d’autres formats
-Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
+Le format JPEG 2000 n'a pas de relation particulière avec le format JPEG, cependant les deux formats sont maintenus par le même groupe de travail international [_Joint Photographic Experts Group_](https://jpeg.org/index.html?langsel=fr).
 
 ## Versions
 La question des versions n'est pas pertinente pour ce format.
