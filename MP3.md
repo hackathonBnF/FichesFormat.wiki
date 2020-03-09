@@ -1,6 +1,6 @@
 ## MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ### Description
-Le MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte permettant une réduction importante de la taille du flux de données audio, tout en conservant une qualité de restitution couramment jugée acceptable, donnant le choix du débit selon le compromis taille-qualité souhaité. C'est aussi l'un des formats de musique numérique les plus répandus. Depuis 2017, tous les brevets portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre.
+Le MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le Fraunhofer Institute à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. A partir de la fin des années 1990, il devient l'un des formats de musique numérique les plus répandus. Depuis 2017, tous les brevets du Fraunhofer Institute portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre.
 ### Sociabilité
 Le format MP3 est très largement géré par les logiciels, streaming audio, matériels audiovisuels et autres baladeurs. Dès le début des années 2000, des réseaux d'échange sur Internet via des logiciels de partage de fichiers tels que Napster, ont beaucoup contribué à l'adoption de ce format par les consommateurs.
 ### Contenu
@@ -8,7 +8,7 @@ _Il intègre des données audio (LPCM) avec une profondeur d’échantillonnage 
 
 _Le format FLAC permet d'embarquer un flux image fixe pour intégrer un visuel._
 _### Organisme de maintenance et documentation de référence_
-Le format est normalisé par les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
+Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
 
 _La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/3/34/MP3_Assessment_v1.0.pdf._
 ### Identifiants
