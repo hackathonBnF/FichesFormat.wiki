@@ -8,6 +8,7 @@ Fiches format
   * [TIFF monopage v. 6.0 non compressé](TIFF_monopage_v6_nonCompresse) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu textuel
   * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [XML-METS + XML-ALTO](METS-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Son numérique
   * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
