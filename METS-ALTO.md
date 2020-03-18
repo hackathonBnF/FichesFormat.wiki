@@ -1,4 +1,4 @@
-# XML-METS (+ XML-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# XML-METS + XML-ALTO ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 On décrit ici le format METS dans son usage d'encodage des résultats de l'OLR.
