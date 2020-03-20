@@ -32,6 +32,8 @@ Un fichier tdmNum est un fichier XML.
 ## Métadonnées internes
 Le format tdmNum n'est pas utilisé pour  décrire de métadonnées, si ce n'est l'identifiant du document numérique associé.
 
+## Format(s) de métadonnées de caractérisation
+
 ## Outils
 La validation du format est réalisée par le moyen d'un schéma XSD (voir bibnum.bnf).
 
