@@ -6,16 +6,22 @@ Fiches format
   * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [JPEG File Interchange Format (JPEG) RGB](JPEG_File_Interchange_Format_RGB) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [TIFF monopage v. 6.0 non compressé](TIFF_monopage_v6_nonCompresse) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-* Publications
-  * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu textuel
-  * [XML-METS + XML-ALTO](METS-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-* Son numérique
+  * Texte numérisé
+    * Structuration physique (reconnaissance des caractères)
+      * [XML-METS + XML-ALTO](METS-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…) 
+  * Texte nativement numérique, formats de publication
+    * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * Texte nativement numérique, formats de production
+* Contenu sonore
   * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats de métadonnées
-  * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * Formats de métadonnées internes
+    * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * Formats de métadonnées techniques de caractérisation
 * Image animée numérisée
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
