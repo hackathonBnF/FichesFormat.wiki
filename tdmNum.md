@@ -32,13 +32,12 @@ Un fichier tdmNum est un fichier XML.
 ## Métadonnées internes
 Le format tdmNum n'est pas utilisé pour  décrire de métadonnées, si ce n'est l'identifiant du document numérique associé.
 
-## Format(s) de métadonnées de caractérisation
 
 ## Outils
 La validation du format est réalisée par le moyen d'un schéma XSD (voir bibnum.bnf).
 
 ## Format(s) de métadonnées de caractérisation
-??
+
 
 ## Usage ou présence dans les collections de la BnF
 Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés. La fonctionnalité de navigation au sein des [tables](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item) et index de Gallica utilise les transcriptions produites selon ce format. 
