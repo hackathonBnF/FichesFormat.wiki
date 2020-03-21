@@ -17,14 +17,7 @@ Seule la version 1.1 du format tdmNum est utilisée.
 Le format est maintenu par la BnF, diffusé sur le site [bibnum.bnf](http://bibnum.bnf.fr/) et décrit dans le référentiel de numérisation de la BnF [Traitement des tables](https://www.bnf.fr/fr/les-referentiels-de-numerisation-de-la-bnf).
 
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
-
-|  Registre   |   Identifiant    |
-| :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+Ce format local n'a pas reçu d'identifiant international.
 
 ## Caractéristiques techniques
 Un fichier tdmNum est un fichier XML.
