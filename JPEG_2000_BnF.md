@@ -21,8 +21,6 @@ Le format conteneur JP2 peut embarquer des flux complémentaires au flux image J
 Le format JPEG 2000 est maintenu par le groupe de travail international [_Joint Photographic Experts Group_](https://jpeg.org/index.html?langsel=fr). Il a fait l'objet de la norme ISO/IEC 15444. Cette dernière comprend 16 parties en 2019.
 
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
-
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q931783](https://www.wikidata.org/wiki/Q931783)    |
@@ -43,10 +41,10 @@ Une des caractéristiques du JPEG 2000 est d'être résilient en cas d’altéra
 Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes au format [XMP](XMP). On pourra s’inspirer des pratiques BnF décrites à la section 4 du [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf).
 
 ## Outils
-Les outils recommandés par la BnF sont :
-- pour la production, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/), dans sa version 7.2.1 ou postérieure ;
-- pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible [IIIF](https://fr.wikipedia.org/wiki/International_Image_Interoperability_Framework) (sous réserve que l'image soit diffusée par un serveur IIIF).
-- pour la caractérisation et la validation, l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/), dans sa version 2.0.0 ou postérieure.
+Les outils recommandés par la BnF sont les suivants.
+- Pour la production, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/), dans sa version 7.2.1 ou postérieure. Dans une démarche de production de fichiers JPEG 2000, la BnF recommande l'utilisation de cet outil afin de convertir les fichiers bruts après qu'ils auront subi toutes les opérations de post-production. En effet, la sortie en JPEG 2000 des logiciels de numérisation est rarement assez paramétrable pour correspondre aux exigences du référentiel BnF. 
+- Pour la visualisation, la [bibliothèque logicielle `Kakadu`](http://kakadusoftware.com/) (notamment l'outil [kdu_show](https://kakadusoftware.com/documentation-support/kdu_show/)) ou un visualiseur compatible [IIIF](https://fr.wikipedia.org/wiki/International_Image_Interoperability_Framework) (sous réserve que l'image soit diffusée par un serveur IIIF).
+- Pour la caractérisation et la validation, l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/), dans sa version 2.0.0 ou postérieure.
 
 ## Format de métadonnées de caractérisation
 Les rapports techniques de l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/) sont convertis par la BnF vers le formalisme recommandé de métadonnées techniques pour les images : [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/).
