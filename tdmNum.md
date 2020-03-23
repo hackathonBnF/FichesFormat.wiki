@@ -4,7 +4,7 @@
 Le format tdmNum est utilisé par la BnF pour la transcription des tables et index présents dans les ouvrages numérisés.
 
 ## Sociabilité
-Ce format n'est utilisé que dans le contexte des activités de numérisation de la BnF et de ses partenaires.
+Ce format n'est utilisé que dans le contexte des activités de numérisation de la BnF et de ses partenaires. Pour ces derniers, le respect de ce format garantit que leurs tables et index seront intégrés dans la chaîne d'entrée de documents numériques de la BnF et valorisés dans Gallica.
 
 ## Relations à d’autres formats
 Le format tdmNum est une restriction du format [TEI](https://tei-c.org/), lui-même schéma de données structurées en XML.
@@ -13,7 +13,7 @@ Le format tdmNum est une restriction du format [TEI](https://tei-c.org/), lui-m�
 Seule la version 1.1 du format tdmNum est utilisée.
 
 ## Organisme de maintenance et documentation de référence
-Le format est maintenu par la BnF, diffusé sur le site [bibnum.bnf](http://bibnum.bnf.fr/tdmNum/) et décrit dans le référentiel de numérisation de la BnF [Traitement des tables](https://www.bnf.fr/fr/les-referentiels-de-numerisation-de-la-bnf).
+Le format est maintenu par la BnF, diffusé sur le site [bibnum.bnf](http://bibnum.bnf.fr/tdmNum/) et décrit dans un des [référentiels](https://www.bnf.fr/fr/les-referentiels-de-numerisation-de-la-bnf) de numérisation de la BnF, [Traitement des tables](https://www.bnf.fr/fr/les-referentiels-de-numerisation-de-la-bnf#bnf-traitement-des-tables).
 
 ## Identifiants
 Ce format local n'a pas reçu d'identifiant international.
