@@ -10,7 +10,8 @@ Fiches format
   * Texte numérisé
     * Structuration physique (reconnaissance des caractères)
       * [XML-METS + XML-ALTO](METS-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…) 
+    * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
+      * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * Texte nativement numérique, formats de publication
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de production
