@@ -15,7 +15,7 @@ Fiches format
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de production
 * Contenu sonore
-  * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats de métadonnées
