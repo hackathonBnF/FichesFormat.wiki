@@ -15,6 +15,7 @@ Fiches format
   * Texte nativement numérique, formats de publication
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de production
+    * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
   * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
