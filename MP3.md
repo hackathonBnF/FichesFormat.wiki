@@ -43,7 +43,7 @@ Il n'existe pas d'outil de validation officiel ni développé par la communauté
 
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Métadonnées internes
-Le format MP3 permet d'embarquer des métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)).
+Le format MP3 permet d'embarquer des métadonnées internes aux formats [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)) et/ou [APE](https://en.wikipedia.org/wiki/APE_tag).
 ### Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format MP3. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
