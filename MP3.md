@@ -47,4 +47,4 @@ Le format MP3 permet d'embarquer des métadonnées internes au format [`ID3`](ht
 ### Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format MP3. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
-La BnF applique une politique de migration de support sur les livres audio reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers MP3 conservés par la BnF. En outre, certains flux rétrospectifs de musique dématérialisée pourront être au format MP3, en l'absence d'une version [FLAC](FLAC).
+La BnF applique une politique de migration de support sur les livres audio reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers MP3 conservés par la BnF. En outre, certains flux rétrospectifs de musique dématérialisée pourront être au format MP3, en l'absence d'une version [FLAC](Native-FLAC).
