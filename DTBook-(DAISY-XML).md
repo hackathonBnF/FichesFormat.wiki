@@ -1,10 +1,9 @@
 # DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier dans les livres numériques au format EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). Il est maintenu par le [Consortium Daisy](https://daisy.org/) et est défini par une DTD. 
+DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier dans les livres numériques au format EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
 
-DTBook a été développé par le Consortium Daisy comme format de fichier accessible mettant l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels.
-
+DTBook a été développé par le [Consortium Daisy](https://daisy.org/)  comme format de fichier accessible mettant l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). 
 
 
 ## Sociabilité
@@ -34,13 +33,15 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 
 ## Outils
 Outils recommandés par la BnF pour réaliser
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- la validation (la conformité à la spécification) du format,
+- la validation (la conformité à la spécification) du format : The current version of the DTD (2005) can be found at http://www.daisy.org/z3986/2005/dtbook-2005-1.dtd. 
+
 - et, le cas échéant, la production ou la conversion.
 
 On mentionnera également si l'une des versions de l'outil est préférable à une autre.
