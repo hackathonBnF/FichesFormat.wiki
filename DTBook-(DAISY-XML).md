@@ -3,12 +3,12 @@
 ## Description
 DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
 
-DTBook a été développé par le [Consortium Daisy](https://daisy.org/)  comme format de fichier accessible mettant l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). 
+DTBook a été développé par le [Consortium Daisy](https://daisy.org/)  comme format de fichier accessible pour les personnes en situation de handicap. Il met l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). 
 
 Ce format est principalement utilisé selon trois déclinaisons : 
 - audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu,
-- audio et texte synchronisé : le texte complet est fourni, et il est synchronisé avec sa transcription audio,
-- texte seul : le texte complet est fourni, sans transcription audio.
+- audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio,
+- texte seul, avec navigation : le texte complet est fourni, sans transcription audio.
 
 
 ## Sociabilité
@@ -21,13 +21,14 @@ DAISY et EPUB sont liés de par leur histoire :
 
 
 ## Versions
-Le format DAISY existe en versions 2 et 3.
+Le format DAISY est utilisé en versions 2 et 3.
 
 ## Contenu
-DAISY est un format conteneur qui peut embarquer : 
+DAISY est un format conteneur qui inclut : 
+- un manifeste au format OEPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF,
 - des contenus audio et images,
-- des contenus textuels au format XML DTBook, 
-- une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY,
+- des contenus textuels au format XML DTBook,
+- une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
 ## Organisme de maintenance et documentation de référence
@@ -44,7 +45,7 @@ Le consortium DAISY est l'organisme de maintenance.
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Des métadonnées descriptives peuvent être embarquées dans l'élément metadata du manifeste, selon le formalisme Dublin Core.
 
 ## Outils
 Outils recommandés par la BnF pour réaliser
