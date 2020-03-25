@@ -35,6 +35,8 @@ Un des avantages majeurs de MP3 est sa résilience : les fichiers dans ce format
 
 Les fichiers MP3 peuvent intégrer des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes de 2003 à 2009.
 ### Outils
+De très nombreux outils permettent la lecture de fichiers MP3. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers MP3.
+
 Il n'existe pas d'outil de validation officiel ni développé par la communauté de la préservation numérique. On pourra néanmoins utiliser avec profit les utilitaires suivants.
 * [`MP3 Validator`](http://mp3val.sourceforge.net/), également appelé "MP3val", est un outil libre de vérification et de réparation de fichiers MP3 permettant de repérer certaines irrégularités (fichier incomplètement téléchargé, en-têtes mal formés notamment).
 * [`mp3_check`](https://sourceforge.net/projects/mp3check/) propose également la vérification de cohérence entre l'en-tête du fichier et les données audio.
