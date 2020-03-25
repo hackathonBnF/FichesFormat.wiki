@@ -1,7 +1,7 @@
 # DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier dans les livres numériques au format EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
+DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
 
 DTBook a été développé par le [Consortium Daisy](https://daisy.org/)  comme format de fichier accessible mettant l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). 
 
