@@ -21,6 +21,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 | Wikidata   |     [Q42591](https://www.wikidata.org/wiki/Q42591)  |
 |   Bibliothèque du Congrès  |    [fdd000012](https://www.loc.gov/preservation/digital/formats/fdd/fdd000012.shtml)   |
 | PRONOM        |   [fmt/134](https://www.nationalarchives.gov.uk/PRONOM/fmt/134)     |
+| Just Solve the File Format Problem      |   [MP3](http://fileformats.archiveteam.org/wiki/MP3)     |
 ### Caractéristiques techniques
 Les données audio MP3 ont des fréquences d’échantillonnage de 32 kHz, 44,1 kHz ou 48 kHz avec un nombre de canaux audio de 1 à 6. Un fichier MP3 peut être mono, double mono, stéréo, joint stéréo ou multicanal (MP3 Surround). Les canaux peuvent être groupés (cas du joint stéréo et du multicanal 5.1 surround) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 8 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
