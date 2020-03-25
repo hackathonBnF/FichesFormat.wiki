@@ -19,7 +19,7 @@ Le format est maintenu par la BnF, diffusé sur le site [bibnum.bnf](http://bibn
 Ce format local n'a pas reçu d'identifiant international.
 
 ## Métadonnées internes
-Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identifiant du document numérique dont il décrit la table des matières.
+Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identifiant du document numérique Gallica dont il décrit la table des matières ou l'index. 
 
 ## Outils
 La validation du format est réalisée par le moyen d'un [schéma XSD](http://bibnum.bnf.fr/ns/tdmNum.xsd).
