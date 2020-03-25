@@ -7,13 +7,13 @@ DTBook a été développé par le [Consortium Daisy](https://daisy.org/)  comme 
 
 
 ## Sociabilité
-Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
+Le format DAISY est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le texte. La BnF  
 
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
 
 ## Versions
-S’il a différentes versions ayant un impact significatif sur la durabilité des données.
+Le format DAISY existe en versions 2 et 3.
 
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
@@ -40,7 +40,7 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 ## Outils
 Outils recommandés par la BnF pour réaliser
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- la validation (la conformité à la spécification) du format : The current version of the DTD (2005) can be found at http://www.daisy.org/z3986/2005/dtbook-2005-1.dtd. 
+- la validation (la conformité à la spécification) du format : http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd
 
 - et, le cas échéant, la production ou la conversion.
 
