@@ -1,19 +1,27 @@
-# DAISY  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-
-
+# DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Une présentation succincte de l’usage du format et de ses principales caractéristiques.
+DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier dans les livres numériques au format EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). Il est maintenu par le [Consortium Daisy](https://daisy.org/) et est défini par une DTD. 
+
+DTBook a été développé par le Consortium Daisy comme format de fichier accessible mettant l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels.
+
+
+
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
+
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
+
 ## Versions
 S’il a différentes versions ayant un impact significatif sur la durabilité des données.
+
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
+
 ## Organisme de maintenance et documentation de référence
 Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
+
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
@@ -23,10 +31,12 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 |   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
 | PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+
 ## Outils
 Outils recommandés par la BnF pour réaliser
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
