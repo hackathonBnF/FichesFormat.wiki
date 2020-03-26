@@ -18,6 +18,7 @@ Fiches format
     * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
   * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [MPEG 2/4 Audio (AAC)](AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats de métadonnées
