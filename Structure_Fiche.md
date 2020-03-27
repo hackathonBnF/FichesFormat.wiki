@@ -5,18 +5,22 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 * ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
 * ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
 
+_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
+
 ## Description
-Une présentation succincte de l’usage du format et de ses principales caractéristiques.
+Une présentation succincte de l'histoire et de l’usage du format.
 ## Sociabilité
-Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
+Une évaluation du niveau d’adoption du format, de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
 Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
 ## Versions
-S’il a différentes versions ayant un impact significatif sur la durabilité des données.
+S’il a différentes versions ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** du format.
 ## Contenu
-Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
+On détaille ici la nature des **contenus additionnels embarqués** et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
+
+Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données.
 ## Organisme de maintenance et documentation de référence
-Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
+Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel.
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
@@ -27,18 +31,18 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
 ## Caractéristiques techniques
-Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **transparence**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
-## Outils
-Outils recommandés par la BnF pour réaliser
+## Outils connus par la BnF
+Outils utiles pour réaliser
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
 - la validation (la conformité à la spécification) du format,
 - et, le cas échéant, la production ou la conversion.
 
-On mentionnera également si l'une des versions de l'outil est préférable à une autre.
+Les outils mentionnés sont ceux que la BnF a testés. Le cas échéant, on précisera lesquels parmi ces outils sont effectivement mis en œuvre par l'institution.
 
-S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
+On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 ## Format(s) de métadonnées de caractérisation
 Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
 
