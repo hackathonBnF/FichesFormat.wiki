@@ -33,6 +33,8 @@ La BnF diffuse sur Gallica des données au format MPEG-1 Layer III à un débit 
 
 Un des avantages majeurs de MP3 est sa résilience : les fichiers dans ce format restent presque toujours lisibles malgré des altérations (fichiers tronqués, mal formés, etc.). Les pratiques d'extraction et de conversion en vue de l'échange de musique ont conduit à la circulation de très nombreux fichiers plus ou moins invalides au regard de la norme, sans que cela ait nécessairement un effet perceptible lors de leur restitution.
 
+Bien que cela soit une pratique rare, il est possible d'intégrer à chaque _frame_ une empreinte numérique CRC. En cas d'altération du flux audio, on peut ainsi identifier la partie du fichier corrompue.
+
 Les fichiers MP3 peuvent intégrer des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes de 2003 à 2009.
 ### Outils
 De très nombreux outils permettent la lecture de fichiers MP3. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers MP3.
