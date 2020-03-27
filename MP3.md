@@ -10,7 +10,7 @@ Il est de ce fait très largement géré par les logiciels de streaming audio, m
 
 Il est utilisé comme format de diffusion majoritaire pour les livres audio sur support optique et téléchargment.
 ### Contenu
-Outre les données audio et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), le format MP3 permet d'embarquer un flux image pour intégrer un visuel.
+Outre les données audio, et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), la version 2 d'ID3 dispose d'un champ image pour intégrer un visuel.
 ### Organisme de maintenance et documentation de référence
 Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
 
