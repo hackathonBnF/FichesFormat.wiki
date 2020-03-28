@@ -27,7 +27,7 @@ Le format DAISY est utilisé en versions 2 et 3.
 DAISY est un format conteneur qui inclut : 
 - un manifeste au format OEPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF,
 - des contenus audio et images,
-- des contenus textuels au format XML DTBook,
+- des contenus textuels au format XML DTBook, 
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
@@ -44,7 +44,7 @@ Le consortium DAISY est l'organisme de maintenance.
 
 ## Caractéristiques techniques
 Outre les points évoqués supra, mentionnons :
-- Playback systems must support at least UTF-8 and UTF-16 encodings. 
+- . 
 - le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III (MP3), Linear PCM - RIFF WAVE
 - le support des formats image JPEG, PNG, SVG
 - le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
