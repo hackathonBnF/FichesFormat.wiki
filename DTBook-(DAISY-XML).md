@@ -31,6 +31,7 @@ DAISY est un format conteneur qui inclut :
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
+La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
@@ -43,26 +44,31 @@ Le consortium DAISY est l'organisme de maintenance.
 |   Bibliothèque du Congrès  |    [fdd000053](https://www.loc.gov/preservation/digital/formats/fdd/fdd000053.shtml)   |
 
 ## Caractéristiques techniques
-Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
-Le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
+Outre les points évoqués supra, mentionnons : 
+- le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III (MP3), Linear PCM - RIFF WAVE
+- le support des formats image JPEG, PNG, SVG
+- le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
 
 
 ## Métadonnées internes
 Des métadonnées descriptives peuvent être embarquées dans l'élément metadata du manifeste, selon le formalisme Dublin Core.
 
 ## Outils
-Outils recommandés par la BnF pour réaliser
+Le format XML DTBook est validé conformément à la DTD dtbook 2005-3.
+
+L’outil DAISY [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValidator.taskScript", vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
+>pipeline.bat scripts\verify\DTBookValidator.taskScript --input=fichier_a_valider.xml
+
+
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- la validation (la conformité à la spécification) du format : http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd
 
 - et, le cas échéant, la production ou la conversion.
 
-On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 
-S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
+
 ## Format(s) de métadonnées de caractérisation
 Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
 
-_Note : les outils mentionnés ne proposent pas toujours une sortie dans le formalisme souhaité. Il est dans ce cas nécessaire d’opérer une conversion._
+
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaires du format à la BnF, et le cas échéant signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Ces formats sont téléchargeables dans la bibliothèque numérique Gallica.
