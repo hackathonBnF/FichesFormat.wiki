@@ -31,6 +31,7 @@ DAISY est un format conteneur qui inclut :
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
+
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
 
@@ -43,6 +44,8 @@ Le consortium DAISY est l'organisme de maintenance.
 
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+Le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
+
 
 ## Métadonnées internes
 Des métadonnées descriptives peuvent être embarquées dans l'élément metadata du manifeste, selon le formalisme Dublin Core.
