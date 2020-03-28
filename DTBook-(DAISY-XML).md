@@ -57,18 +57,15 @@ Des métadonnées descriptives peuvent être embarquées dans l'élément metada
 Le format XML DTBook est validé conformément à la DTD dtbook 2005-3.
 
 L’outil DAISY [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValidator.taskScript", vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
+
 >pipeline.bat scripts\verify\DTBookValidator.taskScript --input=fichier_a_valider.xml
 
-
-- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-
-- et, le cas échéant, la production ou la conversion.
-
+Pipeline permet également de procéder à des transformations de format (XML DTBook vers HTML ou EPUB).
 
 
 ## Format(s) de métadonnées de caractérisation
-Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
+???
 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Ces formats sont téléchargeables dans la bibliothèque numérique Gallica.
+La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
