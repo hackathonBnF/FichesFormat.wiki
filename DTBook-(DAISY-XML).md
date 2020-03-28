@@ -31,7 +31,6 @@ DAISY est un format conteneur qui inclut :
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
-La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
@@ -44,7 +43,8 @@ Le consortium DAISY est l'organisme de maintenance.
 |   Bibliothèque du Congrès  |    [fdd000053](https://www.loc.gov/preservation/digital/formats/fdd/fdd000053.shtml)   |
 
 ## Caractéristiques techniques
-Outre les points évoqués supra, mentionnons : 
+Outre les points évoqués supra, mentionnons :
+- Playback systems must support at least UTF-8 and UTF-16 encodings. 
 - le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III (MP3), Linear PCM - RIFF WAVE
 - le support des formats image JPEG, PNG, SVG
 - le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
@@ -68,4 +68,6 @@ Pipeline permet également de procéder à des transformations de format (XML DT
 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
+La BnF utilise le format XML DTBook, sans manifeste OEPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
+
+Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
