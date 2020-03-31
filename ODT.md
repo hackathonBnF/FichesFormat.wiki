@@ -14,23 +14,30 @@ Le format OpenDocument s'inspire largement du format développé pour le logicie
 ## Versions
 L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
+|Version|Date OASIS|Date ISO   |
+|-------|----------|-----------|
+|1.0    |01/05/2005|19/07/2006 |
+|1.1    |02/02/2007|11/07/2013 |
+|1.2    |29/09/2011|19/06/2015 |
+|1.3    |25/12/2019|N/A        |
+
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
 
 ## Organisme de maintenance et documentation de référence
 Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 (https://www.iso.org/standard/43485.html).
 
-Il s'agit de la norme ISO/IEC 26300.
+Il s'agit de la norme [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
 
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
-|  Registre   |   Identifiant    |
-| :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+|  Registre                          | Identifiant    |
+| :----------------------------------| :------------- |
+| Wikidata                           | [Q27203100 (v1.0)](https://www.wikidata.org/wiki/Q27203100) [Q27203404 (v1.1)](https://www.wikidata.org/wiki/Q27203404) [Q27203601 (v1.2)](https://www.wikidata.org/wiki/Q27203601)   |
+| Bibliothèque du Congrès            | [fdd000427 (v1.1)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000427.shtml) [fdd000428 (v1.2)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000428.shtml)   |
+| PRONOM                             | [fmt/136 (v1.0)](http://www.nationalarchives.gov.uk/PRONOM/fmt/136) [fmt/290 (v1.1)](http://www.nationalarchives.gov.uk/PRONOM/fmt/290) [fmt/291 (v1.2)](http://www.nationalarchives.gov.uk/PRONOM/fmt/291)     |
+| Just Solve the File Format Problem | [OpenDocument Text](http://fileformats.archiveteam.org/wiki/OpenDocument_Text)     |
 
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
