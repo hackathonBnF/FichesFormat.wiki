@@ -31,7 +31,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
 ## Caractéristiques techniques
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **transparence**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
+On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
