@@ -26,7 +26,7 @@ La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * Multimedia Programming Interface and Data Specifications 1.0 (voir pages 56-65). <http://www.tactilemedia.com/info/MCI_Control_Info.html>
 * New Multimedia Data Types and Data Techniques (voir pages 12-22). <https://web.archive.org/web/20060216051416/https://www.microsoft.com/whdc/device/audio/multichaud.mspx>
 * Multiple Channel Audio Data and WAVE Files. <http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html>
-* Sur le WAVE RF64 : _MBWF / RF64:An extended File Format for Audio_, spécification technique EBUTech 3306, Genève : EBU/UER, 2009. http://archive.wikiwix.com/cache/?url=https%3A%2F%2Ftech.ebu.ch%2Fdocs%2Ftech%2Ftech3306-2009.pdf
+* Sur le WAVE RF64 : _MBWF / RF64: An extended File Format for Audio_, spécification technique EBUTech 3306, Genève : EBU/UER, 2009. http://archive.wikiwix.com/cache/?url=https%3A%2F%2Ftech.ebu.ch%2Fdocs%2Ftech%2Ftech3306-2009.pdf
 * Sur le WAVE RF64 : _Long-form file format for the international exchange of audio programme materials with metadata_, recommandation ITU-R BS.2088, International Telecommunications Union, 2019. https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-1-201910-I!!PDF-E.pdf
 ## Identifiants
 |  Registre   |   Identifiant    |
