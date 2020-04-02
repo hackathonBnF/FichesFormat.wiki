@@ -25,7 +25,7 @@ Apport de la version PDF/A-2 :
 - format d'image JPEG2000 (introduite en PDF 1.5)
 - gestion de la transparence
 - possibilité de signature au format PAdES
-- possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs c'entre eux
+- possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux
 
 Apport de la version PDF/A-3 :
 - possibilité d'inclure n'importe quel fichier (l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...)
@@ -43,6 +43,9 @@ PRONOM | | [fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)<br/> 
 
 ## Documents de référence
 Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
+
+[Requête](https://w.wiki/LtE) sur Wikidata.
+
 ## Outils d’analyse
 Pour la production, les outils bureautiques (en particulier, Microsoft Word 2012 et plus et LibreOffice Writer 6 et plus) sont en mesure de générer un PDF/A, moyennant une configuration de l'interface d'Enregistrement.
 
