@@ -40,7 +40,7 @@ Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur 
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
-Il est généralement conseillé d'insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation, en particulier par la [_Federal Agencies Digitization Guidelines Initiative_](http://www.digitizationguidelines.gov/audio-visual/documents/Embed_Guideline_20120423.pdf). Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit).
+La _Federal Agencies Digitization Guidelines Initiative_ produit une [recommandation]((http://www.digitizationguidelines.gov/audio-visual/documents/Embed_Guideline_20120423.pdf)) visant à insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation. Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit).
 ## Outils
 L'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo) permet d'analyser les fichiers WAVE et d'en extraire des métadonnées techniques.
 
