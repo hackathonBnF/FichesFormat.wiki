@@ -13,7 +13,7 @@ Fiches format
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
       * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * Texte nativement numérique, formats de publication
-    * [PDF/A](PDF_A) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de production
     * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
