@@ -1,0 +1,56 @@
+PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+=============
+
+## Description
+PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers basés sur ce format autonome.
+
+## Relations aux autres formats
+PDF/A est directement basé sur le format [PDF](PDF).
+## Versions
+
+Version PDF/A | Version PDF de base | Norme ISO
+--------|-------|-------
+PDF/A-1 | PDF 1.4 | ISO [19005-1](https://www.iso.org/standard/38920.html)
+PDF/A-2 | PDF 1.7 (ISO 32000-1) | ISO [19005-2](https://www.iso.org/standard/50655.html)
+PDF/A-3 | PDF 1.7 (ISO 32000-1) | ISO [19005-3](https://www.iso.org/standard/57229.html)
+PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
+
+## Contenu
+Le PDF/A peut contenir du texte ou des images.
+
+Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les fontes doivent être incluses dans le fichier et les métadonnées au format XMP sont impératives.
+Enfin, le cryptage est interdit.
+
+Apport de la version PDF/A-2 :
+- format d'image JPEG2000 (introduite en PDF 1.5)
+- gestion de la transparence
+- possibilité de signature au format PAdES
+- possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs c'entre eux
+
+Apport de la version PDF/A-3 :
+- possibilité d'inclure n'importe quel fichier (l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...)
+
+## Identifiants
+
+Registre | PDF/A | PDF/A-1 | PDF/A-2 | PDF/A-3
+--- | --- | --- | --- | --- 
+Bibliothèque du Congrès	| [fdd000318](http://www.loc.gov/preservation/digital/formats/fdd/fdd000318.shtml) | [fdd000125](http://www.loc.gov/preservation/digital/formats/fdd/fdd000125.shtml) | [fdd000319](http://www.loc.gov/preservation/digital/formats/fdd/fdd000319.shtml) | [fdd000360](http://www.loc.gov/preservation/digital/formats/fdd/fdd000360.shtml) 
+Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26541013](https://wikidata.org/wiki/Q26541013) (a)<br/> [Q26543628](https://wikidata.org/wiki/Q26543628) (b)| [Q26545877](https://wikidata.org/wiki/Q26545877) (a)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br /> [Q26546575](https://wikidata.org/wiki/Q26546575) (b) | [Q26547917](https://wikidata.org/wiki/Q26547917) (a)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)<br/> [Q26548590](https://wikidata.org/wiki/Q26548590) (b)
+PRONOM | | [fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)<br/> [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)| [fmt/476](https://www.nationalarchives.gov.uk/pronom/fmt/476) (a)<br/> [fmt/478](https://www.nationalarchives.gov.uk/pronom/fmt/478) (u)<br/> [fmt/477](https://www.nationalarchives.gov.uk/pronom/fmt/477) (b)| [fmt/479](https://www.nationalarchives.gov.uk/pronom/fmt/479) (a)<br/> [fmt/481](https://www.nationalarchives.gov.uk/pronom/fmt/481) (u)<br/> [fmt/480](https://www.nationalarchives.gov.uk/pronom/fmt/480) (b) 
+
+
+## Caractéristiques techniques
+
+## Documents de référence
+Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
+## Outils d’analyse
+Pour la production, les outils bureautiques (en particulier, Microsoft Word 2012 et plus et LibreOffice Writer 6 et plus) sont en mesure de générer un PDF/A, moyennant une configuration de l'interface d'Enregistrement.
+
+L'outil de lecture, Acrobat Reader, sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP) par une bannière.
+
+* [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
+* [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format et une détection du profil PDF/A
+* [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
+
+## Format(s) de métadonnées techniques 
+Format recommandé : [XMP](XMP), documentMD ?
