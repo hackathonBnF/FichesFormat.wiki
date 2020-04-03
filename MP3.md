@@ -14,7 +14,7 @@ Outre les données audio, et métadonnées internes au format [`ID3`](https://fr
 ### Organisme de maintenance et documentation de référence
 Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
 
-La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf.
+La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/3/34/MP3_Assessment_v1.0.pdf.
 ### Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
