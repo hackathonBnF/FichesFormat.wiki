@@ -18,7 +18,7 @@ Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code
 
 Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux LPCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
 
-Le flux audio demandé par la Bnf dans ses marchés de numérisation est un flux LPCM avec une profondeur d'échantillonnage de 24 bits et une fréquence d'échantillonnage de 96 kHz.
+Le flux audio demandé par la BnF dans ses marchés de numérisation est un flux LPCM avec une profondeur d'échantillonnage de 24 bits et une fréquence d'échantillonnage de 96 kHz.
 
 Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
 ## Organisme de maintenance et documentation de référence
