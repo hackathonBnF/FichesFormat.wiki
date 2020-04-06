@@ -2,13 +2,13 @@
 ## Description
 ProRes est un format de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production, qui prend en charge jusqu'à la résolution 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec Final Cut Studio 2.
 ## Sociabilité
-Ce format est très répandu pour la post-production, i.e. le montage, des oeuvres cinématographiques. Il offre un bon compromis entre qualité et compression. Il n'est pas destiné à une diffusion finale.
+Ce format est très répandu pour la post-production, c'est-à-dire le montage des œuvres cinématographiques. Il offre un bon compromis entre qualité et compression. Il n'est pas destiné à une diffusion finale.
 ## Relations à d’autres formats
-ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un container QuickTime en .mov et le son est encodé en PCM.
+ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un conteneur QuickTime (extension de fichier .mov) et le son est encodé en PCM.
 
-Il est de même nature que le codec Avid DnXHD.
+Il est de même nature que le codec [Avid DNxHD](https://fr.wikipedia.org/wiki/DNxHD_codec).
 ## Versions
-Selon la qualité souhaité, on différencie plusieurs niveaux de codecs :
+Selon la qualité souhaitée, on différencie plusieurs niveaux de codecs :
 
 |  Codec        | Débit moyen<br /><small>1920x1080, 25fps</small>  |
 | :------------ | -------------: |
