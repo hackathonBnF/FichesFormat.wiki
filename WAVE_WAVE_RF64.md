@@ -56,4 +56,4 @@ La première campagne de numérisation du plan de sauvegarde de la BnF débuté 
 
 D’autres fonds originaux enregistrés au format WAV sont issus d’enregistrements musicaux, collectes, conférences et entretiens sont présents dans les collections de la BnF. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
 
-Depuis 2009, l’ensemble des fichiers audio de sauvegarde issus des numérisations sont au format WAV (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format RF64. Pour des enregistrements devant conserver des informations de synchronisation, le format de fichier BWF a été retenu.
+Depuis 2009, l’ensemble des fichiers audio de sauvegarde issus des numérisations sont au format WAV (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAV RF64. Pour des enregistrements devant conserver des informations de synchronisation, le format de fichier BWF a été retenu.
