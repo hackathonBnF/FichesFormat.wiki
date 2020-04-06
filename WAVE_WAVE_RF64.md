@@ -49,3 +49,11 @@ L'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo) permet d'analyser les 
 Le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/) permet de valider la conformité des fichiers RIFF/WAVE au regard des spécifications du format.
 ## Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour le format WAVE. Il s'agit d'un des formats de sortie natifs de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+### Usage ou présence dans les collections de la BnF
+La migration de supports opérée par la BnF ou par des prestataires sur les CD-Audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAV conservés par la BnF. D’autres fichiers de ce type peuvent aussi provenir de dépôts légaux dématérialisés.
+
+La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (LPCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAV et stocké sur cartouches LTO.
+
+D’autres fonds originaux enregistrés au format WAV sont issus d’enregistrements musicaux, collectes, conférences et entretiens sont présents dans les collections de la BnF. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
+
+Depuis 2009, l’ensemble des fichiers audio de sauvegarde issus des numérisations sont au format WAV (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format RF64. Pour des enregistrements devant conserver des informations de synchronisation, le format de fichier BWF a été retenu.
