@@ -1,0 +1,56 @@
+MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+=============
+
+## Description
+MBOX est un format ouvert de stockage de courriel.
+
+
+## Sociabilité
+Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird, KMail, RoundCube, ...) mais aussi comme format de sauvegarde ou d'export (par exemple, GMail propose une fonction de récupération des mails au format mbox).
+
+
+## Relations aux autres formats
+Les courriels peuvent embarqués sous forme de pièces jointes tout type d'autres fichiers.
+
+## Versions
+
+Plusieurs variantes du format existent qui sont incompatibles entre elles. Les plus populaires sont : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`. 
+
+## Contenu
+
+Le format permet d'embarquer une succession de message individuel. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la RFC 2822.
+
+Le principal problème reste le traitement des ambiguïtés provenant du contenu même des messages, qui peuvent interférer avec le décodage du format (en particulier, la présence du mot-clé `From`).
+
+## Organisme de maintenance et documentation de référence
+
+Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/html/rfc4155).
+
+## Identifiants
+
+|  Registre   |   Identifiant  |
+| :-----------| :------------- |
+| Wikidata    | [Q285972](https://www.wikidata.org/wiki/Q285972) |
+| Bibliothèque du Congrès | [fdd000383](http://www.loc.gov/preservation/digital/formats/fdd/fdd000383.shtml) |
+| PRONOM      | [fmt/720](https://www.nationalarchives.gov.uk/PRONOM/fmt/720)     |
+| Just Solve the File Format Problem | [Mbox](http://fileformats.archiveteam.org/wiki/Mbox) |
+
+## Caractéristiques techniques
+
+## Métadonnées internes
+
+Le format inclut nativement l'en-tête de chaque mail qui fournit ainsi l'ensemble des métadonnées de description du mail (par exemple, les attributs optionnels `Subject`, `Comments` ou `Keywords`).
+
+Pour permettre d'exprimer d'autres besoins, il est possible d'ajouter des attributs personnalisés ; il est d'usage de les préfixer par `X-` . Par exemple, GMail ajoute l'attribut `X-Gmail-Labels` pour fournit l'ensemble des étiquettes associées au message.
+
+## Outils connus par la BnF
+
+L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format mbox en entrée et permet, en particulier, de réaliser une sélection des messages.
+
+## Format(s) de métadonnées de caractérisation
+
+Format envisagé : [containerMD](http://bibnum.bnf.fr/containerMD/)
+
+## Usage ou présence dans les collections de la BnF
+
+Il n'y a pas encore de fichiers mbox dans les collections de la BnF, mais elle est amené à recevoir de tels fichiers dans le cadre de dons.
