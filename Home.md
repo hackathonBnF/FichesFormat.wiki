@@ -22,11 +22,13 @@ Fiches format
   * [MPEG 2/4 Audio (AAC)](AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+* Image animée
+  * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [Apple ProRes](ProRes) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+* Messagerie
+  * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
   * Formats de métadonnées internes
     * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Formats de métadonnées techniques de caractérisation
-* Image animée numérisée
-  * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [Apple ProRes](ProRes) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
