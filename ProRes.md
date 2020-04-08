@@ -1,6 +1,6 @@
 # ProRes ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc), qui prend en charge jusqu'à la résolution 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec Final Cut Studio 2.
+ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec Final Cut Studio 2.
 
 Il offre un bon compromis entre qualité et compression.
 ## Sociabilité
@@ -10,13 +10,13 @@ ProRes n'est que le codec de compression vidéo ; il est quasiment toujours emba
 
 Il est de même nature que le codec [Avid DNxHD](https://fr.wikipedia.org/wiki/DNxHD_codec).
 ## Versions
-Selon la qualité souhaitée, on différencie plusieurs profils, dont les principaux sont les suivants :
-
-|  Codec        | Débit moyen<br /><small>1920x1080, 25fps</small>  |
-| :------------ | -------------: |
-| ProRes 4444   | 275 Mb/s |
-| ProRes 422 HQ | 184 Mb/s |
-| ProRes 422 LQ | 85 Mb/s  |
+On distingue plusieurs profils du codec, introduits successivement par Apple. Les différences majeures entre les profils 422 et 4444 résident dans le débit (supérieur pour les profils 4444), la profondeur couleur (10 bits pour les profils 422, jusqu'à 12 bits pour les profils 4444, qui ) et le sous-échantillonnage de la chrominance (4:2:2 pour les profils 422, 4:4:4 pour les profils 4444). Les profils sont les suivants, classés par niveau de qualité croissant :
+* 422 Proxy
+* 422 LT
+* 422
+* 422 HQ
+* 4444
+* 4444 HQ
 
 ## Contenu
 Le flux vidéo d'un fichier ProRes peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
@@ -34,7 +34,18 @@ En outre, le site Multimedia Wiki fournit quelques [informations techniques](htt
 | Bibliothèque du Congrès  |   Famille des profils 422 : [fdd000389](http://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml)  |
 | PRONOM        |   [fmt/797](https://www.nationalarchives.gov.uk/PRONOM/fmt/797)     |
 ## Caractéristiques techniques
-Ce codec fournit une compression avec pertes mais sans pertes visuelles. La compacité du format dépendra essentiellement du profil, du nombre d'images par seconde et de la résolution. Bien que relativement lourd (ce qui explique qu'il n'est pas approprié pour la diffusion), il garde suffisamment d'information pour permettre de réaliser le montage.
+Ce codec fournit une compression avec pertes mais sans pertes visuelles. La compacité du format dépendra essentiellement du profil, du nombre d'images par seconde (la cadence) et de la résolution. Dans le tableau suivant, on présente la taille des fichiers selon ces paramètres. Les valeurs de ces paramètres sont limitées à celles déterminées pour le dépôt d’œuvres cinématographiques. Le poids indiqué est indicatif ; il pourra différer légèrement car le débit du flux vidéo ProRes est variable et en raison des caractéristiques du flux audio.
+|               |                               | Résolution 2K cinéma (2048 x 1080) |  | Résolution 4K cinéma (4096 x 2160) |                           |
+|---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
+|               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mo/s) | Poids estimé pour 1 heure |
+| ProRes 422 LT | 24                            | 93 Mo/s                            | 42 Go                              | 350 Mo/s     | 157 Go                    |
+|               | 25                            | 97 Mo/s                            | 44 Go                              | 365 Mo/s     | 164 Go                    |
+| ProRes 422 HQ | 24                            | 201 Mo/s                           | 91 Go                              | 754 Mo/s     | 339 Go                    |
+|               | 25                            | 210 Mo/s                           | 94 Go                              | 786 Mo/s     | 354 Go                    |
+| ProRes 4444   | 24                            | 302 Mo/s                           | 136 Go                             | 1131 Mo/s    | 509 Go                    |
+|               | 25                            | 315 Mo/s                           | 142 Go                             | 1180 Mo/s    | 531 Go                    |
+
+Bien que relativement lourd (ce qui explique qu'il n'est pas approprié pour la diffusion), il garde suffisamment d'information pour permettre de réaliser le montage.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils
