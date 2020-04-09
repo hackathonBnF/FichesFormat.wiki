@@ -6,7 +6,7 @@ Il offre un bon compromis entre qualité et compression.
 ## Sociabilité
 Ce format est très répandu pour la post-production de contenus vidéo, notamment pour le cinéma, mais aussi pour les documentaires et autres programmes destinés à la télévision, particulièrement dans sa famille de profils 422. Quoique moins répandus, ses profils 4444 sont notamment utilisés pour la réalisation de publicités.
 ## Relations à d’autres formats
-ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un conteneur QuickTime (extension de fichier .mov) et le son est encodé en PCM.
+ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un conteneur QuickTime (extension de fichier .mov). Bien qu'il soit théoriquement possible de l'accompagner d'un flux audio compressé, la pratique très majoritaire est de l'encoder en PCM non compressé.
 
 Il est de même nature que le codec [Avid DNxHD](https://fr.wikipedia.org/wiki/DNxHD_codec).
 ## Versions
