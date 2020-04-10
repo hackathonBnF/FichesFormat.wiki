@@ -35,7 +35,7 @@ Les taux utilisés par la BnF sont décrits dans le [référentiel BnF "Format d
 
 Il est nécessaire d’intégrer aux JPEG 2000 couleur le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
 
-Une des caractéristiques du JPEG 2000 est d'être résilient en cas d’altération, il est donc fortement recommandé pour cela d’utiliser les marqueurs de reprise indiqués dans le [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf), section 2.7.
+A condition d’utiliser les marqueurs de reprise (voir le [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf), section 2.7), le format JPEG 2000 est considéré comme particulièrement résilient en cas d’altération (voir Buonora (Paolo), Liberati (Franco), « A Format for Digital Preservation of Images: A Study on JPEG 2000 File Robustness » dans _D_Lib_, 2008, vol. 14, numéro 7/8, consultable sur [http://www.dlib.org/dlib/july08/buonora/07buonora.html](http://www.dlib.org/dlib/july08/buonora/07buonora.html)) .
 
 ## Métadonnées internes
 Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes au format [XMP](XMP). On pourra s’inspirer des pratiques BnF décrites à la section 4 du [référentiel BnF "Format de fichier image"](https://www.bnf.fr/sites/default/files/2018-11/ref_num_fichier_image_v2.pdf).
