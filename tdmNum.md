@@ -28,6 +28,6 @@ La validation du format est réalisée par le moyen d'un [schéma XSD](http://bi
 Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
 
 ## Usage ou présence dans les collections de la BnF
-Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés. La fonctionnalité de navigation au sein des [tables](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item) et index de Gallica utilise les transcriptions produites selon ce format. 
+Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés ainsi que les plages des enregistrements sonores. 
 
-voir aussi cas musique
+La fonctionnalité de navigation au sein des documents  de Gallica ([ouvrage](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item), [son](https://gallica.bnf.fr/ark:/12148/bpt6k10802855)) utilise les transcriptions produites selon ce format. 
