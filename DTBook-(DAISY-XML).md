@@ -44,7 +44,7 @@ DAISY XML est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) Specifications for
 
 ## Caractéristiques techniques
 Outre les points évoqués supra, mentionnons :
-- le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III ([MP3](https://github.com/hackathonBnF/FichesFormat/wiki/MP3)), Linear PCM - RIFF WAVE
+- le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III ([MP3](https://github.com/hackathonBnF/FichesFormat/wiki/MP3)), [Linear PCM - RIFF WAVE] (https://github.com/hackathonBnF/FichesFormat/wiki/WAVE_WAVE_RF64)
 - le support des formats image JPEG, PNG, SVG
 - le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la compression ZIP du format EPUB).
 
