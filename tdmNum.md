@@ -29,3 +29,5 @@ Comme tout format textuel, les fichiers au format tdmNum sont décrits technique
 
 ## Usage ou présence dans les collections de la BnF
 Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés. La fonctionnalité de navigation au sein des [tables](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item) et index de Gallica utilise les transcriptions produites selon ce format. 
+
+voir aussi cas musique
