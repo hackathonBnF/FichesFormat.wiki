@@ -43,11 +43,10 @@ Le consortium DAISY est l'organisme de maintenance.
 |   Bibliothèque du Congrès  |    [fdd000053](https://www.loc.gov/preservation/digital/formats/fdd/fdd000053.shtml)   |
 
 ## Caractéristiques techniques
-Outre les points évoqués supra, mentionnons :
-- . 
+Outre les points évoqués supra, mentionnons 
 - le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III (MP3), Linear PCM - RIFF WAVE
 - le support des formats image JPEG, PNG, SVG
-- le standard ne prévoit pas de méthode de création d'un paquet numérique (tel la compression ZIP du format EPUB).
+- le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la compression ZIP du format EPUB).
 
 
 ## Métadonnées internes
