@@ -19,7 +19,6 @@ DAISY et EPUB sont liés de par leur histoire :
 - le Consortium DAISY a participé à la création du format EPUB au sein de l'IDPF. DAISY XML est un format de contenu reconnu par EPUB 2.0,
 - le Consortium DAISY est fortement engagé dans la création et la maintenance du format EPUB 3, nativement accessible.
 
-
 ## Versions
 Le format DAISY est utilisé en versions 2 et 3.
 
@@ -44,7 +43,7 @@ Le consortium DAISY est l'organisme de maintenance.
 
 ## Caractéristiques techniques
 Outre les points évoqués supra, mentionnons 
-- le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III (MP3), Linear PCM - RIFF WAVE
+- le support des formats audio MPEG-4 AAC, MPEG-1/2 Layer III ([MP3](https://github.com/hackathonBnF/FichesFormat/wiki/MP3)), Linear PCM - RIFF WAVE
 - le support des formats image JPEG, PNG, SVG
 - le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la compression ZIP du format EPUB).
 
