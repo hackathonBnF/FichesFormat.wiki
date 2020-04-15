@@ -1,4 +1,4 @@
-# DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-a_valider-blue)
 
 ## Description
 DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
@@ -63,7 +63,7 @@ Pipeline permet également de procéder à des transformations de format (XML DT
 
 
 ## Format(s) de métadonnées de caractérisation
-???
+Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
 
 
 ## Usage ou présence dans les collections de la BnF
