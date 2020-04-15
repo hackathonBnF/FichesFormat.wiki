@@ -20,7 +20,7 @@ DAISY XML et EPUB sont liés de par leur histoire :
 - le Consortium DAISY est fortement engagé dans la création et la maintenance du format EPUB 3, nativement accessible.
 
 ## Versions
-Le format est utilisé en versions [v2](https://daisy.org/activities/standards/daisy/daisy-2) et [v3](https://daisy.org/activities/standards/daisy/daisy-3/).
+Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) et [3](https://daisy.org/activities/standards/daisy/daisy-3/).
 
 ## Contenu
 DAISY XML est un format conteneur qui inclut : 
