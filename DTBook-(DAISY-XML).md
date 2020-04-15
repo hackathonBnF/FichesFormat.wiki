@@ -20,11 +20,11 @@ DAISY XML et EPUB sont liés de par leur histoire :
 - le Consortium DAISY est fortement engagé dans la création et la maintenance du format EPUB 3, nativement accessible.
 
 ## Versions
-Le format est utilisé en versions 2 et 3.
+Le format est utilisé en versions (2)[https://daisy.org/activities/standards/daisy/daisy-2] et (3)[https://daisy.org/activities/standards/daisy/daisy-3/].
 
 ## Contenu
 DAISY XML est un format conteneur qui inclut : 
-- un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF (désormais au sein du [W3C](https://www.w3.org/publishing/),
+- un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF (désormais au sein du [W3C](https://www.w3.org/publishing/)),
 - des contenus audio et images,
 - des contenus textuels au format XML DTBook, 
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
