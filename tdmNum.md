@@ -1,7 +1,7 @@
 # XML-tdmNum ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
-Le format tdmNum est utilisé par la BnF pour la transcription des tables et index présents dans les ouvrages numérisés.
+Le format tdmNum est utilisé par la BnF pour la transcription des tables et index présents dans les ouvrages numérisés. Cette transcription reproduit la structure logique des contenus, identifie les intitulés des entrées ainsi que leurs liens vers le corps des ouvrages. Elle permet également de repérer les entités (personne, toponyme, organisation) éventuellement nommées dans les intitulés. 
 
 ## Sociabilité
 Ce format n'est utilisé que dans le contexte des activités de numérisation de la BnF et de ses partenaires. Pour ces derniers, le respect de ce format garantit que leurs tables et index seront intégrés dans la chaîne d'entrée de documents numériques de la BnF et valorisés dans Gallica.
@@ -25,7 +25,7 @@ Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identif
 La validation du format est réalisée par le moyen d'un [schéma XSD](http://bibnum.bnf.fr/ns/tdmNum.xsd).
 
 ## Format(s) de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma textMD.
+Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
 
 ## Usage ou présence dans les collections de la BnF
 Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés. La fonctionnalité de navigation au sein des [tables](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item) et index de Gallica utilise les transcriptions produites selon ce format. 
