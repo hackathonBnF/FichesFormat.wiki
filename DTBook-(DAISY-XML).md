@@ -33,6 +33,7 @@ DAISY est un format conteneur qui inclut :
 
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
+DTD (ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book).
 
 ## Identifiants
 
