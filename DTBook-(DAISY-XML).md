@@ -39,7 +39,7 @@ Le consortium DAISY est l'organisme de maintenance.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q1155804](https://www.wikidata.org/wiki/Q1155804)    |
+| Wikidata   |     [Q1155804](https://www.wikidata.org/wiki/Q1155804),  [Q1151676](https://www.wikidata.org/wiki/Q1151676)  |
 |   Bibliothèque du Congrès  |    [fdd000053](https://www.loc.gov/preservation/digital/formats/fdd/fdd000053.shtml)   |
 
 ## Caractéristiques techniques
