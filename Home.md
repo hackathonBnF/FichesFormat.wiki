@@ -10,11 +10,12 @@ Fiches format
   * Texte numérisé
     * Structuration physique (reconnaissance des caractères)
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
-      * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+      * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-validée-success)
       * [XML-METS + XML-ALTO](METS-ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de publication
     * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [DTBook (DAISY XML)](DTBook-(DAISY-XML)) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Texte nativement numérique, formats de production
     * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
