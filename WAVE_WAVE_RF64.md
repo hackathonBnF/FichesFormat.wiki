@@ -1,4 +1,4 @@
-# WAVE / WAVE RF64 ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# WAVE / WAVE RF64 ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
@@ -44,7 +44,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 | PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)  pour le format RIFF/WAVE<br>[fmt/712](https://www.nationalarchives.gov.uk/PRONOM/fmt/712)  pour le format RF64   |
 | Just Solve the File Format Problem      |   [WAVE](http://fileformats.archiveteam.org/wiki/WAVE)     |
 ## Caractéristiques techniques
-Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio, les processus de compression / décompression sont problématiques.
+Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
 
 Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple, et un des plus stables. Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ (comme [MP3(MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes.
 ## Métadonnées internes
