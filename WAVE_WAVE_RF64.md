@@ -2,15 +2,17 @@
 
 ## Description
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
+
+En théorie propriétaire car développé et maintenu par des entreprises privées, la liberté d'utilisation du format WAVE et de ses dérivés, eux totalement libres car développés par [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) est complète en raison de la disponibilité des spécifications et l'absence de brevets portant sur ces formats.
 ## Sociabilité
-Le format WAVE est très largement géré par les logiciels et matériels audiovisuels. Il est devenu un standard de facto et demeure aujourd'hui encore le format de prédilection pour la production musicale et audiovisuelle _broadcast_ et l’archivage du son (voir les [Recommandations pour la production et la conservation des objets audionumériques produites par l'IASA TC-04](https://www.iasa-web.org/tc04-fr/2-cl%C3%A9s-du-num%C3%A9rique-principes)).
+Le format WAVE est très largement géré par les logiciels et matériels audiovisuels. Il est devenu un standard de facto et demeure aujourd'hui encore le format de prédilection pour la production musicale et audiovisuelle _broadcast_ et l’archivage du son, qu'il soit nativement numérique ou numérisé (voir les [Recommandations pour la production et la conservation des objets audionumériques produites par l'IASA TC-04](https://www.iasa-web.org/tc04-fr/2-cl%C3%A9s-du-num%C3%A9rique-principes)).
 
 L'emploi du format WAV a été conçu pour le système d'exploitation Windows et est supporté par Linux ; son équivalent pour les systèmes d'exploitation Apple est l'[AIFF (non compressé) / AIFC (compressé)](https://fr.wikipedia.org/wiki/Audio_Interchange_File_Format).
 
 ## Relations à d’autres formats
-**WAVE RF64** : le format WAVE est limité à une taille de fichier de 4 Gio, ce qui peut être problématique dans certains domaines. Cette limite a été repoussée à 16 Eio avec le format WAVE RF64. Le format RF64, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible et nécessite par conséquent un lecteur adapté.
+**[BWF (_Broadcast Wave Format_)](BWF)** : [l'EBU](https://www.ebu.ch/home) a standardisé une extension du format WAVE qui lui ajoute un nouveau _chunk_ (bloc) de données permettant de renseigner des métadonnées utiles à la production _broadcast_ comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
 
-**[BWF (_Broadcast Wave Format_)](BWF)** : [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) a standardisé une extension du format WAVE qui lui ajoute plusieurs nouveaux blocs de données permettant de renseigner des métadonnées utiles à la production _broadcast_ comme le Time Code, la localisation, ou encore l'ajout de remarques sur la qualité de prise de son.
+**WAVE RF64**, également nommé MBWF : le format WAVE (et le BWF) est limité à une taille de fichier de 4 Gio, ce qui peut être problématique dans certains domaines. Cette limite a été repoussée à 16 Eio avec le format WAVE RF64 (ou MBWF). Ce format, bien que reposant sur le format WAVE, n'est cependant pas rétro-compatible et nécessite par conséquent un lecteur adapté.
 
 **Sony WAVE64** : le nom parfois utilisé de ["WAVE64"](http://fileformats.archiveteam.org/wiki/Sony_Wave64) désigne une variante __propriétaire__ de WAVE développée par Sony.
 ## Contenu
@@ -20,7 +22,11 @@ Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits.
 
 Le flux audio demandé par la BnF dans ses marchés de numérisation est un flux LPCM avec une profondeur d'échantillonnage de 24 bits et une fréquence d'échantillonnage de 96 kHz.
 
+Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur 1 ou 2 canaux. A partir de Windows 2000, le format supporte le multi-canal.
+
 Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
+
+Le format WAVE étant basé sur RIFF, qui a une structure extensible, il peut être enrichi de _chunks_ comportant des données ou des métadonnées de nature très différente, éventuellement propriétaires. Ces données ne sont pas supportées par tous les lecteurs et outils de manipulation, mais ils ne compromettent généralement pas la lecture du flux audio.
 ## Organisme de maintenance et documentation de référence
 La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * Multimedia Programming Interface and Data Specifications 1.0 (voir pages 56-65). <http://www.tactilemedia.com/info/MCI_Control_Info.html>
@@ -38,22 +44,28 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 | PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)  pour le format RIFF/WAVE<br>[fmt/712](https://www.nationalarchives.gov.uk/PRONOM/fmt/712)  pour le format RF64   |
 | Just Solve the File Format Problem      |   [WAVE](http://fileformats.archiveteam.org/wiki/WAVE)     |
 ## Caractéristiques techniques
-Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur 1 ou 2 canaux. A partir de Windows 2000, le format supporte le multi-canal.
+Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio, les processus de compression / décompression sont problématiques.
+
+Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple, et un des plus stables. Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ (comme [MP3(MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes.
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
 La _Federal Agencies Digitization Guidelines Initiative_ produit une [recommandation](http://www.digitizationguidelines.gov/audio-visual/documents/Embed_Guideline_20120423.pdf) visant à insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation. Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit).
+
+Le format étant extensible, il arrive parfois que l'on trouve également des _chunks_ comportant des métadonnées internes aux formats ID3 ou XMP.
 ## Outils
 L'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo) permet d'analyser les fichiers WAVE et d'en extraire des métadonnées techniques.
 
-Le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/) permet de valider la conformité des fichiers RIFF/WAVE au regard des spécifications du format.
+Le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/) permet de valider la conformité de la structure des fichiers RIFF/WAVE au regard des spécifications du format. Il est conseillé d'utiliser des versions du logiciel postérieures à la version 1.20, version à partir de laquelle il est capable d'identifier des fichiers WAVE tronqués. Néanmoins, le module ne contrôle pas le flux audio ; si ce dernier a été corrompu, JHOVE ne le signalera pas.
+
+Plusieurs initiatives, comme [_Lossless Audio Checker-](http://losslessaudiochecker.com/) visent à élaborer des outils capables d'analyser si un flux dans un codec audio sans perte n'a effectivement pas subi d'opérations de conversion ascendante, d'interpolation ou de conversion depuis un flux compressé. Ces outils sont pour la plupart encore à un stade de développement bêta.
 ## Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour le format WAVE. Il s'agit d'un des formats de sortie natifs de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
-La migration de supports opérée par la BnF ou par des prestataires sur les CD-Audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAV conservés par la BnF. D’autres fichiers de ce type peuvent aussi provenir de dépôts légaux dématérialisés.
+La migration de supports opérée par la BnF ou par des prestataires sur les CD audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAVE conservés par la BnF. D’autres fichiers de ce type peuvent aussi avoir été reçus en dépôt légal sous forme nativement dématérialisée.
 
-La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (LPCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAV et stocké sur cartouches LTO.
+La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (LPCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAVE et stocké sur cartouches LTO.
 
-D’autres fonds originaux enregistrés au format WAV sont issus d’enregistrements musicaux, collectes, conférences et entretiens sont présents dans les collections de la BnF. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
+Des fonds originaux de la BnF d’enregistrements musicaux, collectes, conférences et entretiens ont été enregistrés au format WAVE. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
 
-Depuis 2009, l’ensemble des fichiers audio de sauvegarde issus des numérisations sont au format WAV (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAV RF64. Pour des enregistrements devant conserver des informations de synchronisation, le format de fichier BWF a été retenu.
+Depuis 2009, l’ensemble des fichiers audio de numérisation patrimoniale sont au format WAVE (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAVE RF64. Pour des enregistrements devant conserver des informations de synchronisation par time code, le format de fichier BWF a été retenu.
