@@ -46,7 +46,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 ## Caractéristiques techniques
 Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
 
-Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple, et un des plus stables. Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ (comme [MP3(MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes.
+Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple, et un des plus stables. Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ (comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes.
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
