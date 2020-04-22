@@ -26,7 +26,7 @@ Fiches format
 * Image animée
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [Apple ProRes](ProRes) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [Apple ProRes (codec)](ProRes) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Messagerie
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
