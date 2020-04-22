@@ -1,6 +1,6 @@
 # ProRes ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec Final Cut Studio 2.
+ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec le logiciel de montage, Final Cut Studio 2.
 
 Il offre un bon compromis entre qualité et compression.
 ## Sociabilité
@@ -60,6 +60,6 @@ L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion
 **MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
 
 ## Usage ou présence dans les collections de la BnF
-Quelques exemples existent dans le cadre de don numérique, actuellement dans le SA.
+Quelques exemples existent dans le cadre de don numérique, actuellement dans le Système Audiovisuelle de la BnF.
 
-Des partenaires de la BnF (CPV ou CNC) reçoivent ou produisent ce format pour les films numériques.
+Des partenaires de la BnF (Centre Pompidou Virtuel ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
