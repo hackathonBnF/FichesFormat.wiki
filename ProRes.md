@@ -10,16 +10,17 @@ ProRes n'est que le codec de compression vidéo ; il est quasiment toujours emba
 
 Il est de même nature que le codec [Avid DNxHD](https://fr.wikipedia.org/wiki/DNxHD_codec).
 ## Versions
-On distingue plusieurs profils du codec, introduits successivement par Apple. Les différences majeures entre les profils 422 et 4444 résident dans le débit (supérieur pour les profils 4444), la profondeur couleur (10 bits pour les profils 422, jusqu'à 12 bits pour les profils 4444, ce qui donne à ces derniers une plus grande précision dans la restitution des couleurs) et le sous-échantillonnage de la chrominance (4:2:2 pour les profils 422, 4:4:4 pour les profils 4444). Les profils sont les suivants, classés par niveau de qualité croissant (et niveau de compression décroissant) :
+On distingue plusieurs profils du codec, introduits successivement par Apple. Les différences majeures entre les profils 422 et 4444 résident dans le débit (supérieur pour les profils 4444), la profondeur couleur (10 bits pour les profils 422, jusqu'à 12 bits pour les profils 4444, ce qui donne à ces derniers une plus grande précision dans la restitution des couleurs) et le sous-échantillonnage de la chrominance (4:2:2 pour les profils 422, 4:4:4 pour les profils 4444). Les profils sont les suivants, classés par niveau de qualité croissant :
 * 422 Proxy
 * 422 LT
 * 422
 * 422 HQ
 * 4444
-* 4444 HQ
+* 4444 XQ
 
 ## Contenu
 Le flux vidéo d'un fichier ProRes peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
+
 ## Organisme de maintenance et documentation de référence
 
 Le format n'est pas documenté à proprement parler, mais Apple a dévoilé une partie de sa structure interne dans un [_white paper_](https://www.apple.com/final-cut-pro/docs/Apple_ProRes_White_Paper.pdf).
@@ -34,7 +35,7 @@ En outre, le site Multimedia Wiki fournit quelques [informations techniques](htt
 | Bibliothèque du Congrès  |   Famille des profils 422 : [fdd000389](http://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml)  |
 | PRONOM        |   [fmt/797](https://www.nationalarchives.gov.uk/PRONOM/fmt/797)     |
 ## Caractéristiques techniques
-Ce codec fournit une compression avec pertes mais sans pertes visuelles. La compacité du format dépendra essentiellement du profil, du nombre d'images par seconde (la cadence) et de la résolution. Dans le tableau suivant, on présente la taille des fichiers selon ces paramètres. Les valeurs de ces paramètres sont limitées à celles déterminées pour le dépôt d’œuvres cinématographiques. Le poids indiqué est indicatif ; il pourra différer légèrement car le débit du flux vidéo ProRes est variable et en raison des caractéristiques du flux audio.
+Ce codec fournit une compression avec pertes mais sans pertes visuelles. La compacité du format dépendra essentiellement du profil, du nombre d'images par seconde (la cadence) et de la résolution. Dans le tableau suivant, on présente le poids estimé des fichiers selon ces paramètres. Les valeurs de ces paramètres sont limitées à celles déterminées pour le dépôt d’œuvres cinématographiques. Le poids indiqué est indicatif ; il pourra différer légèrement car le débit du flux vidéo ProRes est variable et en raison des caractéristiques du flux audio.
 |               |                               | Résolution 2K cinéma (2048 x 1080) |  | Résolution 4K cinéma (4096 x 2160) |                           |
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
 |               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mo/s) | Poids estimé pour 1 heure |
