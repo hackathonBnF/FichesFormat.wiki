@@ -1,16 +1,16 @@
-## MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+## MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-validée-success)
 ### Description
-MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le Fraunhofer Institute à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. Depuis 2017, tous les brevets du Fraunhofer Institute portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre.
+MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le Fraunhofer Institute à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. Depuis 2017, tous les brevets du Fraunhofer Institute portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre de droits.
 
-En raison de sa compression avec pertes, le format MP3 n'est pas recommandé comme format de données audio en vue de la préservation à long terme, mais sa robustesse, sa simplicité et l'arrivée à échéance des brevets portant sur lui en font un format qui ne devrait pas poser de problèmes de pérennisation à moyen terme.
+Le format MP3 n'est pas recommandé comme format de données audio en vue de la préservation à long terme, car sa compression avec pertes, appliquée à chaque enregistrement, est susceptible, à l'occasion de futures opérations de préservation, de dégrader un signal déjà écrêté. A défaut de disposer des données dans un format alternatif, sa robustesse, sa simplicité et l'arrivée à échéance des brevets portant sur lui en font un format de préservation acceptable.
 ### Sociabilité
 Depuis la fin des années 1990, il est devenu l'un des formats de musique numérique les plus répandus, bien que des codecs plus performants (AAC, Vorbis, Opus, etc.) soient apparus depuis.
 
-Il est de ce fait très largement géré par les logiciels de streaming audio, matériels audiovisuels et autres baladeurs. Dès le début des années 2000, des réseaux d'échange sur Internet via des logiciels de partage de fichiers tels que Napster ont beaucoup contribué à l'adoption de ce format par les consommateurs.
+Il est de ce fait très largement géré par les logiciels de streaming audio, matériels audiovisuels et autres baladeurs, et également par tous les navigateurs. Dès le début des années 2000, des réseaux d'échange sur Internet via des logiciels de partage de fichiers tels que Napster ont beaucoup contribué à l'adoption de ce format par les consommateurs.
 
 Il est utilisé comme format de diffusion majoritaire pour les livres audio sur support optique et téléchargment.
 ### Contenu
-Outre les données audio, et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), la version 2 d'ID3 dispose d'un champ image pour intégrer un visuel.
+Outre les données audio, et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), la version 2 d'ID3 dispose d'un champ image pour intégrer un visuel (tous les formats d'image sont acceptés, mais les formats JPEG et PNG sont recommandés pour des questions d'interopérabilité).
 ### Organisme de maintenance et documentation de référence
 Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
 
@@ -29,7 +29,7 @@ Le taux de compression varie en fonction du débit binaire (_bitrate_) choisi : 
 
 On notera également que différents modes de compression sont utilisables : CBR (Constant bitrate) pour un débit fixe, VBR (Variable bitrate) pour un débit variable visant à maintenir une qualité d’écoute théoriquement constante, et ABR (Average bitrate) qui est un compromis entre les deux premiers types. Si le mode de compression VBR offre le meilleur rapport entre qualité et compacité, seul le mode CBR permet de diffuser un fichier en streaming.
 
-La BnF diffuse sur Gallica des données au format MPEG-1 Layer III à un débit de 320 kbit/s, ce qui équivaut à un taux de compression de 4,8 par rapport à son équivalent au format PCM.
+La BnF diffuse sur Gallica des données au format MPEG-1 Layer III à un débit constant (CBR) de 320 kbit/s, ce qui équivaut à un taux de compression de 4,8 par rapport à son équivalent au format PCM.
 
 Un des avantages majeurs de MP3 est sa résilience : les fichiers dans ce format restent presque toujours lisibles malgré des altérations (fichiers tronqués, mal formés, etc.). Les pratiques d'extraction et de conversion en vue de l'échange de musique ont conduit à la circulation de très nombreux fichiers plus ou moins invalides au regard de la norme, sans que cela ait nécessairement un effet perceptible lors de leur restitution.
 
@@ -45,8 +45,18 @@ Il n'existe pas d'outil de validation officiel ni développé par la communauté
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Métadonnées internes
-Le format MP3 permet d'embarquer des métadonnées internes aux formats [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)) et/ou [`APE`](https://en.wikipedia.org/wiki/APE_tag).
+Le format MP3 permet d'embarquer des métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)). Deux versions de ce format existent, qui diffèrent notamment par l'endroit du fichier où elles figurent (à la fin pour la v. 1, au début pour la v. 2).
+
+Plus marginalement, on trouve également des fichiers MP3 comportant des métadonnées au format [`APE`](https://en.wikipedia.org/wiki/APE_tag).
 ### Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format MP3. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
-La migration de support opérée par la BnF sur les livres audio, conférences et formations reçus par dépôt légal est à l'origine des fichiers MP3 conservés par la BnF. En outre, des fonds issus de collectes, conférences et entretiens sont présents dans les collections de la BnF. Enfin, certains flux rétrospectifs de musique dématérialisée pourront être au format MP3, en l'absence d'une version non compressée en [FLAC](Native-FLAC) ou en [WAV](WAVE_WAVE_RF64).
+**Dépôt légal** : 
+- La migration de support opérée par la BnF sur les livres audio, conférences et formations reçus par dépôt légal est à l'origine des fichiers MP3 conservés par la BnF.
+- Certains flux rétrospectifs de musique dématérialisée sont attendus au format MP3, en l'absence d'une version non compressée en [FLAC](Native-FLAC) ou en [WAV](WAVE_WAVE_RF64).
+
+**Autres missions nationales**
+Le format MP3 est représenté marginalement dans les fichiers adaptés collectés par la BnF au titre de l'[exception handicap](https://www.bnf.fr/fr/centre-d-aide/platon-exception-handicap-au-droit-dauteur).
+
+**Dons / acquisitions / production interne**
+Des fonds issus de collectes, conférences et entretiens sont présents au format MP3 dans les collections de la BnF.
