@@ -1,32 +1,33 @@
-# DTBook (DAISY XML)  ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# DAISY Digital Talking Book ![Statut](https://img.shields.io/badge/-à_valider-blue)
+
 
 ## Description
-DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est un format XML de description de documents utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
+DAISY est un standard développé par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus, l'association d'une transcription sonore au texte et la description des éléments visuels. 
 
-DAISY XML a été développé par le [Consortium Daisy](https://daisy.org/)  comme format de fichier accessible pour les personnes en situation de handicap. Il met l'accent sur l'encodage structurel des contenus et sur la description des éléments visuels. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). 
+DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). DTBook est utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
 
-Ce format est principalement utilisé selon trois déclinaisons : 
+DAISY est principalement utilisé selon trois déclinaisons : 
 - audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu,
 - audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio,
 - texte seul, avec navigation : le texte complet est fourni, sans transcription audio.
 
 
 ## Sociabilité
-Le format DAISY XML est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. La BnF utilise sa forme texte seul comme format pivot accessible des ouvrages patrimoniaux qu'elle diffuse au format EPUB 3 dans Gallica. 
+Le format DAISY est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. La BnF utilise son incarnation "texte seul" comme format pivot accessible des ouvrages patrimoniaux qu'elle diffuse au format EPUB 3 dans Gallica. 
 
 ## Relations à d’autres formats
-DAISY XML et EPUB sont liés de par leur histoire : 
-- le Consortium DAISY a participé à la création du format EPUB au sein de l'IDPF. DAISY XML est un format de contenu reconnu par EPUB 2.0,
+DAISY et EPUB sont liés de par leur histoire : 
+- le Consortium DAISY a participé à la création du format EPUB au sein de l'IDPF. DTBook est un format de contenu reconnu par EPUB 2.0,
 - le Consortium DAISY est fortement engagé dans la création et la maintenance du format EPUB 3, nativement accessible.
 
 ## Versions
 Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) et [3](https://daisy.org/activities/standards/daisy/daisy-3/).
 
 ## Contenu
-DAISY XML est un format conteneur qui inclut : 
+Le standard DAISY définit un ensemble de composants formant un livre numérique DAISY : 
 - un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF (désormais au sein du [W3C](https://www.w3.org/publishing/)),
 - des contenus audio et images,
-- des contenus textuels au format XML DTBook, 
+- des contenus textuels au format DTBook, 
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
@@ -39,7 +40,7 @@ DAISY XML est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) Specifications for
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q1155804](https://www.wikidata.org/wiki/Q1155804) (le format XML DTBook),  [Q1151676](https://www.wikidata.org/wiki/Q1151676) (le livre audio DAISY XML) |
+| Wikidata   |     [Q1155804](https://www.wikidata.org/wiki/Q1155804) (le format XML DTBook),  [Q1151676](https://www.wikidata.org/wiki/Q1151676) (le livre DAISY) |
 |   Bibliothèque du Congrès  |    [fdd000053](https://www.loc.gov/preservation/digital/formats/fdd/fdd000053.shtml) (version Digital Talking Book. ANSI/NISO Z39.86-2002), [fdd000275](https://www.loc.gov/preservation/digital/formats/fdd/fdd000275.shtml) (version Digital Talking Book. ANSI/NISO Z39.86-2005)  |
 
 ## Caractéristiques techniques
@@ -63,10 +64,12 @@ Pipeline permet également de procéder à des transformations de format (XML DT
 
 
 ## Format(s) de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
+Comme tout format textuel, les fichiers au format DTBook sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
 
 
 ## Usage ou présence dans les collections de la BnF
 La BnF utilise le format XML DTBook, sans manifeste OEBPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
 Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
+
+Le dispositif Platon ...
