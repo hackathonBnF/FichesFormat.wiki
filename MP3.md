@@ -1,17 +1,17 @@
-## MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-validée-success)
-### Description
+# MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-validée-success)
+## Description
 MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le Fraunhofer Institute à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. Depuis 2017, tous les brevets du Fraunhofer Institute portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre de droits.
 
 Le format MP3 n'est pas recommandé comme format de données audio en vue de la préservation à long terme, car sa compression avec pertes, appliquée à chaque enregistrement, est susceptible, à l'occasion de futures opérations de préservation, de dégrader un signal déjà écrêté. A défaut de disposer des données dans un format alternatif, sa robustesse, sa simplicité et l'arrivée à échéance des brevets portant sur lui en font un format de préservation acceptable.
-### Sociabilité
+## Sociabilité
 Depuis la fin des années 1990, il est devenu l'un des formats de musique numérique les plus répandus, bien que des codecs plus performants (AAC, Vorbis, Opus, etc.) soient apparus depuis.
 
 Il est de ce fait très largement géré par les logiciels de streaming audio, matériels audiovisuels et autres baladeurs, et également par tous les navigateurs. Dès le début des années 2000, des réseaux d'échange sur Internet via des logiciels de partage de fichiers tels que Napster ont beaucoup contribué à l'adoption de ce format par les consommateurs.
 
 Il est utilisé comme format de diffusion majoritaire pour les livres audio sur support optique et téléchargment.
-### Contenu
+## Contenu
 Outre les données audio, et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), la version 2 d'ID3 dispose d'un champ image pour intégrer un visuel (tous les formats d'image sont acceptés, mais les formats JPEG et PNG sont recommandés pour des questions d'interopérabilité).
-### Organisme de maintenance et documentation de référence
+## Organisme de maintenance et documentation de référence
 Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
 
 La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/3/34/MP3_Assessment_v1.0.pdf.
@@ -22,7 +22,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 |   Bibliothèque du Congrès  |    [fdd000012](https://www.loc.gov/preservation/digital/formats/fdd/fdd000012.shtml)   |
 | PRONOM        |   [fmt/134](https://www.nationalarchives.gov.uk/PRONOM/fmt/134)     |
 | Just Solve the File Format Problem      |   [MP3](http://fileformats.archiveteam.org/wiki/MP3)     |
-### Caractéristiques techniques
+## Caractéristiques techniques
 Les données audio MP3 ont des fréquences d’échantillonnage de 32 kHz, 44,1 kHz ou 48 kHz avec un nombre de canaux audio de 1 à 6. Un fichier MP3 peut être mono, double mono, stéréo, joint stéréo ou multicanal (MP3 Surround). Les canaux peuvent être groupés (cas du joint stéréo et du multicanal 5.1 surround) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 8 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
 Le taux de compression varie en fonction du débit binaire (_bitrate_) choisi : plus ce dernier est bas, plus le taux de compression est élevé et plus le signal est altéré. Ce format de compression avec perte utilise différentes méthodes : algorithmes de regroupements de données identiques, filtrage des hautes fréquences, application d’une courbe en fonction de l’audition humaine, suppression de signaux quasiment inaudibles et utilisation d’un modèle psycho-acoustique de compression (« effet de masque »).
@@ -36,19 +36,17 @@ Un des avantages majeurs de MP3 est sa résilience : les fichiers dans ce format
 Bien que cela soit une pratique rare, il est possible d'intégrer à chaque _frame_ une empreinte numérique CRC. En cas d'altération du flux audio, on peut ainsi identifier la partie du fichier corrompue.
 
 Les fichiers MP3 peuvent intégrer des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes de 2003 à 2009.
-### Outils
-De très nombreux outils permettent la lecture de fichiers MP3. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers MP3.
-
+## Outils
 Il n'existe pas d'outil de validation officiel ni développé par la communauté de la préservation numérique. On pourra néanmoins utiliser avec profit les utilitaires suivants.
 * [`MP3 Validator`](http://mp3val.sourceforge.net/), également appelé "MP3val", est un outil libre de vérification et de réparation de fichiers MP3 permettant de repérer certaines irrégularités (fichier incomplètement téléchargé, en-têtes mal formés notamment).
 * [`mp3_check`](https://sourceforge.net/projects/mp3check/) propose également la vérification de cohérence entre l'en-tête du fichier et les données audio.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
-### Métadonnées internes
+## Métadonnées internes
 Le format MP3 permet d'embarquer des métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)). Deux versions de ce format existent, qui diffèrent notamment par l'endroit du fichier où elles figurent (à la fin pour la v. 1, au début pour la v. 2).
 
 Plus marginalement, on trouve également des fichiers MP3 comportant des métadonnées au format [`APE`](https://en.wikipedia.org/wiki/APE_tag).
-### Format de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format MP3. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
 **Dépôt légal** : 
