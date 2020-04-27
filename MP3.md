@@ -2,7 +2,7 @@
 ## Description
 MPEG-1/2 Audio Layer III, plus connu sous son abréviation de MP3, est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le Fraunhofer Institute à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. Depuis 2017, tous les brevets du Fraunhofer Institute portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre de droits.
 
-Le format MP3 n'est pas recommandé comme format de données audio en vue de la préservation à long terme, car sa compression avec pertes, appliquée à chaque enregistrement, est susceptible, à l'occasion de futures opérations de préservation, de dégrader un signal déjà écrêté. A défaut de disposer des données dans un format alternatif, sa robustesse, sa simplicité et l'arrivée à échéance des brevets portant sur lui en font un format de préservation acceptable.
+Le format MP3 n'est pas recommandé comme format de données audio en vue de la préservation à long terme, car sa compression avec pertes, appliquée à chaque enregistrement, est susceptible, à l'occasion de futures opérations de préservation, de dégrader un signal déjà écrêté. A défaut de disposer des données dans un format alternatif, sa robustesse, sa simplicité et l'arrivée à échéance des brevets portant sur lui en font un format facilement préservable.
 ## Sociabilité
 Depuis la fin des années 1990, il est devenu l'un des formats de musique numérique les plus répandus, bien que des codecs plus performants (AAC, Vorbis, Opus, etc.) soient apparus depuis.
 
@@ -10,6 +10,14 @@ Il est de ce fait très largement géré par les logiciels de streaming audio, m
 
 Il est utilisé comme format de diffusion majoritaire pour les livres audio sur support optique et téléchargment.
 ## Contenu
+Les données audio MP3 ont des fréquences d’échantillonnage de 32 kHz, 44,1 kHz ou 48 kHz avec un nombre de canaux audio de 1 à 6. Un fichier MP3 peut être mono, double mono, stéréo, joint stéréo ou multicanal (MP3 Surround). Les canaux peuvent être groupés (cas du joint stéréo et du multicanal 5.1 surround) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 8 et 320 kbit/s en fonction du taux et du mode de compression choisi.
+
+Le taux de compression varie en fonction du débit binaire (_bitrate_) choisi : plus ce dernier est bas, plus le taux de compression est élevé et plus le signal est altéré. Ce format de compression avec perte utilise différentes méthodes : algorithmes de regroupements de données identiques, filtrage des hautes fréquences, application d’une courbe en fonction de l’audition humaine, suppression de signaux quasiment inaudibles et utilisation d’un modèle psycho-acoustique de compression (« effet de masque »).
+
+On notera également que différents modes de compression sont utilisables : CBR (Constant bitrate) pour un débit fixe, VBR (Variable bitrate) pour un débit variable visant à maintenir une qualité d’écoute théoriquement constante, et ABR (Average bitrate) qui est un compromis entre les deux premiers types. Si le mode de compression VBR offre le meilleur rapport entre qualité et compacité, seul le mode CBR permet de diffuser un fichier en streaming.
+
+La BnF diffuse sur Gallica des données au format MPEG-1 Layer III à un débit constant (CBR) de 320 kbit/s, ce qui équivaut à un taux de compression de 4,8 par rapport à son équivalent au format PCM.
+
 Outre les données audio, et métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)), la version 2 d'ID3 dispose d'un champ image pour intégrer un visuel (tous les formats d'image sont acceptés, mais les formats JPEG et PNG sont recommandés pour des questions d'interopérabilité).
 ## Organisme de maintenance et documentation de référence
 Le format est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 11172-311 (MPEG-1) et ISO/CEI 13818-3 (MPEG-2).
@@ -23,14 +31,6 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 | PRONOM        |   [fmt/134](https://www.nationalarchives.gov.uk/PRONOM/fmt/134)     |
 | Just Solve the File Format Problem      |   [MP3](http://fileformats.archiveteam.org/wiki/MP3)     |
 ## Caractéristiques techniques
-Les données audio MP3 ont des fréquences d’échantillonnage de 32 kHz, 44,1 kHz ou 48 kHz avec un nombre de canaux audio de 1 à 6. Un fichier MP3 peut être mono, double mono, stéréo, joint stéréo ou multicanal (MP3 Surround). Les canaux peuvent être groupés (cas du joint stéréo et du multicanal 5.1 surround) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 8 et 320 kbit/s en fonction du taux et du mode de compression choisi.
-
-Le taux de compression varie en fonction du débit binaire (_bitrate_) choisi : plus ce dernier est bas, plus le taux de compression est élevé et plus le signal est altéré. Ce format de compression avec perte utilise différentes méthodes : algorithmes de regroupements de données identiques, filtrage des hautes fréquences, application d’une courbe en fonction de l’audition humaine, suppression de signaux quasiment inaudibles et utilisation d’un modèle psycho-acoustique de compression (« effet de masque »).
-
-On notera également que différents modes de compression sont utilisables : CBR (Constant bitrate) pour un débit fixe, VBR (Variable bitrate) pour un débit variable visant à maintenir une qualité d’écoute théoriquement constante, et ABR (Average bitrate) qui est un compromis entre les deux premiers types. Si le mode de compression VBR offre le meilleur rapport entre qualité et compacité, seul le mode CBR permet de diffuser un fichier en streaming.
-
-La BnF diffuse sur Gallica des données au format MPEG-1 Layer III à un débit constant (CBR) de 320 kbit/s, ce qui équivaut à un taux de compression de 4,8 par rapport à son équivalent au format PCM.
-
 Un des avantages majeurs de MP3 est sa résilience : les fichiers dans ce format restent presque toujours lisibles malgré des altérations (fichiers tronqués, mal formés, etc.). Les pratiques d'extraction et de conversion en vue de l'échange de musique ont conduit à la circulation de très nombreux fichiers plus ou moins invalides au regard de la norme, sans que cela ait nécessairement un effet perceptible lors de leur restitution.
 
 Bien que cela soit une pratique rare, il est possible d'intégrer à chaque _frame_ une empreinte numérique CRC. En cas d'altération du flux audio, on peut ainsi identifier la partie du fichier corrompue.
