@@ -6,9 +6,9 @@
 
 DAISY Digital Talking Book (ou DAISY DTB) est un standard développé et maintenu par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus,  les fonctions de navigation, l'association d'une transcription sonore au texte et la description des éléments visuels. 
 
-Un livre numérique produit selon le standard DAISY est appelé Digital Talking Book (DTB) dans les spécifications NISO (([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). On rencontre aussi l'appellation DAISY XML ou même DAISY.
+Un livre numérique produit selon le standard DAISY est appelé Digital Talking Book (DTB) dans les spécifications NISO ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). On rencontre aussi l'appellation DAISY XML ou même DAISY.
 
-DTBook (acronyme de DAISY Digital Talking Book) est le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques. Il est défini par une DTD XML (DTBook Element Set), également décrite dans les spécifications ANSI/NISO Z39.86-2005. 
+DTBook est le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques. Il est défini par une DTD XML (DTBook Element Set, dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005. 
 
 DAISY DTB est principalement utilisé selon trois déclinaisons : 
 - audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé "DAISY audio"),
@@ -31,7 +31,7 @@ Le format est utilisé en versions [2](https://daisy.org/activities/standards/da
 Le standard DAISY définit un ensemble de composants formant un livre numérique DAISY : 
 - un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF (désormais au sein du [W3C](https://www.w3.org/publishing/)),
 - des contenus audio et images,
-- des contenus textuels conforme à la DTD DTBook, 
+- des contenus textuels conforme à la DTD XML dtbook.dtd, 
 - une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
@@ -58,7 +58,7 @@ Outre les points évoqués supra, mentionnons :
 Des métadonnées descriptives peuvent être embarquées dans l'élément metadata du manifeste, selon le formalisme Dublin Core.
 
 ## Outils
-Le format XML DTBook est validé conformément à la DTD dtbook 2005-3.
+Les contenus XML au format DTBook sont validés conformément à la DTD dtbook 2005-3.
 
 L’outil [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValidator.taskScript", vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
 
@@ -72,8 +72,8 @@ Comme tout format textuel, les fichiers au format DTBook sont décrits technique
 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format XML DTBook, sans manifeste OEBPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
+La BnF utilise le format DTBook, sans manifeste OEBPS ni table NCX, pour diffuser les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
-Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
+Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=), en complément des livres numériques EPUB 3.
 
 Le dispositif (PLATON)[https://exceptionhandicap.bnf.fr/platon-web/] (Plateforme de Téléchargement d'Oeuvres numériques) accueille les fichiers d'oeuvres adaptées par les organismes transcripteurs dans le cadre de l'exception handicap au droit d'auteur. Ces fichier sont destinés à l'usage d'un public empêché de lire.  Dans ce cadre, la BnF conserve et communique aux organismes habilités, par le biais de PLATON, des fichiers de type XML DTBook (3 980 en 2020), des fichiers DAISY audio en voix humaine et voix de synthèse (38 en 2020), et des fichiers dits "FULL DAISY" (texte et audio, voix humaine ou voix de synthèse, 1 en 2020).
