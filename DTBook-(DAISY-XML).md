@@ -13,7 +13,7 @@ DTBook est le formalisme XML défini par le standard pour encoder les contenus t
 DAISY DTB est principalement utilisé selon trois déclinaisons : 
 - audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé "DAISY audio"),
 - audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio ("full DAISY") ,
-- texte seul, avec navigation : le texte complet est fourni, sans transcription audio (dans ce cas, il est courant de parler de format "DAISY texte" ou "XML DTBook").
+- texte seul, avec navigation : le texte complet est fourni, sans transcription audio (dans ce cas, il est courant de parler de format "DAISY texte").
 
 
 ## Sociabilité
