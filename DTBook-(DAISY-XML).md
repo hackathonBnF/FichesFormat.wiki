@@ -17,7 +17,9 @@ DAISY DTB est principalement utilisé selon trois déclinaisons :
 
 
 ## Sociabilité
-Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. La BnF utilise le formalisme DTBook pour la diffusion dans Gallica, sous forme accessible, des ouvrages patrimoniaux produits et également diffusés au format EPUB 3.
+Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. 
+
+La BnF utilise le formalisme DTBook pour la diffusion dans Gallica, sous forme accessible, des ouvrages patrimoniaux produits et également diffusés au format EPUB 3.
 
 ## Relations à d’autres formats
 DAISY et EPUB sont liés de par leur histoire : 
