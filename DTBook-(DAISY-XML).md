@@ -72,4 +72,4 @@ La BnF utilise le format XML DTBook, sans manifeste OEBPS ni table NCX, pour dif
 
 Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=).
 
-Le dispositif Platon ...
+Le dispositif PLATON (Plateforme de Téléchargement d'Ouves numériques) accueille les fichiers d'oeuvres adaptées par les organismes transcripteurs dans le cadre de l'exception handicap au droit d'auteur. Ces fichier sont destinés à l'usage d'un public empêché de lire.  Dans ce cadre, la BnF conserve et communique aux organismes habilités, par le biais de PLATON, des fichiers de type XMLDT Book (3 980 en 2020), des fichiers DAISY audio en voix humaine et voix de synthèse (38 en 2020), et des fichiers dits "FULL DAISY" (texte et audio, voix humaine ou voix de synthèse, 1 en 2020).
