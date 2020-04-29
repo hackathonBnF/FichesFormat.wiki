@@ -17,7 +17,7 @@ DAISY DTB est principalement utilisé selon trois déclinaisons :
 
 
 ## Sociabilité
-Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. La BnF utilise sa forme "DAISY texte" pour la diffusion dans Gallica, sous forme accessible, des ouvrages patrimoniaux produits et également diffusés au format EPUB 3.
+Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. La BnF utilise le formalisme DTBook pour la diffusion dans Gallica, sous forme accessible, des ouvrages patrimoniaux produits et également diffusés au format EPUB 3.
 
 ## Relations à d’autres formats
 DAISY et EPUB sont liés de par leur histoire : 
@@ -71,7 +71,7 @@ Comme tout format textuel, les fichiers au format DTBook sont décrits technique
 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format DTBook, sans manifeste OEBPS ni table NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
+La BnF utilise le format DTBook, sans manifeste OEBPS ni table de navigation NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
 Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=), en complément des livres numériques EPUB 3.
 
