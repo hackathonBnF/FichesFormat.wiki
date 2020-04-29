@@ -22,7 +22,7 @@ Le standard DAISY DTB est largement employé pour la création de contenus numé
 ## Relations à d’autres formats
 DAISY et EPUB sont liés de par leur histoire : 
 - le Consortium DAISY a participé à la création du format EPUB au sein de l'[IDPF](http://idpf.org/) (désormais au sein du [W3C](https://www.w3.org/publishing/)). DTBook est un format de contenu accepté par EPUB 2.0,
-- le Consortium DAISY est fortement impliqué dans la création et la maintenance du format EPUB 3, nativement accessible. Il s’est maintenant engagé à utiliser EPUB 3 comme son format principal de distribution ; le standard DTBook n'a donc pas été inclus dans l'EPUB 3 (https://www.niso.org/niso-io/2011/03/epub-3).
+- le Consortium DAISY est fortement impliqué dans la création et la maintenance du format EPUB 3, nativement accessible. Il s’est maintenant engagé à utiliser EPUB 3 comme son format principal de distribution ; le standard DTBook n'a donc pas été inclus dans l'[EPUB 3](https://www.niso.org/niso-io/2011/03/epub-3).
 
 ## Versions
 Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) (2002) et [3](https://daisy.org/activities/standards/daisy/daisy-3/) (2005). Il n'est pas prévu de version 4.
