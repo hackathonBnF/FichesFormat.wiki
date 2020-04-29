@@ -71,7 +71,7 @@ Comme tout format textuel, les fichiers au format DTBook sont décrits technique
 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format DTBook, sans manifeste OEBPS ni table NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques au format EPUB 3 qu'elle produit. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
+La BnF utilise le format DTBook, sans manifeste OEBPS ni table NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
 
 Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=), en complément des livres numériques EPUB 3.
 
