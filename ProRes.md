@@ -1,4 +1,4 @@
-# ProRes ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# ProRes ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec le logiciel de montage, Final Cut Studio 2.
 
@@ -48,13 +48,16 @@ Ce codec fournit une compression avec pertes mais sans pertes visuelles. La comp
 
 Bien que relativement lourd (ce qui explique qu'il n'est pas approprié pour la diffusion), il garde suffisamment d'information pour permettre de réaliser le montage.
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Le codec ProRes ne porte pas de métadonnées descriptives ; celles-ci, lorsqu'elle existe, sont codées dans le format conteneur associé.
+
+Les métadonnées techniques internes ne sont pas connues du fait du caractère propriétaire du codec.
+
 ## Outils
 Depuis 2008, le logiciel Quicktime dispose d'un décodeur gratuit permettant de lire les fichiers ProRes sur un système d'exploitation Windows et Mac.
 
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
-L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion du type MP4.
+L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG4 H264](MPEG4_H264).
 
 ## Format(s) de métadonnées de caractérisation
 
