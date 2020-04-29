@@ -25,14 +25,14 @@ DAISY et EPUB sont liés de par leur histoire :
 - le Consortium DAISY est fortement impliqué dans la création et la maintenance du format EPUB 3, nativement accessible. Il s’est maintenant engagé à utiliser EPUB 3 comme son format principal de distribution ; le standard DTBook n'a donc pas été inclus dans l'EPUB 3 (https://www.niso.org/niso-io/2011/03/epub-3)
 
 ## Versions
-Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) (2002) et [3] (2005)(https://daisy.org/activities/standards/daisy/daisy-3/). Il n'est pas prévu de version 4.
+Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) (2002) et [3](https://daisy.org/activities/standards/daisy/daisy-3/) (2005). Il n'est pas prévu de version 4.
 
 ## Contenu
 Le standard DAISY définit un ensemble de composants formant un livre numérique DAISY : 
 - un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF (désormais au sein du [W3C](https://www.w3.org/publishing/)),
 - des contenus audio et images,
-- des contenus textuels conforme à la DTD XML dtbook.dtd, 
-- une table de navigation au format NCX (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
+- des contenus textuels conforme à la DTD XML [dtbook.dtd](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd), 
+- une table de navigation au format [NCX](http://www.daisy.org/z3986/2005/ncx-2005-1.dtd) (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
 - un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
 
 
