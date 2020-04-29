@@ -2,7 +2,7 @@
 
 
 ## Description
-DAISY est un standard développé par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus, l'association d'une transcription sonore au texte et la description des éléments visuels. 
+DAISY (Digital Accessible Information SYstem)est un standard développé par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus, l'association d'une transcription sonore au texte et la description des éléments visuels. 
 
 DTBook (acronyme de DAISY Digital Talking Book), également appelé DAISY XML, est le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques. Il est défini par une DTD ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). DTBook est utilisé en particulier pour produire des livres numériques aux formats EPUB 2.0 et [DAISY Talking Book](https://daisy.org/activities/standards/daisy/structure-guidelines/the-daisy-digital-talking-book/). 
 
