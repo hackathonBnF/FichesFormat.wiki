@@ -8,7 +8,7 @@ DAISY Digital Talking Book (ou DAISY DTB) est un standard développé et mainten
 
 Un livre numérique produit selon le standard DAISY est appelé Digital Talking Book (DTB) dans les spécifications NISO ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). On rencontre aussi l'appellation DAISY XML ou même DAISY.
 
-DTBook (aussi appelé "XML DTBook") est le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques produit selon le standard DAISY. Il est défini par une DTD XML (DTBook Element Set, dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005. 
+DTBook (aussi appelé "XML DTBook" ou "DAISY XML") désigne le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques produit selon le standard DAISY. Il est défini par une DTD XML (DTBook Element Set, dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005.
 
 DAISY DTB est principalement utilisé selon trois déclinaisons : 
 - audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé "DAISY audio"),
