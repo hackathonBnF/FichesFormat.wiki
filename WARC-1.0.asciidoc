@@ -26,6 +26,8 @@ La norme WARC, ainsi que le guide d’application de cette norme , proposent jus
 
 ## Identifiants
 
+loc.gov fdd000236
+Wikidata Q7978505
 
 ## Caractéristiques techniques
 La distribution des fichiers collectés au sein des fichiers W/ARC ne correspond à aucune logique documentaire. Le robot enregistre de façon aléatoire les fichiers capturés dans les différents fichiers W/ARC disponibles jusqu'à la taille limite atteinte (1 Go).
