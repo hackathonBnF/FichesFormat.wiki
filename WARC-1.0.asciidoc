@@ -39,6 +39,8 @@ Ce choix est commun à l'ensemble de la communauté NetarchiveSuite, qui réunit
 
 ## Outils connus par la BnF
 
+Les fichiers WARC sont lisibles par la Wayback machine, outil des Archives de l'internet.
+
 ## Format(s) de métadonnées de caractérisation
 
 ## Usage ou présence dans les collections de la BnF
