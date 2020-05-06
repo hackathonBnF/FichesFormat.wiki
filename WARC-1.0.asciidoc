@@ -40,4 +40,4 @@ Ce choix est commun à l'ensemble de la communauté NetarchiveSuite, qui réunit
 ## Format(s) de métadonnées de caractérisation
 
 ## Usage ou présence dans les collections de la BnF
-Le format WARC est utilisé pour les données issues de l'archivage du web depuis 2017.
+Le format WARC est utilisé pour les données issues de l'archivage du web depuis 2014.
