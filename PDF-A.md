@@ -17,7 +17,7 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 À venir | PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
 
 ## Contenu
-Le PDF/A peut contenir du texte ou des images.
+Le PDF/A ne peut contenir que du texte ou des images.
 
 Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier et les métadonnées au format XMP sont impératives.
 Enfin, le cryptage est interdit.
@@ -30,6 +30,8 @@ Apport de la version PDF/A-2 :
 
 Apport de la version PDF/A-3 :
 - possibilité d'inclure n'importe quel fichier (l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...)
+
+Du fait du caractère restrictif du PDF/A, le choix de la version a utilisé est directement lié au contenu que l'on cherche à porter. Une vérification après génération est donc fortement conseillée pour vérifier qu'aucun élément n'a été supprimé ou mal représenté.
 
 ## Identifiants
 
@@ -60,4 +62,4 @@ L'outil de lecture, Acrobat Reader, sait détecter la présence de la déclarati
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
 
 ## Format(s) de métadonnées techniques 
-Format recommandé : [XMP](XMP), documentMD ?
+Format recommandé : [XMP](XMP), [documentMD](http://www.fcla.edu/dls/md/docmd.xsd) ?
