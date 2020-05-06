@@ -21,7 +21,7 @@ Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrement
 
 ## Organisme de maintenance et documentation de référence
 
-Le format WARC est normalisé à l’ISO depuis 2009, avec une révision en 2017 (ISO 28500:2017, Information et documentation – Format de fichier WARC) depuis 2009.
+Le format WARC est normalisé à l’ISO depuis 2009, avec une révision en 2017 (ISO 28500:2017, Information et documentation – Format de fichier WARC).
 La norme WARC, ainsi que le guide d’application de cette norme , proposent justement des moyens et des conseils pour stocker aussi les fichiers de métadonnées.
 
 ## Identifiants
