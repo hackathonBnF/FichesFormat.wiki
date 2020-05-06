@@ -8,11 +8,11 @@ Ce format est partagé par les membres d'IIPC, Consortium pour la préservation 
 
 ## Relations à d'autres formats
 
-Le format WARC généralise l'ancien format ARC pour mieux répondre aux besoins de collecte, d'accès et d'échange des organisations d'archivage. Outre le contenu principal actuellement enregistré, la révision prend en charge le contenu secondaire associé, comme les métadonnées attribuées, les événements de détection de doublons abrégés et les transformations ultérieures.
+Le format WARC généralise l'ancien format ARC pour mieux répondre aux besoins de collecte, d'accès et d'échange des organisations d'archivage.
 
 ## Versions
 
-Le format WARC a fait l'objet d'une révision en 2017 pour préciser l'utilisation de certaines informations.
+Le format WARC a fait l'objet d'une révision en 2017 pour préciser l'utilisation de certaines informations. Outre le contenu principal actuellement enregistré, la révision prend en charge le contenu secondaire associé, comme les métadonnées attribuées, les événements de détection de doublons abrégés et les transformations ultérieures.
 
 ## Contenu
 
