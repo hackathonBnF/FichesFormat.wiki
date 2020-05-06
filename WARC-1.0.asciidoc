@@ -25,6 +25,7 @@ Le format WARC est normalisé à l’ISO depuis 2009, avec une révision en 2017
 La norme WARC, ainsi que le guide d’application de cette norme , proposent justement des moyens et des conseils pour stocker aussi les fichiers de métadonnées.
 
 ## Caractéristiques techniques
+La distribution des fichiers collectés au sein des fichiers W/ARC ne correspond à aucune logique documentaire. Le robot enregistre de façon aléatoire les fichiers capturés dans les différents fichiers W/ARC disponibles jusqu'à la taille limite atteinte (1 Go).
 
 
 ## Métadonnées internes
