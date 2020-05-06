@@ -13,6 +13,8 @@ Plusieurs variantes (extensions ou restrictions) du format TIFF ont été défin
 S’il a différentes versions ayant un impact significatif sur la durabilité des données.
 ## Organisme de maintenance et documentation de référence
 Site officiel : https://www.adobe.io/open/standards/TIFF.html.
+
+La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/6/64/TIFF_Assessment_v1.3.pdf
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
