@@ -20,6 +20,7 @@ Le format conteneur JP2 peut embarquer des flux complémentaires au flux image J
 ## Organisme de maintenance et documentation de référence
 Le format JPEG 2000 est maintenu par le groupe de travail international [_Joint Photographic Experts Group_](https://jpeg.org/index.html?langsel=fr). Il a fait l'objet de la norme ISO/IEC 15444. Cette dernière comprend 16 parties en 2019.
 
+La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/7/70/JP2_Assessment_v1.3.pdf
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
