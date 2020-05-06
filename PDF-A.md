@@ -2,23 +2,24 @@ PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers basés sur ce format autonome.
+PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers, basés sur ce format, autonomes.
 
 ## Relations aux autres formats
 PDF/A est directement basé sur le format [PDF](PDF).
+
 ## Versions
 
-Version PDF/A | Version PDF de base | Norme ISO
---------|-------|-------
-PDF/A-1 | PDF 1.4 | ISO [19005-1](https://www.iso.org/standard/38920.html)
-PDF/A-2 | PDF 1.7 (ISO 32000-1) | ISO [19005-2](https://www.iso.org/standard/50655.html)
-PDF/A-3 | PDF 1.7 (ISO 32000-1) | ISO [19005-3](https://www.iso.org/standard/57229.html)
-PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
+Date | Version PDF/A | Version PDF de base | Norme ISO
+--------|--------|-------|-------
+2005 | PDF/A-1 | PDF 1.4 | ISO [19005-1](https://www.iso.org/standard/38920.html)
+2011 | PDF/A-2 | PDF 1.7 (ISO 32000-1) | ISO [19005-2](https://www.iso.org/standard/50655.html)
+2012 | PDF/A-3 | PDF 1.7 (ISO 32000-1) | ISO [19005-3](https://www.iso.org/standard/57229.html)
+À venir | PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
 
 ## Contenu
 Le PDF/A peut contenir du texte ou des images.
 
-Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les fontes doivent être incluses dans le fichier et les métadonnées au format XMP sont impératives.
+Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier et les métadonnées au format XMP sont impératives.
 Enfin, le cryptage est interdit.
 
 Apport de la version PDF/A-2 :
@@ -38,6 +39,7 @@ Bibliothèque du Congrès	| [fdd000318](http://www.loc.gov/preservation/digital/
 Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26541013](https://wikidata.org/wiki/Q26541013) (a)<br/> [Q26543628](https://wikidata.org/wiki/Q26543628) (b)| [Q26545877](https://wikidata.org/wiki/Q26545877) (a)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br /> [Q26546575](https://wikidata.org/wiki/Q26546575) (b) | [Q26547917](https://wikidata.org/wiki/Q26547917) (a)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)<br/> [Q26548590](https://wikidata.org/wiki/Q26548590) (b)
 PRONOM | | [fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)<br/> [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)| [fmt/476](https://www.nationalarchives.gov.uk/pronom/fmt/476) (a)<br/> [fmt/478](https://www.nationalarchives.gov.uk/pronom/fmt/478) (u)<br/> [fmt/477](https://www.nationalarchives.gov.uk/pronom/fmt/477) (b)| [fmt/479](https://www.nationalarchives.gov.uk/pronom/fmt/479) (a)<br/> [fmt/481](https://www.nationalarchives.gov.uk/pronom/fmt/481) (u)<br/> [fmt/480](https://www.nationalarchives.gov.uk/pronom/fmt/480) (b) 
 
+Les variantes sont : (b) basic, (u) unicode, (a) accessible, selon l'encodage
 
 ## Caractéristiques techniques
 
@@ -47,7 +49,8 @@ Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Ve
 [Requête](https://w.wiki/LtE) sur Wikidata.
 
 La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
-## Outils d’analyse
+
+## Outils
 Pour la production, les outils bureautiques (en particulier, Microsoft Word 2012 et plus et LibreOffice Writer 6 et plus) sont en mesure de générer un PDF/A, moyennant une configuration de l'interface d'Enregistrement.
 
 L'outil de lecture, Acrobat Reader, sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP) par une bannière.
