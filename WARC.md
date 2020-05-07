@@ -1,6 +1,6 @@
 ## Description
 
-Le format WARC est un format conteneur, destiné à stocker les fichiers collectés sur le web au fur et à mesure qu’ils sont capturés par un robot. Il combine plusieurs ressources numériques, quelque soit leur format, dans un fichier d'archivage agrégé avec des informations contextualisées. Il est utilisé à la BnF depuis le 13 octobre 2014. Il a été créé par IIPC (Consortium pour la préservation d'internet) en 2008.
+Le format WARC est un format conteneur, destiné à stocker les fichiers collectés sur le web au fur et à mesure qu’ils sont capturés par un robot. Il combine plusieurs ressources numériques, quelque soit leur format, dans un fichier d'archivage agrégé avec des informations contextualisées. Il est utilisé à la BnF depuis le 13 octobre 2014. Il a été créé par [IIPC (Consortium pour la préservation d'internet)](http://netpreserve.org/) en 2008.
 
 ## Sociabilité
 
@@ -21,7 +21,7 @@ WARC 1.1
 
 ## Contenu
 
-Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête d'enregistrement (header) suivi d'un bloc de contenu d'enregistrement (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC: «warcinfo»,  «response» (réponse), «ressource» (resource) , «demande», «métadonnées» (metadata) , «revisiter» (revisit), «conversion» et «continuation». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audiovisuels.
+Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête d'enregistrement (header) suivi d'un bloc de contenu d'enregistrement (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « ressource » (resource) , « demande », « métadonnées » (metadata) , « revisiter » (revisit), « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audiovisuels.
 
 
 ## Organisme de maintenance et documentation de référence
