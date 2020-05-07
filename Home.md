@@ -27,7 +27,9 @@ Fiches format
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Apple ProRes (codec)](ProRes) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-* Messagerie
+* Formats d'archivage du web
+  * [WARC](WARC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+* Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
   * Formats de métadonnées internes
