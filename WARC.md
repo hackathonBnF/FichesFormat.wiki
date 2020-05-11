@@ -4,7 +4,7 @@ Le format WARC est un format conteneur, destiné à stocker les fichiers collect
 
 ## Sociabilité
 
-Ce format est partagé par les membres d'IIPC, réunissant une cinquantaine d'institutions et organismes autour de l'archivage du web. D'autres communautés utilisent ce format tel que RESAW.
+Ce format est partagé par les membres d'IIPC, réunissant une cinquantaine d'institutions et organismes autour de l'archivage du web. D'autres communautés utilisent également ce format tel que Rhizome, communauté consacrée aux arts numériques réunissant artistes et musées.
 
 ## Relations à d'autres formats
 
@@ -21,7 +21,7 @@ WARC 1.1
 
 ## Contenu
 
-Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête d'enregistrement (header) suivi d'un bloc de contenu d'enregistrement (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « ressource » (resource) , « demande », « métadonnées » (metadata) , « revisiter » (revisit), « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audiovisuels.
+Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête d'enregistrement (header) suivi d'un bloc de contenu d'enregistrement (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « resource » (ressource) , « request » (demande), « metadata » (metadonnés) , « revisit » (revisiter), « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audiovisuels.
 
 
 ## Organisme de maintenance et documentation de référence
