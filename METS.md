@@ -5,7 +5,7 @@ Le format METS (pour _Metadata Encoding and Transmission Standard_) a été cré
 
 Pensé à l'origine dans une logique d'interopérabilité, son usage comme format d'échange entre bibliothèques numériques s'avère marginal. En revanche, il est massivement utilisé par les bibliothèques et les archives comme format conteneur de métadonnées pour décrire les paquets d'informations conservés dans un système de préservation numérique. La [liste des profils d'application METS officiels](http://www.loc.gov/standards/mets/mets-registered-profiles.html) fait état d'une cinquantaine d'implémentations, chiffre très en dessous de la réalité car de nombreuses institutions utilisatrices n'ont pas fait la démarche d'enregistrer leur profil. Parmi les principales implémentations METS comme fichier conteneur de métadonnées pour la préservation à long terme, on peut citer 
 * [Archivematica](https://www.archivematica.org/fr/), logiciel open source de préservation numérique,
-* SPAR, le magasin numérique de la BnF,
+* [SPAR](https://www.bnf.fr/fr/spar-systeme-de-preservation-et-darchivage-reparti), le magasin numérique de la BnF,
 * le projet européen [e-Ark](https://eark-project.com/index.html) qui vise à définir des spécifications communes pour les paquets d'informations et à développer sur ce socle des outils de préservation numérique.
 
 Enfin, il a été adopté par Europeana dans le cadre du projet [Europeana Newspapers](http://www.europeana-newspapers.eu/) et par la BnF à sa suite pour encoder la disposition des contenus détectée grâce à des méthodes de reconnaissance optique de la mise en page ([OLR](https://en.wikipedia.org/wiki/Document_layout_analysis)).
