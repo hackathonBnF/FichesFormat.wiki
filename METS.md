@@ -1,43 +1,53 @@
-# XML-METS ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# XML-METS ![Status](https://img.shields.io/badge/-à_valider-blue)
 
-## Description
-Le format METS a été créé en 2001 par la _Digital Library Federation_ afin de réunir dans un même fichier XML toutes les métadonnées nécessaires à la description d'un document numérisé. Depuis lors, son périmètre s'est étendu aux objets nativement numériques. 
+## Description et sociabilité
+Le format METS (pour _Metadata Encoding and Transmission Standard_) a été créé en 2001 par la _Digital Library Federation_ afin de réunir dans un même fichier XML toutes les métadonnées nécessaires à la description d'un document numérisé. Depuis lors, son périmètre s'est étendu aux objets nativement numériques. 
 
-Pensé à l'origine dans une logique d'interopérabilité, son usage comme format d'échange entre bibliothèques numériques s'avère marginal. En revanche, il est massivement utilisé par les bibliothèques et les archives comme format conteneur de métadonnées pour décrire les paquets d'informations conservés dans un système de préservation.
+Pensé à l'origine dans une logique d'interopérabilité, son usage comme format d'échange entre bibliothèques numériques s'avère marginal. En revanche, il est massivement utilisé par les bibliothèques et les archives comme format conteneur de métadonnées pour décrire les paquets d'informations conservés dans un système de préservation numérique. On pourra citer les implémentations METS d'[Archivematica](https://www.archivematica.org/fr/), logiciel open source de préservation numérique, et du projet européen [e-Ark](https://eark-project.com/index.html) qui vise à définir des spécifications communes pour les paquets d'informations et à développer sur ce socle des outils de préservation numérique.
 
-Enfin, il a été adopté, entre autres par Europeana et la BnF, pour encoder la mise en page détectée grâce à des méthodes d'[OLR](https://en.wikipedia.org/wiki/Document_layout_analysis).
-## Sociabilité
-Utilisé par la communauté des bibliothèques pour l'usage précisé ci-dessus, notamment par Europeana.
+Enfin, il a été adopté par Europeana dans le cadre du projet [Europeana Newspapers](http://www.europeana-newspapers.eu/) et par la BnF à sa suite pour encoder la mise en page détectée grâce à des méthodes de reconnaissance optique de la mise en page ([OLR](https://en.wikipedia.org/wiki/Document_layout_analysis)).
 ## Relations à d’autres formats
 Le format METS est une spécification fondée sur le formalisme XML.
 
-Dans son usage d'encodage de l'OLR, les spécifications d'Europeana et de la BnF ont fait le choix d'articuler METS et XML-ALTO : le fichier METS décrit dans sa carte de structure (élément <structMap>) des contenus intellectuels et fait référence à des éléments XML de l'ALTO qui décrivent des zones d'une page et donnent leur localisation dans les fichiers images.
-## Versions
-Une seule version majeure, des évolutions mineures successives (au 18/03/2020, version 1.12) toutes rétrocompatibles.
-## Organisme de maintenance et documentation de référence
-Identifiant du standard / de la norme décrivant le format ; à défaut, site officiel.
-On citera ici le référentiel BnF.
-## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
+Il est conçu pour être aisément articulé avec d'autres standards développés par la communauté des bibliothèques numériques :
+* pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/), etc.
+* pour les métadonnées de préservation (techniques et de provenance) : [PREMIS](http://www.loc.gov/standards/premis/),
+* pour les métadonnées techniques de caractérisation :
+  * [MIX](http://www.loc.gov/standards/mix/) (images),
+  * [audioMD et videoMD](https://www.loc.gov/standards/amdvmd/index.html) (contenus audiovisuels),
+  * [textMD](https://www.loc.gov/standards/textMD/) (contenus textuels).
 
+Dans son usage d'encodage de l'OLR, les spécifications d'Europeana et de la BnF ont fait le choix d'articuler METS et XML-ALTO : le fichier METS décrit dans sa carte de structure (élément `<structMap>`) des contenus intellectuels et fait référence à des éléments XML de l'ALTO qui décrivent des zones d'une page et donnent leur localisation dans les fichiers images.
+## Versions
+Depuis sa création en 2001, le format METS n'a pas subi de révision majeure. Les évolutions successives (au 13 mai 2020, la version en cours est la 1.12.1) ont été mineures et rétrocompatibles (tous les fichiers METS produits depuis la naissance du format sont donc valides au regard de la version actuelle).
+## Organisme de maintenance et documentation de référence
+Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
+
+La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), basé sur la version 1.6. Une [introduction aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
+
+Les deux usages principaux de METS à la BnF sont décrits par les référentiels de numérisation : le [référentiel d'enrichissement des métadonnées METS](https://www.bnf.fr/sites/default/files/2018-11/ref_num_metadonnees_mets.pdf) pour les fichiers de métadonnées de numérisation ("manifestes") et le [référentiel d'enrichissement du texte](https://www.bnf.fr/sites/default/files/2018-11/ref_num_enr_texte.pdf) pour l'encodage de l'OLR.
+## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
-## Caractéristiques techniques
-Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
-## Métadonnées internes
-Le format METS peut embarquer des métadonnées auto-descriptives dans son élément initial `<metsHdr>`.
-## Outils
-La BnF recommande l'utilisation des outils suivants pour la validation des fichiers METS :
-- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- Pour la validation : 
-- Pour l'édition : un éditeur XML (la BnF utilise Oxygen XML Editor et Altova XML Spy, mais d'autres éditeurs peuvent rendre les mêmes services).
+| Wikidata   |     [Q1640667](https://www.wikidata.org/wiki/Q1640667)    |
+| Just Solve the File Format Problem      |   [METS](http://fileformats.archiveteam.org/wiki/METS)     |
+## Caractéristiques
+L'unique format de sérialisation disponible pour METS est l'XML, bien qu'une expression en RDF soit à l'étude depuis 2011.
 
-Profils, potentiellement actionnables.
-## Format(s) de métadonnées de caractérisation
-Comme tout format textuel, les fichiers aux formats XML-METS et XML-ALTO sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
+Comme pour tout autre format de métadonnées, chaque organisation productrice est fortement encouragée à définir et à documenter son utilisation à travers un profil d'application. Cette bonne pratique est si pertinente pour METS en raison de sa flexibilité que le comité éditorial METS a proposé [un formalisme de description en XML des profils d'application du format](http://www.loc.gov/standards/mets/mets-profiles.html). La version 2 de ce formalisme propose d'embarquer dans la description du profil des contrôles exécutables par machine.
+## Métadonnées internes
+Le format METS peut embarquer des métadonnées auto-descriptives (date de création, de dernière modification, agents ayant contribué à l'élaboration du fichier) dans son élément initial `<metsHdr>` (en-tête).
+## Outils
+Compte tenu de la flexibilité du format METS, les outils développés sont spécifiques à un profil d'application.
+
+On citera notamment pour la visualisation l'outil [METS Flask](https://github.com/tw4l/METSFlask) développé par la société Artefactual dans son produit Archivematica. Une _fork_ de cet outil a été faite pour l'adapter au profil BnF : [METS Viewer](https://github.com/tledoux/spar-mets-viewer).
+
+La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/mets/mets.xsd). Un profil d'application METS complète généralement ces exigences ; les contraintes qu'il édicte peuvent être encodées dans le langage [schematron](https://fr.wikipedia.org/wiki/Schematron) et embarquées dans un profil METS "actionnable" (voir pour plus de détails [les profils METS BnF pour la numérisation](http://bibnum.bnf.fr/mets/)).
+## Format de métadonnées de caractérisation
+Comme tout format textuel, les fichiers au format XML-METS sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format XML-METS pour décrire la mise en page des différents contenus présents dans les pages de ses périodiques numérisés.
+Depuis la mise en production de son magasin numérique SPAR en 2010, la BnF utilise METS comme format pivot de métadonnées pour enregistrer toutes les métadonnées techniques, de structure et de provenance utiles à la préservation à long terme au sein d'un paquet d'informations.
+
+Depuis 2015, l'utilisation de METS s'est étendue
+* pour les nouveaux marchés de numérisation, en remplacement de l'ancien format maison "refnum", comme format conteneur de métadonnées de numérisation ;
+* pour l'encodage de l'OLR appliqué à ses périodiques numérisés.
