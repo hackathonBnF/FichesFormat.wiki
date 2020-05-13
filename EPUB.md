@@ -1,16 +1,22 @@
 
-EPUB sans DRM
+EPUB
 =============
 
 ## Description
 EPUB est un format conteneur libre et documenté pour des publications numériques. Il s’appuie sur le langage de balisage (X)HTML et les feuilles de style CSS afin de permettre une mise en page adaptée au dispositif d’affichage.
-## Relations aux autres formats
+
+## Sociabilité
+
+## Relations à d’autres formats
 EPUB est un format conteneur basé sur le format [ZIP](ZIP).
 ## Versions
 EPUB 2 vs EPUB 3 : gestion de contenu audiovisuel, synchronisation audio/texte, synthèse vocale,…
 ## Contenu
 Il peut contenir des flux image et/ou audiovisuels aux formats JFIF (JPEG), GIF, PNG, SVG, MPEG-4 et MPEG-1/2 layer 3 (MP3) ainsi que d’autres formats quels qu’ils soient, à condition de la présence d’un équivalent (« fallback ») dans un des formats gérés.
 La version 2 autorise l’utilisation de fichiers DTBook, mais la fonctionnalité a été abandonnée dans la version 3.
+
+## Organisme de maintenance et documentation de référence
+
 ## Identifiants
 
 Registre | Identifiant
@@ -24,6 +30,17 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 EPUB 3 : reflowable et fixed-layout.
 Le contenu peut être scripté.
 Présence éventuelle de DRM : à éviter si possible.
+
+## Métadonnées internes
+
+## Outils connus par la BnF
+
+## Format(s) de métadonnées de caractérisation
+
+## Usage ou présence dans les collections de la BnF
+
+Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Right management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
+
 ## Documents de référence
 Le format EPUB 3 est normalisé sous la référence ISO/IEC TS 30135.
 ## Outils d’analyse
