@@ -11,7 +11,7 @@ Fiches format
     * Structuration physique (reconnaissance des caractères)
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
       * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-validée-success)
-      * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+      * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * Texte nativement numérique, formats de publication
     * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
     * [EPUB sans DRM](EPUB_NO_DRM) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
