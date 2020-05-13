@@ -1,3 +1,5 @@
+# WARC  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+
 ## Description
 
 Le format WARC est un format conteneur, destiné à stocker les fichiers collectés sur le web au fur et à mesure qu’ils sont capturés par un robot. Il combine plusieurs ressources numériques, quelque soit leur format, dans un fichier d'archivage agrégé avec des informations contextualisées. Il est utilisé à la BnF depuis le 13 octobre 2014. Il a été créé par [IIPC (Consortium pour la préservation d'internet)](http://netpreserve.org/) en 2008.
@@ -9,7 +11,6 @@ Ce format est partagé par les membres d'IIPC, réunissant une cinquantaine d'in
 ## Relations à d'autres formats
 
 Le format WARC généralise l'ancien format ARC pour mieux répondre aux besoins de collecte, d'accès et d'échange des organisations d'archivage. Le format ARC a été créé par Internet Archive pour archiver des analyses du web. WARC différencie bien les différents types d'enregistrement pour plus de transparence contrairement au format ARC.
-
 
 ## Versions
 
