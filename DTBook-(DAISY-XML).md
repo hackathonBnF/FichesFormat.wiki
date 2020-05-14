@@ -1,4 +1,4 @@
-# DAISY Digital Talking Book ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# DAISY Digital Talking Book ![Statut](https://img.shields.io/badge/-validée-success)
 
 À ses débuts en Suède en 1994, DAISY (Digital Accessible Information SYstem) était un standard propriétaire. Depuis 1997 c’est une norme ouverte recourant à des formats de fichiers standardisés (XML notamment).
 
@@ -67,10 +67,8 @@ L’outil [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValida
 
 Pipeline permet également de procéder à des [transformations de format](https://daisy.github.io/pipeline/Get-Help/User-Guide/Command-Line) (XML DTBook vers HTML ou EPUB).
 
-
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
 Comme tout format textuel, les fichiers au format DTBook sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
-
 
 ## Usage ou présence dans les collections de la BnF
 La BnF utilise le format DTBook, sans manifeste OEBPS ni table de navigation NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
