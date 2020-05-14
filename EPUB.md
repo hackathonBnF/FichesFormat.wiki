@@ -17,15 +17,16 @@ La version 2 autorise l’utilisation de fichiers DTBook, mais la fonctionnalit�
 
 ## Organisme de maintenance et documentation de référence
 
+La British Library évoque ce format dans une évaluation des formats de livres numériques pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf.
+
 ## Identifiants
 
 Registre | Identifiant
 --- | --- 
-Bibliothèque du Congrès	| [fdd000278](http://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml) (EPUB 2), [fdd000308](http://www.loc.gov/preservation/digital/formats/fdd/fdd000308.shtml) (EPUB 3)
+Bibliothèque du Congrès	| [fdd000310](https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml) (famille EPUB), [fdd000278](http://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml) (EPUB 2), [fdd000308](http://www.loc.gov/preservation/digital/formats/fdd/fdd000308.shtml) (EPUB 3)
 Wikidata | [Q475488](https://wikidata.org/wiki/Q475488)
 PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)  
-
-
+Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 ## Caractéristiques techniques
 EPUB 3 : reflowable et fixed-layout.
 Le contenu peut être scripté.
