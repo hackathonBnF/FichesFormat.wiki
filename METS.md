@@ -51,6 +51,8 @@ METS étant un format XML, il est indispensable de disposer d'un éditeur XML co
 
 Certains utilisateurs ont développé des outils spécifiquement pour METS, mais en raison de la flexibilité du format, ces derniers restent généralement très liés au profil d'application pour lequel ils ont été conçus. On peut cependant citer pour la visualisation l'outil [METS Flask](https://github.com/tw4l/METSFlask) développé par la société Artefactual dans son produit Archivematica. Un _fork_ de cet outil a été faite pour l'adapter au profil BnF : [METS Viewer](https://github.com/tledoux/spar-mets-viewer).
 
+L'outil [Structify](http://dbis-halvar.uibk.ac.at/dokuwiki/doku.php?id=main:structify), développé par l'université d'Innsbruck et utilisé par Europeana dans le cadre du projet Europeana Newspapers, permet de réaliser la correction des contenus identifiés par OLR, d'y rajouter des métadonnées et d'exporter le résultat au format METS.
+
 La caractérisation de METS, comme des autres formats XML, est réalisée par l'outil [`Jhove`](https://openpreservation.org/products/jhove/).
 
 La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/mets/mets.xsd) et de tous autres schémas de métadonnées contenues dans le fichier METS. Un profil d'application METS complète généralement ces exigences ; les contraintes qu'il édicte peuvent être encodées dans le langage [schematron](https://fr.wikipedia.org/wiki/Schematron) et embarquées dans un profil METS "actionnable" (c'est la méthode adoptée par la BnF, voir [les profils METS BnF pour la numérisation](http://bibnum.bnf.fr/mets/)).
