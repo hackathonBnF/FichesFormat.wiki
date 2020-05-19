@@ -32,8 +32,11 @@ La norme WARC, ainsi que le guide d’application de cette norme d'IIPC, propose
 
 ## Identifiants
 
-loc.gov fdd000236
-Wikidata Q7978505
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q7978505](https://www.wikidata.org/wiki/Q7978505)    |
+|   Bibliothèque du Congrès  |    [fdd000236](http://www.loc.gov/preservation/digital/formats/fdd/fdd000236.shtml)   |
+| PRONOM        |   WARC 1.0 [fmt/289](https://www.nationalarchives.gov.uk/pronom/fmt/289)<br />WARC 1.1 [fmt/1281](https://www.nationalarchives.gov.uk/pronom/fmt/1281)     |
 
 ## Caractéristiques techniques
 
