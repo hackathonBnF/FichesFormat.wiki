@@ -25,7 +25,7 @@ Fiches format
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-validée-success)
 * Image animée
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * MPEG4 : H264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * H.264 AVC (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Apple ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
