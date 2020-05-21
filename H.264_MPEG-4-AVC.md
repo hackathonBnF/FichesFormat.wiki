@@ -1,4 +1,4 @@
-# H.264 AVC ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# H.264 / MPEG-4 AVC ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
 H.264 ou MPEG-4 AVC (*Advanced Video Coding*), ou MPEG-4 Part 10 est un codec propriétaire de compression vidéo avec pertes développé conjointement par l'ISO/CEI Moving Picture Experts Group (MPEG) ainsi que l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG) et est le produit d'un effort de partenariat connu sous le nom Joint Video Team (JVT). La technologie employée est aussi connue sous le nom AVC, pour Advanced Video Coding. Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). La première version de la norme a été approuvée en mai 2003 et la plus récente date de mai 2019.
 
