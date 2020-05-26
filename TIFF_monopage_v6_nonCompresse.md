@@ -26,7 +26,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | Just Solve the File Format Problem      |   [TIFF](http://fileformats.archiveteam.org/wiki/TIFF)     |
 ## Caractéristiques techniques
 
-Référentiel BnF : section 4 et annexe 1 du [référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf).
+Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses marchés de numérisation sont décrites dans [la section 4 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=9).
 
 Les profondeurs de couleur recommandées sont : 
 * soit 24 bits (pour les images en couleur) 
@@ -47,7 +47,7 @@ Il existe une variante multi-pages, qui n’est pas recommandée (cf. [standard]
 
 Outre le flux image, le format TIFF permet d’embarquer des métadonnées internes de différents formats (EXIF, [IPTC](IPTC), XMP).
 
-Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes « tag TIFF ». On pourra s’inspirer des pratiques BnF décrites à l'annexe 1 du référentiel.
+Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes « tag TIFF ». On pourra s’inspirer des pratiques BnF décrites à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
 ## Outils
 
