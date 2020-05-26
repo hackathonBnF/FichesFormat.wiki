@@ -58,7 +58,7 @@ Les outils de collecte suivants permettent de générer des WARC : Heritrix, Web
 Les fichiers WARC sont lisibles par la Wayback machine et Pyton wayback, JWat tools et Jhove.
 
 
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
 
 Afin de décrire les caractéristiques du conteneur WARC et d'agréger des informations sur les fichiers contenus (poids maximal et minimal, poids total, etc.) par format, la BnF a créé un format de métadonnées maison adapté à la description des fichiers conteneurs, [containerMD](http://bibnum.bnf.fr/containerMD-v1_1/index.html). Pour le moment limité à la description des fichiers ARC et WARC, il pourra être étendu à d'autres formats.
 
