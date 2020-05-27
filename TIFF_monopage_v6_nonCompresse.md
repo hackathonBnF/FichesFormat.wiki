@@ -1,16 +1,16 @@
 # TIFF monopage v. 6.0 non compressé ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté permettant de contenir des images matricielles sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Sa liberté d'utilisation n'est plus limitée, en particulier depuis l'arrivée à échéance en 2003-2004 de brevets portant sur la méthode de compression LZW.
+Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté permettant de contenir des images matricielles sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation et non, du fait de son poids conséquent, à l'échange et à la diffusion.
 ## Sociabilité
-Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut, bien que sa prise en charge par les navigateurs soit limitée.
+Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
-Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour des besoins spécifiques. On citera notamment
+Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour des besoins spécifiques. On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
 * GeoTIFF pour les images géoréférencées.
 * BigTIFF pour les images de plus de 4 gigaoctets.
 * TIFF/EP (TIFF/Electronic Photography), format brut pour les photographies numériques.
 ## Versions
-La version actuelle de TIFF est la version 6.0, publiée en 1992. Le format n'a donc pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions ouvertes ou propriétaires du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
+La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions ouvertes ou propriétaires du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
 
@@ -29,14 +29,15 @@ Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses ma
 | PRONOM        |   [fmt/353](https://www.nationalarchives.gov.uk/PRONOM/fmt/353)     |
 | Just Solve the File Format Problem      |   [TIFF](http://fileformats.archiveteam.org/wiki/TIFF)     |
 ## Caractéristiques techniques
-
 Plusieurs méthodes de compression peuvent être utilisés pour le flux image contenu dans un conteneur TIFF. Parmi les plus communes, on peut mentionner LZW, CCITT Group 4, JPEG. Une liste exhaustive des méthodes de compression est proposée sur [la page Wikipédia en anglais](https://en.wikipedia.org/wiki/TIFF#TIFF_Compression_Tag), qui mentionne également si la méthode est courante ou plus rare. Les méthodes moins courantes peuvent occasionner des problèmes de restitution sur certains logiciels.
 
 La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
 
+_Note : pour les images bitonales (noir et blanc), la BnF a utilisé dans les décennies passées la compression CCITT groupe 4, très efficace. La numérisation en noir et blanc n'étant plus d'actualité, on ne devrait rencontrer cette compression que dans des données anciennes._
+
 La BnF recommande fortement que les fichiers TIFF _en couleur_ embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
 
-Il existe une variante multi-pages, qui n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
+Il existe une variante multi-pages permettant d'embarquer plusieurs images (nommées "IFD" pour _Image File Directory_ par le standard) dans le même fichier. Cette option pouvant poser  n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
 
 ## Métadonnées internes
 
