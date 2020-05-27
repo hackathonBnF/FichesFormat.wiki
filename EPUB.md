@@ -92,5 +92,6 @@ On peut lui adjoindre un autre outil de vérification, spécifiquement du codage
 ## Format(s) de métadonnées de caractérisation
 
 ## Usage ou présence dans les collections de la BnF
+Insérer lien vers le référentiel EPUB de la BNF.
 
 Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Right management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
