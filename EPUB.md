@@ -4,13 +4,18 @@ EPUB
 
 ## Description
 EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet de packager sous forme d'un fichier unique compressé des contenus textuels et images.
+
 Pour répondre à l'arrivée des nouveaux petits écrans mobiles (2004 : premier e-reader ; 2007 : premiers Kindle et iPhone ; 2010 : premier iPad) EPUB, dès sa normalisation en 2007, emprunte au Web ses langages et sa logique fondamentale : ses contenus sont enrichis sémantiquement grâce à une structuration (X)HTML, et mis en forme grâce à CSS pour une adaptabilité maximale au dispositif d'affichage.
+
 Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011, EPUB 3.0.1 en juin 2014, et EPUB 3.2 en 2019 après qu'une version 3.1 ait fait long feu.
+
 En 2020, et malgré l'ancienneté notable d'EPUB 3, c'est toujours EPUB 2.0.1 qui reste majoritaire dans la production française.
 
 ## Sociabilité
 Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques. L'augmentation des capacités du format avec la version 3.0 en octobre 2011 lui permet de répondre à un large éventail d'exigences éditoriales, englobant le rendu typographique, les mises en page complexes, l'enrichissement multimédias et l'interactivité.
+
 La gestion des magazines, des publications éducatives, scolaires, professionnelles et scientifiques reste certes encore un peu délicate, mais EPUB propose des solutions.
+
 Une exception à l'adoption d'EPUB par tous les acteurs de la chaîne du livre numérique (éditeurs, diffuseurs, distributeurs) est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
 
 ## Relations à d’autres formats
