@@ -12,22 +12,24 @@ Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011,
 En 2020, et malgré l'ancienneté notable d'EPUB 3, c'est toujours EPUB 2.0.1 qui reste majoritaire dans la production française.
 
 ## Sociabilité
-Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques. L'augmentation des capacités du format avec la version 3.0 en octobre 2011 lui permet de répondre à un large éventail d'exigences éditoriales, englobant le rendu typographique, les mises en page complexes, l'enrichissement multimédias et l'interactivité.
+Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques. L'augmentation des capacités du format, avec la version 3.0 en octobre 2011, lui permet de répondre à un large éventail d'exigences éditoriales, englobant le rendu typographique, les mises en page complexes, l'enrichissement multimédias et l'interactivité.
 
-La gestion des magazines, des publications éducatives, scolaires, professionnelles et scientifiques reste certes encore un peu délicate, mais EPUB propose des solutions.
+La gestion des magazines, des publications éducatives, scolaires, professionnelles et scientifiques reste certes encore délicate, mais EPUB propose des solutions.
 
 Une exception à l'adoption d'EPUB par tous les acteurs de la chaîne du livre numérique (éditeurs, diffuseurs, distributeurs) est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
 
 ## Relations à d’autres formats
-ZIP
-Les ressources d'une publication EPUB sont regroupées dans une archive dont l'extension est ".epub" mais qui est bel et bien une archive ZIP conforme. En tant que telle, elle peut donc être décompressée et laisser l'accès libre à ses contenus (en l'absence de DRM).
-XML
-À sa racine, une publication EPUB doit présenter un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément <rootfile> de "container.xml" :
-<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>.
-XML et HTML
-Ce qu'on appelle les "documents de contenu" d'EPUB sont des fichiers XHTML. À ce titre ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
-CSS
-Relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
+**ZIP :** 
+l'extension ".epub" cache une archive ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM).
+
+**XML et HTML :** 
+à sa racine, une publication EPUB présente un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément `<rootfile>` de "container.xml" :
+`<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
+
+Les "documents de contenu" d'EPUB sont des fichiers XHTML. À ce titre ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+
+**CSS :**
+relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
 
 ## Versions
 Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement.
@@ -35,11 +37,13 @@ Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités
 - La synchronisation audio/texte (Media Overlays) est un outil supplémentaire pour l'accessibilité native.
 - Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par ex.) : le format s'internationalise.
 - Le support de JavaScript permet le codage d'une interactivité contenus / lecteur.
+
 On notera enfin qu'EPUB 3 permet de rompre avec la logique de l'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
-Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme "une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies Open Web Platform".
+
+Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies Open Web Platform.
 
 ## Contenu
 EPUB3 peut intégrer les formats suivants :
@@ -51,7 +55,7 @@ EPUB3 peut intégrer les formats suivants :
 ## Organisme de maintenance et documentation de référence
 Jusqu'en février 2017, c'est l'IDPF (International Digital Publishing Forum) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date.
 
-On consultera :
+On pourra consulter :
 - comme porte d'entrée vers la très riche documentation du W3C son "EPUB 3.2 W3C Community Group Final Report" : [https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)
 - un assessment de la British Library sur tous les formats ebook : [https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf)
 - un équivalent de la Library of Congress sur la famille de formats EPUB : [https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml](https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml)
@@ -70,17 +74,19 @@ Sujets possibles ici : DRM et critères pérennité
 LCP : TS 23078-2 > lien vers EdrLAB
 
 ## Métadonnées internes
-C'est le fichier OPF (voir supra : RELATIONS À D’AUTRES FORMATS) qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section <metadata>.
-La deuxième - <manifest> - détaille les ressources de la publication. La troisième - <spine> - fixe l'ordre de lecture des chapitres xhtml.
+C'est le fichier OPF (voir _supra_ : "Relations à d’autres formats") qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
+La deuxième - `<manifest>` - détaille les ressources de la publication. La troisième - `<spine>` - fixe l'ordre de lecture des chapitres xhtml.
 
 ## Outils connus par la BnF
 Il serait vain ici de vouloir lister les gestionnaires de bibliothèques ou les lecteurs d'EPUB.
+
 Méritent, à notre sens, d'être signalés :
 - InDesign, comme logiciel PAO exportant le format.
 - Sigil, comme éditeur open source, permettant la correction ou la création ex-nihilo du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
 - Thorium, comme lecteur pour Windows 10, MacOS et Linux, développé apr EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
 
 Par ailleurs, il existe un outil officiel de validation - EPUBCheck - aujourd'hui dans sa version 4.2.2. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
+
 On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : Ace, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace))
 
 ## Format(s) de métadonnées de caractérisation
