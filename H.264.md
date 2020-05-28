@@ -73,6 +73,33 @@ Ces fonctionnalités principales comprennent la prédiction temporelle et spatia
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
 Il est possible de définir les profils et les niveaux avec une énorme variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, qui sont être combinés à **20 niveaux**. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
+Différents niveaux (*levels*) sont des limitations sur un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoires et calculatoires nécessaires pour décoder une vidéo.
+| N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High |débit max pour le profil High 10    .|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
+|------|-------|----------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|-------------------------------|
+|**1**|1 485 |99|64 kbit/s |80 kbit/s |192 kbit/s |256 kbit/s |28×96/30,9 176×144/15,0|
+|**1b** |1 485 |99|128 kbit/s |160 kbit/s |384 kbit/s |512 kbit/s |128×96/30,9 176×144/15,0 |
+|**1.1** |3 000 |396|192 kbit/s |240 kbit/s |576 kbit/s |768 kbit/s |176×144/30,3 320×240/10,0 |
+|**1.2** |6 000 |396|384 kbit/s |480 kbit/s |1152 kbit/s |1536 kbit/s |176×144/60,6 320×240/20,0 352×288/15,2 |
+|**1.3** |11 880 |396|768 kbit/s |960 kbit/s |2304 kbit/s |3072 kbit/s |352×288/30,0 |
+|**2|11** 880 |396|2 Mbit/s |2,5 Mbit/s |6 Mbit/s |8 Mbit/s |352×288/30,0 |
+|**2.1** |19 800 |792|4 Mbit/s |5 Mbit/s |12 Mbit/s |16 Mbit/s |352×480/30,0 352×576/25,0 |
+|**2.2** |20 250 |1 620 |4 Mbit/s |5 Mbit/s |12 Mbit/s |16 Mbit/s |720×480/15,0 352×576/25,6 |
+|**3**|40 500 |1 620 |10 Mbit/s |12,5 Mbit/s |30 Mbit/s |40 Mbit/s |720×480/30,0 720×576/25,0 |
+|**3.1** |108 000 |3 600 |14 Mbit/s |17,5 Mbit/s |42 Mbit/s |56 Mbit/s |1280×720/30,0 720×576/66,7 |
+|**3.2** |216 000 |5 120 |20 Mbit/s |25 Mbit/s |60 Mbit/s |80 Mbit/s |1280×720/60,0 |
+|**4**|245 760 |8 192 |20 Mbit/s |25 Mbit/s |60 Mbit/s |80 Mbit/s |1920×1080/30.1 2048×1024/30,0 |
+|**4.1** |245 760 |8 192 |50 Mbit/s |62,5 Mbit/s |150 Mbit/s |200 Mbit/s |1920×1080/30,1 2048×1024/30,0 |
+|**4.2** |522 240 |8 704 |50 Mbit/s |62,5 Mbit/s |150 Mbit/s |200 Mbit/s |1920×1080/64,0 2048×1088/60,0 |
+|**5**|589 824 |22 080 |135 Mbit/s |168,75 Mbit/s |405 Mbit/s |540 Mbit/s |1920×1080/72,3 2560×1920/30,7 |
+|**5.1** |983 040 |36 864 |240 Mbit/s |300 Mbit/s |720 Mbit/s |960 Mbit/s |1920×1080/120,5 4096×2048/30,0 |
+|**5.2** |2 073 600 |36 864 |240 Mbit/s |300 Mbit/s |720 Mbit/s |960 Mbit/s |1920×1080/1720 4096×2160/60,0 |
+|**6**|4177920|139264|240 Mbit/s ||||2048×1536@300 4096×2160@120 8192×4320@30 |
+|**6.1** |8355840|139264|480 Mbit/s ||||2048×1536@300 4096×2160@240 8192×4320@60 |
+|**6.2** |16711680|139264|800 Mbit/s ||||4096x2304@300 8192×4320@120 |
+
+
+
+
 ## Métadonnées internes
 
 
