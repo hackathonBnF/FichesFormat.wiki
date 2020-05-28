@@ -1,7 +1,7 @@
 # TIFF monopage v. 6.0 non compressé ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté permettant de contenir des images matricielles sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation et non, du fait de son poids conséquent, à l'échange et à la diffusion.
+Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté permettant de contenir des images matricielles sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
 ## Sociabilité
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
@@ -29,22 +29,21 @@ Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses ma
 | PRONOM        |   [fmt/353](https://www.nationalarchives.gov.uk/PRONOM/fmt/353)     |
 | Just Solve the File Format Problem      |   [TIFF](http://fileformats.archiveteam.org/wiki/TIFF)     |
 ## Caractéristiques techniques
+La complexité et la transparence du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
+
 Plusieurs méthodes de compression peuvent être utilisés pour le flux image contenu dans un conteneur TIFF. Parmi les plus communes, on peut mentionner LZW, CCITT Group 4, JPEG. Une liste exhaustive des méthodes de compression est proposée sur [la page Wikipédia en anglais](https://en.wikipedia.org/wiki/TIFF#TIFF_Compression_Tag), qui mentionne également si la méthode est courante ou plus rare. Les méthodes moins courantes peuvent occasionner des problèmes de restitution sur certains logiciels.
 
 La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
 
 _Note : pour les images bitonales (noir et blanc), la BnF a utilisé dans les décennies passées la compression CCITT groupe 4, très efficace. La numérisation en noir et blanc n'étant plus d'actualité, on ne devrait rencontrer cette compression que dans des données anciennes._
 
-La BnF recommande fortement que les fichiers TIFF _en couleur_ embarquent le profil colorimétrique ICC. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large pour la conservation, par ex. DonRGB).
-
 Il existe une variante multi-pages permettant d'embarquer plusieurs images (nommées "IFD" pour _Image File Directory_ par le standard) dans le même fichier. Cette option pouvant poser  n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
 
 ## Métadonnées internes
 
-Outre le flux image, le format TIFF permet d’embarquer des métadonnées internes de différents formats (EXIF, [IPTC](IPTC), XMP).
+Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux « tags TIFF » et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
-Il est recommandé d’intégrer des informations descriptives et de provenance sous la forme de métadonnées internes « tag TIFF ». On pourra s’inspirer des pratiques BnF décrites à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
-
+En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
 ## Outils
 
 * Pour la caractérisation et validation, l'outil [JHOVE](http://jhove.openpreservation.org/)  à partir de sa version 1.18.
