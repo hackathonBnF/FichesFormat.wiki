@@ -70,24 +70,22 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 
 ## Caractéristiques techniques
-Sujets possibles ici : DRM et critères pérennité
-LCP : TS 23078-2 > lien vers EdrLAB
 
 ## Métadonnées internes
 C'est le fichier OPF (voir _supra_ : "Relations à d’autres formats") qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
-La deuxième - `<manifest>` - détaille les ressources de la publication. La troisième - `<spine>` - fixe l'ordre de lecture des chapitres xhtml.
+La deuxième - `<manifest>` - détaille les ressources de la publication. La troisième - `<spine>` - fixe l'ordre de lecture des chapitres XHTML.
 
 ## Outils connus par la BnF
 Il serait vain ici de vouloir lister les gestionnaires de bibliothèques ou les lecteurs d'EPUB.
 
 Méritent, à notre sens, d'être signalés :
-- InDesign, comme logiciel PAO exportant le format.
-- Sigil, comme éditeur open source, permettant la correction ou la création ex-nihilo du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
-- Thorium, comme lecteur pour Windows 10, MacOS et Linux, développé apr EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
+- **InDesign**, comme logiciel PAO exportant le format.
+- **Sigil**, comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
+- **Thorium**, comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
 
-Par ailleurs, il existe un outil officiel de validation - EPUBCheck - aujourd'hui dans sa version 4.2.2. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
+Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.2. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
 
-On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : Ace, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace))
+On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : **Ace**, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace)).
 
 ## Format(s) de métadonnées de caractérisation
 
