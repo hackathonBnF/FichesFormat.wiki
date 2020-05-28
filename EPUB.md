@@ -26,7 +26,7 @@ l'extension ".epub" cache une archive ZIP conforme. Une publication EPUB peut do
 à sa racine, une publication EPUB présente un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément `<rootfile>` de "container.xml" :
 `<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
 
-Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
 
 **CSS :**
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
@@ -35,10 +35,10 @@ relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obli
 Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement.
 - Le support d'HTML 5 rend possible le codage d'une accessibilité native et l'intégration de contenus audio et vidéo.
 - La synchronisation audio/texte (Media Overlays) est un outil supplémentaire pour l'accessibilité native.
-- Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par ex.) : le format s'internationalise.
+- Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par exemple) : le format s'internationalise.
 - Le support de JavaScript permet le codage d'une interactivité contenus / lecteur.
 
-On notera enfin qu'EPUB 3 permet de rompre avec la logique de l'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
+On notera enfin qu'EPUB 3 autorise de rompre avec la logique de l'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
