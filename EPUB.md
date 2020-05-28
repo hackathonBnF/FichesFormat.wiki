@@ -26,7 +26,7 @@ l'extension ".epub" cache une archive ZIP conforme. Une publication EPUB peut do
 à sa racine, une publication EPUB présente un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément `<rootfile>` de "container.xml" :
 `<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
 
-Les "documents de contenu" d'EPUB sont des fichiers (X)HTML. À ce titre ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
 
 **CSS :**
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
