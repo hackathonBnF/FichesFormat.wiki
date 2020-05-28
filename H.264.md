@@ -22,7 +22,35 @@ Le standard inclut sept ensembles de profils, chacun ciblant une classe d'applic
 * **High Profile (HiP)** : le profil principal pour la diffusion et le stockage sur disque, en particulier pour la télévision haute définition (HD DVD, Blu-ray, TNT).
 * **High 10 Profile (Hi10P)** : ce profil va au-delà des applications grand public et s'appuie sur le profil High — ajoutant jusqu'à 10 bits de précision par pixel.
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
-* **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace. 
+* **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
+
+En outre, la norme contient quatre profils supplémentaires "all-Intra profiles" définis comme de simples sous-ensembles d'autres profils correspondants. Ces profils sont principalement destinés à des applications professionnelles (par exemple, caméra et système de montage) :
+* **High 10 Intra Profile** : Le High 10 Profile limité à l'utilisation du all-Intra.
+* **High 4:2:2 Intra Profile** : Le High 4:2:2 Profile est limité à l'utilisation du all-Intra.
+* **High 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra.
+* **CAVLC 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra et du CAVLC codage entropique (non compatible CABAC).
+
+En raison de l'extension SVC (Scalable Video Coding), la norme contient trois profils scalables supplémentaires, qui sont définis comme une combinaison du profil H.264/AVC pour la couche de base et des outils qui réalisent l'extension scalable :
+* **Scalable Baseline Profile** : Principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil de base H.264/AVC
+* **Scalable High Profile** : Ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le High Profile H.264/AVC.
+* **Scalable Constrained High Profile** : Un sous-ensemble du "Scalable High Profile" destiné principalement aux applications de communication en temps réel. 
+* **Scalable High Intra Profile** : Ciblant principalement les applications de production, ce profil Scalable High Profile est limité à une utilisation all-Intra.
+
+En raison de l'extension MVC (Multiview Video Coding), la norme contient deux profils multi-vues :
+* **Stereo High Profile** : Ce profil cible la vidéo 3D stéréoscopique à deux vues et combine les outils du profil High profile avec les capacités de prédiction entre vues de l'extension MVC.
+* **Multiview High Profile** : Ce profil prend en charge deux ou plusieurs vues en utilisant à la fois la prédiction inter-images (temporelle) et la prédiction inter-vues MVC, mais ne prend pas en charge les images de champ et le codage trame-trame adapté aux macroblocs.
+
+L'extension Multi-resolution Frame-Compatible (MFC) a permis d'ajouter deux autres profils : 
+* **MFC High Profile** : A profile for stereoscopic coding with two-layer resolution enhancement.
+* **MFC Depth High Profile** 
+L'extension 3D-AVC a permis d'ajouter deux autres profils :
+* **Multiview Depth High Profile** : Ce profil prend en charge le codage conjoint de la carte de profondeur et des informations de texture vidéo pour une meilleure compression du contenu vidéo 3D.
+* **Enhanced Multiview Depth High Profile** : Un profil amélioré pour un codage multi-vues combiné avec des informations de profondeur.
+
+
+
+
+
 
 ## Contenu
 
@@ -43,7 +71,7 @@ Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui per
 Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
 
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
-Il est possible de définir les profils et les niveaux avec une énorme variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4) peuvent être combinés à **20 niveaux**. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
+Il est possible de définir les profils et les niveaux avec une énorme variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, qui sont être combinés à **20 niveaux**. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
 ## Métadonnées internes
 
