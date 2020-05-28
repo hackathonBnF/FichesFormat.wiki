@@ -38,18 +38,18 @@ Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités
 - Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par exemple) : le format s'internationalise.
 - Le support de JavaScript permet le codage d'une interactivité contenus / lecteur.
 
-On notera enfin qu'EPUB 3 autorise de rompre avec la logique de l'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
+On notera enfin qu'EPUB 3 prévoit une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
 
-Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies Open Web Platform.
+Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme "une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies Open Web Platform".
 
 ## Contenu
-EPUB3 peut intégrer les formats suivants :
+EPUB 3 peut intégrer les formats suivants :
 - images : GIF, JPEG, PNG, SVG
 - audio : MP3, MP4
-- video : [EPUB 3 allows any video codecs to be included without fallbacks, although none are technically considered Core Media Type Resources.]
+- video : MP4
 - Fonts : TTF, OTF, WOFF, WOFF2
 
 ## Organisme de maintenance et documentation de référence
