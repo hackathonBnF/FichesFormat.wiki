@@ -90,6 +90,8 @@ On peut lui adjoindre un autre outil de vérification, spécifiquement du codage
 ## Format(s) de métadonnées de caractérisation
 
 ## Usage ou présence dans les collections de la BnF
-Insérer lien vers le référentiel EPUB de la BNF.
+
+[https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf] (Référentiel ePub 3 version 1 (PDF - 2.07 Mo)
+Ce référentiel présente les attentes de la BnF en matière de production de livres électroniques au format ePub. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers le format ePub.
 
 Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Right management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
