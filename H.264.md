@@ -30,17 +30,17 @@ En outre, la norme contient quatre profils supplémentaires "all-Intra profiles"
 * **High 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra.
 * **CAVLC 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra et du CAVLC codage entropique (non compatible CABAC).
 
-En raison de l'extension SVC (Scalable Video Coding), la norme contient trois profils scalables supplémentaires, qui sont définis comme une combinaison du profil H.264/AVC pour la couche de base et des outils qui réalisent l'extension scalable :
+En raison de l'extension **SVC** (*Scalable Video Coding*), la norme contient trois profils scalables supplémentaires, qui sont définis comme une combinaison du profil H.264/AVC pour la couche de base et des outils qui réalisent l'extension scalable :
 * **Scalable Baseline Profile** : Principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil de base H.264/AVC
 * **Scalable High Profile** : Ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le High Profile H.264/AVC.
-* **Scalable Constrained High Profile** : Un sous-ensemble du "Scalable High Profile" destiné principalement aux applications de communication en temps réel. 
-* **Scalable High Intra Profile** : Ciblant principalement les applications de production, ce profil Scalable High Profile est limité à une utilisation all-Intra.
+* **Scalable Constrained High Profile** : Un sous-ensemble du "*Scalable High Profile*" destiné principalement aux applications de communication en temps réel. 
+* **Scalable High Intra Profile** : Ciblant principalement les applications de production, ce profil *Scalable High Profile* est limité à une utilisation *all-Intra*.
 
-En raison de l'extension MVC (Multiview Video Coding), la norme contient deux profils multi-vues :
+En raison de l'extension **MVC** (*Multiview Video Coding*), la norme contient deux profils multi-vues :
 * **Stereo High Profile** : Ce profil cible la vidéo 3D stéréoscopique à deux vues et combine les outils du profil High profile avec les capacités de prédiction entre vues de l'extension MVC.
 * **Multiview High Profile** : Ce profil prend en charge deux ou plusieurs vues en utilisant à la fois la prédiction inter-images (temporelle) et la prédiction inter-vues MVC, mais ne prend pas en charge les images de champ et le codage trame-trame adapté aux macroblocs.
 
-L'extension Multi-resolution Frame-Compatible (MFC) a permis d'ajouter deux autres profils : 
+L'extension **MFC** (*Multi-resolution Frame-Compatible*) a permis d'ajouter deux autres profils : 
 * **MFC High Profile** : A profile for stereoscopic coding with two-layer resolution enhancement.
 * **MFC Depth High Profile** 
 L'extension 3D-AVC a permis d'ajouter deux autres profils :
@@ -74,14 +74,14 @@ H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Codi
 Il est possible de définir les profils et les niveaux avec une énorme variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, qui sont être combinés à **20 niveaux**. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
 Différents niveaux (*levels*) sont des limitations sur un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoires et calculatoires nécessaires pour décoder une vidéo.
-| N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High |débit max pour le profil High 10    .|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
+| N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High | débit max pour le profil High 10|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
 |------|-------|----------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|-------------------------------|
 |**1**|1 485 |99|64 kbit/s |80 kbit/s |192 kbit/s |256 kbit/s |28×96/30,9 176×144/15,0|
 |**1b** |1 485 |99|128 kbit/s |160 kbit/s |384 kbit/s |512 kbit/s |128×96/30,9 176×144/15,0 |
 |**1.1** |3 000 |396|192 kbit/s |240 kbit/s |576 kbit/s |768 kbit/s |176×144/30,3 320×240/10,0 |
 |**1.2** |6 000 |396|384 kbit/s |480 kbit/s |1152 kbit/s |1536 kbit/s |176×144/60,6 320×240/20,0 352×288/15,2 |
 |**1.3** |11 880 |396|768 kbit/s |960 kbit/s |2304 kbit/s |3072 kbit/s |352×288/30,0 |
-|**2|11** 880 |396|2 Mbit/s |2,5 Mbit/s |6 Mbit/s |8 Mbit/s |352×288/30,0 |
+|**2**|11** 880 |396|2 Mbit/s |2,5 Mbit/s |6 Mbit/s |8 Mbit/s |352×288/30,0 |
 |**2.1** |19 800 |792|4 Mbit/s |5 Mbit/s |12 Mbit/s |16 Mbit/s |352×480/30,0 352×576/25,0 |
 |**2.2** |20 250 |1 620 |4 Mbit/s |5 Mbit/s |12 Mbit/s |16 Mbit/s |720×480/15,0 352×576/25,6 |
 |**3**|40 500 |1 620 |10 Mbit/s |12,5 Mbit/s |30 Mbit/s |40 Mbit/s |720×480/30,0 720×576/25,0 |
