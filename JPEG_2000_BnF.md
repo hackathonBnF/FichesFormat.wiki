@@ -51,4 +51,4 @@ Les outils recommandés par la BnF sont les suivants.
 Les rapports techniques de l'outil [`Jpylyzer`](http://jpylyzer.openpreservation.org/) sont convertis par la BnF vers le formalisme recommandé de métadonnées techniques pour les images : [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/).
 
 ## Usage ou présence dans les collections de la BnF
-Le format JPEG 2000 a été adopté par la BnF comme format préférentiel pour la numérisation de documents plans à partir de l'année 2015, en remplacement progressif du format TIFF.
+Le format JPEG 2000 a été adopté par la BnF comme format préférentiel pour la numérisation de documents plans à partir de l'année 2015, en remplacement progressif du format [TIFF](TIFF).
