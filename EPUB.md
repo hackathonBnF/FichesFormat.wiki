@@ -91,10 +91,10 @@ On peut lui adjoindre un autre outil de vérification, spécifiquement du codage
 
 ## Usage ou présence dans les collections de la BnF
 
-Plusieurs milliers de documents patrimoniaux sont disponibles au format EPUB dans la bibliothèque numérique de la BnF, [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.format%20all%20%22epub%22)&suggest=10&keywords=).
+Plusieurs milliers de documents patrimoniaux sont disponibles aux formats EPUB 2 et 3 dans la bibliothèque numérique de la BnF, [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.format%20all%20%22epub%22)&suggest=10&keywords=).
 
-Le [Référentiel ePub 3 version 1 (PDF - 2.07 Mo] (https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf)
- présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers le format EPUB.
+Le [Référentiel ePub 3](https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf)
+ présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers ce format.
 
 
 Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Rights management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
