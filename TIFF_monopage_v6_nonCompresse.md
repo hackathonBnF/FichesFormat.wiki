@@ -1,16 +1,18 @@
-# TIFF monopage v. 6.0 non compressé ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# TIFF ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté permettant de contenir des images matricielles sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
 ## Sociabilité
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
-Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour des besoins spécifiques. On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
+Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour pallier des limitations du format (la taille maximale des fichiers est de 4 Go, et ces derniers ne peuvent embarquer nativement des coordonnées géographiques). On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
 * GeoTIFF pour les images géoréférencées.
-* BigTIFF pour les images de plus de 4 gigaoctets.
+* BigTIFF pour les images de plus de 4 Go.
 * TIFF/EP (TIFF/Electronic Photography), format brut pour les photographies numériques.
 ## Versions
-La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions ouvertes ou propriétaires du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
+La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
+## Contenu
+Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut accueillir des extensions pouvant accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
 
@@ -29,15 +31,14 @@ Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses ma
 | PRONOM        |   [fmt/353](https://www.nationalarchives.gov.uk/PRONOM/fmt/353)     |
 | Just Solve the File Format Problem      |   [TIFF](http://fileformats.archiveteam.org/wiki/TIFF)     |
 ## Caractéristiques techniques
-La complexité et la transparence du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
-
-Plusieurs méthodes de compression peuvent être utilisés pour le flux image contenu dans un conteneur TIFF. Parmi les plus communes, on peut mentionner LZW, CCITT Group 4, JPEG. Une liste exhaustive des méthodes de compression est proposée sur [la page Wikipédia en anglais](https://en.wikipedia.org/wiki/TIFF#TIFF_Compression_Tag), qui mentionne également si la méthode est courante ou plus rare. Les méthodes moins courantes peuvent occasionner des problèmes de restitution sur certains logiciels.
-
-La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
+La spécification TIFF définit un ensemble de fonctionnalités minimales que tout lecteur doit gérer (« baseline TIFF ») ainsi que des extensions permettant de répondre à des besoins spécifiques (modèles couleurs autres que RGB, méthodes de compression, etc.). Le support logiciel de certaines extensions est inégal, en particulier
+* **diverses méthodes de compression** peuvent être utilisés pour le flux image contenu dans un conteneur TIFF. Parmi les plus communes, on peut mentionner LZW, CCITT Group 4, JPEG. Une liste exhaustive des méthodes de compression est proposée sur [la page Wikipédia en anglais](https://en.wikipedia.org/wiki/TIFF#TIFF_Compression_Tag), qui mentionne également si la méthode est courante ou plus rare. Les méthodes moins courantes peuvent occasionner des problèmes de restitution sur certains logiciels. La BnF recommande que le flux image contenu dans le fichier TIFF **ne soit pas compressé**. Un fichier TIFF non compressé est plus robuste : une altération ne rendra illisible que la zone concernée alors qu’un TIFF compressé altéré dans la même mesure sera vraisemblablement illisible.
 
 _Note : pour les images bitonales (noir et blanc), la BnF a utilisé dans les décennies passées la compression CCITT groupe 4, très efficace. La numérisation en noir et blanc n'étant plus d'actualité, on ne devrait rencontrer cette compression que dans des données anciennes._
 
-Il existe une variante multi-pages permettant d'embarquer plusieurs images (nommées "IFD" pour _Image File Directory_ par le standard) dans le même fichier. Cette option pouvant poser  n’est pas recommandée (cf. [standard](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf) : « A Baseline TIFF reader is not required to read any IFDs beyond the first one. »
+* **la variante multi-pages** permettant d'embarquer plusieurs images (nommées « IFD » pour _Image File Directory_ par le standard) dans le même fichier. Les outils logiciels prenant en charge uniquement la version « baseline » ne sont pas tenus de traiter les images suivant la première ; certains rencontrent des difficultés pour afficher les fichiers multi-pages.
+
+La complexité et la transparence du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
 
 ## Métadonnées internes
 
@@ -45,8 +46,11 @@ Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à l
 
 En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
 ## Outils
-
-* Pour la caractérisation et validation, l'outil [JHOVE](http://jhove.openpreservation.org/)  à partir de sa version 1.18.
+* Pour la consultation, les principaux logiciels de traitement image le gèrent correctement (XnView, IrfanView, Photoshop, Gimp, ImageMagick, etc.).
+* Pour la manipulation et la conversion, la bibliothèque logicielle open source [LibTIFF](http://www.simplesystems.org/libtiff/) est complète et maintenue.  
+* Pour la caractérisation, l'outil [JHOVE](http://jhove.openpreservation.org/) est utilisé à la BnF et prend en charge l'extraction du profil ICC à partir de sa version 1.18. On peut également citer d'autres outils permettant d'extraire certaines métadonnées : [Apache Tika](https://tika.apache.org/) et [Exiftool](https://exiftool.org/).
+* Pour la validation, JHOVE dispose d'un module de validation TIFF, mais celui-ci ne s'avère pas capable de repérer des fichiers tronqués. L'outil [KOST-Val](https://kost-ceco.ch/cms/kost-val-2.html), développé par le [CECO (Centre de coordination pour l'archivage à long terme de documents électroniques)](https://kost-ceco.ch/cms/bienvenue.html) embarque Jhove et permet d'ajouter des contrôles supplémentaires sur les caractéristiques (compression, modèle couleur, etc.) des fichiers TIFF.
+* Pour la consultation des tags TIFF, il existe l'outil [AsTIFFTagViewer](https://www.awaresystems.be/imaging/tiff/astifftagviewer.html).
 
 ## Format(s) de métadonnées de caractérisation
 
