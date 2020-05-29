@@ -97,4 +97,4 @@ Le [Référentiel ePub 3](https://www.bnf.fr/sites/default/files/2018-11/referen
  présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers ce format.
 
 
-Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Rights management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros.
+Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure technique de protection (Digital Rights management) afin de garantir la préservation dans SPAR, (Système de Préservation d'Archivage Réparti de la BnF) et l'accès dans Gallica IntraMuros.
