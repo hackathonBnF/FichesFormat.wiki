@@ -58,7 +58,7 @@ L'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo) permet d'analyser les 
 
 Le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/) permet de valider la conformité de la structure des fichiers RIFF/WAVE au regard des spécifications du format. Il est conseillé d'utiliser des versions du logiciel postérieures à la version 1.20, version à partir de laquelle il est capable d'identifier des fichiers WAVE tronqués. Néanmoins, le module ne contrôle pas le flux audio ; si ce dernier a été corrompu, JHOVE ne le signalera pas.
 
-Plusieurs initiatives, comme [_Lossless Audio Checker-](http://losslessaudiochecker.com/) visent à élaborer des outils capables d'analyser si un flux dans un codec audio sans perte n'a effectivement pas subi d'opérations de conversion ascendante, d'interpolation ou de conversion depuis un flux compressé. Ces outils sont pour la plupart encore à un stade de développement bêta.
+Plusieurs initiatives, comme [_Lossless Audio Checker_](http://losslessaudiochecker.com/) visent à élaborer des outils capables d'analyser si un flux dans un codec audio sans perte n'a effectivement pas subi d'opérations de conversion ascendante, d'interpolation ou de conversion depuis un flux compressé. Ces outils sont pour la plupart encore à un stade de développement bêta.
 ## Format de métadonnées de caractérisation
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour le format WAVE. Il s'agit d'un des formats de sortie natifs de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ### Usage ou présence dans les collections de la BnF
