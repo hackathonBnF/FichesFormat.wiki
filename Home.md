@@ -5,7 +5,7 @@ Fiches format
 * Images fixes
   * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [JPEG File Interchange Format (JPEG)](JFIF_JPEG) ![Statut](https://img.shields.io/badge/-à_valider-blue)
-  * [TIFF monopage v. 6.0 non compressé](TIFF_monopage_v6_nonCompresse) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Contenu textuel
   * Texte numérisé
     * Structuration physique (reconnaissance des caractères)
