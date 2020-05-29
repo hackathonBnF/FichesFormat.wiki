@@ -5,7 +5,7 @@ EPUB
 ## Description
 EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet de packager sous forme d'un fichier unique compressé des contenus textuels et images.
 
-Pour répondre à l'arrivée des nouveaux petits écrans mobiles (2004 : premier e-reader ; 2007 : premiers Kindle et iPhone ; 2010 : premier iPad) EPUB, dès sa normalisation en 2007, emprunte au web ses langages et sa logique fondamentale : ses contenus sont enrichis sémantiquement grâce à une structuration (X)HTML, et mis en forme grâce à CSS pour une adaptabilité maximale au dispositif d'affichage.
+Pour répondre à l'arrivée des nouveaux petits écrans mobiles (2004 : premier e-reader ; 2007 : premiers Kindle et iPhone ; 2010 : premier iPad) EPUB, dès sa normalisation en 2007, emprunte au Web ses langages et sa logique fondamentale : ses contenus sont enrichis sémantiquement grâce à une structuration (X)HTML, et mis en forme grâce à CSS pour une adaptabilité maximale au dispositif d'affichage.
 
 Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011, EPUB 3.0.1 en juin 2014, et EPUB 3.2 en 2019 après qu'une version 3.1 ait fait long feu.
 
@@ -97,4 +97,4 @@ Le [Référentiel ePub 3](https://www.bnf.fr/sites/default/files/2018-11/referen
  présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers ce format.
 
 
-Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Rights management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
+Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Rights management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros.
