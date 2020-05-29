@@ -52,6 +52,8 @@ En outre, TIFF est extensible et permet d’embarquer des métadonnées internes
 * Pour la validation, JHOVE dispose d'un module de validation TIFF, mais celui-ci ne s'avère pas capable de repérer des fichiers tronqués. L'outil [KOST-Val](https://kost-ceco.ch/cms/kost-val-2.html), développé par le [CECO (Centre de coordination pour l'archivage à long terme de documents électroniques)](https://kost-ceco.ch/cms/bienvenue.html) embarque Jhove et permet d'ajouter des contrôles supplémentaires sur les caractéristiques (compression, modèle couleur, etc.) des fichiers TIFF.
 * Pour la consultation des tags TIFF, il existe l'outil [AsTIFFTagViewer](https://www.awaresystems.be/imaging/tiff/astifftagviewer.html).
 
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
+L'outil [`Jhove`](http://jhove.openpreservation.org/) fournit un rapport technique complet incluant des métadonnées techniques pour les images au format [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/).
 
-[Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
+## Usage ou présence dans les collections de la BnF
+Le format TIFF a été utilisé depuis le début de la numérisation de conservation à la BnF, au début des années 1990. Il s'agit du format le plus représenté dans ses collections numériques. Depuis 2014, le format est progressivement remplacé par le format [JPEG 2000](JPEG_2000) dans les nouveaux marchés de numérisation.
