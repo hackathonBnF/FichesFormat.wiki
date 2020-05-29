@@ -26,7 +26,7 @@ l'extension ".epub" cache une archive ZIP conforme. Une publication EPUB peut do
 à sa racine, une publication EPUB présente un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément `<rootfile>` de "container.xml" :
 `<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
 
-Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des technologies XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des langages XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
 
 **CSS :**
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
@@ -36,7 +36,7 @@ Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités
 - Le support d'HTML 5 rend possible le codage d'une accessibilité native et l'intégration de contenus audio et vidéo.
 - La synchronisation audio/texte (Media Overlays) est un outil supplémentaire pour l'accessibilité native.
 - Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par exemple) : le format s'internationalise.
-- Le support de JavaScript permet le codage d'une interactivité contenus / lecteur.
+- Le support de JavaScript permet le codage d'une interactivité contenus/lecteur.
 
 On notera enfin qu'EPUB 3 prévoit une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
 
@@ -91,7 +91,10 @@ On peut lui adjoindre un autre outil de vérification, spécifiquement du codage
 
 ## Usage ou présence dans les collections de la BnF
 
-[Référentiel ePub 3 version 1 (PDF - 2.07 Mo] (https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf)
-Ce référentiel présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers le format EPUB.
+Plusieurs milliers de documents patrimoniaux sont disponibles au format EPUB dans la bibliothèque numérique de la BnF, [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.format%20all%20%22epub%22)&suggest=10&keywords=).
+
+Le [Référentiel ePub 3 version 1 (PDF - 2.07 Mo] (https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf)
+ présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers le format EPUB.
+
 
 Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure de protection (Digital Rights management) afin de garantir la préservation dans SPAR et l'accès dans GallicaIntraMuros
