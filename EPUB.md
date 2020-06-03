@@ -47,7 +47,7 @@ Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le 
 
 ## Contenu
 EPUB 3 peut intégrer les formats suivants :
-- images : GIF, [JPEG](JFIF_JPEG], PNG, SVG
+- images : GIF, [JPEG](JFIF_JPEG), PNG, SVG
 - audio : [MPEG-1/2 layer III](MP3), [MPEG-4](H.264)
 - video : MPEG-4
 - Fonts : TTF, OTF, WOFF, WOFF2
