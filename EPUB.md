@@ -1,13 +1,13 @@
 
-EPUB
+EPUB ![Statut](https://img.shields.io/badge/-à_valider-blue)
 =============
 
 ## Description
-EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet de packager sous forme d'un fichier unique compressé des contenus textuels et images.
+EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet d'empaqueter sous forme d'un fichier unique compressé des contenus textuels et images.
 
 Pour répondre à l'arrivée des nouveaux petits écrans mobiles (2004 : premier e-reader ; 2007 : premiers Kindle et iPhone ; 2010 : premier iPad) EPUB, dès sa normalisation en 2007, emprunte au Web ses langages et sa logique fondamentale : ses contenus sont enrichis sémantiquement grâce à une structuration (X)HTML, et mis en forme grâce à CSS pour une adaptabilité maximale au dispositif d'affichage.
 
-Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011, EPUB 3.0.1 en juin 2014, et EPUB 3.2 en 2019 après qu'une version 3.1 ait fait long feu.
+Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011, EPUB 3.0.1 en juin 2014, et EPUB 3.2 en 2019 après qu'une version 3.1 a fait long feu.
 
 En 2020, et malgré l'ancienneté notable d'EPUB 3, c'est toujours EPUB 2.0.1 qui reste majoritaire dans la production française.
 
@@ -20,13 +20,13 @@ Une exception à l'adoption d'EPUB par tous les acteurs de la chaîne du livre n
 
 ## Relations à d’autres formats
 **ZIP :** 
-l'extension ".epub" cache une archive ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM).
+l'extension « .epub » cache un fichier ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM).
 
 **XML et HTML :** 
-à sa racine, une publication EPUB présente un fichier "container.xml" dans un répertoire "META-INF". Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est ".opf" (pour Open Packaging Format). Ligne de l'élément `<rootfile>` de "container.xml" :
+à sa racine, une publication EPUB présente un fichier « container.xml » dans un répertoire « META-INF ». Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est « .opf » (pour _Open Packaging Format_). Ligne de l'élément `<rootfile>` de « container.xml » :
 `<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
 
-Les "documents de contenu" d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des langages XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+Les « documents de contenu » d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des langages XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
 
 **CSS :**
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
@@ -34,37 +34,39 @@ relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obli
 ## Versions
 Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement.
 - Le support d'HTML 5 rend possible le codage d'une accessibilité native et l'intégration de contenus audio et vidéo.
-- La synchronisation audio/texte (Media Overlays) est un outil supplémentaire pour l'accessibilité native.
-- Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou "right-to-left" (arabe et hébreu par exemple) : le format s'internationalise.
+- La synchronisation audio/texte (_Media Overlays_) est un outil supplémentaire pour l'accessibilité native.
+- Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou de droite à gauche (arabe et hébreu par exemple) : le format s'internationalise.
 - Le support de JavaScript permet le codage d'une interactivité contenus/lecteur.
 
-On notera enfin qu'EPUB 3 prévoit une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de "fixed-layout".
+On notera enfin qu'EPUB 3 prévoit une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de _fixed-layout_.
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
 
-Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme "une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies Open Web Platform".
+Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ».
 
 ## Contenu
 EPUB 3 peut intégrer les formats suivants :
-- images : GIF, JPEG, PNG, SVG
-- audio : MP3, MP4
-- video : MP4
+- images : GIF, [JPEG](JFIF_JPEG], PNG, SVG
+- audio : [MPEG-1/2 layer III](MP3), [MPEG-4](H.264)
+- video : MPEG-4
 - Fonts : TTF, OTF, WOFF, WOFF2
 
 ## Organisme de maintenance et documentation de référence
-Jusqu'en février 2017, c'est l'IDPF (International Digital Publishing Forum) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date.
+Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date.
+
+Certaines versions d'EPUB ont également été portées par l'IDPF à l'ISO ; ainsi les spécifications d'EPUB 3.0 ont été publiées sous l'identifiant ISO/IEC TS 30135, et celles d'EPUB 3.0.1 sous l'identifiant ISO/IEC 23736. Une norme ISO sur l'accessibilité des EPUB est également à l'étude : [ISO/IEC DIS 23761](https://www.iso.org/standard/76860.html). Des spécifications techniques doivent compléter le paysage normatif autour d'EPUB : l'ISO/IEC TS 22424 définit une restriction du format EPUB pour sa préservation à long terme et son empaquetage avec des métadonnées METS et PREMIS, et l'ISO/IEC CD TS 23078 spécifie une technologie standard de DRM.
 
 On pourra consulter :
-- comme porte d'entrée vers la très riche documentation du W3C son "EPUB 3.2 W3C Community Group Final Report" : [https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)
-- un assessment de la British Library sur tous les formats ebook : [https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf)
-- un équivalent de la Library of Congress sur la famille de formats EPUB : [https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml](https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml)
+- comme porte d'entrée vers la très riche documentation du W3C son _EPUB 3.2 W3C Community Group Final Report_ : [https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)
+- une évaluation par la _British Library_ de tous les formats _ebook_ : [https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf)
+- une évaluation par la _British Library_ du format EPUB : [https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf](https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf)
 
 ## Identifiants
 
 Registre | Identifiant
 --- | --- 
-Bibliothèque du Congrès	| [fdd000310](https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml) (famille EPUB), [fdd000278](http://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml) (EPUB 2), [fdd000308](http://www.loc.gov/preservation/digital/formats/fdd/fdd000308.shtml) (EPUB 3)
+Bibliothèque du Congrès	| [fdd000310](https://www.loc.gov/preservation/digital/formats/fdd/fdd000310.shtml) (famille EPUB), [fdd000278](http://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml) (EPUB 2), [fdd000308](http://www.loc.gov/preservation/digital/formats/fdd/fdd000308.shtml) (EPUB 3.0), [fdd000311](https://www.loc.gov/preservation/digital/formats/fdd/fdd000311.shtml) (EPUB 3.0.1), [fdd000309](https://www.loc.gov/preservation/digital/formats/fdd/fdd000309.shtml) (EPUB 3.2), [fdd000519](https://www.loc.gov/preservation/digital/formats/fdd/fdd000519.shtml) (restriction d'EPUB pour la préservation)
 Wikidata | [Q475488](https://wikidata.org/wiki/Q475488)
 PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)  
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
@@ -72,7 +74,7 @@ Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/w
 ## Caractéristiques techniques
 
 ## Métadonnées internes
-C'est le fichier OPF (voir _supra_ : "Relations à d’autres formats") qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
+C'est le fichier OPF (voir _supra_ : [« Relations à d’autres formats »](#Relations)) qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
 La deuxième - `<manifest>` - détaille les ressources de la publication. La troisième - `<spine>` - fixe l'ordre de lecture des chapitres XHTML.
 
 ## Outils connus par la BnF
@@ -87,15 +89,15 @@ Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujour
 
 On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : **Ace**, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace)).
 
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
+
+La BnF a choisi d'exprimer les métadonnées de caractérisation selon le format XMP. Le processus d'analyse par l'outil EPUBCheck produit nativement un rapport dans ce format.
 
 ## Usage ou présence dans les collections de la BnF
 
 Plusieurs milliers de documents patrimoniaux sont disponibles aux formats EPUB 2 et 3 dans la bibliothèque numérique de la BnF, [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=true&version=1.2&query=(dc.format%20all%20%22epub%22)&suggest=10&keywords=).
 
 Le [Référentiel ePub 3](https://www.bnf.fr/sites/default/files/2018-11/referentiels_num_epub3.pdf)
-présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers ce format.
+ présente les attentes de la BnF en matière de production de livres électroniques au format EPUB. Il détaille notamment les modalités de conversion des contenus patrimoniaux de la bibliothèque vers ce format.
 
-Dans le cadre de la loi relative au droit d'auteur et droits voisins dans la société de l'information dite Loi DADVSI, la BnF a pour mission de collecter, conserver et donner accès à tous les livres numériques au format EPUB diffusés au public par voie électronique en France. Ainsi, les livres numériques au format EPUB qui sont téléchargeables librement en ligne font l’objet d’une collecte automatique par moissonnage grâce à un robot-crawler, dans le cadre du dépôt légal du web. Les EPUB collectés de cette manière sont consultables grâce à l'application Archives de l'internet uniquement dans les salles de recherche de la BnF et les bibliothèques de dépôt légal imprimeur en région. Cependant, la majorité des ouvrages au format EPUB mis à disposition du public dans le circuit commercial n'étant pas librement téléchargeables, le dépôt légal de ces livres numériques nécessite donc la mise en place d’un circuit spécifique, qui implique un dépôt de leurs publications à la BnF par les déposants. Ainsi, les livres numériques au format EPUB sans mesure technique de protection (Digital Rights management) collectés par dépôt des éditeurs sont accessibles grâce à l'application Gallica Intra Muros uniquement dans les salles de recherche de la BnF.
-
-Le dispositif PLATON (PLAteforme de Transfert d'Ouvrages Numériques) accueille les fichiers source éditeurs au format EPUB, ainsi que les fichiers EPUB adaptés par les organismes transcripteurs dans le cadre de l'exception handicap au droit d'auteur. 
+Le dépôt légal des livres numériques actuellement en phase d'expérimentation recommande le dépôt de fichiers de livres numériques au format EPUB sans mesure technique de protection (Digital Rights management) afin de garantir la préservation dans SPAR, (Système de Préservation d'Archivage Réparti de la BnF) et l'accès dans Gallica IntraMuros.
