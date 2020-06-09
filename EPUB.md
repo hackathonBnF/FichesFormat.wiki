@@ -32,12 +32,13 @@ relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obli
 ## Versions
 Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement. L'éventail des exigences éditoriales auxquelles il peut répondre s'élargit.
 
-- Le support d'HTML 5 rend possible le codage d'une accessibilité native et l'intégration de contenus audio et vidéo.
+- Le support d'HTML 5 rend possible le codage d'une accessibilité native complète, et l'intégration de contenus audio et vidéo.
 - La synchronisation audio/texte (_Media Overlays_) est un outil supplémentaire pour l'accessibilité native.
 - Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou de droite à gauche (arabe et hébreu par exemple) : le format s'internationalise.
 - Le support de JavaScript permet le codage d'une interactivité contenus/lecteur.
 
-On notera enfin qu'EPUB 3 prévoit une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de _fixed-layout_.
+La gestion des magazines, des publications scolaires, professionnelles et scientifiques reste certes encore délicate, mais EPUB 3 propose des solutions ; notamment une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de _fixed-layout_.
+
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
