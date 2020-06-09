@@ -72,33 +72,10 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 
 ## Caractéristiques techniques
+Une publication EPUB peut-être [tatouée numériquement](https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique) afin d'être rendue traçable, ou verrouillée par un DRM ([Digital Rights Managements](https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques)), qui consiste en un chiffrement complet de son contenu opéré à la volée au moment du téléchargement depuis un site web marchand.
 
-La DRM Adobe
-Manque de fluidité de l’expérience usager 
-Fonctionnalités manquantes et curieuses limitations
-Nombreuses erreurs, 
-avec des messages “en sanskrit” ! 
-Centralisation des données personnelles des usagers 
-Modèle économique avec coût transactionnel et  coût unitaire élevé 
-Non-évolutive 
-De nombreux problèmes techniques remontés
- au support des 
-libraires et bibliothèques
-
-Pourquoi Readium LCP 
-?
-Créer une solution simple et peu onéreuse 
-Satisfaire les demandes critiques des ayants-droits 
-Satisfaire les besoins des libraires et bibliothèques et prêt 
-Eviter tout "vendor lock-in" 
-Permettre une interopérabilité sans limite 
-Ne pas nuire à l'accessibilité des contenus 
-Etre soucieux des informations personnelles
-
-ne adoption "complète" prendra du temps, la période de 
-transition (ACS4 / LCP)
- sera longue
-
+Si le verrou ACS4 d'Adobe a fait l'objet d'une adoption massive par les éditeurs français dès 2010, le consensus s'est inversé ces dernières années et ACS4 cristallise aujourd'hui les reproches de nombreux acteurs de la chaîne du livre numérique, libraires et bibliothèques notamment : parcours de premier achat complexe, expérience lecteur pénible, problèmes techniques liés au chiffrement, centralisation des données personnelles des usagers, coût transactionnel et coût unitaire élevés, incompatibilité avec l'accessibilité des contenus...
+[LCP](https://www.edrlab.org/readium-lcp/), développé par [EDRLab](https://www.edrlab.org/), est appelée par ces mêmes acteurs à remplacer ACS4.
 
 ## Métadonnées internes
 C'est le fichier OPF (voir _supra_ : [« Relations à d’autres formats »](#Relations)) qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
