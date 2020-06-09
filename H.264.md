@@ -47,16 +47,11 @@ L'extension 3D-AVC a permis d'ajouter deux autres profils :
 * **Multiview Depth High Profile** : Ce profil prend en charge le codage conjoint de la carte de profondeur et des informations de texture vidéo pour une meilleure compression du contenu vidéo 3D.
 * **Enhanced Multiview Depth High Profile** : Un profil amélioré pour un codage multi-vues combiné avec des informations de profondeur.
 
-
-
-
-
-
 ## Contenu
-
 
 ## Organisme de maintenance et documentation de référence
 
+L'organisme de maintenance du codec H.264 est l'Union internationale des télécommunications (UIT-T). Le standard a été porté à l'ISO : il s'agit de la norme ISO/IEC 14496-10 "Technologies de l'information — Codage des objets audiovisuels — Partie 10: Codage visuel avancé".
 
 ## Identifiants
 
@@ -64,7 +59,10 @@ L'extension 3D-AVC a permis d'ajouter deux autres profils :
 | :------------| :------------- |
 | Wikidata   |     [Q212633](https://www.wikidata.org/wiki/Q212633)    |
 | Bibliothèque du Congrès  |   [fdd000081](https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml) pour le H.264/MPEG-4 AVC<br>[fdd000082](https://www.loc.gov/preservation/digital/formats/fdd/fdd000082.shtml) pour le H.264/MPEG-4 AVC Baseline Profile<br>[fdd000083](https://www.loc.gov/preservation/digital/formats/fdd/fdd000083.shtml) pour le H.264/MPEG-4 AVC Main Profile<br>[fdd000084](https://www.loc.gov/preservation/digital/formats/fdd/fdd000084.shtml) pour le H.264/MPEG-4 AVC Extended Profile<br>[fdd000215](https://www.loc.gov/preservation/digital/formats/fdd/fdd000215.shtml) pour le H.264/MPEG-4 AVC High Profile<br>[fdd000216](https://www.loc.gov/preservation/digital/formats/fdd/fdd000216.shtml) pour le H.264/MPEG-4 AVC High 10 Profile<br>[fdd000217](https://www.loc.gov/preservation/digital/formats/fdd/fdd000217.shtml) pour le H.264/MPEG-4 AVC High 4:2:2 Profile<br>[fdd000218](https://www.loc.gov/preservation/digital/formats/fdd/fdd000218.shtml) pour le H.264/MPEG-4 AVC High 4:4:4 Profile<br>[fdd000162](https://www.loc.gov/preservation/digital/formats/fdd/fdd000162.shtml) pour le H.264/MPEG-4 AVC Non-FRExt Extensions |
-| PRONOM        |   [fmt/???](https://www.    |
+| Just Solve the File Format Problem      |   [H.264](http://fileformats.archiveteam.org/wiki/H.264)     |
+
+_Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entrée succincte et, de leur propre aveu, insuffisante, sur MPEG-4](https://www.nationalarchives.gov.uk/pronom/fmt/199)._
+
 ## Caractéristiques techniques
 
 Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser beaucoup plus efficacement les vidéos que les normes précédentes, et fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
