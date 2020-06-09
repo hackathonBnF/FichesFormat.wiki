@@ -112,3 +112,10 @@ L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](
 **MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
 
 ## Usage ou présence dans les collections de la BnF
+
+Depuis quelques années la BnF numérise certains documents avec un codec H.264 :
+Pour un signal SD (720 X 576 ) est utilisé le H.264 HiP@4.1L (4:2:0) à des débits de 5, 10 20 Mb/s, ou le H.264 HiP@4.1L (4:2:2) à 50 Mb/s. 
+Pour un signal HD (1920 X 1080), est utilisé le H.264 HiP@4.1L (4 :2 :0) à un débit de 10 Mb/s, ou le H.264 Hi4:2:2P@4.1L (4:2:2) à 100 Mb/s. 
+Par ailleurs, le H.264 est utilisé pour la diffusion sur Gallica.
+
+Dans les collections de la BnF sont présents, au titre du dépôt légal ou de divers dons ou dépôts, des documents encodés avec du H.264.
