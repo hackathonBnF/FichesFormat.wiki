@@ -39,11 +39,12 @@ Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités
 
 La gestion des magazines, des publications scolaires, professionnelles et scientifiques reste certes encore délicate, mais EPUB 3 propose des solutions ; notamment une exception au principe d'adaptabilité des contenus en permettant, lorsqu'une nécessité éditoriale l'impose, de figer les pages de la publication : on parle alors de _fixed-layout_.
 
+***
 
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
 
-Un format parallèle, WEB PUBLICATION, est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ».
+Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ». 
 
 ## Contenu
 EPUB 3 peut intégrer les formats suivants :
@@ -53,12 +54,11 @@ EPUB 3 peut intégrer les formats suivants :
 - Fonts : TTF, OTF, WOFF, WOFF2
 
 ## Organisme de maintenance et documentation de référence
-Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date.
+Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le document _EPUB 3.2 W3C Community Group Final Report_ ([https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
 
 Certaines versions d'EPUB ont également été portées par l'IDPF à l'ISO ; ainsi les spécifications d'EPUB 3.0 ont été publiées sous l'identifiant ISO/IEC TS 30135, et celles d'EPUB 3.0.1 sous l'identifiant ISO/IEC 23736. Une norme ISO sur l'accessibilité des EPUB est également à l'étude : [ISO/IEC DIS 23761](https://www.iso.org/standard/76860.html). Des spécifications techniques doivent compléter le paysage normatif autour d'EPUB : l'ISO/IEC TS 22424 définit une restriction du format EPUB pour sa préservation à long terme et son empaquetage avec des métadonnées METS et PREMIS, et l'ISO/IEC CD TS 23078 spécifie une technologie standard de DRM.
 
-On pourra consulter :
-- comme porte d'entrée vers la très riche documentation du W3C son _EPUB 3.2 W3C Community Group Final Report_ : [https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)
+On pourra aussi consulter :
 - une évaluation par la _British Library_ de tous les formats _ebook_ : [https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf)
 - une évaluation par la _British Library_ du format EPUB : [https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf](https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf)
 
