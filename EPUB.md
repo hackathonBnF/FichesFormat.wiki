@@ -17,14 +17,14 @@ Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par le
 Une exception est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
 
 ## Relations à d’autres formats
-**ZIP :** 
+**[ZIP](https://fr.wikipedia.org/wiki/ZIP_(format_de_fichier)) :** 
 l'extension « .epub » cache un fichier ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM).
 
 **XML et HTML :** 
 à sa racine, une publication EPUB présente un fichier « container.xml » dans un répertoire « META-INF ». Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est « .opf » (pour _Open Packaging Format_). Ligne de l'élément `<rootfile>` de « container.xml » :
 `<rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>`.
 
-Les « documents de contenu » d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des langages XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG.
+Les « documents de contenu » d'EPUB 3 sont des fichiers XHTML. À ce titre, ils doivent se conformer aux syntaxes HTML et XML, et peuvent intégrer des langages XML spécifiques : MathML pour la gestion des équations mathématiques, par exemple, ou SVG (images vectorielles).
 
 **CSS :**
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
