@@ -12,7 +12,7 @@ Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011,
 En 2020, et malgré l'ancienneté notable d'EPUB 3, c'est toujours EPUB 2.0.1 qui reste majoritaire dans la production française.
 
 ## Sociabilité
-Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques, et les autres acteurs de la chaîne du livre numérique (diffuseurs et distributeurs).
+Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français et les autres acteurs de la chaîne du livre numérique (diffuseurs et distributeurs).
 
 Une exception est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
 
