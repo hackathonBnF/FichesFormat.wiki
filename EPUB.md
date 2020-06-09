@@ -44,7 +44,7 @@ La gestion des magazines, des publications scolaires, professionnelles et scient
 Quel futur pour EPUB 3.2 ?
 Le W3C semble satisfait de la maturité du format dans sa version actuelle, et en fait la promotion, notamment dans l'objectif d'augmenter sa représentation dans la production éditoriale (au détriment d'EPUB 2.0.1, donc).
 
-Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le Web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ». 
+Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ». 
 
 ## Contenu
 EPUB 3 peut intégrer les formats suivants :
