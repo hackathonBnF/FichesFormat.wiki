@@ -18,7 +18,7 @@ Une exception est à signaler : la société Amazon, premier revendeur de livres
 
 ## Relations à d’autres formats
 **[ZIP](https://fr.wikipedia.org/wiki/ZIP_(format_de_fichier)) :** 
-l'extension « .epub » cache un fichier ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM).
+l'extension « .epub » cache un fichier ZIP conforme. Une publication EPUB peut donc être décompressée et ses contenus ainsi rendus disponibles (en l'absence de DRM, voir _infra_).
 
 **[XML](https://fr.wikipedia.org/wiki/Extensible_Markup_Language) et [HTML](https://developer.mozilla.org/fr/docs/Web/HTML) :** 
 à sa racine, une publication EPUB présente un fichier « container.xml » dans un répertoire « META-INF ». Essentiellement, ce court fichier XML localise, dans l'arborescence interne, un autre fichier XML, lui aussi indispensable et dont l'extension est « .opf » (pour _Open Packaging Format_). Ligne de l'élément `<rootfile>` de « container.xml » :
@@ -72,6 +72,33 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 
 ## Caractéristiques techniques
+
+La DRM Adobe
+Manque de fluidité de l’expérience usager 
+Fonctionnalités manquantes et curieuses limitations
+Nombreuses erreurs, 
+avec des messages “en sanskrit” ! 
+Centralisation des données personnelles des usagers 
+Modèle économique avec coût transactionnel et  coût unitaire élevé 
+Non-évolutive 
+De nombreux problèmes techniques remontés
+ au support des 
+libraires et bibliothèques
+
+Pourquoi Readium LCP 
+?
+Créer une solution simple et peu onéreuse 
+Satisfaire les demandes critiques des ayants-droits 
+Satisfaire les besoins des libraires et bibliothèques et prêt 
+Eviter tout "vendor lock-in" 
+Permettre une interopérabilité sans limite 
+Ne pas nuire à l'accessibilité des contenus 
+Etre soucieux des informations personnelles
+
+ne adoption "complète" prendra du temps, la période de 
+transition (ACS4 / LCP)
+ sera longue
+
 
 ## Métadonnées internes
 C'est le fichier OPF (voir _supra_ : [« Relations à d’autres formats »](#Relations)) qui centralise les métadonnées (Dublin Core et Schema.org) dans sa première section `<metadata>`.
