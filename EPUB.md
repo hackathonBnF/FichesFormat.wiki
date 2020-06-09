@@ -12,11 +12,9 @@ Une version EPUB 2.0.1 est approuvée en 2010. Suivent EPUB 3.0 en octobre 2011,
 En 2020, et malgré l'ancienneté notable d'EPUB 3, c'est toujours EPUB 2.0.1 qui reste majoritaire dans la production française.
 
 ## Sociabilité
-Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques. L'augmentation des capacités du format, avec la version 3.0 en octobre 2011, lui permet de répondre à un large éventail d'exigences éditoriales, englobant le rendu typographique, les mises en page complexes, l'enrichissement multimédias et l'interactivité.
+Dès 2010, EPUB est progressivement, puis très vite unanimement, adopté par les éditeurs français pour leur production de livres numériques, et les autres acteurs de la chaîne du livre numérique (diffuseurs et distributeurs).
 
-La gestion des magazines, des publications scolaires, professionnelles et scientifiques reste certes encore délicate, mais EPUB propose des solutions.
-
-Une exception à l'adoption d'EPUB par tous les acteurs de la chaîne du livre numérique (éditeurs, diffuseurs, distributeurs) est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
+Une exception est à signaler : la société Amazon, premier revendeur de livres numériques sur le marché français, exploite des formats propriétaires (dont la production repose très majoritairement sur une conversion d'EPUB).
 
 ## Relations à d’autres formats
 **ZIP :** 
@@ -32,7 +30,8 @@ Les « documents de contenu » d'EPUB 3 sont des fichiers XHTML. À ce titre, il
 relier les fichiers XHTML à une ou des feuilles de style CSS n'est pas une obligation, mais une recommandation fonctionnelle.
 
 ## Versions
-Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement.
+Avec le passage de la version 2 à la version 3, en octobre 2011, les capacités techniques du format augmentent fortement. L'éventail des exigences éditoriales auxquelles il peut répondre s'élargit.
+
 - Le support d'HTML 5 rend possible le codage d'une accessibilité native et l'intégration de contenus audio et vidéo.
 - La synchronisation audio/texte (_Media Overlays_) est un outil supplémentaire pour l'accessibilité native.
 - Le support de CSS 3 améliore la gestion des flux textuels et permet la prise en charge des écritures idéogrammatiques, verticales ou de droite à gauche (arabe et hébreu par exemple) : le format s'internationalise.
