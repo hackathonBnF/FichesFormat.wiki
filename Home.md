@@ -26,6 +26,7 @@ Fiches format
 * Image animée
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [H.264 (codec)](H.264) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [H.265 (codec)](H.265) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Apple ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
