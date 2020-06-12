@@ -38,13 +38,13 @@ En outre, le site Multimedia Wiki fournit quelques [informations techniques](htt
 Ce codec fournit une compression avec pertes mais sans pertes visuelles. La compacité du format dépendra essentiellement du profil, du nombre d'images par seconde (la cadence) et de la résolution. Dans le tableau suivant, on présente le poids estimé des fichiers selon ces paramètres. Les valeurs de ces paramètres sont limitées à celles déterminées pour le dépôt d’œuvres cinématographiques. Le poids indiqué est indicatif ; il pourra différer légèrement car le débit du flux vidéo ProRes est variable et en raison des caractéristiques du flux audio.
 |               |                               | Résolution 2K cinéma (2048 x 1080) |  | Résolution 4K cinéma (4096 x 2160) |                           |
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
-|               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mo/s) | Poids estimé pour 1 heure |
-| ProRes 422 LT | 24                            | 93 Mo/s                            | 42 Go                              | 350 Mo/s     | 157 Go                    |
-|               | 25                            | 97 Mo/s                            | 44 Go                              | 365 Mo/s     | 164 Go                    |
-| ProRes 422 HQ | 24                            | 201 Mo/s                           | 91 Go                              | 754 Mo/s     | 339 Go                    |
-|               | 25                            | 210 Mo/s                           | 94 Go                              | 786 Mo/s     | 354 Go                    |
-| ProRes 4444   | 24                            | 302 Mo/s                           | 136 Go                             | 1131 Mo/s    | 509 Go                    |
-|               | 25                            | 315 Mo/s                           | 142 Go                             | 1180 Mo/s    | 531 Go                    |
+|               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids estimé pour 1 heure |
+| ProRes 422 LT | 24                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
+|               | 25                            | 97 Mb/s                            | 44 Go                              | 365 Mb/s     | 164 Go                    |
+| ProRes 422 HQ | 24                            | 201 Mb/s                           | 91 Go                              | 754 Mb/s     | 339 Go                    |
+|               | 25                            | 210 Mb/s                           | 94 Go                              | 786 Mb/s     | 354 Go                    |
+| ProRes 4444   | 24                            | 302 Mb/s                           | 136 Go                             | 1131 Mb/s    | 509 Go                    |
+|               | 25                            | 315 Mb/s                           | 142 Go                             | 1180 Mb/s    | 531 Go                    |
 
 Bien que relativement lourd (ce qui explique qu'il n'est pas approprié pour la diffusion), il garde suffisamment d'information pour permettre de réaliser le montage.
 ## Métadonnées internes
