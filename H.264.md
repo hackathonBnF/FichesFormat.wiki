@@ -63,7 +63,7 @@ _Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entr�
 
 ## Caractéristiques techniques
 
-Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser beaucoup plus efficacement les vidéos que les normes précédentes, et fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
+Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser plus efficacement les vidéos que les normes précédentes, et de fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
 Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
 
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
