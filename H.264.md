@@ -1,6 +1,6 @@
 # H.264 / MPEG-4 AVC ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-H.264 ou MPEG-4 AVC (*Advanced Video Coding*), ou MPEG-4 Part 10 est un codec ouvert de compression vidéo avec pertes développé conjointement par l'ISO/CEI Moving Picture Experts Group (MPEG) ainsi que l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG) et est le produit d'un effort de partenariat connu sous le nom Joint Video Team (JVT). La technologie employée est aussi connue sous le nom AVC, pour Advanced Video Coding. Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). La première version de la norme a été approuvée en mai 2003 et la plus récente date de mai 2019.
+H.264 ou MPEG-4 AVC (*Advanced Video Coding*), ou MPEG-4 Part 10 est un codec ouvert de compression vidéo avec perte développé conjointement par l'ISO/CEI Moving Picture Experts Group (MPEG) ainsi que l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG) et est le produit d'un effort de partenariat connu sous le nom Joint Video Team (JVT). La technologie employée est aussi connue sous le nom AVC, pour Advanced Video Coding. Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). La première version de la norme a été approuvée en mai 2003 et la plus récente date de mai 2019.
 
 À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque ((MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
 Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et de systèmes (diffusion télévision numérique, VOD, Blu-ray, streaming RTP/IP, et systèmes de téléphonie).
@@ -14,7 +14,7 @@ Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la q
 Schématiquement, le codec H.264 est précédé par H.263, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéo de haute qualité. Ces standards ont un périmètre à peu près équivalent.
 
 ## Versions
-Le standard inclut sept ensembles de profils, chacun ciblant une classe d'applications précise et sont classés par niveau de qualité croissant :
+Le standard inclut sept ensembles de profils, chacun ciblant une classe d'applications précise, et sont classés par niveau de qualité croissant :
 * **Baseline Profile (BP)** : principalement pour les applications à bas-coût qui utilisent peu de ressources, ce profil est très utilisé dans les applications mobiles et de visioconférence.
 * **Main Profile (MP)** : à l'origine, prévu pour les applications grand public de diffusion et de stockage, ce profil a perdu de l'importance quand le profil High a été ajouté avec le même objectif.
 * **Extended Profile (XP)** : prévu pour la diffusion en flux (streaming) des vidéos, ce profil a des capacités de robustesse à la perte de données et de changement de flux.
@@ -36,7 +36,7 @@ En raison de l'extension **SVC** (*Scalable Video Coding*), la norme contient tr
 * **Scalable High Intra Profile** : Ciblant principalement les applications de production, ce profil *Scalable High Profile* est limité à une utilisation *all-Intra*.
 
 En raison de l'extension **MVC** (*Multiview Video Coding*), la norme contient deux profils multi-vues :
-* **Stereo High Profile** : Ce profil cible la vidéo 3D stéréoscopique à deux vues et combine les outils du profil High profile avec les capacités de prédiction entre vues de l'extension MVC.
+* **Stereo High Profile** : Ce profil cible la vidéo stéréoscopique à deux vues (3D) et combine les outils du profil High profile avec les capacités de prédiction entre vues de l'extension MVC.
 * **Multiview High Profile** : Ce profil prend en charge deux ou plusieurs vues en utilisant à la fois la prédiction inter-images (temporelle) et la prédiction inter-vues MVC, mais ne prend pas en charge les images de champ et le codage trame-trame adapté aux macroblocs.
 
 L'extension **MFC** (*Multi-resolution Frame-Compatible*) a permis d'ajouter deux autres profils : 
@@ -67,7 +67,7 @@ Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui per
 Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
 
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
-Il est possible de définir les profils et les niveaux avec une énorme variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, et qui sont combinés à **20 niveaux** différents. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
+Il est possible de définir les profils et les niveaux avec une grande variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, et qui sont combinés à **20 niveaux** différents. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
 Différents niveaux (*levels*) sont des limitations sur un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoires et calculatoires nécessaires pour décoder une vidéo.
 | N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High | débit max pour le profil High 10|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
@@ -114,4 +114,4 @@ Pour un signal SD (720 X 576 ) est utilisé le H.264 HiP@4.1L (4:2:0) à des dé
 Pour un signal HD (1920 X 1080), est utilisé le H.264 HiP@4.1L (4 :2 :0) à un débit de 10 Mb/s, ou le H.264 Hi4:2:2P@4.1L (4:2:2) à 100 Mb/s. 
 Par ailleurs, le H.264 est utilisé pour la diffusion sur Gallica.
 
-Dans les collections de la BnF sont présents, au titre du dépôt légal ou de divers dons ou dépôts, des documents encodés avec du H.264.
+Dans les collections de la BnF sont présents, au titre du dépôt légal ou de divers dons ou dépôts, des documents encodés avec le H.264.
