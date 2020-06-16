@@ -21,6 +21,14 @@ Le format WARC 1.0 a fait l'objet d'une révision en 2017 pour préciser l'utili
 |  WARC 1.0  |  2009 |  [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html)  |
 |  WARC 1.1  |  2017 |  [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html)  |
 
+
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q7978505](https://www.wikidata.org/wiki/Q7978505)    |
+|   Bibliothèque du Congrès  |    [fdd000236](http://www.loc.gov/preservation/digital/formats/fdd/fdd000236.shtml)   |
+| PRONOM        |   WARC 1.0 [fmt/289](https://www.nationalarchives.gov.uk/pronom/fmt/289)<br />WARC 1.1 [fmt/1281](https://www.nationalarchives.gov.uk/pronom/fmt/1281)     |
+
+
 ## Contenu
 
 Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI, la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « resource » (ressource) , « request » (requête), « metadata » (metadonnés) , « revisit », « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
