@@ -16,19 +16,19 @@ Le format WARC étend l'ancien format ARC pour mieux répondre aux besoins de co
 
 Le format WARC 1.0 a fait l'objet d'une révision en 2017 pour préciser l'utilisation de certaines informations. Outre le contenu principal actuellement enregistré, la révision prend en charge le contenu secondaire associé, comme les métadonnées attribuées, les événements de détection de doublons abrégés et les transformations ultérieures.
 
-WARC 0.98 date de la norme lien vers iso
-WARC 1.0 différence avec la 0.98 est la normalisation
-WARC 1.1
+| Format | Date | Lien |
+| :------------| :------------- |
+| WARC 1.0 | 2009 | [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html) |
+| WARC 1.1 | 2017 | [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html) |
 
 ## Contenu
 
-Un fichier au format WARC est la concaténation d'un ou plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête d'enregistrement (header) suivi d'un bloc de contenu d'enregistrement (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « resource » (ressource) , « request » (demande), « metadata » (metadonnés) , « revisit » (revisiter), « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audiovisuels.
+Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI, la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « resource » (ressource) , « request » (requête), « metadata » (metadonnés) , « revisit », « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
 
 
 ## Organisme de maintenance et documentation de référence
 
-Le format WARC est normalisé à l’ISO depuis 2009, avec une révision en 2017 (ISO 28500:2017, Information et documentation – Format de fichier WARC).
-La norme WARC, ainsi que le guide d’application de cette norme d'IIPC, proposent justement des moyens et des conseils pour stocker aussi les fichiers de métadonnées.
+Le format WARC est normalisé par l’ISO depuis 2009, avec une révision en 2017 ([ISO 28500:2017, Information et documentation – Format de fichier WARC](https://www.iso.org/standard/68004.html)).
 
 ## Identifiants
 
@@ -40,27 +40,27 @@ La norme WARC, ainsi que le guide d’application de cette norme d'IIPC, propose
 
 ## Caractéristiques techniques
 
-La distribution des fichiers collectés au sein des fichiers W/ARC ne correspond à aucune logique documentaire. Le robot enregistre de façon aléatoire les fichiers capturés dans les différents fichiers W/ARC disponibles jusqu'à la taille limite atteinte (défini à 1 Go pour la BnF).
-Le format est généralement gzippé. Chaque enregistrement est gzippé.
+La distribution des fichiers collectés au sein des fichiers WARC ne correspond à aucune logique documentaire. Le robot enregistre les fichiers capturés selon sa logique propre (et non inhérente au format WARC)  dans les différents fichiers WARC disponibles jusqu'à la taille limite atteinte (défini à 1 Go pour la BnF).
+Chaque enregistrement est généralement gzippé.
 
 
 ## Métadonnées internes
 
-Le WARCinfo est un champ obligatoire.
+Le WARCinfo est un champ recommandé et à la BnF, le choix a été de le rendre obligatoire.
 
-Par ailleurs la communauté NetarchiveSuite, qui réunit une dizaine de pays autour de l'archivage du web, .
-Les fichiers WARC étant des conteneurs capables de stocker n’importe quelle type de donnée – qu’il s’agisse de fichiers archivés en ligne, ou non –, les métadonnées produites pour décrire la collection ou le déroulement du crawl sont empaquetées également dans un fichier WARC dit de métadonnées. Ainsi un même format conteneur gère les données collectées et d'information et la collection de fichiers WARC se veut autosuffisante et ne fait appel à aucune donnée extérieure. 
+Les fichiers WARC étant des conteneurs capables de stocker n’importe quel type de fichier – qu’il s’agisse de fichiers archivés en ligne, ou non –, les métadonnées produites pour décrire la collection ou le déroulement de la collecte peuvent être empaquetées également dans un fichier WARC dit de métadonnées. Ainsi un même format conteneur peut gérer les données collectées et celles d'information, et la collection de fichiers WARC peut être ainsi auto-décrite.  La communauté NetarchiveSuite, qui réunit une dizaine de pays autour de l'archivage du web dont la BnF, a fait ce choix-là.
  
 
 ## Outils connus par la BnF
 
-Les outils de collecte suivants permettent de générer des WARC : Heritrix, Webrecorder. Mais il existe plusieurs outils existent aujourd'hui pour générer des WARC en dehors des robots de collecte comme Wget.
-Les fichiers WARC sont lisibles par la Wayback machine et Pyton wayback, JWat tools et Jhove.
+L'outil utilisé par la BnF pour générer des WARC est le robot de collecte Heritrix. Mais il existe d'autres outils, comme Webrecorder ou Wget qui sont également des robots de collecte, ou Warcreate (plugin de Chrome pour enregistrer une page sous forme de WARC).
+Les fichiers WARC sont lus à la BnF par la Wayback machine, les JWat tools et Jhove. Mais il existe également d'autres outils de consultation comme la Python Wayback, the WAIL.
+Une [page wikipedia](https://www.archiveteam.org/index.php?title=The_WARC_Ecosystem) recense les outils autour du format WARC.
 
 
 ## Format de métadonnées de caractérisation
 
-Afin de décrire les caractéristiques du conteneur WARC et d'agréger des informations sur les fichiers contenus (poids maximal et minimal, poids total, etc.) par format, la BnF a créé un format de métadonnées maison adapté à la description des fichiers conteneurs, [containerMD](http://bibnum.bnf.fr/containerMD-v1_1/index.html). Pour le moment limité à la description des fichiers ARC et WARC, il pourra être étendu à d'autres formats.
+Afin de décrire les caractéristiques du conteneur WARC et d'agréger des informations sur les fichiers contenus (poids maximal et minimal, poids total, etc.) par format, la BnF a créé un format de métadonnées adapté à la description des fichiers conteneurs, [containerMD](http://bibnum.bnf.fr/containerMD-v1_1/index.html). Pour le moment limité à la description des fichiers ARC et WARC, il pourra être étendu à d'autres formats.
 
 ## Usage ou présence dans les collections de la BnF
 
