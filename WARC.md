@@ -16,10 +16,10 @@ Le format WARC étend l'ancien format ARC pour mieux répondre aux besoins de co
 
 Le format WARC 1.0 a fait l'objet d'une révision en 2017 pour préciser l'utilisation de certaines informations. Outre le contenu principal actuellement enregistré, la révision prend en charge le contenu secondaire associé, comme les métadonnées attribuées, les événements de détection de doublons abrégés et les transformations ultérieures.
 
-| Format | Date | Lien |
-| :------------| :------------- |
-| WARC 1.0 | 2009 | [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html) |
-| WARC 1.1 | 2017 | [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html) |
+|  Format  |  Date  |  Lien  |
+| :------------| :-------------  |
+|  WARC 1.0  |  2009 |  [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html)  |
+|  WARC 1.1  |  2017 |  [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html)  |
 
 ## Contenu
 
