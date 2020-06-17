@@ -10,7 +10,7 @@ Ce format est utilisé par les membres d'IIPC, réunissant une cinquantaine d'in
 
 ## Relations à d'autres formats
 
-Le format WARC dérive de l'ancien format ARC et l'étend pour mieux répondre aux besoins de collecte, de préservation, d'accès et d'échange des organisations d'archivage. Le format ARC a été créé par Internet Archive en 1996 pour archiver des copies de fichiers web. WARC permet de bien différencier les différents types d'enregistrement pour plus de structuration et de lisibilité, contrairement au format ARC.
+Le format WARC dérive de l'ancien format ARC et étend son usage pour mieux répondre aux besoins de collecte, de préservation, d'accès et d'échange des organisations d'archivage. Le format ARC a été créé par Internet Archive en 1996 pour archiver des copies de fichiers web. WARC permet de bien différencier les différents types d'enregistrement pour plus de structuration et de lisibilité, contrairement au format ARC.
 
 ## Versions
 
@@ -18,19 +18,21 @@ Le format WARC 1.0 a fait l'objet d'une révision en 2017 pour préciser l'utili
 
 
 |  Format   |   Date    |   Lien    |
-| :------------| :------------- |
+| :------------| :------------- | :------- |
 |  WARC 1.0    |   2009  | [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html)   |
 |  WARC 1.1    |  2017   | [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html)   |
 
 
 ## Contenu
 
-Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI, la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource récoltée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo »   « response » (réponse), « resource » (ressource) , « request » (requête), « metadata » (metadonnés) , « revisit », « conversion » et « continuation ». Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
+Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload) ; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI (identifiant de l'enregistrement), la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource collectée (fichier). Il existe huit types d'enregistrement WARC : « warcinfo », « response » (réponse), « resource » (ressource) , « request » (requête), « metadata » (metadonnés) , « [revisit »](http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf #page=18), « conversion » et « continuation ». Chacun de ces types correspond à un résultat particulier du processus de collecte. Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
 
 
 ## Organisme de maintenance et documentation de référence
 
-Le format WARC est normalisé par l’ISO depuis 2009, avec une révision en 2017 ([ISO 28500:2017, Information et documentation – Format de fichier WARC](https://www.iso.org/standard/68004.html)).
+Le format WARC est maintenu par IIPC et normalisé par l’ISO depuis 2009, avec une révision en 2017 ([ISO 28500:2017, Information et documentation – Format de fichier WARC](https://www.iso.org/standard/68004.html)).
+IIPC propose de la [documentation supplémentaire](https://iipc.github.io/warc-specifications/guidelines/warc-implementation-guidelines/) pour implémenter le WARC.
+
 
 ## Identifiants
 
@@ -42,21 +44,23 @@ Le format WARC est normalisé par l’ISO depuis 2009, avec une révision en 201
 
 ## Caractéristiques techniques
 
-La distribution des fichiers collectés au sein des fichiers WARC ne correspond à aucune logique documentaire. Le robot enregistre les fichiers capturés selon sa logique propre (et non inhérente au format WARC)  dans les différents fichiers WARC disponibles jusqu'à la taille limite atteinte (défini à 1 Go pour la BnF).
-Chaque enregistrement est généralement gzippé.
+La distribution des fichiers collectés au sein des fichiers WARC ne correspond à aucune logique documentaire. Le robot enregistre les fichiers capturés selon sa logique propre (et non inhérente au format WARC)  dans les différents fichiers WARC disponibles jusqu'à la taille limite atteinte (définie à 1 Go pour la BnF).
+Le WARC est conçu pour être produit et consommé en flux avec des enregistrements concaténés. Un WARC peut être compressé en gzip et par ailleurs du fait du flux de production du warc (http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=28)
 
 
 ## Métadonnées internes
 
 Le WARCinfo est un champ recommandé et à la BnF, le choix a été de le rendre obligatoire.
 
-Les fichiers WARC étant des conteneurs capables de stocker n’importe quel type de fichier – qu’il s’agisse de fichiers archivés en ligne, ou non –, les métadonnées produites pour décrire la collection ou le déroulement de la collecte peuvent être empaquetées également dans un fichier WARC dit de métadonnées. Ainsi un même format conteneur peut gérer les données collectées et celles d'information, et la collection de fichiers WARC peut être ainsi auto-décrite.  La communauté NetarchiveSuite, qui réunit une dizaine de pays autour de l'archivage du web dont la BnF, a fait ce choix-là.
+Les fichiers WARC étant des conteneurs capables de stocker n’importe quel type de fichier – qu’il s’agisse de fichiers archivés en ligne, ou non –, les métadonnées produites pour décrire la collection ou le déroulement de la collecte peuvent être empaquetées également dans un fichier WARC dit de métadonnées. Ainsi un même format conteneur peut gérer les données collectées et celles documentant la collecte, et la collection de fichiers WARC peut être ainsi auto-décrite.  La communauté NetarchiveSuite, qui réunit une dizaine de pays autour de l'archivage du web dont la BnF, a fait ce choix-là.
  
 
 ## Outils connus par la BnF
 
 L'outil utilisé par la BnF pour générer des WARC est le robot de collecte Heritrix. Mais il existe d'autres outils, comme Webrecorder ou Wget qui sont également des robots de collecte, ou Warcreate (plugin de Chrome pour enregistrer une page sous forme de WARC).
+
 Les fichiers WARC sont lus à la BnF par la Wayback machine, les JWat tools et Jhove. Mais il existe également d'autres outils de consultation comme la Python Wayback, the WAIL.
+
 Une [page wikipedia](https://www.archiveteam.org/index.php?title=The_WARC_Ecosystem) recense les outils autour du format WARC.
 
 
