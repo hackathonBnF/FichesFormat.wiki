@@ -10,7 +10,7 @@ Ce format est utilisé par les membres d'IIPC, réunissant une cinquantaine d'in
 
 ## Relations à d'autres formats
 
-Le format WARC étend l'ancien format ARC pour mieux répondre aux besoins de collecte, de préservation, d'accès et d'échange des organisations d'archivage. Le format ARC a été créé par Internet Archive en 1996 pour archiver des copies de fichiers web. WARC permet de bien différencier les différents types d'enregistrement pour plus de structuration et de lisibilité, contrairement au format ARC.
+Le format WARC dérive de l'ancien format ARC et l'étend pour mieux répondre aux besoins de collecte, de préservation, d'accès et d'échange des organisations d'archivage. Le format ARC a été créé par Internet Archive en 1996 pour archiver des copies de fichiers web. WARC permet de bien différencier les différents types d'enregistrement pour plus de structuration et de lisibilité, contrairement au format ARC.
 
 ## Versions
 
