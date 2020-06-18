@@ -17,8 +17,8 @@ Le format WARC dérive de l'ancien format ARC et étend son usage pour mieux ré
 Le format WARC 1.0 a fait l'objet d'une révision en 2017 pour préciser l'utilisation de certaines informations. Outre le contenu principal actuellement enregistré, la révision prend en charge le contenu secondaire associé, comme les métadonnées attribuées, les événements de détection de doublons abrégés et les transformations ultérieures.
 
 
-|  Format   |   Date    |   Lien    |
-| :------------| :------------- | :------- |
+|  Format      |   Date  |   Lien                                                         |
+| :------------| :------ | :------------------------------------------------------------- |
 |  WARC 1.0    |   2009  | [ISO 28500:2009](https://www.iso.org/fr/standard/44717.html)   |
 |  WARC 1.1    |  2017   | [ISO 28500:2017](https://www.iso.org/fr/standard/68004.html)   |
 
@@ -36,16 +36,26 @@ IIPC propose de la [documentation supplémentaire](https://iipc.github.io/warc-s
 
 ## Identifiants
 
-|  Registre   |   Identifiant    |
-| :------------| :------------- |
-| Wikidata   |     [Q7978505](https://www.wikidata.org/wiki/Q7978505)    |
-|   Bibliothèque du Congrès  |    [fdd000236](http://www.loc.gov/preservation/digital/formats/fdd/fdd000236.shtml)   |
-| PRONOM        |   WARC 1.0 [fmt/289](https://www.nationalarchives.gov.uk/pronom/fmt/289)<br />WARC 1.1 [fmt/1281](https://www.nationalarchives.gov.uk/pronom/fmt/1281)     |
+|  Registre                |   Identifiant                                                                      |
+| :----------------------- | :--------------------------------------------------------------------------------- |
+| Wikidata                 | [Q7978505](https://www.wikidata.org/wiki/Q7978505)                                 |
+| Bibliothèque du Congrès  | [fdd000236](http://www.loc.gov/preservation/digital/formats/fdd/fdd000236.shtml)   |
+| PRONOM                   | WARC 1.0 [fmt/289](https://www.nationalarchives.gov.uk/pronom/fmt/289)<br />WARC 1.1 [fmt/1281](https://www.nationalarchives.gov.uk/pronom/fmt/1281)     |
 
 ## Caractéristiques techniques
 
-La distribution des fichiers collectés au sein des fichiers WARC ne correspond à aucune logique documentaire. Le robot enregistre les fichiers capturés selon sa logique propre (et non inhérente au format WARC)  dans les différents fichiers WARC disponibles jusqu'à la taille limite atteinte (définie à 1 Go pour la BnF).
-Le WARC est conçu pour être produit et consommé en flux avec des enregistrements concaténés. Un WARC peut être compressé en gzip et par ailleurs du fait du flux de production du warc (http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=28)
+La distribution des fichiers collectés au sein des fichiers WARC ne correspond à aucune logique documentaire. Le robot enregistre les fichiers capturés selon sa logique propre (et non inhérente au format WARC) dans les différents fichiers WARC disponibles jusqu'à la taille limite atteinte (définie à 1&nbsp;Go pour la BnF).
+Le WARC est conçu pour être produit et consommé en flux avec des enregistrements concaténés.
+
+Le format WARC ne définit pas de compression interne. Cependant la compression au format GZIP avec la méthode «&#x202F;deflate&#x202F;» est recommandée. Dans une logique de production et consommation en flux la norme nous indique:
+> Comme spécifié à la section&nbsp;2.2 de la spécification GZIP (voir&nbsp;[RFC 1952]), un fichier GZIP valide consiste en n'importe quel nombre de «&#x202F;membres&#x202F;» GZIP, chacun compressé indépendamment.
+> 
+> Lorsque cela est possible, cette propriété devrait être exploitée pour compresser chaque enregistrement d'un fichier WARC indépendamment. Cela résulte en un fichier GZIP valide dont les sections (produites enregistrement par enregistrement) sont par elles-mêmes des fichiers GZIP valides.
+> 
+> Les indexes externes au contenu du fichier WARC peuvent alors être utilisés pour enregistrer la position de départ de chaque enregistrement dans le fichier GZIP, permettant des accès aléatoires aux enregistrements individuels sans requérir la décompression de tous les enregistrements précédent. 
+> 
+> Notons que l'application d'une telle méthode ne produit aucun changement dans le contenu non compressé d'un enregistrement WARC individuel.
+> <footer><cite>Annexe&nbsp;D.2, <a href="http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=29">page&nbsp;29</a>
 
 
 ## Métadonnées internes
