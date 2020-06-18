@@ -24,10 +24,11 @@ Fiches format
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-validée-success)
 * Image animée
-  * [DNxHD](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [H.264 (codec)](H.264) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Apple ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
+  * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [H.264 (codec)](H.264) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Correspondance
