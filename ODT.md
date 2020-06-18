@@ -9,9 +9,16 @@ Ce format est reconnu par la plupart des logiciels libres d'édition bureautique
 En France, le format OpenDocument est le seul format recommandé comme format bureautique par le référentiel général d'interopérabilité depuis sa version 2.0 validé le 20 avril 2016.
 
 ## Relations à d’autres formats
-Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu et ZIP pour le conteneur.
 
-## Versions
+Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: Office Open XML, également norme ISO.
+
+Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
+
+## Organisme de maintenance, documentation de référence et versions
+Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 (https://www.iso.org/standard/43485.html).
+
+Il s'agit de la norme [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
+
 L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
 |Version|Date OASIS|Date ISO   |
@@ -22,12 +29,9 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 |1.3    |25/12/2019|N/A        |
 
 ## Contenu
-Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
 
-## Organisme de maintenance et documentation de référence
-Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 (https://www.iso.org/standard/43485.html).
 
-Il s'agit de la norme [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
+
 
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
@@ -41,6 +45,23 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+
+Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
+* un simple fichier XML dit «&nbsp;à plat&nbsp;», n'est pas toujours reconnu par les éditeurs (tels que Microsoft Office 2007 à 2013)&#x202F;;
+* une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images.
+
+À sa racine, un fichier ODT présente plusieurs fichiers XML&nbsp;:
+* content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
+* meta.xml&nbsp;: les métadonnées associées au document&#x202F;;
+* settings.xml&nbsp;: des paramètres destinés à l'application pour éditer le document&#x202F;;
+* style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document&#x202F;;
+* META-INF/manifest.xml&nbsp;: liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement,
+un fichier texte&nbsp;:
+* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text),
+une imagette&nbsp;:
+* Thumbnails/thumbnail.png&nbsp;: afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8bit non entrelacé avec transparence alpha,
+éventuellement des images&nbsp;:
+* Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
 
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
