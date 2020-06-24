@@ -5,7 +5,7 @@ Fiches format
 * Images fixes
   * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [JPEG File Interchange Format (JPEG)](JFIF_JPEG) ![Statut](https://img.shields.io/badge/-à_valider-blue)
-  * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-validée-success)
 * Contenu textuel
   * Texte numérisé
     * Structuration physique (reconnaissance des caractères)
@@ -14,7 +14,7 @@ Fiches format
       * [XML-METS](METS)  ![Statut](https://img.shields.io/badge/-validée-success)
   * Texte nativement numérique, formats de publication
     * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-à_valider-blue)
     * [DTBook (DAISY XML)](DTBook-(DAISY-XML))  ![Statut](https://img.shields.io/badge/-validée-success)
  * Texte nativement numérique, formats de production
     * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
