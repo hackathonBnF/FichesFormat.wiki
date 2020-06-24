@@ -1,4 +1,4 @@
-# TIFF ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# TIFF ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section "Caractéristiques techniques" ci-dessous](#Caractéristiques)) sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
@@ -36,21 +36,23 @@ La spécification TIFF définit un ensemble de fonctionnalités minimales que to
 
 _Note : pour les images bitonales (noir et blanc), la BnF a utilisé dans les décennies passées la compression CCITT groupe 4, très efficace. La numérisation en noir et blanc n'étant plus d'actualité, on ne devrait rencontrer cette compression que dans des données anciennes._
 
-* **la variante multi-pages** permettant d'embarquer plusieurs images (nommées « IFD » pour _Image File Directory_ par le standard) dans le même fichier. Les outils logiciels prenant en charge uniquement la version « baseline » ne sont pas tenus de traiter les images suivant la première ; certains rencontrent des difficultés pour afficher les fichiers multi-pages. Ces données images successives peuvent avoir des contenus différents ou être des représentations alternatives d'un même contenu : ainsi la sortie TIFF de certains matériels de numérisation comprenait-elle un second IFD qui était une version en basse définition du premier IFD, destiné à être utilisé comme vignette.
+* **la variante multi-pages** permettant d'embarquer plusieurs images (nommées « IFD » pour _Image File Directory_ par le standard) dans le même fichier. Les outils logiciels prenant en charge uniquement la version « baseline » ne sont pas tenus de traiter les images suivant la première ; certains rencontrent des difficultés pour afficher les fichiers multi-pages. Ces données images successives peuvent avoir des contenus différents ou être des représentations alternatives d'un même contenu : ainsi la sortie TIFF de certains matériels de numérisation comprend-elle un second IFD qui était une version en basse définition du premier, destiné à être utilisé comme vignette.
 
 La complexité et la transparence du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
 
 ## Métadonnées internes
 
-Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux « tags TIFF » et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
+Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). Le [site _Aware Systems_](https://www.awaresystems.be/imaging/tiff/tifftags.html) est la référence sur les tags TIFF, y compris sur ceux propriétaires.
+
+La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux « tags TIFF » et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
 En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
 ## Outils
 * Pour la consultation, les principaux logiciels de traitement image le gèrent correctement (XnView, IrfanView, Photoshop, Gimp, ImageMagick, etc.).
 * Pour la manipulation et la conversion, la bibliothèque logicielle open source [LibTIFF](http://www.simplesystems.org/libtiff/) est complète et maintenue.  
 * Pour la caractérisation, l'outil [JHOVE](http://jhove.openpreservation.org/) est utilisé à la BnF et prend en charge l'extraction du profil ICC à partir de sa version 1.18. On peut également citer d'autres outils permettant d'extraire certaines métadonnées : [Apache Tika](https://tika.apache.org/) et [Exiftool](https://exiftool.org/).
-* Pour la validation, JHOVE dispose d'un module de validation TIFF, mais celui-ci ne s'avère pas capable de repérer des fichiers tronqués. L'outil [KOST-Val](https://kost-ceco.ch/cms/kost-val-2.html), développé par le [CECO (Centre de coordination pour l'archivage à long terme de documents électroniques)](https://kost-ceco.ch/cms/bienvenue.html) embarque Jhove et permet d'ajouter des contrôles supplémentaires sur les caractéristiques (compression, modèle couleur, etc.) des fichiers TIFF.
-* Pour la consultation des tags TIFF, il existe l'outil [AsTIFFTagViewer](https://www.awaresystems.be/imaging/tiff/astifftagviewer.html).
+* Pour la validation, JHOVE dispose d'un module de validation TIFF, mais celui-ci ne s'avère pas capable de repérer des fichiers tronqués. Dans le cadre du [projet européen PREFORMA](http://www.preforma-project.eu/), un profil d'application restreint aux fonctionnalités considérées comme durables a été développé : TI/A. L'outil [DPF Manager](http://dpfmanager.org/) permet notamment de vérifier la conformité d'un fichier TIFF aux exigences TI/A. Néanmoins, le niveau de maintenance de cet outil reste, actuellement (juin 2020) incertain.
+* Pour la consultation des tags TIFF, il existe l'outil [AsTIFFTagViewer](https://www.awaresystems.be/imaging/tiff/astifftagviewer.html). Une composante de la bibliothèque LibTIFF, [TIFFINFO](http://www.simplesystems.org/libtiff/man/tiffinfo.1.html) permet également de récupérer des informations sur un fichier TIFF ; elle fonctionne en ligne de commande.
 
 ## Format de métadonnées de caractérisation
 L'outil [`Jhove`](http://jhove.openpreservation.org/) fournit un rapport technique complet incluant des métadonnées techniques pour les images au format [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/).
