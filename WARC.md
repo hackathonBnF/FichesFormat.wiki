@@ -67,9 +67,9 @@ Les fichiers WARC étant des conteneurs capables de stocker n’importe quel typ
 
 ## Outils connus par la BnF
 
-L'outil utilisé par la BnF pour générer des WARC est le robot de collecte Heritrix. Mais il existe d'autres outils, comme Webrecorder ou Wget qui sont également des robots de collecte, ou Warcreate (plugin de Chrome pour enregistrer une page sous forme de WARC).
+L'outil utilisé par la BnF pour générer des WARC est le robot de collecte [Heritrix](https://github.com/internetarchive/heritrix3/wiki). Mais il existe d'autres outils, comme [Webrecorder](https://webrecorder.net/) ou Wget qui sont également des robots de collecte, ou [Warcreate](https://warcreate.com/) (plugin de Chrome pour enregistrer une page sous forme de WARC).
 
-Les fichiers WARC sont lus à la BnF par la Wayback machine, les JWat tools et Jhove. Mais il existe également d'autres outils de consultation comme la Python Wayback, the WAIL.
+Les fichiers WARC sont lus à la BnF par la [Wayback machine](https://github.com/iipc/openwayback/wiki), les [JWat tools](https://sbforge.org/display/JWAT/JWAT) et [Jhove](https://jhove.openpreservation.org/). Mais il existe également d'autres outils de consultation comme la [Python Wayback](https://pypi.org/project/pywb/), the [WAIL](https://machawk1.github.io/wail/).
 
 Une [page wiki](https://www.archiveteam.org/index.php?title=The_WARC_Ecosystem) recense les outils autour du format WARC.
 
