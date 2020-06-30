@@ -47,7 +47,7 @@ Le W3C semble satisfait de la maturité du format dans sa version actuelle, et e
 Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ». 
 
 ## Contenu
-EPUB 3 peut intégrer les formats suivants :
+EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://www.w3.org/publishing/epub32/epub-spec.html#sec-core-media-types) :
 - images : GIF, [JPEG](JFIF_JPEG), PNG, SVG
 - audio : [MPEG-1/2 layer III](MP3), [MPEG-4](H.264)
 - video : MPEG-4
@@ -72,7 +72,7 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 
 ## Caractéristiques techniques
-Une publication EPUB peut-être [tatouée numériquement](https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique) afin d'être rendue traçable, ou verrouillée par un DRM ([Digital Rights Management](https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques)), qui consiste en un chiffrement complet de son contenu opéré à la volée au moment du téléchargement depuis un site web marchand.
+Une publication EPUB peut-être [tatouée numériquement](https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique) afin d'être rendue traçable, ou verrouillée par un DRM ([Digital Rights Management](https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques)), qui consiste en un **chiffrement complet** de son contenu opéré à la volée au moment du téléchargement depuis un site web.
 
 Si le verrou ACS4 d'Adobe a fait l'objet d'une adoption massive par les éditeurs français dès 2010, le consensus s'est inversé ces dernières années, et ACS4 cristallise aujourd'hui les reproches de nombreux acteurs de la chaîne du livre numérique, libraires et bibliothèques notamment : parcours de premier achat complexe, problèmes techniques liés au chiffrement, centralisation des données personnelles des usagers, coût transactionnel et coût unitaire élevés, incompatibilité avec l'accessibilité des contenus...
 
@@ -90,7 +90,7 @@ Méritent, à notre sens, d'être signalés :
 - **Sigil**, comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
 - **Thorium**, comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
 
-Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.2. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
+Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
 
 On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : **Ace**, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace)).
 
