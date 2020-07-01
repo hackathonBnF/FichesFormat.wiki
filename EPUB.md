@@ -53,7 +53,7 @@ EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://ww
 - video : MPEG-4
 - Fonts : TTF, OTF, WOFF, WOFF2
 
-Il est à noter qu'EPUB 3 laisse la porte ouverte à l'intégration d'autres formats, à la condition du signalement explicite, dans le fichier OPF, du fichier de remplacement en cas de non prise en charge par le système de lecture (mécanisme du _Manifest Fallback_).
+Il est à noter qu'EPUB 3 laisse la porte ouverte à l'intégration d'autres formats, à la condition du signalement explicite, dans le fichier « .opf », du fichier de remplacement en cas de non prise en charge par le système de lecture (mécanisme du _Manifest Fallback_).
 
 ## Organisme de maintenance et documentation de référence
 Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le document _EPUB 3.2 W3C Community Group Final Report_ ([https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
