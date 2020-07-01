@@ -52,6 +52,7 @@ EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://ww
 - audio : [MPEG-1/2 layer III](MP3), [MPEG-4](H.264)
 - video : MPEG-4
 - Fonts : TTF, OTF, WOFF, WOFF2
+
 Il est à noter qu'EPUB 3 laisse la porte ouverte à l'intégration d'autres formats, à la condition du signalement explicite, dans le fichier OPF, du fichier de remplacement en cas de non prise en charge par le système de lecture (mécanisme du _Manifest Fallback_).
 
 ## Organisme de maintenance et documentation de référence
