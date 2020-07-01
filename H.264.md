@@ -1,24 +1,32 @@
-# H.264 / MPEG-4 AVC ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# H.264 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-H.264 ou MPEG-4 AVC (*Advanced Video Coding*), ou MPEG-4 Part 10 est un codec ouvert de compression vidéo avec perte développé conjointement par l'ISO/CEI Moving Picture Experts Group (MPEG) ainsi que l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG) et est le produit d'un effort de partenariat connu sous le nom Joint Video Team (JVT). La technologie employée est aussi connue sous le nom AVC, pour Advanced Video Coding. Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). La première version de la norme a été approuvée en mai 2003 et la plus récente date de mai 2019.
+H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part 10" est un codec ouvert de compression vidéo avec perte développé par le Joint Video Team (JVT), groupe de travail issu de l'ISO/CEI Moving Picture Experts Group (MPEG) et de l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG). La première version de la norme a été approuvée en mai 2003 et a été régulièrement révisée avec l'ajout d'extensions jusqu'à mai 2019. Ce codec vise obtenir un bon ratio entre la qualité et des débits limités, tout en conservant un niveau de complexité limité. La variété de ses profils lui permet de répondre à des usages différents, avec des résolutions variables.
+
+Bien que documenté, le format MPEG-4 est protégé par un ensemble de brevets déposés par différents organismes. Son usage commercial est donc conditionné au paiement d'une redevance auprès de MPEG LA, société de gestion de ces brevets.
 
 À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque ((MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
 Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et de systèmes (diffusion télévision numérique, VOD, Blu-ray, streaming RTP/IP, et systèmes de téléphonie).
- 
+
+_Où mettre cette phrase ?_ Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). 
+
 En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions ont pour but de prendre en charge une précision de quantification accrue (ajout des codages 10-bit et 12-bit) et une meilleure définition de la chrominance (ajout des structures de quantification YUV 4:2:2 et YUV 4:4:4) et visent des applications professionnelles (post-production, tournage). 
 Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition, ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs). 
 
 ## Sociabilité
 
+H.264 est un des codecs vidéo les plus répandus auprès du grand public et des professionnels de la vidéo ([le rapport _Video Developer Report_ de 2019](https://go.bitmovin.com/video-developer-report-2019) estime à 91% le pourcentage de développeurs l'utilisant). Il s'agit du format majoritaire utilisé pour la production de disques Blu-Ray et est également très couramment utilisé par les plates-formes de diffusion vidéo en ligne (Netflix, Amazon Prime, Youtube, etc.).
+
 ## Relations à d’autres formats
-Schématiquement, le codec H.264 est précédé par H.263, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéo de haute qualité. Ces standards ont un périmètre à peu près équivalent.
+~~Schématiquement, le codec H.264 est précédé par H.263, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéo de haute qualité. Ces standards ont un périmètre à peu près équivalent.~~
+
+Ce codec ne doit pas être confondu avec le MPEG-4 part 2.
 
 ## Versions
-Le standard inclut sept ensembles de profils, chacun ciblant une classe d'applications précise, et sont classés par niveau de qualité croissant :
-* **Baseline Profile (BP)** : principalement pour les applications à bas-coût qui utilisent peu de ressources, ce profil est très utilisé dans les applications mobiles et de visioconférence.
+Le standard définit sept ensembles de profils, chacun déterminé par un usage précis. Ils sont ci-dessous classés par niveau de qualité croissant :
+* **Baseline Profile (BP)** : principalement pour les applications à bas coût qui utilisent peu de ressources, ce profil est très utilisé dans les applications mobiles et de visioconférence.
 * **Main Profile (MP)** : à l'origine, prévu pour les applications grand public de diffusion et de stockage, ce profil a perdu de l'importance quand le profil High a été ajouté avec le même objectif.
 * **Extended Profile (XP)** : prévu pour la diffusion en flux (streaming) des vidéos, ce profil a des capacités de robustesse à la perte de données et de changement de flux.
-* **High Profile (HiP)** : le profil principal pour la diffusion et le stockage sur disque, en particulier pour la télévision haute définition (HD DVD, Blu-ray, TNT).
+* **High Profile (HiP)** : prévu pour la diffusion et le stockage sur disque, en particulier pour la télévision haute définition (HD DVD, Blu-ray, TNT), il s'agit du profil de loin le plus couramment utilisé.
 * **High 10 Profile (Hi10P)** : ce profil va au-delà des applications grand public et s'appuie sur le profil High — ajoutant jusqu'à 10 bits de précision par pixel.
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
 * **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
@@ -48,8 +56,14 @@ L'extension 3D-AVC a permis d'ajouter deux autres profils :
 
 ## Contenu
 
+Il existe un lien structurel entre le format conteneur MPEG-4 et le codec H.264 : le premier est normalisé dans la partie 14 de la norme MPEG-4 (elle-même basée sur la partie 12 : "Format ISO de base pour les fichiers médias"), le second dans la partie 10.
+
+Le codec H.264 supporte des résolutions allant jusqu'à la 8K.
+
 ## Organisme de maintenance et documentation de référence
 Développé par le _Motion Picture Experts Group_ (MPEG), le codec H.264 a pour organisme de maintenance l'Union internationale des télécommunications (UIT-T). Le standard a été porté à l'ISO : il s'agit de la norme ISO/IEC 14496-10 "Technologies de l'information — Codage des objets audiovisuels — Partie 10: Codage visuel avancé".
+
+Une partie (?) de la norme MPEG-4 est disponible sur le site https://mpeg.chiariglione.org/standards/mpeg-4.
 
 ## Identifiants
 
@@ -62,6 +76,8 @@ Développé par le _Motion Picture Experts Group_ (MPEG), le codec H.264 a pour 
 _Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entrée succincte et, de leur propre aveu, insuffisante, sur MPEG-4](https://www.nationalarchives.gov.uk/pronom/fmt/199)._
 
 ## Caractéristiques techniques
+
+Si la méthode de compression majoritairement utilisée pour encoder en H.264 est avec pertes, il est également possible de compresser sans pertes tout ou partie des zones d'image.
 
 Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser plus efficacement les vidéos que les normes précédentes, et de fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
 Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
@@ -93,13 +109,12 @@ Différents niveaux (*levels*) sont des limitations sur un certain nombre de par
 |**6.1** |8355840|139264|480 Mbit/s ||||2048×1536@300 4096×2160@240 8192×4320@60 |
 |**6.2** |16711680|139264|800 Mbit/s ||||4096x2304@300 8192×4320@120 |
 
-
-
-
 ## Métadonnées internes
 
 
 ## Outils
+
+_Attention, les décodeurs ne traitent pas nécessairement tous les profils listés ci-dessus._
 
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
