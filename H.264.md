@@ -4,7 +4,7 @@ H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part
 
 Bien que documenté, le format MPEG-4 est protégé par un ensemble de brevets déposés par différents organismes. Son usage commercial est donc conditionné au paiement d'une redevance auprès de MPEG LA, société de gestion de ces brevets.
 
-À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque ((MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
+À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque (MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
 Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et de systèmes (diffusion télévision numérique, VOD, Blu-ray, streaming RTP/IP, et systèmes de téléphonie).
 
 _Où mettre cette phrase ?_ Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). 
@@ -77,7 +77,7 @@ _Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entr�
 
 ## Caractéristiques techniques
 
-**Compacité :** les méthodes de compression mises en oeuvre par H.264 sont efficaces, et permettent, à qualité égale, de limiter le débit par rapport à MPEG-2 H.262, autorisant ainsi l'échange de vidéo haute définition. On notera que si la méthode de compression très majoritairement utilisée pour encoder en H.264 est avec pertes, il est également possible de compresser sans pertes tout ou partie des zones d'image.
+**Compacité :** les méthodes de compression mises en œuvre par H.264 sont efficaces, et permettent, à qualité égale, de limiter le débit par rapport à MPEG-2 H.262, autorisant ainsi l'échange de vidéo haute définition. On notera que si la méthode de compression très majoritairement utilisée pour encoder en H.264 est avec pertes, il est également possible de compresser sans pertes tout ou partie des zones d'image.
 
 Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser plus efficacement les vidéos que les normes précédentes, et de fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
 Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
@@ -115,6 +115,8 @@ Différents niveaux (*levels*) sont des limitations sur un certain nombre de par
 ## Outils
 
 _Attention, les décodeurs ne traitent pas nécessairement tous les profils listés ci-dessus._
+
+Un outil de manipulation et de transcodage est [`ffmpeg`](https://ffmpeg.org).
 
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
