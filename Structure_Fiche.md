@@ -8,11 +8,14 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut (ouvert, c'est-à-dire **documenté** et **libre d'utilisation**, ou propriétaire).
+Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut (ouvert, c'est-à-dire **documenté** et **libre d'utilisation**, ou propriétaire). On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format. 
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
-Si le format est une extension, une restriction ou s’inspire simplement d’un autre format.
+On précise ici
+- si le format est une extension, une restriction ou s’inspire simplement d’un autre format,
+- dans le cas d'un codec, s'il a une relation particulière avec un format conteneur donné,
+- si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
 S’il a différentes versions ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** du format.
 ## Contenu
