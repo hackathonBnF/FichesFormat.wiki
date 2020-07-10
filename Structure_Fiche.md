@@ -8,7 +8,7 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format.
+Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut (ouvert, c'est-à-dire **documenté** et **libre d'utilisation**, ou propriétaire).
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
