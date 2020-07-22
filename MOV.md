@@ -23,13 +23,13 @@ Selon les cas, on parlera de QuickTime Video (ou movies), de QuickTime Audio ou 
 
 ## Versions
 
-Il semble exister principalement 2 versions du format :
-* la version [_classique_](https://developer.apple.com/standards/classic-quicktime/) qui date de 2001
+Les spécifications de 2 versions du format ont été rendues publiques par Apple:
+* la version [classique](https://developer.apple.com/standards/classic-quicktime/) qui date de 2001
 * une version plus [moderne](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html#//apple_ref/doc/uid/TP40000939-CH202-TPXREF101) mise à jour en 2012
 
 ## Contenu
 
-Les données video, audio, image ou texte sont embarqués dans des _atomes_ qui sont chacun identifiés par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mjpg` pour du Motion-JPEG).
+Les données video, audio, image ou texte sont embarqués dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mjpg` pour du Motion-JPEG).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -47,7 +47,7 @@ La documentation accessible est en ligne sur leur site. Voir la section [#Versio
 
 ## Caractéristiques techniques
 Un fichier au format MOV est constitué d'un arbre d'atomes qui décrivent les différentes parties du fichier.
-Certains atomes embarquent du contenu tandis que d'autres servent à hébergent des métadonnées techniques ou descriptives.
+Certains atomes embarquent du contenu tandis que d'autres servent à héberger des métadonnées techniques ou descriptives.
 Chaque atome possède un type qui permet d'identifier le contenu qu'il embarque.
 
 Par exemple, un [fichier video](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html#//apple_ref/doc/uid/TP40000939-CH204-SW1) au format MOV a un atome principal typé `moov` qui va faire référence à des atomes techniques (par exemple, un profile `prfl`) et des atomes de pistes (`trak`) qui vont porter les données.
@@ -56,9 +56,9 @@ Par exemple, un [fichier video](https://developer.apple.com/library/archive/docu
 
 Les métadonnées sont portées par des atomes particuliers, typés `meta`. 
 
-La liste des clés utilisés par Le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toiutes ces clés commencent par le préfixe `com.apple.quicktime.`
+La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime.`
 
-L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) explicite par exemple comment sont mappés les métadonnées d'autes formats vers le format MOV.
+L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) explicite par exemple comment sont mappés les métadonnées d'autres formats vers le format MOV.
 
 ## Outils
 
