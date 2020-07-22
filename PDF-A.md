@@ -62,4 +62,4 @@ L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
 
 ## Format(s) de métadonnées techniques 
-Format recommandé : [XMP](XMP), [documentMD](http://www.fcla.edu/dls/md/docmd.xsd) ?
+Format recommandé : [XMP](XMP)
