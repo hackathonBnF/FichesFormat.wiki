@@ -1,5 +1,5 @@
 
-EPUB ![Statut](https://img.shields.io/badge/-à_valider-blue)
+EPUB ![Statut](https://img.shields.io/badge/-validée-success)
 =============
 
 ## Description
