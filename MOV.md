@@ -29,7 +29,7 @@ Les spécifications de 2 versions du format ont été rendues publiques par Appl
 
 ## Contenu
 
-Les données video, audio, image ou texte sont embarqués dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mjpg` pour du Motion-JPEG).
+Les données video, audio, image ou texte sont embarquées dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mjpg` pour du Motion-JPEG).
 
 ## Organisme de maintenance et documentation de référence
 
