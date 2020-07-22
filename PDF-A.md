@@ -19,19 +19,19 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 ## Contenu
 Le PDF/A ne peut contenir que du texte ou des images.
 
-Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier et les métadonnées au format XMP sont impératives.
-Enfin, le cryptage est interdit.
+Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier, et les métadonnées au format XMP sont impératives.
+Enfin, le chiffrement est interdit.
 
 Apport de la version PDF/A-2 :
-- format d'image JPEG2000 (introduite en PDF 1.5)
+- format d'image JPEG2000 (introduit en PDF 1.5)
 - gestion de la transparence
 - possibilité de signature au format PAdES
 - possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux
 
 Apport de la version PDF/A-3 :
-- possibilité d'inclure n'importe quel fichier (l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...)
+- possibilité d'inclure n'importe quel fichier, l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...
 
-Du fait du caractère restrictif du PDF/A, le choix de la version a utilisé est directement lié au contenu que l'on cherche à porter. Une vérification après génération est donc fortement conseillée pour vérifier qu'aucun élément n'a été supprimé ou mal représenté.
+Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter. Une vérification après génération est donc fortement conseillée pour s'assurer qu'aucun élément n'a été supprimé ou mal représenté.
 
 ## Identifiants
 
@@ -53,9 +53,9 @@ Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Ve
 La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
 
 ## Outils
-Pour la production, les outils bureautiques (en particulier, Microsoft Word 2012 et plus et LibreOffice Writer 6 et plus) sont en mesure de générer un PDF/A, moyennant une configuration de l'interface d'Enregistrement.
+Pour la production, les outils bureautiques (en particulier, Microsoft Word à partir de 2012, et LibreOffice Writer à partir de la version 6) sont en mesure de générer un PDF/A, moyennant une configuration lors de l'Enregistrement.
 
-L'outil de lecture, Acrobat Reader, sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP) par une bannière.
+L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière.
 
 * [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
 * [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format et une détection du profil PDF/A
