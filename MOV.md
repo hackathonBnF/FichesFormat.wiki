@@ -73,6 +73,6 @@ L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion
 **MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
 
 ## Usage ou présence dans les collections de la BnF
-Quelques exemples existent dans le cadre de don numérique, actuellement dans le Système Audiovisuel de la BnF.
+Quelques exemples existent dans le cadre de dons numériques, actuellement dans le Système Audiovisuel de la BnF.
 
 Des partenaires de la BnF (Centre Pompidou Virtuel ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
