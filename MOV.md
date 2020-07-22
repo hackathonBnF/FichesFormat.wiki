@@ -9,7 +9,7 @@ Ce format a servi de base pour le format conteneur MPEG-4.
 
 ## Sociabilité
 
-C'est un format propriétaire. Il reste répandu dans la communauté des utilisateurs d'Apple (qui comprend en particulier les producteurs de vidéo).
+C'est un format propriétaire. Il reste répandu dans la communauté des utilisateurs Apple (qui comprend en particulier les producteurs de vidéo).
 
 Il tend, en particulier pour la diffusion, à être remplacé par le MPEG-4 qui est plus universel.
 
