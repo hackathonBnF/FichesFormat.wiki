@@ -10,6 +10,8 @@ Il est de ce fait très largement géré par les logiciels de streaming audio, m
 
 Il est utilisé comme format de diffusion majoritaire pour les livres audio sur support optique et téléchargment.
 ## Contenu
+Le format MP3 est une simple concaténation de _frames_ audio, éventuellement suivies de métadonnées ID3v1 ou d'un en-tête ID3v2. Une extension non officielle Xing a défini un en-tête, situé dans une _frame_ initiale destiné à porter des métadonnées techniques sur les _frames_ audio (nombre, longueur, etc.).
+
 Les données audio MP3 ont des fréquences d’échantillonnage de 32 kHz, 44,1 kHz ou 48 kHz avec un nombre de canaux audio de 1 à 6. Un fichier MP3 peut être mono, double mono, stéréo, joint stéréo ou multicanal (MP3 Surround). Les canaux peuvent être groupés (cas du joint stéréo et du multicanal 5.1 surround) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 8 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
 Le taux de compression varie en fonction du débit binaire (_bitrate_) choisi : plus ce dernier est bas, plus le taux de compression est élevé et plus le signal est altéré. Ce format de compression avec perte utilise différentes méthodes : algorithmes de regroupements de données identiques, filtrage des hautes fréquences, application d’une courbe en fonction de l’audition humaine, suppression de signaux quasiment inaudibles et utilisation d’un modèle psycho-acoustique de compression (« effet de masque »).
