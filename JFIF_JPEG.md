@@ -16,7 +16,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | :------------| :------------- |
 | Wikidata   |     [Q26329975](https://www.wikidata.org/wiki/Q26329975)    |
 |   Bibliothèque du Congrès  |    [fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)   |
-| PRONOM        |   [fmt/42](https://www.nationalarchives.gov.uk/PRONOM/fmt/42) (version 1.00), [fmt/43](https://www.nationalarchives.gov.uk/PRONOM/fmt/43) (version 1.01), [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44)     | (version 1.02)
+| PRONOM        |   [fmt/42](https://www.nationalarchives.gov.uk/PRONOM/fmt/42) (version 1.00), [fmt/43](https://www.nationalarchives.gov.uk/PRONOM/fmt/43) (version 1.01), [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44) (version 1.02)    |
 ## Caractéristiques techniques
 Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
 
