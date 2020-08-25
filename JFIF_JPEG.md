@@ -1,6 +1,6 @@
 # JPEG File Interchange Format (JPEG) ![Status](https://img.shields.io/badge/-à_valider-blue)
 ## Description
-Cette entrée décrit le standard d’encodage et de compression d’images JPEG ainsi que son format conteneur JFIF, dans sa version 1.02.
+Cette entrée décrit le standard d’encodage et de compression d’images matricielles JPEG ainsi que son format conteneur le plus courant JFIF dans sa version 1.02.
 L’algorithme JPEG n’est applicable qu’aux images en couleurs vraies ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format n’est donc adapté qu’à un usage de diffusion.
 ## Sociabilité
 Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en ligne. À la date de publication de ce document (2019), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
@@ -16,7 +16,9 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 | :------------| :------------- |
 | Wikidata   |     [Q26329975](https://www.wikidata.org/wiki/Q26329975)    |
 |   Bibliothèque du Congrès  |    [fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)   |
-| PRONOM        |   [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44)     |
+| PRONOM        |   Version 1.00 : [fmt/42](https://www.nationalarchives.gov.uk/PRONOM/fmt/42)
+Version 1.01 : [fmt/43](https://www.nationalarchives.gov.uk/PRONOM/fmt/43)
+Version 1.02 : [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44)     |
 ## Caractéristiques techniques
 Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
 
