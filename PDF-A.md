@@ -2,7 +2,7 @@ PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers, basés sur ce format, autonomes.
+PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers, basés sur ce format, autonomes. Voir aussi le document : _PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_(https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
 
 ## Relations aux autres formats
 PDF/A est directement basé sur le format [PDF](PDF).
