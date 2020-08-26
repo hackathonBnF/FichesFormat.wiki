@@ -27,10 +27,10 @@ Fiches format
   * [Apple ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
   * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [H.264 (codec)](H.264) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats d'archivage du web
-  * [WARC](WARC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [WARC](WARC) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
