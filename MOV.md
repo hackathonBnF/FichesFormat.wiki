@@ -1,4 +1,4 @@
-# MOV ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MOV ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 
 Le format MOV ou QuickTime est un format conteneur pour des contenus multimédia. Créé en 2009 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. 
