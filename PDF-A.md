@@ -17,12 +17,12 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 À venir | PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
 
 ## Contenu
-Le PDF/A ne peut contenir que du texte ou des images.
+Le PDF/A ne peut contenir que du texte ou des images à condition qu'elles ne soient pas compressées avec l'algorithme LZW.
 
 Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier, et la présence de métadonnées au format XMP est obligatoire.
 Enfin, le chiffrement est interdit.
 
-Apport de la version PDF/A-2 :
+Les contenus et fonctionnalités suivants sont introduits dans la version PDF/A-2 (ils étaient interdits dans la version PDF/A-1) :
 - format d'image JPEG 2000 (introduit en PDF 1.5),
 - gestion de la transparence,
 - possibilité de signature au format [PAdES](https://fr.wikipedia.org/wiki/PAdES),
@@ -41,7 +41,10 @@ Bibliothèque du Congrès	| [fdd000318](http://www.loc.gov/preservation/digital/
 Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26541013](https://wikidata.org/wiki/Q26541013) (a)<br/> [Q26543628](https://wikidata.org/wiki/Q26543628) (b)| [Q26545877](https://wikidata.org/wiki/Q26545877) (a)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br /> [Q26546575](https://wikidata.org/wiki/Q26546575) (b) | [Q26547917](https://wikidata.org/wiki/Q26547917) (a)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)<br/> [Q26548590](https://wikidata.org/wiki/Q26548590) (b)
 PRONOM | | [fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)<br/> [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)| [fmt/476](https://www.nationalarchives.gov.uk/pronom/fmt/476) (a)<br/> [fmt/478](https://www.nationalarchives.gov.uk/pronom/fmt/478) (u)<br/> [fmt/477](https://www.nationalarchives.gov.uk/pronom/fmt/477) (b)| [fmt/479](https://www.nationalarchives.gov.uk/pronom/fmt/479) (a)<br/> [fmt/481](https://www.nationalarchives.gov.uk/pronom/fmt/481) (u)<br/> [fmt/480](https://www.nationalarchives.gov.uk/pronom/fmt/480) (b) 
 
-Les variantes sont : (b) basic, (u) unicode, (a) accessible, selon l'encodage
+Les variantes sont :
+- « b » pour « basic » (correspond aux exigences minimales pour la reproduction de l'apparence visuelle de la mise en page),
+- « a » pour « accessible », selon l'encodage (ajout d'exigences de structure pour permettre l'extraction du texte et l'accessibilité),
+- « u » pour « unicode » (ajout à la variante « a » de l'exigence de disposer pour tout le texte d'un équivalent en Unicode).
 
 ## Caractéristiques techniques
 
