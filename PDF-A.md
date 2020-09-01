@@ -2,10 +2,16 @@ PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-PDF/A est une déclinaison standardisée du format  de publication PDF destiné à préserver la mise en page du document. Il est utilisé pour conserver et échanger des documents numériques car les restrictions qu'il impose au format PDF visent à le rendre autonome. Pour une introduction à ce format et à ses usages, on pourra consulter le document : [_PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_](https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
+PDF/A est une déclinaison standardisée du format de publication PDF destiné à préserver la mise en page du document. Il est utilisé pour conserver et échanger des documents numériques car les restrictions qu'il impose au format PDF visent à le rendre autonome. Son développeur, l'entreprise Adobe, bien que disposant de brevets portant sur le format PDF, accorde une licence gratuite pour la visualisation et l'édition des PDF par des logiciels tiers.
 
-## Relations aux autres formats
-PDF/A est directement basé sur le format [PDF](PDF).
+Pour une introduction à ce format et à ses usages, on pourra consulter le document : [_PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_](https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
+
+## Sociabilité
+
+Le format PDF/A est très largement utilisé et recommandé par de nombreuses organisations officielles et institutions de conservation aux États-Unis et en Europe. Les implémentations par des outils très largement répandus tels Microsoft Office, LibreOffice ou InDesign contribuent à la diffusion du format auprès du grand public.
+
+## Relations à d'autres formats
+PDF/A est directement basé sur le format [PDF](PDF). Il hérite de ce fait des complexités et ambiguïtés du format PDF, bien que celles-ci aient été limitées dans la version 2.0 de PDF, dont dérive PDF/A-4.
 
 ## Versions
 
@@ -17,10 +23,12 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 À venir | PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) en cours
 
 ## Contenu
-Le PDF/A ne peut contenir que du texte ou des images à condition qu'elles ne soient pas compressées avec l'algorithme LZW.
-
-Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier, et la présence de métadonnées au format XMP est obligatoire.
-Enfin, le chiffrement est interdit.
+Le PDF/A impose les restrictions suivantes.
+* Il ne peut contenir que du texte ou des images à condition qu'elles ne soient pas compressées avec l'algorithme LZW.
+* Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont par conséquents interdits.
+* Les polices doivent être incluses dans le fichier (on relève de ce fait des risques potentiels si les polices en question sont protégées par le droit d'auteur).
+* L'inclusion des profils colorimétriques des images et la présence de métadonnées au format XMP sont obligatoires.
+* Le chiffrement est interdit.
 
 Les contenus et fonctionnalités suivants sont introduits dans la version PDF/A-2 (ils étaient interdits dans la version PDF/A-1) :
 - format d'image JPEG 2000 (introduit en PDF 1.5),
@@ -29,9 +37,16 @@ Les contenus et fonctionnalités suivants sont introduits dans la version PDF/A-
 - possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux.
 
 Apport de la version PDF/A-3 :
-- possibilité d'inclure n'importe quel fichier, l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine.
+- possibilité d'inclure n'importe quel fichier, l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine à condition de fournir un type MIME et la relation entre le contenu associé et le contenu principal sur liste fermée : « source », « data », « alternative », « supplement », « unspecified ». Cette liberté est néanmoins considérée comme faisant porter un risque de préservation supplémentaire sur le contenu ainsi embarqué : des usages divers en ont été constatés. Elle est donc généralement déconseillée par les spécialistes de la préservation numérique.
 
 Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter. Une vérification après génération est donc fortement conseillée pour s'assurer qu'aucun élément n'a été supprimé ou mal représenté.
+
+## Organisme de maintenance et documents de référence
+Les formats PDF/A sont maintenus par Adobe et normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
+
+[Requête](https://w.wiki/LtE) sur Wikidata.
+
+La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
 
 ## Identifiants
 
@@ -48,21 +63,21 @@ Les variantes sont :
 
 ## Caractéristiques techniques
 
-## Documents de référence
-Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
+Le poids d'un fichier PDF/A peut être sensiblement plus important que celui d'un PDF en raison des contenus obligatoires (polices, profils colorimétriques) ou des fichiers embarqués.
 
-[Requête](https://w.wiki/LtE) sur Wikidata.
+Certaines dépendances externes peuvent malgré tout exister dans un fichier PDF/A : liens hypertextes vers une ressource web, action GotoR (lien vers un emplacement dans un autre fichier PDF).
 
-La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
+## Métadonnées internes
 
 ## Outils
 Pour la production, les outils bureautiques (en particulier, Microsoft Word à partir de 2012, et LibreOffice Writer à partir de la version 6) sont en mesure de générer un PDF/A, moyennant une configuration lors de l'enregistrement.
 
-L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière.
+L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière. Tous les lecteurs de PDF sont en mesure de lire des fichiers PDF/A, mais certains ne traitent pas correctement les particularités du PDF/A (non exploitation des profils colorimétriques, des polices embarquées ou des fichiers attachés, notamment). Il en est de même pour les outils de migration de ou vers PDF/A qui ne gèrent pas tous correctement les fonctionnalités et contenus du PDF/A (transparence, signature électronique, etc.). Une migration de masse PDF vers PDF/A est donc une opération périlleuse et requiert la plus grande prudence.
 
 * [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
 * [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format et une détection du profil PDF/A
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
+_On parle ici de caractérisation et d'extraction de md techniques. Peut-on en déduire que Jhove et Tika font la même chose ? Peut-être à clarifier. Je note également que la version de Tika dans tools ne sort que très peu d'information dans sa version RDF (même pas la version du format, par ex.). Pourrions-nous avoir une sortie de Tika dans un autre format ?_
 
-## Format(s) de métadonnées techniques 
-Format recommandé : [XMP](XMP)
+## Format de métadonnées de caractérisation
+Le format utilisé par la BnF pour décrire les PDF/A est [XMP](XMP).
