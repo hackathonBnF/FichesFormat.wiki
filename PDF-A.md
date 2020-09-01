@@ -2,7 +2,7 @@ PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-PDF/A est une déclinaison standardisée du format  de publication PDF destiné à préserver la mise en page du document. Il est utilisé pour conserver et échanger des documents numériques car les restrictions qu'il impose au format PDF visent à le rendre autonome. Pour une introduction à ce format et à ses usages, on pourra consulter le document : _PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_(https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
+PDF/A est une déclinaison standardisée du format  de publication PDF destiné à préserver la mise en page du document. Il est utilisé pour conserver et échanger des documents numériques car les restrictions qu'il impose au format PDF visent à le rendre autonome. Pour une introduction à ce format et à ses usages, on pourra consulter le document : [_PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_](https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
 
 ## Relations aux autres formats
 PDF/A est directement basé sur le format [PDF](PDF).
@@ -25,7 +25,7 @@ Enfin, le chiffrement est interdit.
 Apport de la version PDF/A-2 :
 - format d'image JPEG 2000 (introduit en PDF 1.5),
 - gestion de la transparence,
-- possibilité de signature au format PAdES[https://fr.wikipedia.org/wiki/PAdES],
+- possibilité de signature au format [PAdES](https://fr.wikipedia.org/wiki/PAdES),
 - possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux.
 
 Apport de la version PDF/A-3 :
