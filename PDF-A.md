@@ -2,7 +2,7 @@ PDF/A ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-PDF/A est un format standardisé du format PDF de publication, destiné à préserver l'aspect imprimé du document. Il est utilisé pour conserver et échanger des documents numériques puisque les restrictions imposées au format PDF rendent les fichiers, basés sur ce format, autonomes. Voir aussi le document : _PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_(https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
+PDF/A est une déclinaison standardisée du format  de publication PDF destiné à préserver la mise en page du document. Il est utilisé pour conserver et échanger des documents numériques car les restrictions qu'il impose au format PDF visent à le rendre autonome. Pour une introduction à ce format et à ses usages, on pourra consulter le document : _PDF/A l’essentiel 2.0 PDF pour l’archivage à long terme_(https://www.cines.fr/wp-content/uploads/2014/12/PDFA-L_Essentiell-2-1.pdf).
 
 ## Relations aux autres formats
 PDF/A est directement basé sur le format [PDF](PDF).
@@ -19,17 +19,17 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 ## Contenu
 Le PDF/A ne peut contenir que du texte ou des images.
 
-Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier, et les métadonnées au format XMP sont impératives.
+Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont interdits. Les polices doivent être incluses dans le fichier, et la présence de métadonnées au format XMP est obligatoire.
 Enfin, le chiffrement est interdit.
 
 Apport de la version PDF/A-2 :
-- format d'image JPEG2000 (introduit en PDF 1.5)
-- gestion de la transparence
-- possibilité de signature au format PAdES
-- possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux
+- format d'image JPEG 2000 (introduit en PDF 1.5),
+- gestion de la transparence,
+- possibilité de signature au format PAdES[https://fr.wikipedia.org/wiki/PAdES],
+- possibilité d'inclure des fichiers PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux.
 
 Apport de la version PDF/A-3 :
-- possibilité d'inclure n'importe quel fichier, l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine...
+- possibilité d'inclure n'importe quel fichier, l'idée étant de pouvoir ajouter le fichier dans sa forme d'origine.
 
 Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter. Une vérification après génération est donc fortement conseillée pour s'assurer qu'aucun élément n'a été supprimé ou mal représenté.
 
@@ -50,10 +50,10 @@ Les formats PDF/A sont normalisés par l'ISO, voir le paragraphe _[Versions](#Ve
 
 [Requête](https://w.wiki/LtE) sur Wikidata.
 
-La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
+La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/2/22/PDFA_Assessment_v1.0.pdf.
 
 ## Outils
-Pour la production, les outils bureautiques (en particulier, Microsoft Word à partir de 2012, et LibreOffice Writer à partir de la version 6) sont en mesure de générer un PDF/A, moyennant une configuration lors de l'Enregistrement.
+Pour la production, les outils bureautiques (en particulier, Microsoft Word à partir de 2012, et LibreOffice Writer à partir de la version 6) sont en mesure de générer un PDF/A, moyennant une configuration lors de l'enregistrement.
 
 L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière.
 
