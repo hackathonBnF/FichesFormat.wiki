@@ -29,7 +29,7 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 ## Contenu
 Les principales restrictions introduites par PDF/A sont les suivantes.
 * Il ne peut contenir que du texte ou des images à condition qu'elles ne soient pas compressées avec l'algorithme LZW.
-* Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont par conséquents interdits.
+* Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont par conséquent interdits.
 * Les polices doivent être incluses dans le fichier (on relève de ce fait des risques potentiels si les polices en question sont protégées par le droit d'auteur).
 * L'inclusion des profils colorimétriques des images (généralement sous forme de profil ICC ou de spécification CIE Lab) et la présence de métadonnées au format XMP sont obligatoires.
 * Le chiffrement est interdit.
@@ -41,9 +41,9 @@ Les contenus et fonctionnalités suivants sont introduits dans la version PDF/A-
 - possibilité d'inclure des fichiers PDF/A-1 ou PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux.
 
 Apport de la version PDF/A-3 :
-- possibilité d'inclure n'importe quel fichier au document ou à une de ses pages, à condition de fournir un type MIME et la relation entre le contenu associé et le contenu principal sur liste fermée : « source », « data », « alternative », « supplement », « unspecified ». Les logiciels de lecture de PDF/A ne sont tenus que de permettre l'extraction du contenu attaché. L'objectif initial était de pouvoir ajouter le fichier d'origine, avant migration vers PDF/A mais, cette liberté ayant été employée à des usages divers, elle est aujourd'hui considérée comme faisant porter un risque de préservation supplémentaire sur le contenu ainsi embarqué. Elle est donc généralement déconseillée par les spécialistes de la préservation numérique.
+- possibilité d'inclure n'importe quel fichier associé au document ou à une de ses pages, à condition de fournir un type MIME et la relation entre le contenu associé et le contenu principal basée sur une liste fermée (« source », « data », « alternative », « supplement », « unspecified »). Les logiciels de lecture de PDF/A ne sont tenus que de permettre l'extraction du contenu attaché. L'objectif initial était de pouvoir ajouter le fichier d'origine, avant migration vers PDF/A, mais, cette liberté ayant été employée à des usages divers, elle est aujourd'hui considérée comme faisant porter un risque de préservation supplémentaire. Elle est donc généralement déconseillée par les spécialistes de la préservation numérique.
 
-Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter ; les version successives de PDF/A ne remplacent en aucune façon leur prédécesseur.
+Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter ; les versions successives de PDF/A ne remplacent en aucune façon leur prédécesseur.
 
 ## Organisme de maintenance et documents de référence
 Les formats PDF/A sont maintenus par Adobe et normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
@@ -57,7 +57,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 Registre | PDF/A | PDF/A-1 | PDF/A-2 | PDF/A-3
 --- | --- | --- | --- | --- 
 Bibliothèque du Congrès	| [fdd000318](http://www.loc.gov/preservation/digital/formats/fdd/fdd000318.shtml) | [fdd000125](http://www.loc.gov/preservation/digital/formats/fdd/fdd000125.shtml) | [fdd000319](http://www.loc.gov/preservation/digital/formats/fdd/fdd000319.shtml) | [fdd000360](http://www.loc.gov/preservation/digital/formats/fdd/fdd000360.shtml) 
-Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26543628](https://wikidata.org/wiki/Q26543628) (b)<br />[Q26541013](https://wikidata.org/wiki/Q26541013) (a) |  [Q26546575](https://wikidata.org/wiki/Q26546575) (b)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br />[Q26545877](https://wikidata.org/wiki/Q26545877) (a) | [Q26548590](https://wikidata.org/wiki/Q26548590) (b)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)[Q26547917](https://wikidata.org/wiki/Q26547917) (a)
+Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26543628](https://wikidata.org/wiki/Q26543628) (b)<br />[Q26541013](https://wikidata.org/wiki/Q26541013) (a) |  [Q26546575](https://wikidata.org/wiki/Q26546575) (b)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br />[Q26545877](https://wikidata.org/wiki/Q26545877) (a) | [Q26548590](https://wikidata.org/wiki/Q26548590) (b)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)<br/>[Q26547917](https://wikidata.org/wiki/Q26547917) (a)
 PRONOM | | [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)<br/>[fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)| [fmt/477](https://www.nationalarchives.gov.uk/pronom/fmt/477) (b)<br/> [fmt/478](https://www.nationalarchives.gov.uk/pronom/fmt/478) (u)<br/>[fmt/476](https://www.nationalarchives.gov.uk/pronom/fmt/476) (a)| [fmt/480](https://www.nationalarchives.gov.uk/pronom/fmt/480) (b)<br/> [fmt/481](https://www.nationalarchives.gov.uk/pronom/fmt/481) (u)<br/>[fmt/479](https://www.nationalarchives.gov.uk/pronom/fmt/479) (a)
 
 Les variantes sont les suivantes.
