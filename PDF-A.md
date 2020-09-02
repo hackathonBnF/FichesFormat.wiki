@@ -60,28 +60,30 @@ Bibliothèque du Congrès	| [fdd000318](http://www.loc.gov/preservation/digital/
 Wikidata | [Q1547957](https://wikidata.org/wiki/Q1547957) | [Q26543628](https://wikidata.org/wiki/Q26543628) (b)<br />[Q26541013](https://wikidata.org/wiki/Q26541013) (a) |  [Q26546575](https://wikidata.org/wiki/Q26546575) (b)<br/> [Q26547266](https://wikidata.org/wiki/Q26547266) (u)<br />[Q26545877](https://wikidata.org/wiki/Q26545877) (a) | [Q26548590](https://wikidata.org/wiki/Q26548590) (b)<br/> [Q26549229](https://wikidata.org/wiki/Q26549229) (u)<br/>[Q26547917](https://wikidata.org/wiki/Q26547917) (a)
 PRONOM | | [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)<br/>[fmt/95](https://www.nationalarchives.gov.uk/pronom/fmt/95) (a)| [fmt/477](https://www.nationalarchives.gov.uk/pronom/fmt/477) (b)<br/> [fmt/478](https://www.nationalarchives.gov.uk/pronom/fmt/478) (u)<br/>[fmt/476](https://www.nationalarchives.gov.uk/pronom/fmt/476) (a)| [fmt/480](https://www.nationalarchives.gov.uk/pronom/fmt/480) (b)<br/> [fmt/481](https://www.nationalarchives.gov.uk/pronom/fmt/481) (u)<br/>[fmt/479](https://www.nationalarchives.gov.uk/pronom/fmt/479) (a)
 
-Les variantes sont les suivantes.
+Les variantes sont les suivantes :
 - « b », pour « basic », correspond aux exigences minimales pour la restitution à long terme de l'apparence visuelle de la mise en page.
-- « u » pour « unicode » ajoute à la variante « b » l'exigence de disposer pour tout le texte d'un équivalent en Unicode pour permettre la recherche et l'extraction du texte.
-- « a » pour « accessible »_**, selon l'encodage (???)**_ ajoute des exigences sémantiques - « tags » - pour documenter, comme dans un format de balisage, la nature des contenus (titres, tableaux, listes, etc.), leur organisation logique au sein du document, décrit comme une structure arborescente, et son ordre de lecture, notamment en vue de favoriser l'accessibilité. Un PDF/A de variante « a » impose l'utilisation d'Unicode et est donc valide au regard du niveau « u » _**à vérifier**_.
+- « u », pour « unicode », ajoute à la variante « b » l'exigence de disposer pour tout le texte d'un équivalent en Unicode pour permettre la recherche et l'extraction du texte.
+- « a », pour « accessible », ajoute des exigences sémantiques - « tags » - pour documenter, comme dans un format de balisage, la nature des contenus (titres, tableaux, listes, etc.), leur organisation logique au sein du document, décrit comme une structure arborescente, et son ordre de lecture, notamment en vue de favoriser l'accessibilité.
 
 ## Caractéristiques techniques
 
 Le poids d'un fichier PDF/A peut être sensiblement plus important que celui d'un PDF en raison des contenus obligatoires (polices, profils colorimétriques) ou des fichiers embarqués.
 
-Certaines dépendances externes peuvent malgré tout exister dans un fichier PDF/A : liens hypertextes vers une ressource web, action GotoR (lien vers un emplacement dans un autre fichier PDF).
+Certaines dépendances externes peuvent malgré tout exister dans un fichier PDF/A : liens hypertextes vers une ressource web, ou encore action `GotoR` (lien vers un emplacement dans un autre fichier PDF).
 
 ## Métadonnées internes
 
-La présence de métadonnées internes au format [XMP](XMP), basé sur le formalisme [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework), est obligatoire. Outre les centaines de propriétés définies par XMP, ce format est extensible à des métadonnées déterminées par l'utilisateur, mais PDF/A impose dans ce cas que ces propriétés soient documentées par l'inclusion d'un schéma d'extension (_XMP Extension Schema Description_).
+La présence de métadonnées internes au format [XMP](XMP), basé sur le formalisme [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework), est obligatoire.
+
+Outre les centaines de propriétés définies par XMP, ce format est extensible à des métadonnées déterminées par l'utilisateur, mais PDF/A impose, dans ce cas, que ces propriétés soient documentées par l'inclusion d'un schéma d'extension (_XMP Extension Schema Description_).
 
 ## Outils
 Pour la production, les outils bureautiques (en particulier, Microsoft Word à partir de 2012, et LibreOffice Writer à partir de la version 6) sont en mesure de générer un PDF/A, moyennant une configuration lors de l'enregistrement.
 
-L'outil de lecture Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière. Tous les lecteurs de PDF sont en mesure de lire des fichiers PDF/A, mais certains ne traitent pas correctement les particularités du PDF/A (non exploitation des profils colorimétriques, des polices embarquées ou des fichiers attachés, notamment). Il en est de même pour les outils de migration de ou vers PDF/A qui ne gèrent pas tous correctement les fonctionnalités et contenus du PDF/A (transparence, signature électronique, etc.). Une migration de masse PDF vers PDF/A est donc une opération périlleuse et requiert la plus grande prudence : une vérification après génération est fortement conseillée pour s'assurer qu'aucun élément n'a été supprimé ou mal représenté.
+L'outil de lecture Adobe Acrobat Reader sait détecter la présence de la déclaration du caractère 'A' du PDF (dans les métadonnées XMP), et le notifie par la présence d'une bannière. Tous les lecteurs de PDF sont en mesure de lire des fichiers PDF/A, mais certains ne traitent pas correctement ses particularités (non exploitation des profils colorimétriques, des polices embarquées ou des fichiers attachés, notamment). Il en est de même pour les outils de migration de ou vers PDF/A qui ne gèrent pas tous correctement les fonctionnalités et contenus du PDF/A (transparence, signature électronique, etc.). Une migration de masse PDF vers PDF/A est donc une opération périlleuse et requiert la plus grande prudence : une vérification après génération est fortement conseillée pour s'assurer qu'aucun élément n'a été supprimé ou mal représenté.
 
 * [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
-* [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format et une détection du profil PDF/A
+* [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format PDF et une détection du profil PDF/A
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
 _On parle ici de caractérisation et d'extraction de md techniques. Peut-on en déduire que Jhove et Tika font la même chose ? Peut-être à clarifier. Je note également que la version de Tika dans tools ne sort que très peu d'information dans sa version RDF (même pas la version du format, par ex.). Pourrions-nous avoir une sortie de Tika dans un autre format ?_
 
