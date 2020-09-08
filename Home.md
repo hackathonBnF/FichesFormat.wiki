@@ -9,6 +9,7 @@ Fiches format
 * Contenu textuel
   * Texte numérisé
     * Structuration physique (reconnaissance des caractères)
+      * [XML-ALTO](ALTO) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
       * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-validée-success)
       * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-validée-success)
