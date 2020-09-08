@@ -16,31 +16,29 @@ Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifica
 Depuis juillet 2020, le schéma est dans sa version [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
 
 Versions antérieures :
-* [4.1](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd) (mai 2019)
-* [4.0](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd) (janvier 2018)
-* [3.1](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd) (janvier 2016)
-* [3.0](http://www.loc.gov/standards/alto/v3/alto-3-0.xsd) (août 2014)
-* [2.1](http://www.loc.gov/standards/alto/alto.xsd) (février 2014)
-* [2.0](http://www.loc.gov/standards/alto/v2/alto-2-0.xsd) (janvier 2010)
-* [1.4](http://www.loc.gov/standards/alto/v1/alto-1-4.xsd) (août 2007)
-
-
-
-
-
+* [4.1](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd) (mai 2019) ;
+* [4.0](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd) (janvier 2018) ;
+* [3.1](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd) (janvier 2016) ;
+* [3.0](http://www.loc.gov/standards/alto/v3/alto-3-0.xsd) (août 2014) ;
+* [2.1](http://www.loc.gov/standards/alto/alto.xsd) (février 2014) ;
+* [2.0](http://www.loc.gov/standards/alto/v2/alto-2-0.xsd) (janvier 2010) ;
+* [1.4](http://www.loc.gov/standards/alto/v1/alto-1-4.xsd) (août 2007).
 
 ## Contenu
-Les sections de métadonnées du format METS (métadonnées descriptives <dmdSec>, de provenance <digiprovMD>, de droits <rightsMD>, techniques <techMD> et de source <sourceMD>) sont extensibles : on peut y placer des métadonnées dans n'importe quel format XML, voire dans un format non XML comme du MARC ISO 2709. En particulier, il a été pensé en complémentarité directe avec d'autres standards développés par la communauté des bibliothèques numériques :
-* pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/),
-* pour les métadonnées de préservation (techniques et de provenance) : [PREMIS](http://www.loc.gov/standards/premis/),
-* pour les métadonnées techniques de caractérisation :
-  * [MIX](http://www.loc.gov/standards/mix/) (images),
-  * [audioMD et videoMD](https://www.loc.gov/standards/amdvmd/index.html) (contenus audiovisuels),
-  * [textMD](https://www.loc.gov/standards/textMD/) (contenus textuels).
+Un fichier XML ALTO est composé de 3 sections principales, sous la racine `<alto>` :
+* `<Description>` (voir _infra_)
+* `<Styles>`
+* `<Layout>`
 
-Concernant le lien avec les fichiers de contenu (images, texte, contenus audiovisuels, etc.) décrits par le fichier METS, deux options existent, bien que la première option soit très majoritaire :
-* pointer, dans le fichier METS, vers les fichiers par le biais d'un URI,
-* encapsuler du contenu en XML ou en base64 directement dans les éléments `<file>`.
+La section `<Styles>` liste les polices de composition reconnues par le moteur OCR, avec certaines de leurs caractéristiques (hauteur, couleur, graisse...), et des informations sur la morphologie des paragraphes.
+
+La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateur de chaînes devant être fusionnées.
+
+
+
+
+
+
 ## Organisme de maintenance et documentation de référence
 Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
 
