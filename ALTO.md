@@ -45,7 +45,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 ## Caractéristiques
 
 ## Métadonnées internes
-La section `<Description>` du fichier XML, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage du taux de fidélité de l'OCR.
+La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage du taux de fidélité de l'OCR.
 
 ## Outils
 METS étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
