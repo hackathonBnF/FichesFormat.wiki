@@ -13,7 +13,8 @@ Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de po
 
 ## Versions
 Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifications interrompent la compatibilité descendante (version 1 à 2, par exemple), et des décimales quand elles ne l'interrompent pas (4.0 à 4.1, par exemple).
-Depuis juillet 2020, le schéma est dans sa version [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd). 
+Depuis juillet 2020, le schéma est dans sa version [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
+
 Versions antérieures :
 * [4.1](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd) (mai 2019)
 * [4.0](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd) (janvier 2018)
