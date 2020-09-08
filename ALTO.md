@@ -37,7 +37,7 @@ La section `<Styles>` liste les polices de composition reconnues par le moteur O
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateur de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma. Elle a mis en place un [Comité éditorial](https://github.com/altoxml/board), qui l'enrichit et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
+Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma, par le truchement d'un [Comité éditorial](https://github.com/altoxml/board) qu'elle a mis en place, qui l'enrichit et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
 La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation).
 
