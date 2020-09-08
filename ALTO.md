@@ -53,5 +53,7 @@ La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.
 
 ## Format de métadonnées de caractérisation
 ## Usage ou présence dans les collections de la BnF
-La BnF 
-sur une image de page (voir [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop), la bibliothèque numérique de la BnF) 
+Le format ALTO est demandé par la BnF dans le cadre des prestations d'océrisation externes. C'est aussi le format produit par sa chaîne interne d'océrisation, active depuis avril 2019. Sa bibliothèque numérique [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop) l'exploite pour permettre la surbrillance des mots recherchés lors d'une requête.
+
+La BnF a développé [son propre schéma dérivé](http://bibnum.bnf.fr/schema/alto_bnf-v2_0.xsd). Documentation [ici](http://bibnum.bnf.fr/alto_bnf-v2_0/documentation/alto_bnf-v2_0.html).
+
