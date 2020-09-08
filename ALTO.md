@@ -42,7 +42,10 @@ Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de m
 La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation).
 
 ## Identifiants
+À compléter.
+
 ## Caractéristiques
+À compléter.
 
 ## Métadonnées internes
 La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage du taux de fidélité de l'OCR.
