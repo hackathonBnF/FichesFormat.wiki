@@ -11,14 +11,23 @@ Un fichier ALTO est un fichier XML.
 Il est conçu pour être utilisé comme une extension du schéma XML METS (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple : titre, partie d'article, légende d'illustration, etc. -, tandis qu'ALTO expose les chaînes de caractères constituant ces blocs, et les localise sur la matrice de l'image de la page.
 Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de pointeurs et de références ; mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS.
 
-
-
-
-
-
-
 ## Versions
-Depuis sa création en 2001, le format METS n'a pas subi de révision majeure. Les évolutions successives (au 13 mai 2020, la version en cours est la 1.12.1) ont été mineures et rétrocompatibles (tous les fichiers METS produits depuis la naissance du format sont donc valides au regard de la version actuelle).
+Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifications interrompent la compatibilité descendante (version 1 à version 2, par exemple), et des décimales quand elles ne l'interrompent pas (2.0 à 2.1, par exemple).
+Depuis juillet 2020, le shéma est dans sa version 4.2 : http://www.loc.gov/standards/alto/v4/alto-4-2.xsd
+Versions antérieures :
+	- 4.1 (mai 2019) : http://www.loc.gov/standards/alto/v4/alto-4-1.xsd
+	- 4.0 (janvier 2018) : http://www.loc.gov/standards/alto/v4/alto-4-0.xsd
+	- 3.1 (janvier 2016) : http://www.loc.gov/standards/alto/v3/alto-3-1.xsd
+	- 3.0 (août 2014) : http://www.loc.gov/standards/alto/v3/alto-3-0.xsd
+	- 2.1 (février 2014) : http://www.loc.gov/standards/alto/alto.xsd
+	- 2.0 (janvier 2010) : http://www.loc.gov/standards/alto/v2/alto-2-0.xsd
+	- 1.4 (août 2007) : http://www.loc.gov/standards/alto/v1/alto-1-4.xsd
+
+
+
+
+
+
 ## Contenu
 Les sections de métadonnées du format METS (métadonnées descriptives <dmdSec>, de provenance <digiprovMD>, de droits <rightsMD>, techniques <techMD> et de source <sourceMD>) sont extensibles : on peut y placer des métadonnées dans n'importe quel format XML, voire dans un format non XML comme du MARC ISO 2709. En particulier, il a été pensé en complémentarité directe avec d'autres standards développés par la communauté des bibliothèques numériques :
 * pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/),
