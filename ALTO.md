@@ -12,16 +12,16 @@ Il est conçu pour être utilisé comme une extension du schéma XML METS (_Meta
 Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de pointeurs et de références ; mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS.
 
 ## Versions
-Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifications interrompent la compatibilité descendante (version 1 à version 2, par exemple), et des décimales quand elles ne l'interrompent pas (2.0 à 2.1, par exemple).
-Depuis juillet 2020, le shéma est dans sa version 4.2 : http://www.loc.gov/standards/alto/v4/alto-4-2.xsd
+Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifications interrompent la compatibilité descendante (version 1 à 2, par exemple), et des décimales quand elles ne l'interrompent pas (4.0 à 4.1, par exemple).
+Depuis juillet 2020, le schéma est dans sa version [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd). 
 Versions antérieures :
-	- 4.1 (mai 2019) : http://www.loc.gov/standards/alto/v4/alto-4-1.xsd
-	- 4.0 (janvier 2018) : http://www.loc.gov/standards/alto/v4/alto-4-0.xsd
-	- 3.1 (janvier 2016) : http://www.loc.gov/standards/alto/v3/alto-3-1.xsd
-	- 3.0 (août 2014) : http://www.loc.gov/standards/alto/v3/alto-3-0.xsd
-	- 2.1 (février 2014) : http://www.loc.gov/standards/alto/alto.xsd
-	- 2.0 (janvier 2010) : http://www.loc.gov/standards/alto/v2/alto-2-0.xsd
-	- 1.4 (août 2007) : http://www.loc.gov/standards/alto/v1/alto-1-4.xsd
+* [4.1](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd) (mai 2019)
+* [4.0](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd) (janvier 2018)
+* [3.1](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd) (janvier 2016)
+* [3.0](http://www.loc.gov/standards/alto/v3/alto-3-0.xsd) (août 2014)
+* [2.1](http://www.loc.gov/standards/alto/alto.xsd) (février 2014)
+* [2.0](http://www.loc.gov/standards/alto/v2/alto-2-0.xsd) (janvier 2010)
+* [1.4](http://www.loc.gov/standards/alto/v1/alto-1-4.xsd) (août 2007)
 
 
 
