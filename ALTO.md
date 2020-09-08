@@ -5,7 +5,7 @@ ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui pe
 
 Très adapté à la conservation à long terme des données issues de la conversion en mode texte de documents numérisés, ALTO a été adopté par de nombreuses institutions dans leur processus de numérisation, au rang desquelles on compte la Bibliothèque du Congrès des États-Unis, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, l'Université de Harvard, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
 
-ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support à la génération de PDF multicouches ou au développement d'applications de surlignage d’occurrences sur une image de page (voir [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop), la bibliothèque numérique de la BnF).
+ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support à la génération de PDF multicouches ou au développement d'applications de surlignage d’occurrences.
 
 ## Relations à d’autres formats
 Un fichier ALTO est un fichier XML.
@@ -53,3 +53,4 @@ La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.
 
 ## Format de métadonnées de caractérisation
 ## Usage ou présence dans les collections de la BnF
+La BnF 
