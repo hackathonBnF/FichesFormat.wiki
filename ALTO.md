@@ -3,7 +3,8 @@
 ## Description et sociabilité
 ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui permet de stocker les informations relatives à la structure physique et au texte extrait par OCR (_Optical Character Recognition_ : reconnaissance optique de caractères) d'une page d'un document numérisé (livre, revue ou journal).
 
-Très adapté à la conservation à long terme des données issues de la conversion en mode texte de documents numérisés, ALTO a été adopté par de nombreuses institutions dans leur processus de numérisation, au rang desquelles on compte la Bibliothèque du Congrès des États-Unis, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, l'Université de Harvard, la Bibliothèque interuniversitaire CUJAS, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers).
+Très adapté à la conservation à long terme des données issues de la conversion en mode texte de documents numérisés, ALTO a été adopté par de nombreuses institutions dans leur processus de numérisation, au rang desquelles on compte la Bibliothèque du Congrès des États-Unis, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, l'Université de Harvard, la Bibliothèque interuniversitaire CUJAS, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
+
 ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support au développement d'applications de surlignage d’occurrences sur une image de page (voir [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop), la bibliothèque numérique de la BnF).
 
 ## Relations à d’autres formats
@@ -26,7 +27,7 @@ Versions antérieures :
 
 ## Contenu
 Un fichier XML ALTO est composé de 3 sections principales, sous la racine `<alto>` :
-* `<Description>` (voir _infra_)
+* `<Description>` (voir _infra_, Métadonnées internes)
 * `<Styles>`
 * `<Layout>`
 
@@ -35,7 +36,9 @@ La section `<Styles>` liste les polices de composition reconnues par le moteur O
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateur de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
+La société CCS Content Conversion Specialists GmbH, qui avait joué un rôle crucial dans le développement d'ALTO depuis sa création lors du projet [METAe](http://meta-e.aib.uni-linz.ac.at/), l'a maintenu jusqu'en août 2009.  La bibliothèque du Congrès est devenue l'agence officielle de maintenance du schéma, . À ce moment-là, LC a mis en place un comité de rédaction pour aider à façonner et à défendre ALTO. Le Conseil supervise ainsi la maintenance du schéma XML ALTO et contribue à favoriser son utilisation dans la communauté des bibliothèques numériques.
+
+
 
 La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), basé sur la version 1.6. Une [introduction en français aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
 
