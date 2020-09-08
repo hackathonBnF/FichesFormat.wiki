@@ -3,14 +3,14 @@
 ## Description et sociabilité
 ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui permet de stocker les informations relatives à la structure physique et au texte extrait par [OCR](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) (_Optical Character Recognition_ : reconnaissance optique de caractères) d'une page d'un document numérisé (livre, revue ou journal).
 
-Très adapté à la conservation à long terme des données issues de la conversion en mode texte de documents numérisés, ALTO a été adopté par de nombreuses institutions dans leur processus de numérisation, au rang desquelles on compte la Bibliothèque du Congrès des États-Unis, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, l'Université de Harvard, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
+Très adapté à la conservation à long terme de ces données, ALTO a été adopté par de nombreuses institutions dans leur processus de conversion en mode texte de documents numérisés ; institutions au rang desquelles on compte la Bibliothèque du Congrès, l'Université de Harvard, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
 
-ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support à la génération de PDF multicouches ou au développement d'applications de surlignage d’occurrences.
+ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support à la génération de PDF multicouches ou au développement d'applications web de surlignage d’occurrences.
 
 ## Relations à d’autres formats
 Un fichier ALTO est un fichier XML.
 
-Il est conçu pour être utilisé comme une extension du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO expose les chaînes de caractères constituant ces blocs, et les localise sur la matrice de l'image de la page.
+Il est conçu pour être utilisé comme une extension du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
 Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de pointeurs et de références ; mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS.
 
 ## Versions
@@ -37,7 +37,7 @@ La section `<Styles>` liste les polices de composition reconnues par le moteur O
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma, par le truchement d'un [Comité éditorial](https://github.com/altoxml/board) qu'elle a mis en place, qui l'enrichit et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
+Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma, par le truchement d'un [Comité éditorial](https://github.com/altoxml/board) qu'elle a mis en place. Ce Comité enrichit le schéma et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
 La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation).
 
@@ -48,7 +48,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 À compléter.
 
 ## Métadonnées internes
-La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage du taux de fidélité de l'OCR.
+La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage de la fidélité de l'OCR.
 
 ## Outils
 METS étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
