@@ -36,13 +36,9 @@ La section `<Styles>` liste les polices de composition reconnues par le moteur O
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateur de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-La société CCS Content Conversion Specialists GmbH, qui avait joué un rôle crucial dans le développement d'ALTO depuis sa création lors du projet [METAe](http://meta-e.aib.uni-linz.ac.at/), l'a maintenu jusqu'en août 2009.  La bibliothèque du Congrès est devenue l'agence officielle de maintenance du schéma, . À ce moment-là, LC a mis en place un comité de rédaction pour aider à façonner et à défendre ALTO. Le Conseil supervise ainsi la maintenance du schéma XML ALTO et contribue à favoriser son utilisation dans la communauté des bibliothèques numériques.
+Depuis 2009, c'est la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma. Elle a mis en place un [Comité éditorial](https://github.com/altoxml/board), qui l'enrichit et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
-
-
-La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), basé sur la version 1.6. Une [introduction en français aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
-
-Les deux usages principaux de METS à la BnF sont décrits par les référentiels de numérisation : le [référentiel d'enrichissement des métadonnées METS](https://www.bnf.fr/sites/default/files/2018-11/ref_num_metadonnees_mets.pdf) pour les fichiers de métadonnées de numérisation ("manifestes") et le [référentiel d'enrichissement du texte](https://www.bnf.fr/sites/default/files/2018-11/ref_num_enr_texte.pdf) pour l'encodage de l'OLR.
+La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation).
 
 ## Identifiants
 ## Caractéristiques
