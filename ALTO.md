@@ -6,18 +6,17 @@ ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui pe
 Très adapté à la conservation à long terme des données issues de la conversion en mode texte de documents numérisés, ALTO a été adopté par de nombreuses institutions dans leur processus de numérisation, au rang desquelles on compte la Bibliothèque du Congrès des États-Unis, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, l'Université de Harvard, la Bibliothèque interuniversitaire CUJAS, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers).
 ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support au développement d'applications de surlignage d’occurrences sur une image de page (voir [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop), la bibliothèque numérique de la BnF).
 
-
-
-
-
-
-
-
-
 ## Relations à d’autres formats
-Les fichiers METS sont des fichiers XML.
+Un fichier ALTO est un fichier XML.
+Il est conçu pour être utilisé comme une extension du schéma XML METS (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple : titre, partie d'article, légende d'illustration, etc. -, tandis qu'ALTO expose les chaînes de caractères constituant ces blocs, et les localise sur la matrice de l'image de la page.
+Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de pointeurs et de références ; mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS.
 
-Dans son usage d'encodage de l'OLR, les spécifications d'Europeana et de la BnF ont fait le choix d'articuler METS et XML-ALTO : le fichier METS décrit dans sa carte de structure (élément `<structMap>`) des contenus intellectuels et fait référence à des éléments XML de l'ALTO qui décrivent des zones d'une page et donnent leur localisation dans les fichiers images.
+
+
+
+
+
+
 ## Versions
 Depuis sa création en 2001, le format METS n'a pas subi de révision majeure. Les évolutions successives (au 13 mai 2020, la version en cours est la 1.12.1) ont été mineures et rétrocompatibles (tous les fichiers METS produits depuis la naissance du format sont donc valides au regard de la version actuelle).
 ## Contenu
