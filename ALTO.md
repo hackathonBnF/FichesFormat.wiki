@@ -54,3 +54,4 @@ La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.
 ## Format de métadonnées de caractérisation
 ## Usage ou présence dans les collections de la BnF
 La BnF 
+sur une image de page (voir [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop), la bibliothèque numérique de la BnF) 
