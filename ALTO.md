@@ -51,7 +51,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage de la fidélité de l'OCR.
 
 ## Outils
-METS étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
+ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
 La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
 
 ## Format de métadonnées de caractérisation
