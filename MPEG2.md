@@ -20,7 +20,7 @@ S’il a différentes versions ayant un impact significatif sur la durabilité d
 ## Contenu
 Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
 ## Organisme de maintenance et documentation de référence
-MPEG-2 est la deuxième de plusieurs normes développées par le Moving Pictures Expert Group (MPEG) et est une norme internationale (ISO / IEC 13818). Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue respectif dans la série de recommandations UIT-T.
+MPEG-2 est la deuxième de plusieurs normes développées par le Moving Pictures Expert Group (MPEG) et est une norme internationale (ISO / IEC 13818). Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue respectif dans la série de recommandations UIT-T qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
