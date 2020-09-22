@@ -61,7 +61,7 @@ Il existe un lien structurel entre le format conteneur MPEG-4 et le codec H.264 
 Le codec H.264 supporte des résolutions allant jusqu'à la 8K.
 
 ## Organisme de maintenance et documentation de référence
-Développé par le _Motion Picture Experts Group_ (MPEG), le codec H.264 a pour organisme de maintenance l'Union internationale des télécommunications (UIT-T). Le standard a été porté à l'ISO : il s'agit de la norme ISO/IEC 14496-10 "Technologies de l'information — Codage des objets audiovisuels — Partie 10: Codage visuel avancé".
+Développé par le _Motion Picture Experts Group_ (MPEG), le codec H.264 a pour organisme de maintenance l'Union internationale des télécommunications (UIT-T), qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.264-201906-I/en). Le standard a été porté à l'ISO : il s'agit de la norme ISO/IEC 14496-10 "Technologies de l'information — Codage des objets audiovisuels — Partie 10: Codage visuel avancé".
 
 Un résumé conséquent de chaque partie de la norme MPEG-4 est disponible sur le site https://mpeg.chiariglione.org/standards/mpeg-4.
 
