@@ -1,4 +1,4 @@
-PDF/A ![Statut](https://img.shields.io/badge/-à_valider-blue)
+PDF/A ![Statut](https://img.shields.io/badge/-validée-success)
 =============
 
 ## Description
@@ -15,7 +15,7 @@ Le format PDF/A est très largement utilisé et recommandé par de nombreuses or
 ## Relations à d'autres formats
 PDF/A est directement basé sur le format [PDF](PDF). Il hérite de ce fait des complexités et ambiguïtés du format PDF, bien que celles-ci aient été limitées dans la version 2.0 de PDF, dont dérive PDF/A-4.
 
-Bien que non directement lié, le format PDF/UA-1 (pour _Universal Accessibility_), normalisé comme ISO 14289-1:2014, précise certaines caractéristiques des _tagged PDF_. De ce fait, la conformité à ce standard est recommandée par Adobe aux créateurs de PDF/A de variante « a ».
+Bien que non directement lié, le format PDF/UA-1 (pour _Universal Accessibility_), normalisé comme ISO 14289-1:2014, impose et précise l'usage des balises PDF (« tags ») qui encodent la structure sémantique du PDF. De ce fait, la conformité à ce standard est recommandée par Adobe aux créateurs de PDF/A de variante « a ».
 
 ## Versions
 
