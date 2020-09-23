@@ -87,4 +87,4 @@ L'outil de lecture Adobe Acrobat Reader sait détecter la présence de la décla
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées et du contenu textuel
 
 ## Format de métadonnées de caractérisation
-Le format utilisé par la BnF pour décrire les PDF/A est [XMP](XMP). Il s'agit donc du même format que celui de métadonnées internes du format.
+Le format utilisé par la BnF pour décrire les PDF/A est [XMP](XMP).
