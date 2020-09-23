@@ -55,7 +55,7 @@ ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML co
 La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
 
 ## Format de métadonnées de caractérisation
-À compléter.
+Comme tout format textuel, les fichiers au format XML-METS sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
 
 ## Usage ou présence dans les collections de la BnF
 Le format ALTO est demandé par la BnF dans le cadre des prestations d'océrisation externes. C'est aussi le format produit par sa chaîne interne d'océrisation, active depuis avril 2019. Sa bibliothèque numérique [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop) l'exploite pour permettre la surbrillance des mots recherchés lors d'une requête.
