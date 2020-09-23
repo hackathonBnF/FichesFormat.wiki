@@ -10,7 +10,7 @@ ALTO est au demeurant très utile pour l'exploitation et la valorisation des col
 ## Relations à d’autres formats
 Un fichier ALTO est un fichier XML.
 
-Il est conçu pour être utilisé comme une extension du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
+Il est conçu pour être utilisé comme un complément du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
 Lorsqu'ils coexistent, METS et ALTO sont reliés entre eux par un système de pointeurs et de références ; mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS.
 
 ## Versions
@@ -32,7 +32,7 @@ Un fichier XML ALTO est composé de 3 sections principales, sous la racine `<alt
 * `<Styles>`
 * `<Layout>`
 
-La section `<Styles>` liste les polices de composition reconnues par le moteur OCR, avec certaines de leurs caractéristiques (hauteur, couleur, graisse...), et des informations sur la morphologie des paragraphes.
+La section `<Styles>` liste les polices de composition reconnues par le moteur OCR, avec certaines de leurs caractéristiques (taille, couleur, graisse...), et des informations sur la morphologie des paragraphes.
 
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
 
