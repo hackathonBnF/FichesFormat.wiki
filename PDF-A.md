@@ -84,8 +84,7 @@ L'outil de lecture Adobe Acrobat Reader sait détecter la présence de la décla
 
 * [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
 * [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format PDF et une détection du profil PDF/A
-* [Tika](https://tika.apache.org/) permet une extraction des métadonnées techniques
-_On parle ici de caractérisation et d'extraction de md techniques. Peut-on en déduire que Jhove et Tika font la même chose ? Peut-être à clarifier. Je note également que la version de Tika dans tools ne sort que très peu d'information dans sa version RDF (même pas la version du format, par ex.). Pourrions-nous avoir une sortie de Tika dans un autre format ?_
+* [Tika](https://tika.apache.org/) permet une extraction des métadonnées et du contenu textuel
 
 ## Format de métadonnées de caractérisation
 Le format utilisé par la BnF pour décrire les PDF/A est [XMP](XMP). Il s'agit donc du même format que celui de métadonnées internes du format.
