@@ -1,6 +1,6 @@
 ## MPEG 2/4 Audio (AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ### Description
-L’AAC (_Advanced Audio Coding_) est définit dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un format de compression audio avec perte offrant un meilleur rapport qualité/débit que le que le format plus ancien MPEG-1/2 Audio Layer 3 (MP3). Il a été choisi par Apple, ou la Radio numérique terrestre. Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby en vue de remplacer le MP3.
+L’AAC (_Advanced Audio Coding_) est défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un format de compression audio avec perte offrant un meilleur rapport qualité/débit que le que le format plus ancien MPEG-1/2 Audio Layer 3 (MP3). Il a été choisi par Apple, ou la Radio numérique terrestre. Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby en vue de remplacer le MP3.
 
 Il existe plusieurs types de profils :
 -	AAC (1997)
