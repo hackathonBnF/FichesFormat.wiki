@@ -8,7 +8,7 @@ Fiches format
   * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-validée-success)
 * Contenu textuel
   * Texte numérisé
-    * Structuration physique (reconnaissance des caractères)
+    * Structuration physique (segmentation et reconnaissance des caractères)
       * [XML-ALTO](ALTO) ![Statut](https://img.shields.io/badge/-à_valider-blue)
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
       * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-validée-success)
