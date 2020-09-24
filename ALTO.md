@@ -57,7 +57,7 @@ ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML co
 Comme outil de production, on citera le "ABBYY FineReader Engine®", qui équipe la chaîne interne d'océrisation de la BnF.
 
 ## Format de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format XML-METS sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
+Comme tout format textuel, les fichiers XML ALTO sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
 
 ## Usage ou présence dans les collections de la BnF
 Le format ALTO est demandé par la BnF dans le cadre des prestations d'océrisation externes (cf. son [référentiel OCR](https://www.bnf.fr/sites/default/files/2018-11/ref_num_ocr_v2.pdf)). C'est aussi le format produit par sa chaîne interne d'océrisation, active depuis avril 2019. Sa bibliothèque numérique [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop) l'exploite pour la recherche plein texte et la mise en surbrillance des mots recherchés.
