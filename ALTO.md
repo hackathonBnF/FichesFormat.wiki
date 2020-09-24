@@ -37,7 +37,7 @@ La section `<Styles>` liste les polices de composition reconnues par le moteur O
 La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la Bibliothèque du Congrès qui est l'agence officielle de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
+Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la Bibliothèque du Congrès qui est l'agent officiel de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
 La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) ; et les versions du schéma sont hébergées sur le [site](http://www.loc.gov/standards/alto/) de la Bibliothèque du Congrès.
 
@@ -45,7 +45,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 À compléter.
 
 ## Caractéristiques
-À compléter.
+Un fichier XML ALTO contient deux types d'informations géométriques sur les aires rectangulaires structurant la page océrisée : les coordonnées matricielles du coin supérieur gauche (attributs `HPOS` et `VPOS`) et leurs dimensions (attributs `HEIGHT` et `WIDTH`). L'exploitabilité de ces informations nécessite que l'ALTO soit accompagné, lors de son archivage, de l'image océrisée correspondante dans ses dimensions natives. Au moins doit-il fournir dans sa section `<sourceImageInformation>` - au sein de `<Description>` (voir _infra_, Métadonnées internes) - un lien pérenne de récupération de cette image.
 
 ## Métadonnées internes
 La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage de la fidélité de l'OCR.
