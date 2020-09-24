@@ -39,7 +39,7 @@ La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`)
 ## Organisme de maintenance et documentation de référence
 Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la Bibliothèque du Congrès qui est l'agent officiel de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
-La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) ; et les versions du schéma sont hébergées sur le [site](http://www.loc.gov/standards/alto/) de la Bibliothèque du Congrès.
+La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) ; et les versions du schéma sont hébergées sur le [site de la Bibliothèque du Congrès](http://www.loc.gov/standards/alto/).
 
 ## Identifiants
 À compléter.
