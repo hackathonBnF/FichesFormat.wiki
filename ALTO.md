@@ -48,16 +48,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 Un fichier XML ALTO contient deux types d'informations géométriques sur les aires rectangulaires structurant la page océrisée : les coordonnées matricielles du coin supérieur gauche (attributs `HPOS` et `VPOS`) et leurs dimensions (attributs `HEIGHT` et `WIDTH`). L'exploitabilité de ces informations nécessite que l'ALTO soit accompagné, lors de son archivage, de l'image océrisée correspondante dans ses dimensions natives. Au moins doit-il fournir dans sa section `<sourceImageInformation>` - au sein de `<Description>` (voir _infra_, Métadonnées internes) - un lien pérenne de récupération de cette image.
 
 ## Métadonnées internes
-La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et "taux OCR brut". Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la somme des attributs `WC` (pour _Word Confidence_) de chaque `<String>` sur leur .
-
-<processingStepDescription>[001_OCR_BRUT]OCR BRUT 0.00 %</processingStepDescription>
-
-
-
-
-
-
-
+La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et "taux OCR brut". Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la moyenne des valeurs des attributs `WC` (pour _Word Confidence_) de chaque `<String>` et se renseigne dans une balise `<processingStepDescription>`.
 
 ## Outils
 ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
