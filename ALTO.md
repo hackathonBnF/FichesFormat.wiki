@@ -48,14 +48,8 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 Un fichier XML ALTO contient deux types d'informations géométriques sur les aires rectangulaires structurant la page océrisée : les coordonnées matricielles du coin supérieur gauche (attributs `HPOS` et `VPOS`) et leurs dimensions (attributs `HEIGHT` et `WIDTH`). L'exploitabilité de ces informations nécessite que l'ALTO soit accompagné, lors de son archivage, de l'image océrisée correspondante dans ses dimensions natives. Au moins doit-il fournir dans sa section `<sourceImageInformation>` - au sein de `<Description>` (voir _infra_, Métadonnées internes) - un lien pérenne de récupération de cette image.
 
 ## Métadonnées internes
-La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et expression en pourcentage de la fidélité de l'OCR. Cette dernière est appelé "taux OCR brut" - calculé par le moteur OCR - et exprime la confiance 
+La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et "taux OCR brut". Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la somme des attributs `WC` (pour _Word Confidence_) de chaque `<String>` sur leur .
 
-Taux OCR brut
-Le taux OCR brut est celui obtenu en sortie du moteur OCR. Il est calculé par le
-moteur OCR. Taux de confiance
-Qualité estimée
-e taux OCR brut : le taux de confiance en sortie de l’OCR sur la totalité
-de la page
 <processingStepDescription>[001_OCR_BRUT]OCR BRUT 0.00 %</processingStepDescription>
 
 
