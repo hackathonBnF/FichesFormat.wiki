@@ -4,8 +4,11 @@ Cette entrée décrit le standard d’encodage et de compression d’images matr
 L’algorithme JPEG n’est applicable qu’aux images en couleurs vraies ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format n’est donc adapté qu’à un usage de diffusion.
 ## Sociabilité
 Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en ligne. À la date de publication de ce document (2019), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
+## Relations à d'autres formats
 ## Versions
 Il existe une méthode de compression sans perte décrite dans la norme ISO/IEC 14495, mais son usage est très limité.
+## Contenu
+Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur couleur maximale de 8 bits par échantillon. Par conséquent, les données encodant la couleur sur 16 bits par échantillon seront réduites à 8 lors de la conversion.
 ## Documents de référence
 Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 15/03/2019).
 La méthode de compression JPEG est décrite par les normes ISO/IEC 10918 et ISO/IEC 14495 (compression sans perte).
