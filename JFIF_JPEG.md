@@ -9,6 +9,8 @@ Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en
 Il existe une méthode de compression sans perte décrite dans la norme ISO/IEC 14495, mais son usage est très limité.
 ## Contenu
 Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur couleur maximale de 8 bits par échantillon. Par conséquent, les données encodant la couleur sur 16 bits par échantillon seront réduites à 8 lors de la conversion.
+
+Les images JFIF peuvent également contenir une vignette.
 ## Documents de référence
 Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 15/03/2019).
 La méthode de compression JPEG est décrite par les normes ISO/IEC 10918 et ISO/IEC 14495 (compression sans perte).
@@ -23,9 +25,9 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 ## Caractéristiques techniques
 Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
 
-Il est fortement recommandé d’y intégrer le profil colorimétrique de l’image de la manière spécifiée dans le référentiel, section 2.3. La BnF utilise le profil Adobe 98 mais d’autres profils peuvent être choisis selon l’usage (profil plus limité pour la diffusion, par ex. sRGB, ou plus large plus la conservation, par ex. DonRGB).
-
 Dans le cas où la BnF utilise JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, elle applique l'indice de compression 100 _(?)_.
+
+L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment 'Baseline' et 'Progressive'. Ce dernier mode optimise l'affichage pour le web et améliore légèrement la compression, mais certains visualiseurs ne le prennent pas en charge.
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
