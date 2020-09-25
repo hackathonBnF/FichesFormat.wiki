@@ -10,7 +10,7 @@ Il existe une méthode de compression sans perte décrite dans la norme ISO/IEC 
 ## Contenu
 Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur couleur maximale de 8 bits par échantillon. Par conséquent, les données encodant la couleur sur 16 bits par échantillon seront réduites à 8 lors de la conversion.
 
-Les images JFIF peuvent également contenir une vignette.
+Les fichiers JFIF/JPEG contiennent plusieurs segments, introduits par des marqueurs sur deux octets (en hexadécimal, '0xFF' puis un octet spécifique au segment). Les images JFIF peuvent contenir une vignette dans un segment de marqueur APP1.
 ## Documents de référence
 Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 15/03/2019).
 La méthode de compression JPEG est décrite par les normes ISO/IEC 10918 et ISO/IEC 14495 (compression sans perte).
@@ -27,7 +27,7 @@ Tous les visualiseurs n’étant pas à même de traiter correctement des fichie
 
 Dans le cas où la BnF utilise JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, elle applique l'indice de compression 100 _(?)_.
 
-L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment 'Baseline' et 'Progressive'. Ce dernier mode optimise l'affichage pour le web et améliore légèrement la compression, mais certains visualiseurs ne le prennent pas en charge.
+L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment 'Baseline' et 'Progressive'. Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de scans de précision croissante, qui sont successivement chargés par le navigateur. Ce mode améliore également la compression, mais certains visualiseurs ne le prennent pas en charge, ce qui peut conduire à des temps de chargement légèrement plus importants.
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
