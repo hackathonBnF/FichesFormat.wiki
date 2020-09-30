@@ -15,7 +15,7 @@ Attention de ne pas confondre les formats OpenDocument avec le format bureautiqu
 Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
 
 ## Organisme de maintenance, documentation de référence et versions
-Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
+Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Advancement of Structured Information Standards)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) depuis mai 2005 et par l'ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
 
 L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
