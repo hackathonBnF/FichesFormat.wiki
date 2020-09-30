@@ -1,10 +1,10 @@
 # OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) est un format ouvert de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. 
+[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagés à ne pas restreindre par brevet l'utilisation du format.
 
 ## Sociabilité
-Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord)) ainsi que dans certains logiciels propriétaires (Microsoft Office 2007 et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony)).
+Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord)). Certains logiciels propriétaires assurent une compatibilité partielle (Microsoft Office 2007 _ou 2013 ?_ et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony) et Google Docs).
 
 En France, le format OpenDocument est le seul format recommandé comme format bureautique par le référentiel général d'interopérabilité depuis sa version 2.0 validé le 20 avril 2016.
 
@@ -27,23 +27,9 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 |1.3    |25/12/2019|N/A        |
 
 ## Contenu
-
-
-
-
-## Identifiants
-
-|  Registre                          | Identifiant    |
-| :----------------------------------| :------------- |
-| Wikidata                           | [Q27203100](https://www.wikidata.org/wiki/Q27203100) (v. 1.0) [Q27203404](https://www.wikidata.org/wiki/Q27203404) (v. 1.1) [Q27203601](https://www.wikidata.org/wiki/Q27203601) (v. 1.2)   |
-| Bibliothèque du Congrès            | [fdd000427](https://www.loc.gov/preservation/digital/formats/fdd/fdd000427.shtml) (v. 1.1) [fdd000428](https://www.loc.gov/preservation/digital/formats/fdd/fdd000428.shtml) (v. 1.2) |
-| PRONOM                             | [fmt/136](http://www.nationalarchives.gov.uk/PRONOM/fmt/136) (v. 1.0) [fmt/290](http://www.nationalarchives.gov.uk/PRONOM/fmt/290) (v. 1.1) [fmt/291](http://www.nationalarchives.gov.uk/PRONOM/fmt/291) (v. 1.2)    |
-| Just Solve the File Format Problem | [OpenDocument_Text](http://fileformats.archiveteam.org/wiki/OpenDocument_Text)     |
-
-## Caractéristiques techniques
 Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
-* un simple fichier XML dit «&nbsp;à plat&nbsp;», n'est pas toujours reconnu par les éditeurs (tels que Microsoft Office 2007 à 2013)&#x202F;;
-* une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images.
+* généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images ;
+* plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension « .fodt ». Cette forme n'est pas toujours reconnue par les éditeurs (tels que Microsoft Office 2007 à 2013).
 
 À sa racine, un fichier ODT présente plusieurs fichiers XML&nbsp;:
 * content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
@@ -56,18 +42,38 @@ Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 * Thumbnails/thumbnail.png&nbsp;: une imagette (afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8 bits _par couche ?_ non entrelacé avec transparence alpha),
 * éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
 
+## Identifiants
+
+|  Registre                          | Identifiant    |
+| :----------------------------------| :------------- |
+| Wikidata                           | [Q27203100](https://www.wikidata.org/wiki/Q27203100) (v. 1.0) [Q27203404](https://www.wikidata.org/wiki/Q27203404) (v. 1.1) [Q27203601](https://www.wikidata.org/wiki/Q27203601) (v. 1.2)   |
+| Bibliothèque du Congrès            | [fdd000427](https://www.loc.gov/preservation/digital/formats/fdd/fdd000427.shtml) (v. 1.1) [fdd000428](https://www.loc.gov/preservation/digital/formats/fdd/fdd000428.shtml) (v. 1.2) |
+| PRONOM                             | [fmt/136](http://www.nationalarchives.gov.uk/PRONOM/fmt/136) (v. 1.0) [fmt/290](http://www.nationalarchives.gov.uk/PRONOM/fmt/290) (v. 1.1) [fmt/291](http://www.nationalarchives.gov.uk/PRONOM/fmt/291) (v. 1.2)    |
+| Just Solve the File Format Problem | [OpenDocument_Text](http://fileformats.archiveteam.org/wiki/OpenDocument_Text)     |
+
+## Caractéristiques techniques
+
+Le format ODF gère les marques de révision et la signature numérique à partir de sa version ODF 1.2.
+
+Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa résilience est donc considérée comme satisfaisante.
+
+**Dépendances** : 
+* L'inclusion des polices est possible avec LibreOffice à partir de sa version 4.1, mais non avec Apache OpenOffice.
+* Selon la version de l'outil utilisé, un copier-coller d'une image dans un document ODT peut ne résulter qu'en une référence à l'URI de l'image, et non à l'inclusion de l'image elle-même.
+
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 
 ## Outils
-Outils recommandés par la BnF pour réaliser
+
+* L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun de propose une couverture complète du format.
+* De multiples outils de visualisation existent, mais le formatage peut différer de l'une à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt. »).
+
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
 - la validation (la conformité à la spécification) du format,
 - et, le cas échéant, la production ou la conversion.
 
-On mentionnera également si l'une des versions de l'outil est préférable à une autre.
-
-S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
+La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
 
 ## Format(s) de métadonnées de caractérisation
 Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
