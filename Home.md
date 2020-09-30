@@ -31,7 +31,7 @@ Fiches format
   * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [MPEG2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats d'archivage du web
-  * [WARC](WARC) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
