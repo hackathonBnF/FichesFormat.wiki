@@ -1,4 +1,4 @@
-# WARC ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# WARC ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 
