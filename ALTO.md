@@ -42,7 +42,9 @@ Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis
 La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) ; et les versions du schéma sont hébergées par la [Bibliothèque du Congrès](http://www.loc.gov/standards/alto/).
 
 ## Identifiants
-À compléter.
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q2819247](https://www.wikidata.org/wiki/Q2819247)    |
 
 ## Caractéristiques
 Un fichier XML ALTO contient deux types d'informations géométriques sur les aires rectangulaires structurant la page océrisée : les coordonnées matricielles de leur coin supérieur gauche (attributs `HPOS` et `VPOS`) et leurs dimensions (attributs `HEIGHT` et `WIDTH`). L'exploitabilité de ces informations nécessite que l'ALTO soit accompagné, lors de son archivage, de l'image océrisée correspondante dans ses dimensions natives. 
