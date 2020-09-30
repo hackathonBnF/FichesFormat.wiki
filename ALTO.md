@@ -11,6 +11,7 @@ ALTO est au demeurant très utile pour l'exploitation et la valorisation des col
 Un fichier ALTO est un fichier XML.
 
 Il est conçu pour être utilisé comme un complément du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
+
 Lorsqu'ils coexistent, METS intègre dans sa `<structMap>` des références directes à des éléments de l'ALTO, des `TextBlock`, par exemple. Mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS. Sur l'utilisation conjointe d'ALTO et METS, on consultera [cette page](https://www.loc.gov/standards/alto/techcenter/use-with-mets.html).
 
 ## Versions
