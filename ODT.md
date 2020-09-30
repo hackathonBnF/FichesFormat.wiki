@@ -12,7 +12,7 @@ En France, le format OpenDocument est le seul format recommandé comme format bu
 
 Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: Office Open XML, également norme ISO.
 
-Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
+Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu, ce qui le rend relativement lisible par l'humain, et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
 
 ## Organisme de maintenance, documentation de référence et versions
 Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Advancement of Structured Information Standards)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) depuis mai 2005 et par l'ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
@@ -62,8 +62,7 @@ Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion
 * Selon la version de l'outil utilisé, un copier-coller d'une image dans un document ODT peut ne résulter qu'en une référence à l'URI de l'image, et non à l'inclusion de l'image elle-même.
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
-
+Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta.xml. Le formalisme adopte Dublin Core (préfixe « dc: ») et l'étend avec un jeu de métadonnées spécifique (préfixe « meta: »). Le format accepte également des métadonnées définies par l'utilisateur, qui suivent le formalisme RDF à partir de la version 1.2 d'ODF.
 ## Outils
 
 * L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun de propose une couverture complète du format.
