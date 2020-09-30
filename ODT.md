@@ -1,10 +1,10 @@
 # OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-OpenDocument est un format ouvert de données pour les applications bureautiques : traitements de texte, tableurs, présentations, diagrammes, dessins et base de données bureautique (Cf. https://fr.wikipedia.org/wiki/OpenDocument). OpenDocument Text en est la variante dédiée au texte formaté. 
+[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) est un format ouvert de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. 
 
 ## Sociabilité
-Ce format est reconnu par la plupart des logiciels libres d'édition bureautique (openoffice, libreoffice, abiword, kword) ainsi que dans certains logiciels propriétaires (Microsoft Office 2007 et plus, Lotus Symphony).
+Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord)) ainsi que dans certains logiciels propriétaires (Microsoft Office 2007 et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony)).
 
 En France, le format OpenDocument est le seul format recommandé comme format bureautique par le référentiel général d'interopérabilité depuis sa version 2.0 validé le 20 avril 2016.
 
@@ -15,9 +15,7 @@ Attention de ne pas confondre les formats OpenDocument avec le format bureautiqu
 Le format OpenDocument s'inspire largement du format développé pour le logiciel OpenOffice.org développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
 
 ## Organisme de maintenance, documentation de référence et versions
-Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 (https://www.iso.org/standard/43485.html).
-
-Il s'agit de la norme [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
+Il s'agit d'un format ouvert et normalisé par OASIS (Organization for the Advancement of Structured Information Standards) depuis mai 2005 (https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) et ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
 
 L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
@@ -34,18 +32,15 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
 
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
 |  Registre                          | Identifiant    |
 | :----------------------------------| :------------- |
-| Wikidata                           | [Q27203100 (v1.0)](https://www.wikidata.org/wiki/Q27203100) [Q27203404 (v1.1)](https://www.wikidata.org/wiki/Q27203404) [Q27203601 (v1.2)](https://www.wikidata.org/wiki/Q27203601)   |
-| Bibliothèque du Congrès            | [fdd000427 (v1.1)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000427.shtml) [fdd000428 (v1.2)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000428.shtml)   |
-| PRONOM                             | [fmt/136 (v1.0)](http://www.nationalarchives.gov.uk/PRONOM/fmt/136) [fmt/290 (v1.1)](http://www.nationalarchives.gov.uk/PRONOM/fmt/290) [fmt/291 (v1.2)](http://www.nationalarchives.gov.uk/PRONOM/fmt/291)     |
-| Just Solve the File Format Problem | [OpenDocument Text](http://fileformats.archiveteam.org/wiki/OpenDocument_Text)     |
+| Wikidata                           | [Q27203100](https://www.wikidata.org/wiki/Q27203100) (v. 1.0) [Q27203404](https://www.wikidata.org/wiki/Q27203404) (v. 1.1) [Q27203601](https://www.wikidata.org/wiki/Q27203601) (v. 1.2)   |
+| Bibliothèque du Congrès            | [fdd000427](https://www.loc.gov/preservation/digital/formats/fdd/fdd000427.shtml) (v. 1.1) [fdd000428](https://www.loc.gov/preservation/digital/formats/fdd/fdd000428.shtml) (v. 1.2) |
+| PRONOM                             | [fmt/136](http://www.nationalarchives.gov.uk/PRONOM/fmt/136) (v. 1.0) [fmt/290](http://www.nationalarchives.gov.uk/PRONOM/fmt/290) (v. 1.1) [fmt/291](http://www.nationalarchives.gov.uk/PRONOM/fmt/291) (v. 1.2)    |
+| Just Solve the File Format Problem | [OpenDocument_Text](http://fileformats.archiveteam.org/wiki/OpenDocument_Text)     |
 
 ## Caractéristiques techniques
-Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
-
 Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 * un simple fichier XML dit «&nbsp;à plat&nbsp;», n'est pas toujours reconnu par les éditeurs (tels que Microsoft Office 2007 à 2013)&#x202F;;
 * une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images.
@@ -55,13 +50,11 @@ Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 * meta.xml&nbsp;: les métadonnées associées au document&#x202F;;
 * settings.xml&nbsp;: des paramètres destinés à l'application pour éditer le document&#x202F;;
 * style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document&#x202F;;
-* META-INF/manifest.xml&nbsp;: liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement,
-un fichier texte&nbsp;:
-* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text),
-une imagette&nbsp;:
-* Thumbnails/thumbnail.png&nbsp;: afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8bit non entrelacé avec transparence alpha,
-éventuellement des images&nbsp;:
-* Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
+* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement,
+* un fichier texte&nbsp;:
+* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text) ;
+* Thumbnails/thumbnail.png&nbsp;: une imagette (afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8 bits _par couche ?_ non entrelacé avec transparence alpha),
+* éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
 
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
