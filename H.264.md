@@ -14,9 +14,9 @@ _Où mettre cette phrase ?_ Par la suite, le JVT a travaillé sur le concept d'e
 H.264 est un des codecs vidéo les plus répandus auprès du grand public et des professionnels de la vidéo ([le rapport _Video Developer Report_ de 2019](https://go.bitmovin.com/video-developer-report-2019) estime à 91% le pourcentage de développeurs l'utilisant). Il s'agit du format majoritaire utilisé pour la production de disques Blu-Ray ; il est également très couramment utilisé par les plates-formes de diffusion vidéo en ligne (Netflix, Amazon Prime, Youtube, etc.). C'est également dans ce standard qu'est transmise la télévision numérique terrestre (TNT) en France et dans toute l'Europe.
 
 ## Relations à d’autres formats
-~~Schématiquement, le codec H.264 est précédé par H.263, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéo de haute qualité. Ces standards ont un périmètre à peu près équivalent.~~
+Schématiquement, le codec H.264 est précédé par H.262, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéos de haute qualité.
 
-Ce codec ne doit pas être confondu avec le MPEG-4 part 2.
+Ce codec ne doit pas être confondu avec « MPEG-4 part 2 », qui désigne le codec H.262.
 
 ## Versions
 Le standard définit sept ensembles de profils, chacun déterminé par un usage précis. Ils sont ci-dessous classés par niveau de qualité croissant :
@@ -51,8 +51,7 @@ L'extension 3D-AVC a permis d'ajouter deux autres profils :
 * **Multiview Depth High Profile** : Ce profil prend en charge le codage conjoint de la carte de profondeur et des informations de texture vidéo pour une meilleure compression du contenu vidéo 3D.
 * **Enhanced Multiview Depth High Profile** : Un profil amélioré pour un codage multi-vues combiné avec des informations de profondeur.
 
-En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions ont pour but de prendre en charge une précision de quantification accrue (ajout des codages 10-bit et 12-bit) et une meilleure définition de la chrominance (ajout des structures de quantification YUV 4:2:2 et YUV 4:4:4) et visent des applications professionnelles (post-production, tournage). 
-Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition, ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs). 
+En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4) et visent des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition, ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
 
 ## Contenu
 
