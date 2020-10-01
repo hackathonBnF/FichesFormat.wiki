@@ -30,7 +30,7 @@ Concernant le lien avec les fichiers de contenu (images, texte, contenus audiovi
 
 Via des éléments `<mptr>` (_METS pointer_), des fichiers METS peuvent également pointer sur d'autres fichiers METS. Cette fonctionnalité permet de décrire des collections référençant les documents numériques qui les composent.
 
-Le format METS pouvant référencer de nombreux contenus externes (**dépendances**), il est nécessaire de veiller à la pérennité des liens et à la préservation de ces contenus. La solution la plus couramment adoptée est d'empaqueter dans un fichier conteneur le fichier XML et ses contenus référencés.
+Le format METS pouvant référencer de nombreux contenus externes (**dépendances**), il est nécessaire de veiller à la pérennité des liens et à la préservation de ces contenus. La solution la plus couramment adoptée est d'empaqueter dans un fichier conteneur le fichier METS et ses contenus référencés.
 ## Organisme de maintenance et documentation de référence
 Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
 
