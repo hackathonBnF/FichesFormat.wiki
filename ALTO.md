@@ -1,4 +1,4 @@
-# XML-ALTO ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# XML-ALTO ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description et sociabilité
 ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui permet de stocker les informations relatives à la structure physique et au texte extrait par [OCR](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) (_Optical Character Recognition_ : reconnaissance optique de caractères) d'une page d'un document numérisé (livre, revue ou journal).
