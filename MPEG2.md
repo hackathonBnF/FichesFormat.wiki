@@ -60,8 +60,9 @@ Outils recommandés par la BnF pour réaliser
 - la validation (la conformité à la spécification) du format,
 - et, le cas échéant, la production ou la conversion.
 
-??? **TS Analyser** est un logiciel gratuit qui permet l’analyse du contenu de transport streams (flux de transport) MPEG-2 de signaux de télévision numérique DVB.
-À partir d’un fichier au format .TS ou .MPG, le TSAnalyser permet de charger un transport stream et afficher sous forme d’arborescence les tables PSI/SI obligatoires définies par les normes DVB et MPEG-2, telles comme PAT, PMT, NIT, BAT, SDT, EIT …
+**TS Analyser** est un logiciel gratuit qui permet l’analyse du contenu de transport streams (flux de transport) MPEG-2 de signaux de télévision numérique DVB.
+À partir d’un fichier au format .TS ou .MPG, TSAnalyser permet de charger un transport stream et d'afficher sous forme d’arborescence les tables PSI/SI obligatoires définies par les normes DVB et MPEG-2, telles que PAT, PMT, NIT, BAT, SDT, EIT …
+TS Analyser affiche sous format graphique l’utilisation des PID, les débits de vidéo, les débits d’audio, etc.
 
 On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 
