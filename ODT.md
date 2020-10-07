@@ -65,7 +65,7 @@ Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion
 Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta.xml. Le formalisme adopte Dublin Core (préfixe « dc: ») et l'étend avec un jeu de métadonnées spécifique (préfixe « meta: »). Le format accepte également des métadonnées définies par l'utilisateur, qui suivent le formalisme RDF à partir de la version 1.2 d'ODF.
 ## Outils
 
-* L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun de propose une couverture complète du format.
+* L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun ne propose une couverture complète du format.
 * De multiples outils de visualisation existent, mais le formatage peut différer de l'une à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt. »).
 
 - la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
