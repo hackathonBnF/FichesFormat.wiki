@@ -1,7 +1,7 @@
 # OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagés à ne pas restreindre par brevet l'utilisation du format.
+[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagées à ne pas restreindre par brevet l'utilisation du format.
 
 ## Sociabilité
 Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord)). Certains logiciels propriétaires assurent une compatibilité partielle (Microsoft Office 2007 _ou 2013 ?_ et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony) et Google Docs).
