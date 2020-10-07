@@ -55,7 +55,7 @@ Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 
 Le format ODF gère les marques de révision et la signature numérique à partir de sa version ODF 1.2.
 
-Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa résilience est donc considérée comme satisfaisante.
+Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa robustesse est donc considérée comme satisfaisante.
 
 **Dépendances** : 
 * L'inclusion des polices est possible avec LibreOffice à partir de sa version 4.1, mais non avec Apache OpenOffice.
