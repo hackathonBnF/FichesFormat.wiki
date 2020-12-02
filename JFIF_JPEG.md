@@ -1,12 +1,12 @@
 # JPEG File Interchange Format (JPEG) ![Status](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 Cette entrée décrit le standard d’encodage et de compression d’images matricielles JPEG ainsi que son format conteneur le plus courant : JFIF.
-L’algorithme JPEG n’est applicable qu’aux images en couleurs vraies ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format n’est donc adapté qu’à un usage de diffusion.
+L’algorithme JPEG n’est applicable qu’aux images en couleurs vraies ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format est donc particulièrement adapté à un usage de diffusion.
 ## Sociabilité
 Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en ligne. À la date de publication de ce document (2019), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
 ## Relations à d'autres formats
 ## Versions
-Il existe une méthode de compression sans perte décrite dans la norme ISO/IEC 14495, mais son usage est très limité.
+Il existe une méthode de compression sans perte décrite dans la norme [ISO/IEC 14495](https://www.iso.org/fr/standard/22397.html), mais son usage est très limité.
 ## Contenu
 Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur couleur maximale de 8 bits par échantillon. Par conséquent, les données encodant la couleur sur 16 bits par échantillon seront réduites à 8 lors de la conversion.
 
