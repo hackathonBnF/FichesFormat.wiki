@@ -2,7 +2,7 @@
 ## Description
 H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part 10" est un codec normalisé de compression vidéo avec perte développé par le Joint Video Team (JVT), groupe de travail issu de l'ISO/CEI Moving Picture Experts Group (MPEG) et de l'UIT-T Q.6/SG16 Video Coding Experts Group (VCEG). La première version de la norme a été approuvée en mai 2003 et a été régulièrement révisée avec l'ajout d'extensions jusqu'à mai 2019. Ce codec vise obtenir un bon ratio entre la qualité et des débits limités, tout en conservant un niveau de complexité limité. La variété de ses profils lui permet de répondre à des usages différents, avec des résolutions variables.
 
-Bien que documenté, le format MPEG-4 est protégé par un ensemble de brevets déposés par différents organismes. Son usage commercial est donc conditionné au paiement d'une redevance auprès de MPEG LA, société de gestion de ces brevets.
+Bien que documenté, le codec H.264 est protégé par un ensemble de brevets déposés par différents organismes. Son usage **commercial** est conditionné au paiement d'une redevance auprès de MPEG LA, société de gestion de ces brevets.
 
 À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque (MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
 Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et de systèmes (diffusion télévision numérique, VOD, Blu-ray, streaming RTP/IP, et systèmes de téléphonie).
