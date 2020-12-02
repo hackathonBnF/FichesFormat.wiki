@@ -121,7 +121,7 @@ L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](
 
 ## Format(s) de métadonnées de caractérisation
 
-**MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
+Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour ce format. Il s'agit d'un des formats de sortie natifs de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Usage ou présence dans les collections de la BnF
 
