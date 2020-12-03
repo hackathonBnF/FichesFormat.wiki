@@ -7,7 +7,7 @@ Bien que documenté, le codec H.264 est protégé par un ensemble de brevets dé
 À l'origine en 1998, l'UIT-T lança ce projet dans le but de créer un codec permettant de réduire de plus de la moitié le débit binaire des fichiers des standards existants à l’époque (MPEG-2, H.263 et MPEG-4 Part 2), de créer une interface simple afin d’adapter le codec aux différents protocoles de transport (vidéophonie, streaming, télévision, HD,  mobile),  mais aussi de pouvoir l’implémenter à faible coût dans les appareils.
 Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et de systèmes (diffusion télévision numérique, VOD, Blu-ray, streaming RTP/IP, et systèmes de téléphonie).
 
-_Où mettre cette phrase ?_ Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications Scalable Video Coding (SVC), puis sur la norme HEVC (*High Efficiency Video Coding*). 
+_Où mettre cette phrase ?_ Par la suite, le JVT a travaillé sur le concept d'extensibilité en élaborant une extension à la norme H.264 (annexe G) : les spécifications [Codage vidéo scalable (SVC)](https://fr.wikipedia.org/wiki/Codage_vid%C3%A9o_scalable), puis sur la norme [HEVC (*High Efficiency Video Coding*)](https://fr.wikipedia.org/wiki/H.265/HEVC). 
 
 ## Sociabilité
 
