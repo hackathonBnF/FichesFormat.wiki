@@ -36,3 +36,6 @@ La BnF utilise
 - pour la visualisation et la conversion : [XnView](https://www.xnview.com/fr/).
 ## Formats de métadonnées techniques
 [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
+
+## Usage ou présence dans les collections de la BnF
+
