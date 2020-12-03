@@ -12,10 +12,10 @@ Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur coul
 
 Les fichiers JFIF/JPEG contiennent plusieurs segments, introduits par des marqueurs sur deux octets (en hexadécimal, '0xFF' puis un octet spécifique au segment). Les images JFIF peuvent contenir une vignette dans un segment de marqueur APP1.
 ## Documents de référence
-Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 15/03/2019).
+Eric Hamilton, JPEG File Interchange Format version 1.02, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 03/12/2020).
 La méthode de compression JPEG est décrite par les normes [ISO/IEC 10918](https://www.iso.org/fr/standard/18902.html) et ISO/IEC 14495 (compression sans perte).
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/) et [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ .
+On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Bibliothèque du Congrès_, [Wikidata](https://www.wikidata.org/) et [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) des _Archives nationales britanniques_ .
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
