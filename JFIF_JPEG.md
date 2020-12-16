@@ -31,9 +31,9 @@ L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamm
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
-La BnF utilise
+Les outils utilisés par la BnF sont les suivants:
 - pour la caractérisation et la validation : [JHOVE](http://jhove.openpreservation.org/)
-- pour la visualisation et la conversion : [XnView](https://www.xnview.com/fr/).
+- pour la visualisation : [XnView](https://www.xnview.com/fr/).
 ## Formats de métadonnées techniques
 [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
 
