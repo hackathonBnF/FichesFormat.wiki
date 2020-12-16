@@ -25,9 +25,9 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 ## Caractéristiques techniques
 Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JPEG dans un espace couleur CMYK ou CIE `L*a*b*`, il est recommandé d’utiliser l’espace couleur RGB.
 
-Dans le cas où la BnF utilise JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, elle n'applique pas de compression en plus de celle directement issue de l'algorithme.
+Si la BnF est amenée à convertir en JFIF/JPEG des photographies numériques livrées dans d'autres formats, elle n'appliquera pas de compression en plus de celle directement issue de l'algorithme.
 
-L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment 'Baseline' et 'Progressive'. Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de scans de précision croissante, qui sont successivement chargés par le navigateur. Ce mode améliore également la compression, mais certains visualiseurs ne le prennent pas en charge, ce qui peut conduire à des temps de chargement légèrement plus importants.
+L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment 'Baseline' et 'Progressive'. Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de scans de précision croissante, qui sont successivement chargés par le navigateur. 
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
