@@ -1,14 +1,14 @@
 # JPEG File Interchange Format (JPEG) ![Status](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 Cette entrée décrit le standard d’encodage et de compression d’images matricielles JPEG ainsi que son format conteneur le plus courant : JFIF.
-L’algorithme JPEG n’est applicable qu’aux images en couleur ou en niveau de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format est donc particulièrement adapté à un usage de diffusion.
+L’algorithme JPEG n’est applicable qu’aux images en couleur ou en niveaux de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format est donc particulièrement adapté à un usage de diffusion.
 ## Sociabilité
 Le format JFIF/JPEG est très largement utilisé pour la diffusion des images en ligne. À la date de publication de ce document (2019), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
 ## Relations à d'autres formats
 ## Versions
 Il existe une méthode de compression sans perte décrite dans la norme [ISO/IEC 14495](https://www.iso.org/fr/standard/22397.html), mais son usage est très limité.
 ## Contenu
-Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur couleur maximale de 8 bits par échantillon. Par conséquent, les données encodant la couleur sur 16 bits par échantillon seront réduites à 8 lors de la conversion.
+Le flux image compressé selon l'algorithme JPEG ne gère qu'une profondeur d'encodage maximale de 8 bits par couche. Par conséquent, les données encodant la couleur sur 16 bits par couche seront réduites à 8 bits lors de la conversion.
 
 Les fichiers JFIF/JPEG contiennent plusieurs segments, introduits par des marqueurs sur deux octets (en hexadécimal, '0xFF' puis un octet spécifique au segment). Les images JFIF peuvent contenir une vignette dans un segment de marqueur APP1.
 ## Documents de référence
@@ -23,7 +23,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 |   Bibliothèque du Congrès  |    [fdd000018](https://www.loc.gov/preservation/digital/formats/fdd/fdd000018.shtml)   |
 | PRONOM        |   [fmt/42](https://www.nationalarchives.gov.uk/PRONOM/fmt/42) (version 1.00), [fmt/43](https://www.nationalarchives.gov.uk/PRONOM/fmt/43) (version 1.01), [fmt/44](https://www.nationalarchives.gov.uk/PRONOM/fmt/44) (version 1.02)    |
 ## Caractéristiques techniques
-Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JFIF/JPEG dans un espace couleur CMYK ou CIE l*a*b, il est recommandé d’utiliser l’espace couleur RGB.
+Tous les visualiseurs n’étant pas à même de traiter correctement des fichiers JPEG dans un espace couleur CMYK ou CIE `L*a*b*`, il est recommandé d’utiliser l’espace couleur RGB.
 
 Dans le cas où la BnF utilise JFIF/JPEG comme format cible pour des photographies numériques livrées dans d'autres formats, elle n'applique pas de compression en plus de celle directement issue de l'algorithme.
 
