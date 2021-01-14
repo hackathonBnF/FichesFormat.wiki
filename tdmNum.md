@@ -1,4 +1,4 @@
-# XML-tdmNum ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# XML-tdmNum ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Le format tdmNum est utilisé par la BnF pour la transcription des tables et index présents dans les ouvrages numérisés. Cette transcription reproduit la structure logique des contenus, identifie les intitulés des entrées ainsi que leurs liens vers le corps des ouvrages. Elle permet également de repérer les entités (personne, toponyme, organisation) éventuellement nommées dans les intitulés. 
