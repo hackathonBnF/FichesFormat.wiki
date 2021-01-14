@@ -24,6 +24,7 @@ Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identif
 ## Outils
 La validation du format est réalisée par le moyen d'un [schéma XSD](http://bibnum.bnf.fr/ns/tdmNum.xsd).
 
+La caractérisation de tdmNum, comme des autres formats XML, est réalisée par l'outil [`Jhove`](https://openpreservation.org/products/jhove/).
 ## Format(s) de métadonnées de caractérisation
 Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
 
