@@ -59,6 +59,7 @@ ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML co
 
 Comme outil de production, on citera le "ABBYY FineReader Engine®", qui équipe la chaîne interne d'océrisation de la BnF.
 
+La caractérisation d'ALTO, comme des autres formats XML, est réalisée par l'outil [`Jhove`](https://openpreservation.org/products/jhove/).
 ## Format de métadonnées de caractérisation
 Comme tout format textuel, les fichiers XML ALTO sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
 
