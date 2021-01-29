@@ -46,9 +46,9 @@ Ce codec fournit une compression avec pertes mais sans pertes visuelles. La comp
 | ProRes 4444   | 24                            | 302 Mb/s                           | 136 Go                             | 1131 Mb/s    | 509 Go                    |
 |               | 25                            | 315 Mb/s                           | 142 Go                             | 1180 Mb/s    | 531 Go                    |
 
-Bien que relativement lourd (ce qui explique qu'il n'est pas approprié pour la diffusion), il garde suffisamment d'information pour permettre de réaliser le montage.
+Le format ProRES conserve suffisamment d'information pour permettre de réaliser le montage, d'où son poids relativement important (il n'est donc pas adapté à la diffusion).
 ## Métadonnées internes
-Le codec ProRes ne porte pas de métadonnées descriptives ; celles-ci, lorsqu'elle existe, sont codées dans le format conteneur associé.
+Le codec ProRes ne porte pas de métadonnées descriptives ; celles-ci, lorsqu'elles existent, sont codées dans le format conteneur associé.
 
 Les métadonnées techniques internes ne sont pas connues du fait du caractère propriétaire du codec.
 
