@@ -77,10 +77,10 @@ _Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entr�
 **Compacité :** les méthodes de compression mises en œuvre par H.264 sont efficaces, et permettent, à qualité égale, de limiter le débit par rapport à MPEG-2 H.262, autorisant ainsi l'échange de vidéo haute définition. On notera que si la méthode de compression très majoritairement utilisée pour encoder en H.264 est avec pertes, il est également possible de compresser sans perte tout ou partie des zones d'image.
 
 Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser plus efficacement les vidéos que les normes précédentes, et de fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
-Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement,etc...
+Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement, etc.
 
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
-Il est possible de définir les profils et les niveaux avec une grande variété, **7 profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, et qui sont combinés à **20 niveaux** différents. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
+Il est possible de définir les profils et les niveaux avec une grande variété, **Sept profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, et qui sont combinés à **20 niveaux** différents. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
 Différents niveaux (*levels*) sont des limitations sur un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoires et calculatoires nécessaires pour décoder une vidéo.
 | N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High | débit max pour le profil High 10|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
@@ -115,17 +115,18 @@ _Attention, les décodeurs ne traitent pas nécessairement tous les profils list
 
 Un outil de manipulation et de transcodage est [`ffmpeg`](https://ffmpeg.org).
 
-Un outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil de caractérisation utilisé par la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
 
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour ce format. Il s'agit de l'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Usage ou présence dans les collections de la BnF
 
-Depuis quelques années la BnF numérise certains documents avec un codec H.264 :
-Pour un signal SD (720 X 576 ) est utilisé le H.264 HiP@4.1L (4:2:0) à des débits de 5, 10 20 Mb/s, ou le H.264 HiP@4.1L (4:2:2) à 50 Mb/s. 
-Pour un signal HD (1920 X 1080), est utilisé le H.264 HiP@4.1L (4 :2 :0) à un débit de 10 Mb/s, ou le H.264 Hi4:2:2P@4.1L (4:2:2) à 100 Mb/s. 
+Depuis quelques années la BnF numérise certains documents avec un codec H.264 High Profile, niveau 4.1 (abrégé en `HiP@4.1L`) :
+* Pour un signal SD (720 X 576 ), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 5, 10 20 Mb/s, ou à 4:2:2 et 50 Mb/s. 
+* Pour un signal HD (1920 X 1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 10 Mb/s, ou à 4:2:2 à 100 Mb/s. 
+
 Par ailleurs, le H.264 est utilisé pour la diffusion sur Gallica.
 
 Dans les collections de la BnF sont présents, au titre du Dépôt légal ou de divers dons et dépôts, des documents encodés avec le codec H.264.
