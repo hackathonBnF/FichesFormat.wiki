@@ -1,4 +1,4 @@
-# ProRes ![Statut](https://img.shields.io/badge/-validée-success)
+# ProRes ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec le logiciel de montage, Final Cut Studio 2.
 
@@ -46,7 +46,7 @@ Ce codec fournit une compression avec pertes mais sans pertes visuelles. La comp
 | ProRes 4444   | 24                            | 302 Mb/s                           | 136 Go                             | 1131 Mb/s    | 509 Go                    |
 |               | 25                            | 315 Mb/s                           | 142 Go                             | 1180 Mb/s    | 531 Go                    |
 
-Le format ProRES conserve suffisamment d'information pour permettre de réaliser le montage, d'où son poids relativement important (il n'est donc pas adapté à la diffusion).
+Le format ProRes conserve suffisamment d'information pour permettre de réaliser le montage, d'où son poids relativement important (il n'est donc pas adapté à la diffusion).
 ## Métadonnées internes
 Le codec ProRes ne porte pas de métadonnées descriptives ; celles-ci, lorsqu'elles existent, sont codées dans le format conteneur associé.
 
@@ -59,11 +59,11 @@ L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](
 
 L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG4 H264](MPEG4_H264).
 
-## Format(s) de métadonnées de caractérisation
+## Format de métadonnées de caractérisation
 
-**MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
+Le format de métadonnées **MPEG-7** est celui adopté par la BnF. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
 ## Usage ou présence dans les collections de la BnF
-Quelques exemples existent dans le cadre de don numérique, actuellement dans le Système Audiovisuelle de la BnF.
+Quelques exemples existent dans le cadre de dons numériques, actuellement dans le Système Audiovisuel de la BnF.
 
-Des partenaires de la BnF (Centre Pompidou Virtuel ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
+Des partenaires de la BnF (Centre Pompidou Virtuel, Centre National du Cinéma) reçoivent ou produisent ce format pour conserver des contenus audiovisuels nativement numériques.
