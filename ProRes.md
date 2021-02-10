@@ -1,4 +1,4 @@
-# ProRes ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# ProRes ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 ProRes est un codec propriétaire de compression vidéo avec pertes développé par Apple Inc. pour une utilisation en post-production (non pour la diffusion, donc) qui prend en charge toutes les résolutions, de la SD à la 8K. Il est le successeur de l'Apple Intermediate Codec et a été lancé en 2007 avec le logiciel de montage, Final Cut Studio 2.
 
