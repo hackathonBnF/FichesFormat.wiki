@@ -1,4 +1,4 @@
-# JPEG File Interchange Format (JPEG) ![Status](https://img.shields.io/badge/-à_valider-blue)
+# JPEG File Interchange Format (JPEG) ![Statut](https://img.shields.io/badge/-validée-success) 
 ## Description
 Cette entrée décrit le standard d’encodage et de compression d’images matricielles JPEG ainsi que son format conteneur le plus courant : JFIF.
 L’algorithme JPEG n’est applicable qu’aux images en couleur ou en niveaux de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format est donc particulièrement adapté à un usage de diffusion.
