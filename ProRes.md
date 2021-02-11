@@ -57,7 +57,7 @@ Depuis 2008, le logiciel Quicktime dispose d'un décodeur gratuit permettant de 
 
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
-L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG4 H264](MPEG4_H264).
+L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG-4 H.264](MPEG4_H264).
 
 ## Format de métadonnées de caractérisation
 
