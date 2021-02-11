@@ -26,11 +26,11 @@ Le standard définit sept ensembles de profils, chacun déterminé par un usage 
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
 * **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
 
-En outre, la norme contient quatre profils supplémentaires "all-Intra profiles" définis comme de simples sous-ensembles d'autres profils correspondants. Ces profils sont principalement destinés à des applications professionnelles (par exemple, caméra ou système de montage) :
+En outre, la norme contient quatre profils supplémentaires définis comme des spécialisations de trois des sept profils qui utilisent la prédiction intra-trame. Ces profils sont principalement destinés à des applications professionnelles (caméra ou système de montage, par exemple) :
 * **High 10 Intra Profile** : Le High 10 Profile limité à l'utilisation du all-Intra.
-* **High 4:2:2 Intra Profile** : Le High 4:2:2 Profile est limité à l'utilisation du all-Intra.
-* **High 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra.
-* **CAVLC 4:4:4 Intra Profile** : Le High 4:4:4 Profile est limité à l'utilisation du all-Intra et du CAVLC codage entropique (non compatible CABAC).
+* **High 4:2:2 Intra Profile** : Le High 4:2:2 Profile limité à l'utilisation du all-Intra.
+* **High 4:4:4 Intra Profile** : Le High 4:4:4 Profile limité à l'utilisation du all-Intra.
+* **CAVLC 4:4:4 Intra Profile** : Le High 4:4:4 Profile limité à l'utilisation du all-Intra et du CAVLC codage entropique (non compatible CABAC).
 
 En raison de l'extension **SVC** (*Scalable Video Coding*), la norme contient trois profils scalables supplémentaires, qui sont définis comme une combinaison du profil H.264/AVC pour la couche de base et des outils qui réalisent l'extension scalable :
 * **Scalable Baseline Profile** : Principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil de base H.264/AVC
@@ -74,15 +74,13 @@ _Note : le registre de formats PRONOM ne dispose pour le moment que d'[une entr�
 
 ## Caractéristiques techniques
 
-**Compacité :** les méthodes de compression mises en œuvre par H.264 sont efficaces, et permettent, à qualité égale, de limiter le débit par rapport à MPEG-2 H.262, autorisant ainsi l'échange de vidéo haute définition. On notera que si la méthode de compression très majoritairement utilisée pour encoder en H.264 est avec pertes, il est également possible de compresser sans perte tout ou partie des zones d'image.
+**Compacité :** le H.264/AVC cumule de nombreuses techniques d'encodage (prédiction temporelle et spatiale, adaptation des transformées discrètes, codage entropique, adaptatif ou de longueur variable, filtrage, deux modes d’entrelacement, etc.). Ces méthodes sont efficaces, et permettent, à qualité égale, de limiter le débit par rapport à MPEG-2 H.262, autorisant ainsi l'échange de vidéo haute définition. La méthode de compression très majoritairement utilisée pour encoder en H.264 est non réversible, mais il est théoriquement possible de compresser sans perte tout ou partie des zones d'image, bien que cette méthode a pour conséquence des volumétries beaucoup plus conséquentes.
 
-Le H.264/AVC comprend de nombreuses nouvelles évolutions techniques qui lui permettent de compresser plus efficacement les vidéos que les normes précédentes, et de fournir plus de flexibilité aux applications dans un grand nombre d'environnements réseau. 
-Ces fonctionnalités principales comprennent la prédiction temporelle et spatiale, l’adaptation des transformées discrètes, des techniques sophistiquées de codage (entropique, adaptatif, longueur variable), de filtrage, deux modes d’entrelacement, etc.
+**Complexité** : Les méthodes mentionnées précédemment confèrent à H.264 une plus grande compacité que les normes précédentes, mais également une complexité supérieure. La flexibilité introduite par ses sept profils, dix extensions, et vingt niveaux y contribue également.
 
 H.264 est constitué de deux couches (*layers*) conceptuelles : VCL (*Video Coding Layer*) et NAL (*Network Adaption Layer*). La couche VCL fournit des outils performants pour la compression définis par de profiles et des niveaux, et  le NAL permet l’adaptation des données issus du codage au différents types de destination (transport ou stockage). 
-Il est possible de définir les profils et les niveaux avec une grande variété, **Sept profils** (Baseline, Extended, Main, High, High10, High4:2:2, High 4:4:4), avec plus **10 extensions**, et qui sont combinés à **20 niveaux** différents. Les niveaux sont des limitations sur des paramètres et permettent aux décodeurs de limiter les ressources employées pour le décodage.
 
-Différents niveaux (*levels*) sont des limitations sur un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoires et calculatoires nécessaires pour décoder une vidéo.
+Les différents niveaux (*levels*) correspondent à la définition d'un certain nombre de paramètres qui permettent aux décodeurs de limiter les ressources mémoire et calculatoires nécessaires pour décoder une vidéo.
 | N° de niveau |  macroblocs max/s | taille max image (macroblocs) | débit max pour les profils Baseline, Extended et Main Profile  | débit max pour le profil High | débit max pour le profil High 10|débit max pour les profils High 4:2:2 et 4:4:4 | exemple de définition et images par seconde dans ce niveau |
 |------|-------|----------|-------------------------------|-------------------------------|--------------------------------|--------------------------------|-------------------------------|
 |**1**|1 485 |99|64 kbit/s |80 kbit/s |192 kbit/s |256 kbit/s |28×96/30,9 176×144/15,0|
@@ -108,6 +106,7 @@ Différents niveaux (*levels*) sont des limitations sur un certain nombre de par
 
 ## Métadonnées internes
 
+H.264 est un flux de données vidéo et ne porte donc pas de métadonnées descriptives ; celles-ci, lorsqu'elles existent, sont codées dans le format conteneur associé.
 
 ## Outils
 
