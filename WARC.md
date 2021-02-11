@@ -30,7 +30,8 @@ Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enre
 
 ## Organisme de maintenance et documentation de référence
 
-Le format WARC est maintenu par IIPC et normalisé par l’ISO depuis 2009, avec une révision en 2017 ([ISO 28500:2017, Information et documentation &ndash;&nbsp;Format de fichier WARC](https://www.iso.org/standard/68004.html)).
+Le format WARC est maintenu par IIPC et normalisé par l’ISO depuis 2009, avec une révision en 2017 ([ISO 28500:2017, Information et documentation &ndash;&nbsp;Format de fichier WARC](https://www.iso.org/standard/68004.html)). La BnF diffuse [une version « draft » des deux ](http://bibnum.bnf.fr/warc/) sur son site bibnum.bnf.fr.
+
 IIPC propose de la [documentation supplémentaire](https://iipc.github.io/warc-specifications/guidelines/warc-implementation-guidelines/) pour implémenter le WARC.
 
 
