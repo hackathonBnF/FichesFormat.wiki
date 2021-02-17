@@ -29,7 +29,7 @@ Le standard définit sept ensembles de profils, chacun déterminé par un usage 
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
 * **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
 
-En outre, la norme contient quatre profils supplémentaires "AVC-I" définis comme des spécialisations de trois des sept profils. Ces profils spécialisés utilisent un jeu d’outils de compression opérant uniquement en mode intra-image (chaque image est présente, entière et sans interpolation). Ce type de compression est adapté au montage virtuel. Ces profils sont principalement destinés à des applications broadcast HD (actualités, publicité et cinéma) : **High 10 Intra Profile ; High 4:2:2 Intra Profile ; High 4:4:4 Intra Profile ; CAVLC 4:4:4 Intra Profile**.
+En outre, la norme contient quatre profils supplémentaires "AVC-I" définis comme des spécialisations de trois des sept profils précédents. Ces profils spécialisés utilisent un jeu d’outils de compression opérant uniquement en mode intra-image (chaque image est présente, entière et sans interpolation). Ce type de compression est particulièrement adapté à la post-production. Ces profils sont principalement destinés à des applications broadcast HD (actualités, publicité et cinéma) : **High 10 Intra Profile ; High 4:2:2 Intra Profile ; High 4:4:4 Intra Profile ; CAVLC 4:4:4 Intra Profile**.
 
 ### Extensions
 
