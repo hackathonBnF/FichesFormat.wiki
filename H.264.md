@@ -1,4 +1,4 @@
-# H.264 (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# H.264 (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part 10" est un [codec](https://fr.wikipedia.org/wiki/Codec) normalisé de compression vidéo avec perte développé par le [Joint Video Team (JVT)](https://www.itu.int/en/ITU-T/studygroups/2017-2020/16/Pages/video/jctvc.aspx), groupe de travail issu de l'[ISO/CEI Moving Picture Experts Group (MPEG)](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) et de l'[UIT-T Q.6/SG16 Video Coding Experts Group (VCEG)](https://en.wikipedia.org/wiki/Video_Coding_Experts_Group). La première version de la norme a été approuvée en mai 2003 et a été régulièrement révisée avec l'ajout d'extensions jusqu'à mai 2019. Ce codec vise obtenir un bon ratio entre la qualité et des débits limités, tout en conservant un niveau de complexité limité. La variété de ses profils lui permet de répondre à des usages différents, avec des résolutions variables. 
 
@@ -17,6 +17,9 @@ Schématiquement, le codec H.264 est précédé par H.262, qui avait déjà pour
 Ce codec ne doit pas être confondu avec « MPEG-4 part 2 », qui désigne le codec H.262.
 
 ## Versions
+
+### Profils
+
 Le standard définit sept ensembles de profils, chacun déterminé par un usage précis. Ils sont ci-dessous classés par niveau de qualité croissant :
 * **Baseline Profile (BP)** : principalement pour les applications à bas coût qui utilisent peu de ressources, ce profil est très utilisé dans les applications mobiles et de visioconférence.
 * **Main Profile (MP)** : à l'origine, prévu pour les applications grand public de diffusion et de stockage, ce profil a perdu de l'importance quand le profil High a été ajouté avec le même objectif.
@@ -26,30 +29,21 @@ Le standard définit sept ensembles de profils, chacun déterminé par un usage 
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
 * **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
 
-En outre, la norme contient quatre profils supplémentaires définis comme des spécialisations de trois des sept profils qui utilisent la prédiction intra-trame. Ces profils sont principalement destinés à des applications professionnelles (caméra ou système de montage, par exemple) :
-* **High 10 Intra Profile** : Le High 10 Profile limité à l'utilisation du all-Intra.
-* **High 4:2:2 Intra Profile** : Le High 4:2:2 Profile limité à l'utilisation du all-Intra.
-* **High 4:4:4 Intra Profile** : Le High 4:4:4 Profile limité à l'utilisation du all-Intra.
-* **CAVLC 4:4:4 Intra Profile** : Le High 4:4:4 Profile limité à l'utilisation du all-Intra et du CAVLC codage entropique (non compatible CABAC).
+En outre, la norme contient quatre profils supplémentaires "AVC-I" définis comme des spécialisations de trois des sept profils. Ces profils spécialisés utilisent un jeu d’outils de compression opérant uniquement en mode intra-image (chaque image est présente, entière et sans interpolation). Ce type de compression est adapté au montage virtuel. Ces profils sont principalement destinés à des applications broadcast HD (actualités, publicité et cinéma) : High 10 Intra Profile ; High 4:2:2 Intra Profile ; High 4:4:4 Intra Profile ; CAVLC 4:4:4 Intra Profile.
 
-En raison de l'extension **SVC** (*Scalable Video Coding*), la norme contient trois profils scalables supplémentaires, qui sont définis comme une combinaison du profil H.264/AVC pour la couche de base et des outils qui réalisent l'extension scalable :
-* **Scalable Baseline Profile** : Principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil de base H.264/AVC
-* **Scalable High Profile** : Ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le High Profile H.264/AVC.
-* **Scalable Constrained High Profile** : Un sous-ensemble du "*Scalable High Profile*" destiné principalement aux applications de communication en temps réel. 
-* **Scalable High Intra Profile** : Ciblant principalement les applications de production, ce profil *Scalable High Profile* est limité à une utilisation *all-Intra*.
+### Extensions
 
-En raison de l'extension **MVC** (*Multiview Video Coding*), la norme contient deux profils multi-vues :
-* **Stereo High Profile** : Ce profil cible la vidéo stéréoscopique à deux vues (3D) et combine les outils du profil High profile avec les capacités de prédiction entre vues de l'extension MVC.
-* **Multiview High Profile** : Ce profil prend en charge deux ou plusieurs vues en utilisant à la fois la prédiction inter-images (temporelle) et la prédiction inter-vues MVC, mais ne prend pas en charge les images de champ et le codage trame-trame adapté aux macroblocs.
+Les annexes de la norme définissent des extensions du format pour des besoins spécifiques.
 
-L'extension **MFC** (*Multi-resolution Frame-Compatible*) a permis d'ajouter deux autres profils : 
-* **MFC High Profile** : A profile for stereoscopic coding with two-layer resolution enhancement.
-* **MFC Depth High Profile** 
-L'extension 3D-AVC a permis d'ajouter deux autres profils :
-* **Multiview Depth High Profile** : Ce profil prend en charge le codage conjoint de la carte de profondeur et des informations de texture vidéo pour une meilleure compression du contenu vidéo 3D.
-* **Enhanced Multiview Depth High Profile** : Un profil amélioré pour un codage multi-vues combiné avec des informations de profondeur.
+L'annexe G de la norme décrit le codage **SVC** (*Scalable Video Coding*), extension de H.264/AVC permettant d'offrir un contenu adaptable à différents débits et qualités. La norme contient trois profils adaptables supplémentaires :
+* **Scalable Baseline Profile** : principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil "baseline" H.264/AVC
+* **Scalable High Profile** : ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le profil "high" H.264/AVC.
+* **Scalable Constrained High Profile** : sous-ensemble du "*Scalable High Profile*" destiné principalement aux applications de communication en temps réel.
+* **Scalable High Intra Profile** : ciblant principalement les applications de production, il s'agit d'une spécialisation du profil *Scalable High Profile* limité au mode intra-images exclusivement.
 
-En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4) et visent des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition, ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
+L'annexe H de la norme décrit le codage **MVC** (*Multiview Video Coding*), extension permettant l'encodage de vidéo stéréoscopique et spécifiant progressivement des profils pour ces nouveaux usages.
+
+En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4). Elles visent de ce fait des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
 
 ## Contenu
 
