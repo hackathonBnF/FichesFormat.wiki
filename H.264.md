@@ -12,7 +12,7 @@ Le codec H.264/AVC est donc adapté à une très grande variété de réseaux et
 H.264 est un des codecs vidéo les plus répandus auprès du grand public et des professionnels de la vidéo (le rapport [_Video Developer Report_ de 2019](https://cdn2.hubspot.net/hubfs/3411032/Bitmovin%20Magazine/Video%20Developer%20Report%202019/bitmovin-video-developer-report-2019.pdf) indique que 91% des développeurs utilisent ce codec). Il s'agit du format majoritaire utilisé pour la production de disque Blu-Ray ; il est également très couramment utilisé par les plates-formes de diffusion vidéo en ligne (Netflix, Amazon Prime, Youtube, etc.). C'est également dans ce standard qu'est transmise la télévision numérique terrestre (TNT) en Europe.
 
 ## Relations à d’autres formats
-Schématiquement, le codec H.264 est précédé par H.262, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéos de haute qualité. Le JVT a élaboré une extension à la norme H.264 (annexe G) : les spécifications [Codage vidéo scalable (SVC)](https://fr.wikipedia.org/wiki/Codage_vid%C3%A9o_scalable), puis sur la norme [HEVC (*High Efficiency Video Coding*)](https://fr.wikipedia.org/wiki/H.265/HEVC).
+Schématiquement, le codec H.264 est précédé par H.262, qui avait déjà pour but la transmission de vidéo à bas débit, et est suivi par H.265 (MPEG-4 HEVC) visant l'échange de vidéos de haute qualité.
 
 Ce codec ne doit pas être confondu avec « MPEG-4 part 2 », qui désigne le codec H.262.
 
@@ -29,13 +29,13 @@ Le standard définit sept ensembles de profils, chacun déterminé par un usage 
 * **High 4:2:2 Profile (Hi422P)** : ce profil principalement fait pour les applications professionnelles, s'appuie sur le profil High 10 — ajoutant le support pour la quantification 4:2:2 jusqu'à 10 bits par pixel.
 * **High 4:4:4 Profile (Hi444P)** : ce profil s'appuie sur le profil High 4:2:2 — ajoutant le support pour la quantification 4:4:4, jusqu'à 12 bits par pixel et en plus le support pour un mode sans perte efficace.
 
-En outre, la norme contient quatre profils supplémentaires "AVC-I" définis comme des spécialisations de trois des sept profils. Ces profils spécialisés utilisent un jeu d’outils de compression opérant uniquement en mode intra-image (chaque image est présente, entière et sans interpolation). Ce type de compression est adapté au montage virtuel. Ces profils sont principalement destinés à des applications broadcast HD (actualités, publicité et cinéma) : High 10 Intra Profile ; High 4:2:2 Intra Profile ; High 4:4:4 Intra Profile ; CAVLC 4:4:4 Intra Profile.
+En outre, la norme contient quatre profils supplémentaires "AVC-I" définis comme des spécialisations de trois des sept profils. Ces profils spécialisés utilisent un jeu d’outils de compression opérant uniquement en mode intra-image (chaque image est présente, entière et sans interpolation). Ce type de compression est adapté au montage virtuel. Ces profils sont principalement destinés à des applications broadcast HD (actualités, publicité et cinéma) : **High 10 Intra Profile ; High 4:2:2 Intra Profile ; High 4:4:4 Intra Profile ; CAVLC 4:4:4 Intra Profile**.
 
 ### Extensions
 
 Les annexes de la norme définissent des extensions du format pour des besoins spécifiques.
 
-L'annexe G de la norme décrit le codage **SVC** (*Scalable Video Coding*), extension de H.264/AVC permettant d'offrir un contenu adaptable à différents débits et qualités. La norme contient trois profils adaptables supplémentaires :
+L'annexe G de la norme décrit le codage [Codage vidéo scalable (SVC)](https://fr.wikipedia.org/wiki/Codage_vid%C3%A9o_scalable), extension de H.264/AVC, permettant d'offrir un contenu adaptable à différents débits et qualités. La norme contient trois profils adaptables supplémentaires :
 * **Scalable Baseline Profile** : principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil "baseline" H.264/AVC
 * **Scalable High Profile** : ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le profil "high" H.264/AVC.
 * **Scalable Constrained High Profile** : sous-ensemble du "*Scalable High Profile*" destiné principalement aux applications de communication en temps réel.
