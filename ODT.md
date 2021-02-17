@@ -44,7 +44,7 @@ Le contenu est réparti dans les fichiers :
 * style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document.
 
 On peut trouver également&nbsp;:
-* Thumbnails/thumbnail.png&nbsp;: une imagette (afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8 bits _par couche ?_ non entrelacé avec transparence alpha)&#x202F;;
+* Thumbnails/thumbnail.png&nbsp;: une imagette enregistrées en PNG&#x202F;;
 * éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
 
 ## Identifiants
