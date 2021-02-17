@@ -31,15 +31,20 @@ Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 * généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images ;
 * plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension « .fodt ». Cette forme n'est pas toujours reconnue par les éditeurs (tels que Microsoft Office 2007 à 2013).
 
-À sa racine, un fichier ODT présente plusieurs fichiers XML&nbsp;:
+Un fichier ODT présente au moins 1 fichier XML&nbsp;:
+* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement.
+
+Optionnellement (mais fortement conseillé) 1 fichier portant le type mime&nbsp;:
+* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text).
+
+Le contenu est réparti dans les fichiers :
 * content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
 * meta.xml&nbsp;: les métadonnées associées au document&#x202F;;
 * settings.xml&nbsp;: des paramètres destinés à l'application pour éditer le document&#x202F;;
-* style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document&#x202F;;
-* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement,
-* un fichier texte&nbsp;:
-* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text) ;
-* Thumbnails/thumbnail.png&nbsp;: une imagette (afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8 bits _par couche ?_ non entrelacé avec transparence alpha),
+* style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document.
+
+On peut trouver également&nbsp;:
+* Thumbnails/thumbnail.png&nbsp;: une imagette (afin de se conformer au «&nbsp;Thumbnail Managing Standard (TMS)&nbsp;» de www.freedesktop.org, les imagettes doivent être enregistrées en PNG 8 bits _par couche ?_ non entrelacé avec transparence alpha)&#x202F;;
 * éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
 
 ## Identifiants
