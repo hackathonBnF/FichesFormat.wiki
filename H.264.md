@@ -117,8 +117,8 @@ Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF p
 ## Usage ou présence dans les collections de la BnF
 
 Depuis quelques années la BnF numérise certains documents avec un codec H.264 High Profile, niveau 4.1 (abrégé en `HiP@4.1L`) :
-* Pour un signal SD (720 X 576 ), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 5, 10 20 Mb/s, ou à 4:2:2 et 50 Mb/s. 
-* Pour un signal HD (1920 X 1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 10 Mb/s, ou à 4:2:2 à 100 Mb/s. 
+* Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 5, 10, 20 Mb/s, ou à 4:2:2 et 50 Mb/s. 
+* Pour un signal HD (1920×1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 10 Mb/s, ou à 4:2:2 à 100 Mb/s. 
 
 Par ailleurs, le H.264 est utilisé pour la diffusion sur Gallica.
 
