@@ -35,7 +35,7 @@ En outre, la norme contient quatre profils supplémentaires "AVC-I" définis com
 
 Les annexes de la norme définissent des extensions du format pour des besoins spécifiques.
 
-L'annexe G de la norme décrit le codage [Codage vidéo scalable (SVC)](https://fr.wikipedia.org/wiki/Codage_vid%C3%A9o_scalable), extension de H.264/AVC, permettant d'offrir un contenu adaptable à différents débits et qualités. La norme contient trois profils adaptables supplémentaires :
+L'annexe G de la norme décrit le [Codage vidéo scalable (SVC)](https://fr.wikipedia.org/wiki/Codage_vid%C3%A9o_scalable), extension de H.264/AVC, permettant d'offrir un contenu adaptable à différents débits et qualités. La norme contient trois profils adaptables supplémentaires :
 * **Scalable Baseline Profile** : principalement destiné aux applications de vidéoconférence, de téléphonie mobile et de surveillance, ce profil s'appuie sur une version limitée du profil "baseline" H.264/AVC
 * **Scalable High Profile** : ciblant principalement les applications de diffusion et de streaming, ce profil s'appuie sur le profil "high" H.264/AVC.
 * **Scalable Constrained High Profile** : sous-ensemble du "*Scalable High Profile*" destiné principalement aux applications de communication en temps réel.
@@ -43,7 +43,7 @@ L'annexe G de la norme décrit le codage [Codage vidéo scalable (SVC)](https://
 
 L'annexe H de la norme décrit le codage **MVC** (*Multiview Video Coding*), extension permettant l'encodage de vidéo stéréoscopique et spécifiant progressivement des profils pour ces nouveaux usages.
 
-En 2015, le JVT a développé de nouvelles extensions connues sous le nom Fidelity Range Extensions (FRExt). Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4). Elles visent de ce fait des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
+En 2015, le JVT a développé de nouvelles extensions connues sous le nom *Fidelity Range Extensions* (**FRExt**). -- Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4) --. Elles visent de ce fait des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
 
 ## Contenu
 
