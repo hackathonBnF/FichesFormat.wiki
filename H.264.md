@@ -1,6 +1,6 @@
 # H.264 (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
-H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part 10" est un [codec](https://fr.wikipedia.org/wiki/Codec) normalisé de compression vidéo avec perte développé par le [Joint Video Team (JVT)](https://www.itu.int/en/ITU-T/studygroups/2017-2020/16/Pages/video/jctvc.aspx), groupe de travail issu de l'[ISO/CEI Moving Picture Experts Group (MPEG)](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) et de l'[UIT-T Q.6/SG16 Video Coding Experts Group (VCEG)](https://en.wikipedia.org/wiki/Video_Coding_Experts_Group). La première version de la norme a été approuvée en mai 2003 et a été régulièrement révisée avec l'ajout d'extensions jusqu'à mai 2019. Ce codec vise obtenir un bon ratio entre la qualité et des débits limités, tout en conservant un niveau de complexité limité. La variété de ses profils lui permet de répondre à des usages différents, avec des résolutions variables. 
+H.264, également nommé "MPEG-4 AVC" (_Advanced Video Coding_), ou "MPEG-4 Part 10" est un [codec](https://fr.wikipedia.org/wiki/Codec) normalisé de compression vidéo avec perte développé par le [Joint Video Team (JVT)](https://www.itu.int/en/ITU-T/studygroups/2017-2020/16/Pages/video/jctvc.aspx), groupe de travail issu de l'[ISO/CEI Moving Picture Experts Group (MPEG)](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) et de l'[UIT-T Q.6/SG16 Video Coding Experts Group (VCEG)](https://en.wikipedia.org/wiki/Video_Coding_Experts_Group). La première version de la norme a été approuvée en mai 2003 et a été régulièrement révisée avec l'ajout d'extensions jusqu'à mai 2019. Ce codec vise obtenir un bon ratio entre la qualité et des débits limités, tout en conservant un niveau de complexité limité. La variété de ses profils lui permet de répondre à des usages différents, avec des résolutions variables allant jusqu'à la 8K.
 
 Bien que documenté, le codec H.264 est protégé par un ensemble de brevets déposés par différents organismes. Son usage **commercial** est conditionné au paiement d'une redevance auprès de la société de gestion [MPEG LA](https://www.mpegla.com/).
 
@@ -45,11 +45,11 @@ L'annexe H de la norme décrit le codage **MVC** (*Multiview Video Coding*), ext
 
 En 2015, le JVT a développé de nouvelles extensions connues sous le nom *Fidelity Range Extensions* (**FRExt**). -- Ces extensions prennent en charge une quantification plus élevée (10-bit et 12-bit) et des structures de chrominance plus précises (YUV 4:2:2 et YUV 4:4:4) --. Elles visent de ce fait des applications professionnelles (post-production, tournage). Plusieurs autres fonctionnalités ont aussi été adoptées pour améliorer la qualité subjective en haute définition ou pour des besoins spécifiques (codage sans perte, support d'autres espaces de couleurs).
 
-## Contenu
+## Conteneur
 
 Il existe un lien structurel entre le format conteneur MPEG-4 et le codec H.264 : le premier est normalisé dans la partie 14 de la norme MPEG-4 (elle-même basée sur la partie 12 : "Format ISO de base pour les fichiers médias"), le second dans la partie 10.
 
-Le codec H.264 supporte des résolutions allant jusqu'à la 8K.
+Néanmoins, des flux vidéo H.264 peuvent se retrouver dans de multiples autres conteneurs ([MKV](https://fr.wikipedia.org/wiki/Matroska), [AVI](https://fr.wikipedia.org/wiki/Audio_Video_Interleave), [MPEG-PS](https://fr.wikipedia.org/wiki/MPEG_program_stream), etc.).
 
 ## Organisme de maintenance et documentation de référence
 Développé par le _Motion Picture Experts Group_ (MPEG), le codec H.264 a pour organisme de maintenance l'Union internationale des télécommunications (UIT-T), qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.264-201906-I/en). Le standard a été porté à l'ISO : il s'agit de la norme ISO/IEC 14496-10 "Technologies de l'information — Codage des objets audiovisuels — Partie 10: Codage visuel avancé".
