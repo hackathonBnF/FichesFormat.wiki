@@ -39,7 +39,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
 Outils utiles pour réaliser
-- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
+- la caractérisation (l’extraction ou le calcul de métadonnées techniques, descriptives et/ou de provenance),
 - la validation (la conformité à la spécification) du format,
 - et, le cas échéant, la production ou la conversion.
 
