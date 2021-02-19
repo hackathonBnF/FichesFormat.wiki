@@ -8,7 +8,19 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut (ouvert, c'est-à-dire **documenté** et **libre d'utilisation**, ou propriétaire). On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format. 
+Le format **MP4** ou **MPEG-4 part 14** est un format conteneur pour des contenus multimédia.
+ 
+Le format de fichier MP4 connu sous le nom de "version 1" a été publié en 2001 sous la référence [ISO/IEC 14496-1:2001](https://www.iso.org/standard/34903.html), en tant que révision du MPEG-4 Partie 1 : Systems. 
+En 2003, la première version du format de fichier MP4 a été révisée et remplacée par le format de fichier MPEG-4 Partie 14 : Format de fichier MP4 ([ISO/IEC 14496-14:2003](https://www.iso.org/fr/standard/38538.html)), communément appelé format de fichier MPEG-4 "version 2". 
+Le format de fichier MP4 a été généralisé dans le format ISO Base Media File ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html) ou [ISO/IEC 15444-12:2004](https://www.iso.org/fr/standard/38612.html)), qui définit une structure générale pour les fichiers médias.
+
+Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier QuickTime.  MPEG-4 Partie 14 est essentiellement identique au format de fichier QuickTime, mais spécifie formellement la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
+
+Ce format permet d'embarquer plusieurs flux qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
+
+L’extension de fichier officielle est **.mp4**. 
+Il possède également d'autres extensions de fichiers telles que .m4v, .m4p, .m4b, .m4e, m4r et m4a 
+
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel.
 ## Relations à d’autres formats
@@ -31,9 +43,9 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
+| Wikidata   |     [Q336316](https://www.wikidata.org/wiki/Q336316)   |
+|   Bibliothèque du Congrès  |    [fdd000155](https://www.loc.gov/preservation/digital/formats/fdd/fdd000155.shtml)   |
+| PRONOM        |   [fmt/199](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=924)     |
 | Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
