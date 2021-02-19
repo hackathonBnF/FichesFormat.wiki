@@ -16,7 +16,7 @@ Le format de fichier MP4 a été généralisé dans le format ISO Base Media Fil
 
 Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier QuickTime.  MPEG-4 Partie 14 est essentiellement identique au format de fichier QuickTime, mais spécifie formellement la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
 
-Ce format permet d'embarquer plusieurs flux qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
+Ce format permet d'embarquer plusieurs pistes (tracks) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
 
 L’extension de fichier officielle est **.mp4**. 
 Il possède également d'autres extensions de fichiers telles que .m4v, .m4p, .m4b, .m4e, m4r et m4a 
