@@ -39,27 +39,21 @@ Le format MPEG-4 peut embarquer des flux vidéo au format [H.264](H264), [MPEG-1
 ## Organisme de maintenance et documentation de référence
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel.
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q336316](https://www.wikidata.org/wiki/Q336316)   |
-|   Bibliothèque du Congrès  |    [fdd000155](https://www.loc.gov/preservation/digital/formats/fdd/fdd000155.shtml)   |
+|   Bibliothèque du Congrès  |    [fdd000037](https://www.loc.gov/preservation/digital/formats/fdd/fdd000037.shtml) pour le MPEG-4 "version 1"<br>[fdd000155](https://https://www.loc.gov/preservation/digital/formats/fdd/fdd000155.shtml) pour le MPEG-4 "version 2"<br>[fdd000137](https://www.loc.gov/preservation/digital/formats/fdd/fdd000137.shtml) pour le MPEG-4 Advanced Video Coding (Non-FRExt Extensions) Part 15<br>[fdd000156](https://www.loc.gov/preservation/digital/formats/fdd/fdd000156.shtml) pour le MPEG-4 "textual format" (XMT) Part 11|
 | PRONOM        |   [fmt/199](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=924)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| File Format   |  [MP4](http://fileformats.archiveteam.org/wiki/MP4)    | 
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-Outils utiles pour réaliser
-- la caractérisation (l’extraction ou le calcul de métadonnées techniques, descriptives et/ou de provenance),
-- la validation (la conformité à la spécification) du format,
-- et, le cas échéant, la production ou la conversion.
 
-Les outils mentionnés sont ceux que la BnF a testés. Le cas échéant, on précisera lesquels parmi ces outils sont effectivement mis en œuvre par l'institution.
+L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
-On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 ## Format(s) de métadonnées de caractérisation
 Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
 
