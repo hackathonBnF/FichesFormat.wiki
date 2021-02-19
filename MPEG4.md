@@ -64,6 +64,6 @@ Depuis quelques années la BnF numérise certains documents avec un conteneur MP
 
 Par ailleurs, le MP4 est utilisé pour la diffusion sur Gallica.
 
-Dans les collections de la BnF sont présents, au titre du Dépôt légal ou de divers dons et dépôts, des documents au format MP4 et actuellement dans le Système Audiovisuel de la BnF.
+Dans les collections de la BnF sont présents, au titre du Dépôt légal ou de divers dons et dépôts, des documents au format MP4 et actuellement sauvegardées dans le Système Audiovisuel de la BnF.
 
 Des partenaires de la BnF (Centre Pompidou Virtuel ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
