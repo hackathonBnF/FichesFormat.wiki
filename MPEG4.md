@@ -14,7 +14,7 @@ Le format de fichier MP4 connu sous le nom de "version 1" a été publié en 200
 En 2003, la première version du format de fichier MP4 a été révisée et remplacée par le format de fichier MPEG-4 Partie 14 : Format de fichier MP4 ([ISO/IEC 14496-14:2003](https://www.iso.org/fr/standard/38538.html)), communément appelé format de fichier MPEG-4 "version 2". 
 Le format de fichier MP4 a été généralisé dans le format ISO Base Media File ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html) ou [ISO/IEC 15444-12:2004](https://www.iso.org/fr/standard/38612.html)), qui définit une structure générale pour les fichiers médias.
 
-Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier QuickTime.  MPEG-4 Partie 14 est essentiellement identique au format de fichier QuickTime, mais spécifie formellement la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
+Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier [MOV](MOV).  MPEG-4 Partie 14 est essentiellement identique au format de fichier QuickTime, mais spécifie formellement la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
 
 Ce format permet d'embarquer plusieurs pistes (tracks) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
 
@@ -22,7 +22,9 @@ L’extension de fichier officielle est **.mp4**.
 Il possède également d'autres extensions de fichiers telles que .m4v, .m4p, .m4b, .m4e, m4r et m4a 
 
 ## Sociabilité
-Une évaluation du niveau d’adoption du format, de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel.
+
+Ce format est très largement utilisé pour diffuser de la vidéo sur Internet. Bien normalisé, il concilie facilité de production, bonne compression et diffusion facilitée. Il fait partie des formats [reconnus](https://developer.mozilla.org/zh-TW/docs/Web/HTML/Supported_media_formats#mp4_h.264_(aac_or_mp3)) par les navigateurs dans la balise `<video>`.
+
 ## Relations à d’autres formats
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format,
