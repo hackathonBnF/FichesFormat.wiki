@@ -19,7 +19,7 @@ Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IE
 Ce format permet d'embarquer plusieurs pistes (tracks) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
 
 L’extension de fichier officielle est **.mp4**. 
-Il possède également d'autres extensions de fichiers telles que .m4v, .m4p, .m4b, .m4e, m4r et m4a 
+D'autres extensions de fichiers sont également utilisés, telles que .m4v, .m4p, .m4b, .m4e, .m4r ou .m4a, pour signifier qu'un seul type de données est embarqué.
 
 ## Sociabilité
 
@@ -44,9 +44,11 @@ En 2003, la première version du format de fichier MP4 a été révisée et remp
 
 ## Contenu
 
-Les données video, audio, image ou texte sont embarquées dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser).
+Les données video, audio, image ou texte sont embarquées dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (ils sont désignés parfois sous le vocable de _fourcc_): par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
 
 Ces _atomes_ sont organisés sous forme d'arborescence qui démarre par l'atome racine, typé `moov`.
+
+Les différents types doivent être référencés dans le [MP4RA](https://mp4ra.org/#/)
 
 ## Organisme de maintenance et documentation de référence
 
@@ -84,7 +86,7 @@ L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour ce format. Il s'agit de l'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Usage ou présence dans les collections de la BnF
-Depuis quelques années la BnF numérise certains documents avec un conteneur MP4 et un codec H.264 High Profile, niveau 4.1 (abrégé en `HiP@4.1L`) :
+Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec H.264 High Profile, niveau 4.1 (abrégé en `HiP@4.1L`) :
 * Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 5, 10, 20 Mb/s, ou à 4:2:2 et 50 Mb/s. 
 * Pour un signal HD (1920×1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 10 Mb/s, ou à 4:2:2 à 100 Mb/s. 
 
