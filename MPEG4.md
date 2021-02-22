@@ -46,7 +46,7 @@ En 2003, la première version du format de fichier MP4 a été révisée et remp
 
 Les données video, audio, image ou texte sont embarquées dans des _«boites»_ (analogue aux _«atomes»_ du MOV) qui sont chacune identifiées par un type sur 4 octets (ils sont désignés parfois sous le vocable de _fourcc_): par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
 
-Ces _boites_ sont organisées sous forme d'arborescence qui démarre par la boite racine, typée `moov`.
+Ces _boites_ sont organisées sous forme d'arborescence. Le format MP4 est conçu pour séparer les métadonnées, qui sont toutes décrites dans une arborescence qui commence à la boite racine typée `moov`, et les données qui sont incluses dans une ou des boîtes typées `mdat`, potentiellement dans des fichiers séparés.
 
 Les différents types doivent être référencés dans le [MP4RA](https://mp4ra.org/#/)
 
@@ -70,7 +70,15 @@ Un résumé conséquent de chaque partie de la norme MPEG-4 est disponible sur l
 | File Format   |  [MP4](http://fileformats.archiveteam.org/wiki/MP4)    | 
 ## Caractéristiques techniques
 
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
+Le format est un format binaire ce qui optimise sa compacité.
+
+Il est aisément extensible par l'utilisation de boîtes de type nouveau ou de type `uuid` réservés. Ces boîtes pourront être ignorées par les lecteurs ne les prenant pas en charge sans empêcher la lecture du fichier.
+
+Le concept de boîte étant très générique, il est possible de gérer un très grand nombre de types de contenu et d'usage. Par exemple, l'ajout de boîtes de type `hint` autorise un usage en flux (_streaming_) des données.
+
+Des mécanismes de protection peuvent être inclus en encryptant les flux de données. Ce cryptage est indiqué en utilisant des types de boîtes différentes (par exemple, `encv` pour les données video ou `enca` pour l'audio) et en spécifiant les méthodes en utilisant le standard IPMP (_Intellectual Property Management and Protection_).
+La résilience à l'erreur est facilitée par la séparation entre métadonnées et données. Elle est néanmoins très dépendante du protocole de transport ainsi que des codecs sous-jacents.
+
 ## Métadonnées internes
 Le format définit des métadonnées internes, portées par des boîtes particulières : on citera notamment `moov/mvhd`, `moov/udta/cprt`, `moov/trak/tkhd`, `moov/trak/udta/cprt`).
 
