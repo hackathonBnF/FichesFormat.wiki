@@ -16,7 +16,7 @@ Le format de fichier MP4 a été généralisé dans le format ISO Base Media Fil
 
 Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier [MOV](MOV). MPEG-4 Partie 14 est essentiellement identique au format de fichier MOV, mais spécifie formellement la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
 
-Ce format permet d'embarquer plusieurs pistes (tracks) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
+Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le streaming sur Internet.
 
 L’extension de fichier officielle est **.mp4**. 
 D'autres extensions de fichiers sont également utilisés, telles que .m4v, .m4p, .m4b, .m4e, .m4r ou .m4a, pour signifier qu'un seul type de données est embarqué.
@@ -44,9 +44,9 @@ En 2003, la première version du format de fichier MP4 a été révisée et remp
 
 ## Contenu
 
-Les données video, audio, image ou texte sont embarquées dans des _«atomes»_ qui sont chacun identifiés par un type sur 4 octets (ils sont désignés parfois sous le vocable de _fourcc_): par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
+Les données video, audio, image ou texte sont embarquées dans des _«boites»_ (analogue aux _«atomes»_ du MOV) qui sont chacune identifiées par un type sur 4 octets (ils sont désignés parfois sous le vocable de _fourcc_): par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
 
-Ces _atomes_ sont organisés sous forme d'arborescence qui démarre par l'atome racine, typé `moov`.
+Ces _boites_ sont organisées sous forme d'arborescence qui démarre par la boite racine, typée `moov`.
 
 Les différents types doivent être référencés dans le [MP4RA](https://mp4ra.org/#/)
 
@@ -72,9 +72,9 @@ Un résumé conséquent de chaque partie de la norme MPEG-4 est disponible sur l
 
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (algorithme(s) de compression disponibles), **simplicité**, **mécanismes de protection**, **résilience**, **transparence** et **indépendance**.
 ## Métadonnées internes
-Le format définit des métadonnées internes, portées par des atomes particuliers : on citera notamment `moov/mvhd`, `moov/udta/cprt`, `moov/trak/tkhd`, `moov/trak/udta/cprt`).
+Le format définit des métadonnées internes, portées par des boîtes particulières : on citera notamment `moov/mvhd`, `moov/udta/cprt`, `moov/trak/tkhd`, `moov/trak/udta/cprt`).
 
-Par ailleurs, il est également possible d'ajouter des métadonnées en XMP. Dans ce cas, il est nécessaire de synchroniser ces informations, voir en particulier le [Extensible Metadata Platform (XMP) Specification: Part 3, Storage in Files](https://www.adobe.io/open/standards/xmp.html).
+Par ailleurs, il est également possible d'ajouter des métadonnées en XMP, dans une boîte de type `uuid`. Dans ce cas, il est nécessaire de synchroniser ces informations, voir en particulier le [Extensible Metadata Platform (XMP) Specification: Part 3, Storage in Files](https://www.adobe.io/open/standards/xmp.html).
 
 ## Outils connus par la BnF
 
