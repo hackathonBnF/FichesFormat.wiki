@@ -7,7 +7,10 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 
 ## Description
 
-Bien que MPEG-2 soit au cœur de la plupart des formats de DVD, il ne les spécifie pas complètement. Les institutions régionales peuvent l'adapter à leurs besoins en restreignant et en augmentant les aspects de la norme. 
+**MPEG-2** est la seconde génération de la norme du Moving Picture Experts Group et qui travail sur le projet *« Coding of Moving Pictures and audio »* et qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Normalisé en 1994, cet ensemble de standards répartis en profils et niveaux, s’inspire largement du premier standard **MPEG-1** [ISO/IEC 13818-2](https://www.iso.org/fr/standard/61152.html), mais fait appel à des outils plus optimisés et adaptés aux besoins de production, stockage et diffusion de programmes audiovisuels de la SD (720 x 576) à la HD (1920 x 1080).
+
+Les aspects Systèmes (synchronisation, transport, stockage) sont définis dans la norme [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html) (Codage générique des images animées et du son associé - Partie Systèmes) et les aspects sur la compression sont définis dans les normes [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) et [3](https://www.iso.org/fr/standard/22991.html) (Codage générique des images animées et du son associé - Parties vidéo, audio). 
+ 
 ## Sociabilité
 Une évaluation du niveau d’adoption du format, de sa(ses) communauté(s) d'utilisateurs et du niveau de support logiciel et matériel.
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique. Il spécifie également le format des films et programmes distribués sur DVD et autres disques. Les chaînes de télévision, téléviseurs, lecteurs DVD et autres équipements sont souvent conçus selon cette norme. 
@@ -26,10 +29,10 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q28018471](https://www.wikidata.org/wiki/Q28018471)    |
+|   Bibliothèque du Congrès  |    [fdd000335](https://www.loc.gov/preservation/digital/formats/fdd/fdd000335.shtml) pour l' Encoding Family<br>[fdd000028](https://www.loc.gov/preservation/digital/formats/fdd/fdd000028.shtml) pour le codec vidéo (H.262)<br>[fdd000033](https://www.loc.gov/preservation/digital/formats/fdd/fdd000033.shtml) pour le Simple Profile<br>[fdd000032](https://www.loc.gov/preservation/digital/formats/fdd/fdd000032.shtml) pour le Main Profile<br>[fdd000338](https://www.loc.gov/preservation/digital/formats/fdd/fdd000338.shtml) pour le MPEG-1 and MPEG-2 Layer II Audio Encoding |
+| PRONOM        |   [x-fmt/386](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=660)     |
+| Just Solve the File Format Problem      |   [MPEG-2](http://fileformats.archiveteam.org/wiki/MPEG-2)     |
 ## Caractéristiques techniques
 Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
 > MPEG-2 est une norme actuellement en 9 parties. Les trois premières parties de MPEG-2 ont atteint le statut de norme internationale, d'autres parties sont à différents niveaux d'achèvement :
