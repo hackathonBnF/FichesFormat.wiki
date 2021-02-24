@@ -27,7 +27,7 @@ Fiches format
 * Image animée
   * [Apple ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
   * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [H.264 (codec)](H264) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [H.264 (codec)](H264) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [MPEG-2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [MPEG-4 (conteneur)](MPEG4) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
