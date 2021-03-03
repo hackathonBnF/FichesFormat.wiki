@@ -1,10 +1,5 @@
 # MPEG-4 (conteneur) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-Positionner l'un des statut d'avancement à côté du titre en recopiant le code fourni :
-* ![Statut](https://img.shields.io/badge/-en_cours-yellow) `![Statut](https://img.shields.io/badge/-en_cours-yellow)`
-* ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
-* ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
-
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
@@ -94,9 +89,7 @@ L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion
 Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour ce format. Il s'agit de l'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Usage ou présence dans les collections de la BnF
-Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec H.264 High Profile, niveau 4.1 (abrégé en `HiP@4.1L`) :
-* Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 5, 10, 20 Mb/s, ou à 4:2:2 et 50 Mb/s. 
-* Pour un signal HD (1920×1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 10 Mb/s, ou à 4:2:2 à 100 Mb/s. 
+Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec H.264. 
 
 Par ailleurs, le MP4 est utilisé pour la diffusion sur Gallica.
 
