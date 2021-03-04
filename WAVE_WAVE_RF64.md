@@ -50,7 +50,7 @@ Le format WAVE contenant un flux non compressé LPCM est le format audio le plus
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
-La _Federal Agencies Digitization Guidelines Initiative_ produit une [recommandation](http://www.digitizationguidelines.gov/audio-visual/documents/Embed_Guideline_20120423.pdf) visant à insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation. Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit).
+La _Federal Agencies Digitization Guidelines Initiative_ produit une [recommandation](http://www.digitizationguidelines.gov/audio-visual/documents/BWF_Embed_Guideline_v3_2021.pdf) visant à insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation. Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit).
 
 Le format étant extensible, il arrive parfois que l'on trouve également des _chunks_ comportant des métadonnées internes aux formats ID3 ou XMP.
 ## Outils
