@@ -16,7 +16,7 @@ Fiches format
   * Texte nativement numérique, formats de publication
     * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-validée-success)
     * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
-    * [DTBook (DAISY XML)](DTBook-(DAISY-XML))  ![Statut](https://img.shields.io/badge/-validée-success)
+    * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
  * Texte nativement numérique, formats de production
     * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
