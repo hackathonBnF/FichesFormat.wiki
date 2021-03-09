@@ -3,8 +3,8 @@ Fiches format
 
 * [Structure des fiches](Structure_Fiche) ![Statut](https://img.shields.io/badge/-validée-success)
 * Images fixes
-  * [JPEG 2000 BnF](JPEG_2000_BnF) ![Statut](https://img.shields.io/badge/-validée-success)
-  * [JPEG File Interchange Format (JPEG)](JFIF_JPEG) ![Statut](https://img.shields.io/badge/-validée-success)
+  * [JPEG 2000](JPEG2000) ![Statut](https://img.shields.io/badge/-validée-success)
+  * [JPEG File Interchange Format (JPEG)](JFIF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-validée-success)
 * Contenu textuel
   * Texte numérisé
