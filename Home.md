@@ -7,7 +7,7 @@ Fiches format
   * [JPEG File Interchange Format (JPEG)](JFIF) ![Statut](https://img.shields.io/badge/-validée-success)
   * [TIFF](TIFF) ![Statut](https://img.shields.io/badge/-validée-success)
 * Contenu textuel
-  * Texte numérisé
+  * Texte brut ou semi-structuré
     * Structuration physique (segmentation et reconnaissance des caractères)
       * [XML-ALTO](ALTO) ![Statut](https://img.shields.io/badge/-validée-success)
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
