@@ -57,11 +57,10 @@ Certains utilisateurs ont développé des outils spécifiquement pour METS, mais
 ### Fichiers METS d'OLR
 L'outil [Structify](http://dbis-halvar.uibk.ac.at/dokuwiki/doku.php?id=main:structify), développé par l'université d'Innsbruck et utilisé par Europeana dans le cadre du projet Europeana Newspapers, permet de réaliser la correction des contenus identifiés par OLR, d'y rajouter des métadonnées et d'exporter le résultat au format METS. La plateforme de transcription et d'annotation [Transkribus](https://transkribus.eu/Transkribus/) permet également d'importer et d'exporter des documents METS.
 ### Caractérisation
-La caractérisation de METS, comme des autres formats XML, est réalisée par l'outil [`Jhove`](https://openpreservation.org/products/jhove/).
+La caractérisation de METS, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 ### Validation
 La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/mets/mets.xsd) et de tous autres schémas de métadonnées contenues dans le fichier METS. Un profil d'application METS complète généralement ces exigences ; les contraintes qu'il édicte peuvent être encodées dans le langage [schematron](https://fr.wikipedia.org/wiki/Schematron) et embarquées dans un profil METS "actionnable" (c'est la méthode adoptée par la BnF, voir [les profils METS BnF pour la numérisation](http://bibnum.bnf.fr/mets/)).
-## Format de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format XML-METS sont décrits techniquement par la BnF à l'aide du schéma [textMD](http://www.loc.gov/standards/textMD/).
+
 ## Usage ou présence dans les collections de la BnF
 Depuis la mise en production de son magasin numérique SPAR en 2010, la BnF utilise METS comme format pivot de métadonnées pour enregistrer toutes les métadonnées techniques, de structure et de provenance utiles à la préservation à long terme au sein d'un paquet d'informations.
 
