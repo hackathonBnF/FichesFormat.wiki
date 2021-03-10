@@ -34,8 +34,6 @@ Le format conteneur JFIF peut embarquer des flux complémentaires au flux image 
 Les outils utilisés par la BnF sont les suivants:
 - pour la caractérisation et la validation : [JHOVE](http://jhove.openpreservation.org/)
 - pour la visualisation : [XnView](https://www.xnview.com/fr/).
-## Formats de métadonnées techniques
-[Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/)
 
 ## Usage ou présence dans les collections de la BnF
 Le format JPEG a été utilisé pendant une dizaine d'années pour la numérisation de pages couleur, il a ensuite été remplacé par le TIFF non compressé, puis par le [JPEG2000](JPEG_2000_BnF). 
