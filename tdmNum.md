@@ -24,9 +24,7 @@ Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identif
 ## Outils
 La validation du format est réalisée par le moyen d'un [schéma XSD](http://bibnum.bnf.fr/ns/tdmNum.xsd).
 
-La caractérisation de tdmNum, comme des autres formats XML, est réalisée par l'outil [`Jhove`](https://openpreservation.org/products/jhove/).
-## Format(s) de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format tdmNum sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
+La caractérisation de tdmNum, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 
 ## Usage ou présence dans les collections de la BnF
 Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés ainsi que les plages des enregistrements sonores. 
