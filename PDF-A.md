@@ -84,7 +84,4 @@ L'outil de lecture Adobe Acrobat Reader sait détecter la présence de la décla
 
 * [veraPDF](https://verapdf.org/) est un outil **spécialement** conçu pour valider le PDF/A
 * [Jhove](https://jhove.openpreservation.org/) permet une caractérisation du format PDF et une détection du profil PDF/A
-* [Tika](https://tika.apache.org/) permet une extraction des métadonnées et du contenu textuel
-
-## Format de métadonnées de caractérisation
-Le format utilisé par la BnF pour décrire les PDF/A est [XMP](XMP).
+* [Tika](https://tika.apache.org/) permet une extraction des métadonnées internes au format [XMP](https://www.adobe.com/products/xmp.html) et du contenu textuel.
