@@ -92,13 +92,9 @@ Méritent, à notre sens, d'être signalés :
 - **Sigil**, comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
 - **Thorium**, comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
 
-Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)).
+Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)). L'outil réalise également une caractérisation qui produit nativement un rapport au format [XMP](https://www.adobe.com/products/xmp.html).
 
 On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : **Ace**, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace)).
-
-## Format de métadonnées de caractérisation
-
-La BnF a choisi d'exprimer les métadonnées de caractérisation selon le format XMP. Le processus d'analyse par l'outil EPUBCheck produit nativement un rapport dans ce format.
 
 ## Usage ou présence dans les collections de la BnF
 
