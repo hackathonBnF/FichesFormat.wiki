@@ -67,8 +67,7 @@ L’outil [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValida
 
 Pipeline permet également de procéder à des [transformations de format](https://daisy.github.io/pipeline/Get-Help/User-Guide/Command-Line) (XML DTBook vers HTML ou EPUB).
 
-## Format de métadonnées de caractérisation
-Comme tout format textuel, les fichiers au format DTBook sont décrits techniquement par la BnF à l'aide du schéma [textMD](https://www.loc.gov/standards/textMD/).
+La caractérisation de Daisy Digital Talking Book, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 
 ## Usage ou présence dans les collections de la BnF
 La BnF utilise le format DTBook, sans manifeste OEBPS ni table de navigation NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
