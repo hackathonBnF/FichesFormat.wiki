@@ -64,5 +64,5 @@ La caractérisation d'ALTO, comme celle des autres formats XML, est réalisée p
 ## Usage ou présence dans les collections de la BnF
 Le format ALTO est demandé par la BnF dans le cadre des prestations d'océrisation externes (cf. son [référentiel OCR](https://www.bnf.fr/sites/default/files/2018-11/ref_num_ocr_v2.pdf)). C'est aussi le format produit par sa chaîne interne d'océrisation, active depuis avril 2019. Sa bibliothèque numérique [Gallica](https://gallica.bnf.fr/accueil/fr/content/accueil-fr?mode=desktop) l'exploite pour la recherche plein texte et la mise en surbrillance des mots recherchés.
 
-La BnF a développé [son propre schéma dérivé](http://bibnum.bnf.fr/schema/alto_bnf-v2_0.xsd). Documentation [ici](http://bibnum.bnf.fr/alto_bnf-v2_0/documentation/alto_bnf-v2_0.html).
+La BnF a développé [son propre schéma](http://bibnum.bnf.fr/schema/alto_bnf-v2_0.xsd), dérivé de la version 2 d'ALTO et conforme à ce dernier. Documentation [ici](http://bibnum.bnf.fr/alto_bnf-v2_0/documentation/alto_bnf-v2_0.html).
 
