@@ -38,11 +38,11 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser
-- la caractérisation (l’extraction ou le calcul de métadonnées techniques, descriptives et/ou de provenance),
-- la validation (la conformité à la spécification) du format,
+On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
+- la caractérisation ;
+- la validation du format ;
 - et, le cas échéant, la production ou la conversion.
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaires du format à la BnF, et le cas échéant signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et le cas échéant signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
