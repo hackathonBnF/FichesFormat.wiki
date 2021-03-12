@@ -62,3 +62,5 @@ TS Analyser affiche sous format graphique l’utilisation des PID, les débits d
 On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 
 S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
+
+## Usage ou présence dans les collections de la BnF
