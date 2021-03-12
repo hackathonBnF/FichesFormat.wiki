@@ -43,14 +43,12 @@ Il n'existe pas d'outil de validation officiel ni développé par la communauté
 * [`MP3 Validator`](http://mp3val.sourceforge.net/), également appelé "MP3val", est un outil libre de vérification et de réparation de fichiers MP3 permettant de repérer certaines irrégularités (fichier incomplètement téléchargé, en-têtes mal formés notamment).
 * [`mp3_check`](https://sourceforge.net/projects/mp3check/) propose également la vérification de cohérence entre l'en-tête du fichier et les données audio.
 
-L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 ## Métadonnées internes
 Le format MP3 permet d'embarquer des métadonnées internes au format [`ID3`](https://fr.wikipedia.org/wiki/ID3_(m%C3%A9tadonn%C3%A9es_MP3)). Deux versions de ce format existent, qui diffèrent notamment par l'endroit du fichier où elles figurent (à la fin pour la v. 1, au début pour la v. 2).
 
 Plus marginalement, on trouve également des fichiers MP3 comportant des métadonnées au format [`APE`](https://en.wikipedia.org/wiki/APE_tag).
-## Format de métadonnées de caractérisation
-Le format MPEG-7 est le format de métadonnées techniques préféré par la BnF pour le format MP3. Il s'agit d'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
-### Usage ou présence dans les collections de la BnF
+## Usage ou présence dans les collections de la BnF
 **Dépôt légal** : 
 - La migration de support opérée par la BnF sur les livres audio, conférences et formations reçus par dépôt légal est à l'origine des fichiers MP3 conservés par la BnF.
 - Certains flux rétrospectifs de musique dématérialisée sont attendus au format MP3, en l'absence d'une version non compressée en [FLAC](Native-FLAC) ou en [WAV](WAVE_WAVE_RF64).
