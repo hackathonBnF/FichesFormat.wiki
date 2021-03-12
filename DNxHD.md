@@ -77,17 +77,12 @@ Les métadonnées techniques internes ne sont pas connues.
 
 ## Outils
 
-
-L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
 L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG4 H264](MPEG4_H264).
 
-## Format(s) de métadonnées de caractérisation
-
-**MPEG-7** (ne permet pas encore d'exprimer toutes les caractéristiques)
-
 ## Usage ou présence dans les collections de la BnF
 
-Pas d'exemple connu dans les collections de la BnF
+Il n'existe pas d'exemple connu dans les collections de la BnF
 
 Des partenaires de la BnF (Centre National du Cinéma) reçoivent ce format pour les films numériques.
