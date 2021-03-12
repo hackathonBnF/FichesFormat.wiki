@@ -1,9 +1,4 @@
-# Structure des fiches Format ![Statut](https://img.shields.io/badge/-validée-success)
-
-Positionner l'un des statut d'avancement à côté du titre en recopiant le code fourni :
-* ![Statut](https://img.shields.io/badge/-en_cours-yellow) `![Statut](https://img.shields.io/badge/-en_cours-yellow)`
-* ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
-* ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
+# MPEG-2 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 
@@ -58,10 +53,7 @@ Codecs, encodages, compression et tous autres paramètres ayant un impact sur la
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils
-Outils recommandés par la BnF pour réaliser
-- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- la validation (la conformité à la spécification) du format,
-- et, le cas échéant, la production ou la conversion.
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
 **TS Analyser** est un logiciel gratuit qui permet l’analyse du contenu de transport streams (flux de transport) MPEG-2 de signaux de télévision numérique DVB.
 À partir d’un fichier au format .TS ou .MPG, TSAnalyser permet de charger un transport stream et d'afficher sous forme d’arborescence les tables PSI/SI obligatoires définies par les normes DVB et MPEG-2, telles que PAT, PMT, NIT, BAT, SDT, EIT …
@@ -70,7 +62,3 @@ TS Analyser affiche sous format graphique l’utilisation des PID, les débits d
 On mentionnera également si l'une des versions de l'outil est préférable à une autre.
 
 S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
-## Format(s) de métadonnées de caractérisation
-Lors du versement de Paquets d'informations dans son magasin numérique, la BnF met en œuvre, pour les fichiers dans des formats qu'elle connaît ou maîtrise, un outil d'analyse (cité dans la section [Outils](#Outils)) qui produit un rapport technique sur le fichier. Ce rapport suit de préférence un formalisme standard qu'on cite ici, avec un lien vers la fiche décrivant le format de métadonnées techniques en question.
-
-_Note : les outils mentionnés ne proposent pas toujours une sortie dans le formalisme souhaité. Il est dans ce cas nécessaire d’opérer une conversion._
