@@ -36,7 +36,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser
 - la caractérisation (l’extraction ou le calcul de métadonnées techniques, descriptives et/ou de provenance),
