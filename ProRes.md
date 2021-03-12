@@ -55,13 +55,9 @@ Les métadonnées techniques internes ne sont pas connues du fait du caractère 
 ## Outils
 Depuis 2008, le logiciel Quicktime dispose d'un décodeur gratuit permettant de lire les fichiers ProRes sur un système d'exploitation Windows et Mac.
 
-L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
 L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MPEG-4 H.264](MPEG4_H264).
-
-## Format de métadonnées de caractérisation
-
-Le format de métadonnées **MPEG-7** est celui adopté par la BnF. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
 ## Usage ou présence dans les collections de la BnF
 Quelques exemples existent dans le cadre de dons numériques, actuellement dans le Système Audiovisuel de la BnF.
