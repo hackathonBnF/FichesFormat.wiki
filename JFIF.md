@@ -32,7 +32,7 @@ L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamm
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils
 Les outils utilisés par la BnF sont les suivants:
-- pour la caractérisation et la validation : [JHOVE](http://jhove.openpreservation.org/)
+- pour la caractérisation et la validation : [module JPEG de JHOVE](http://jhove.openpreservation.org/modules/jpeg/)
 - pour la visualisation : [XnView](https://www.xnview.com/fr/).
 
 ## Usage ou présence dans les collections de la BnF
