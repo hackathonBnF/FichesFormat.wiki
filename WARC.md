@@ -74,11 +74,6 @@ Les fichiers WARC sont lus à la BnF par la [Wayback machine](https://github.com
 
 Une [page wiki](https://www.archiveteam.org/index.php?title=The_WARC_Ecosystem) recense les outils autour du format WARC.
 
-
-## Format de métadonnées de caractérisation
-
-Afin de décrire les caractéristiques du conteneur WARC et d'agréger des informations sur les fichiers contenus (poids maximal et minimal, poids total, etc.) par format, la BnF a créé un format de métadonnées adapté à la description des fichiers conteneurs, [containerMD](http://bibnum.bnf.fr/containerMD-v1_1/index.html). Pour le moment limité à la description des fichiers ARC et WARC, il pourra être étendu à d'autres formats.
-
 ## Usage ou présence dans les collections de la BnF
 
 Le format WARC est utilisé pour les données issues de l'archivage du web depuis 2014.
