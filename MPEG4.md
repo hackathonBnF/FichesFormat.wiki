@@ -81,12 +81,9 @@ Par ailleurs, il est également possible d'ajouter des métadonnées en XMP, dan
 
 ## Outils connus par la BnF
 
-L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
 L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de et vers ce format.
-
-## Format(s) de métadonnées de caractérisation
-Le format MPEG-7 est le format de métadonnées techniques utilisé par la BnF pour ce format. Il s'agit de l'un des formats de sortie natif de l'outil [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Usage ou présence dans les collections de la BnF
 Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec H.264. 
