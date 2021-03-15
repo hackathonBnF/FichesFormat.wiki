@@ -12,7 +12,7 @@ En France, le format OpenDocument est le seul format recommandé comme format bu
 
 Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: Office Open XML, également norme ISO.
 
-Le format OpenDocument s'inspire largement du format créé pour le logiciel [OpenOffice.org](https://fr.wikipedia.org/wiki/OpenOffice.org) développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu, ce qui le rend relativement lisible par l'humain, et ZIP pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
+Le format OpenDocument s'inspire largement du format créé pour le logiciel [OpenOffice.org](https://fr.wikipedia.org/wiki/OpenOffice.org) développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu, ce qui le rend relativement lisible par l'humain, et [ZIP](ZIP) pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
 
 ## Organisme de maintenance, documentation de référence et versions
 Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Advancement of Structured Information Standards)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) depuis mai 2005 et par l'ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
@@ -28,14 +28,14 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 
 ## Contenu
 Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
-* généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tels que des images ;
+* généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
 * plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension « .fodt ». Cette forme n'est pas toujours reconnue par les éditeurs (tels que Microsoft Office 2007 à 2013).
 
 Un fichier ODT présente au moins 1 fichier XML&nbsp;:
 * META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement.
 
 Optionnellement (mais fortement conseillé) 1 fichier portant le type mime&nbsp;:
-* mimetype&nbsp;: contient le type mime du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text).
+* mimetype&nbsp;: contient le type MIME du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text).
 
 Le contenu est réparti dans les fichiers :
 * content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
@@ -45,7 +45,7 @@ Le contenu est réparti dans les fichiers :
 
 On peut trouver également&nbsp;:
 * Thumbnails/thumbnail.png&nbsp;: une imagette enregistrées en PNG&#x202F;;
-* éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images présentes dans l'archive devraient être aux formats PNG ou SVG bien qu'il soit possible d'utiliser un format arbitraire.
+* éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images contenues dans ce répertoire devraient être au format PNG ou SVG bien qu'il soit possible d'utiliser tout autre format.
 
 ## Identifiants
 
@@ -73,8 +73,8 @@ Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta
 * L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun ne propose une couverture complète du format.
 * De multiples outils de visualisation existent, mais le formatage peut différer de l'un à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt »).
 
-- la caractérisation (l’extraction de métadonnées techniques ou de provenance signifiantes),
-- la validation (la conformité à la spécification) du format,
+- la caractérisation,
+- la validation,
 - et, le cas échéant, la production ou la conversion.
 
 La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
