@@ -13,12 +13,13 @@ Fiches format
     * Structuration intellectuelle (reconnaissance de la mise en page, table des matières…)
       * [XML-tdmNum](tdmNum) ![Statut](https://img.shields.io/badge/-validée-success)
       * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-validée-success)
-  * Texte nativement numérique, formats de publication
-    * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-validée-success)
-    * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
-    * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
- * Texte nativement numérique, formats de production
-    * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * Documents
+    * Étape de publication
+      * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-validée-success)
+      * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
+      * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
+    * Étape de production
+      * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
   * [MPEG 1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MPEG 2/4 Audio (AAC)](AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
