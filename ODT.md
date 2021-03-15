@@ -26,6 +26,7 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 |1.2    |29/09/2011|19/06/2015 |
 |1.3    |25/12/2019|N/A        |
 
+La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
 Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
 * généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
