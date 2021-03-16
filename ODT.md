@@ -81,4 +81,4 @@ Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta
 La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
 
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaires du format à la BnF, et le cas échéant signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+A la date du 16 mars 2021, le format ODT est peu représenté dans les collections de la BnF. Il est néanmoins susceptible de les intégrer par le biais de dons numériques natifs.
