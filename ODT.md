@@ -11,7 +11,7 @@ En France, le format OpenDocument est le seul format recommandé comme format bu
 Un très grand nombre d'institutions de conservation (_Library and Archives Canada_, _National Archives and Records Administration_ aux États-Unis, etc.) le mentionnent comme format préféré pour le contenu textuel.
 ## Relations à d’autres formats
 
-Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: Office Open XML, également norme ISO.
+Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: [Office Open XML](https://fr.wikipedia.org/wiki/Office_Open_XML), tous les deux étant des normes ISO.
 
 Le format OpenDocument s'inspire largement du format créé pour le logiciel [OpenOffice.org](https://fr.wikipedia.org/wiki/OpenOffice.org) développé à l'origine par Sun. Il se base essentiellement sur XML pour le contenu, ce qui le rend relativement lisible par l'humain, et [ZIP](ZIP) pour le conteneur. Il est possible d'embarquer des images dans le document. Dans ce cas la norme recommande (mais n'oblige pas) d'utiliser les formats PNG pour les images matricielles et SVG pour les images vectorielles.
 
