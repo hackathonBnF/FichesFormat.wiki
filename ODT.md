@@ -1,4 +1,4 @@
-# OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 [OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagées à ne pas restreindre par brevet l'utilisation du format.
@@ -8,6 +8,7 @@ Ce format est reconnu par la plupart des logiciels libres d'édition bureautique
 
 En France, le format OpenDocument est le seul format recommandé comme format bureautique par le [référentiel général d'interopérabilité](https://numerique.gouv.fr/uploads/Referentiel_General_Interoperabilite_V2.pdf) depuis sa version 2.0 validé le 2 décembre 2015.
 
+Un très grand nombre d'institutions de conservation (_Library and Archives Canada_, _National Archives and Records Administration_ aux États-Unis, etc.) le mentionnent comme format préféré pour le contenu textuel.
 ## Relations à d’autres formats
 
 Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: Office Open XML, également norme ISO.
@@ -63,22 +64,20 @@ Le format ODF gère les marques de révision et la signature numérique à parti
 
 Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa robustesse est donc considérée comme satisfaisante.
 
-**Dépendances** : 
+**Dépendances** (CPO-AUT) : 
 * L'inclusion des polices est possible avec LibreOffice à partir de sa version 4.1, mais non avec Apache OpenOffice.
 * Selon la version de l'outil utilisé, un copier-coller d'une image dans un document ODT peut ne résulter qu'en une référence à l'URI de l'image, et non à l'inclusion de l'image elle-même.
+
+**Mécanismes de protaction** (CPO-PRO) : les fichiers ODF peuvent être aisément chiffrés en sélectionnant une option d'enregistrement dans OpenOffice.org et LibreOffice. Les fichiers ainsi chiffrés ne sont plus parsables par les outils d'analyse cités plus bas qui renverront donc une erreur.
 
 ## Métadonnées internes
 Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta.xml. Le formalisme adopte Dublin Core (préfixe « dc: ») et l'étend avec un jeu de métadonnées spécifique (préfixe « meta: »). Le format accepte également des métadonnées définies par l'utilisateur, qui suivent le formalisme RDF à partir de la version 1.2 d'ODF.
 ## Outils
 
-* L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) valide les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun ne propose une couverture complète du format.
-* De multiples outils de visualisation existent, mais le formatage peut différer de l'un à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt »).
-
-- la caractérisation,
-- la validation,
-- et, le cas échéant, la production ou la conversion.
-
-La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
+* De multiples outils de **visualisation** existent, mais le formatage peut différer de l'un à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt »).
+* La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
+* L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/) **valide** les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun ne propose une couverture complète du format.
+* Tika permet une extraction des métadonnées internes au format XMP et du contenu textuel.
 
 ## Usage ou présence dans les collections de la BnF
 A la date du 16 mars 2021, le format ODT est peu représenté dans les collections de la BnF. Il est néanmoins susceptible de les intégrer par le biais de dons numériques natifs.
