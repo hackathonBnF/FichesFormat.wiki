@@ -6,7 +6,7 @@
 ## Sociabilité
 Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord),&nbsp;…). Certains logiciels propriétaires assurent une compatibilité partielle ([Microsoft Office](https://fr.wikipedia.org/wiki/Microsoft_Office) 2007 et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony), [Google Docs](https://fr.wikipedia.org/wiki/Google_Docs,_Sheets,_Slides_et_Forms),&nbsp;…).
 
-En France, le format OpenDocument est le seul format recommandé comme format bureautique par le [référentiel général d'interopérabilité](https://numerique.gouv.fr/uploads/Referentiel_General_Interoperabilite_V2.pdf) depuis sa version 2.0 validé le 2 décembre 2015.
+En France, le format OpenDocument est le seul format recommandé comme format bureautique par le [référentiel général d'interopérabilité](https://numerique.gouv.fr/uploads/Referentiel_General_Interoperabilite_V2.pdf) depuis sa version 2.0 validée le 2 décembre 2015.
 
 Un très grand nombre d'institutions de conservation (_Library and Archives Canada_, _National Archives and Records Administration_ aux États-Unis, etc.) le mentionnent comme format préféré pour le contenu textuel.
 ## Relations à d’autres formats
