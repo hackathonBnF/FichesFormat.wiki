@@ -30,14 +30,14 @@ L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
 La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
 Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
-* généralement, une archive au format ZIP contenant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
-* plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension « .fodt ». Cette forme n'est pas toujours reconnue par les éditeurs (tels que Microsoft Office 2007 à 2013).
+* généralement, un conteneur au format ZIP embarquant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
+* plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension `.fodt`. Cette forme n'est pas toujours reconnue par les logiciels d'édition (tels que Microsoft Office 2007 à 2013).
 
 Un fichier ODT présente au moins 1 fichier XML&nbsp;:
-* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans l'archive, avec leur type et éventuellement l'information nécessaire à leur déchiffrement.
+* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans le conteneur, avec leur type et éventuellement l'information nécessaire à leur déchiffrement.
 
-Optionnellement (mais fortement conseillé) 1 fichier portant le type mime&nbsp;:
-* mimetype&nbsp;: contient le type MIME du document (pour ODT&nbsp;: application/vnd.oasis.opendocument.text).
+Optionnellement (mais fortement conseillé) un fichier portant le type mime&nbsp;:
+* mimetype&nbsp;: contient le type MIME du document (pour ODT&nbsp;: `application/vnd.oasis.opendocument.text`).
 
 Le contenu est réparti dans les fichiers :
 * content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
@@ -46,7 +46,7 @@ Le contenu est réparti dans les fichiers :
 * style.xml&nbsp;: la partie «&nbsp;présentation&nbsp;» du document.
 
 On peut trouver également&nbsp;:
-* Thumbnails/thumbnail.png&nbsp;: une imagette enregistrées en PNG&#x202F;;
+* Thumbnails/thumbnail.png&nbsp;: une imagette enregistrée en PNG&#x202F;;
 * éventuellement des images dans Pictures/&nbsp;: ce répertoire ne fait pas partie de la norme mais c'est une pratique généralisée&#x202F;; les images contenues dans ce répertoire devraient être au format PNG ou SVG bien qu'il soit possible d'utiliser tout autre format.
 
 ## Identifiants
@@ -62,13 +62,13 @@ On peut trouver également&nbsp;:
 
 Le format ODF gère les marques de révision et la signature numérique à partir de sa version ODF 1.2.
 
-Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa robustesse est donc considérée comme satisfaisante.
+Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion d'intégrité de ZIP. Sa robustesse (CPO-ROB) est donc considérée comme satisfaisante.
 
 **Dépendances** (CPO-AUT) : 
-* L'inclusion des polices est possible avec LibreOffice à partir de sa version 4.1, mais non avec Apache OpenOffice.
-* Selon la version de l'outil utilisé, un copier-coller d'une image dans un document ODT peut ne résulter qu'en une référence à l'URI de l'image, et non à l'inclusion de l'image elle-même.
+* Un document ODT peut inclure les polices utilisées dans le texte afin de le rendre autonome, mais tous les outils, par exemple Apache OpenOffice, n'autorisent pas cette opération.
+* Les fichiers complémentaires (de type images ou autres) peuvent être inclus dans le conteneur ZIP ou simplement référencés. Selon la version de l'outil utilisé, un copier-coller d'une image dans un document ODT peut ne résulter qu'en une référence à l'URI de l'image, et non à l'inclusion de l'image elle-même.
 
-**Mécanismes de protaction** (CPO-PRO) : les fichiers ODF peuvent être aisément chiffrés en sélectionnant une option d'enregistrement dans OpenOffice.org et LibreOffice. Les fichiers ainsi chiffrés ne sont plus parsables par les outils d'analyse cités plus bas qui renverront donc une erreur.
+**Mécanismes de protection** (CPO-PRO) : les fichiers ODF peuvent être aisément chiffrés en sélectionnant une option d'enregistrement dans OpenOffice.org et LibreOffice. Les fichiers ainsi chiffrés ne sont plus parsables par les outils d'analyse cités plus bas qui renverront donc une erreur.
 
 ## Métadonnées internes
 Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta.xml. Le formalisme adopte Dublin Core (préfixe « dc: ») et l'étend avec un jeu de métadonnées spécifique (préfixe « meta: »). Le format accepte également des métadonnées définies par l'utilisateur, qui suivent le formalisme RDF à partir de la version 1.2 d'ODF.
@@ -80,4 +80,4 @@ Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta
 * Tika permet une extraction des métadonnées internes au format XMP et du contenu textuel.
 
 ## Usage ou présence dans les collections de la BnF
-A la date du 16 mars 2021, le format ODT est peu représenté dans les collections de la BnF. Il est néanmoins susceptible de les intégrer par le biais de dons numériques natifs.
+À la date du 16 mars 2021, le format ODT est peu représenté dans les collections de la BnF. Il est néanmoins susceptible de les intégrer par le biais de dons numériques natifs.
