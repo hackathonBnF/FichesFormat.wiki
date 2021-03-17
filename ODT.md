@@ -18,14 +18,12 @@ Le format OpenDocument s'inspire largement du format créé pour le logiciel [Op
 ## Organisme de maintenance, documentation de référence et versions
 Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Advancement of Structured Information Standards)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=office) depuis mai 2005 et par l'ISO depuis 2006 sous l'identifiant [ISO/IEC 26300](https://www.iso.org/standard/43485.html).
 
-L'OASIS a approuvé la version 1.3 de la spécification le 25 décembre 2019.
-
 |Version|Date OASIS|Date ISO   |
 |-------|----------|-----------|
 |1.0    |01/05/2005|19/07/2006 |
 |1.1    |02/02/2007|11/07/2013 |
 |1.2    |29/09/2011|19/06/2015 |
-|1.3    |25/12/2019|N/A        |
+|1.3    |en cours  |N/A        |
 
 La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
