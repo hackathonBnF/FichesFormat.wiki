@@ -9,7 +9,7 @@ Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir de
 
 ## Sociabilité
 
-Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Macintosh (qui comprend en particulier les producteurs de vidéo) mais tend, en particulier pour la diffusion, à être remplacé par le MPEG-4, dont il est à la base et qui dispose d'une norme. Il est de ce fait moins universellement géré que MPEG-4, en particulier par les matériels (en particulier la Playstation Portable - PSP - et plusieurs lecteurs de DVD peuvent lire du MPEG-4 mais non du Quicktime File Format).
+Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Macintosh (qui comprend en particulier les producteurs de vidéo) mais tend, en particulier pour la diffusion, à être remplacé par le MPEG-4, dont il est à la base et qui dispose d'une norme. Il est de ce fait moins universellement géré que MPEG-4, en particulier par les matériels : la Playstation Portable (PSP) et plusieurs lecteurs de DVD peuvent lire du MPEG-4 mais non du Quicktime File Format.
 
 ## Relations à d’autres formats
 
