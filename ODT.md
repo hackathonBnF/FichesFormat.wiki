@@ -1,4 +1,4 @@
-# OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 [OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagées à ne pas restreindre par brevet l'utilisation du format.
