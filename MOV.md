@@ -32,7 +32,7 @@ Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://e
 ## Organisme de maintenance et documentation de référence
 
 Apple maintient ce format.
-La documentation accessible est en ligne sur leur site. Voir la section [#Versions]
+La documentation accessible est en ligne sur leur site. Voir la section [Versions](#Versions).
 
 ## Identifiants 
 
@@ -46,7 +46,7 @@ La documentation accessible est en ligne sur leur site. Voir la section [#Versio
 ## Caractéristiques techniques
 ## Métadonnées internes
 
-Les métadonnées sont portées par des atomes particuliers, typés `meta`. 
+Les métadonnées sont portées par des atomes particuliers, typés `mdta`. 
 
 La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime.`
 
