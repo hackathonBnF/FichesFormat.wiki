@@ -31,7 +31,7 @@ Fiches format
   * [H.264 (codec)](H264) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MOV (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [MPEG-2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [MPEG-4 (conteneur)](MPEG4) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MP4 (conteneur)](MP4) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
 * Correspondance
