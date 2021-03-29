@@ -31,9 +31,11 @@ Par exemple, un [fichier video](https://developer.apple.com/library/archive/docu
 
 Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), on citera [DV](https://fr.wikipedia.org/wiki/Digital_Video), [Apple ProRes](ProRes), et [Avid DNxHD](DNxHD).
 
-Il a été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
+Le logiciel Apple iTunes l'a utilisé comme conteneur pour un flux audio seul.
 
-De même, il a été utilisé à partir de 1995 comme conteneur pour des images virtuelles à 360°, pionnières de la réalité virtuelle. Cet usage du conteneur, sous le nom « QTVR » (_Quicktime Virtual Reality_), est désormais considéré comme obsolète par Apple. Son usage est décrit par une [section des spécifications](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap3/qtff3.html#//apple_ref/doc/uid/TP40000939-CH205-BBCEBCIH).
+Il a également été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
+
+Enfin, il a été utilisé à partir de 1995 comme conteneur pour des images virtuelles à 360°, pionnières de la réalité virtuelle. Cet usage du conteneur, sous le nom « QTVR » (_Quicktime Virtual Reality_), est désormais considéré comme obsolète par Apple. Son usage est décrit par une [section des spécifications](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap3/qtff3.html#//apple_ref/doc/uid/TP40000939-CH205-BBCEBCIH).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -49,11 +51,16 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 | File Format        |   [QuickTime](http://fileformats.archiveteam.org/wiki/QuickTime)     |
 
 ## Caractéristiques techniques
+
+Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la complexité des fichiers étant plutôt liée à la diversité des formats de ses composants audio et vidéo.
+
+Afin de faciliter l'édition, le format permet de référencer les composants média. Certains fichiers QTFF ne sont donc pas **auto-suffisants** (CPO-AUT).
+
 ## Métadonnées internes
 
-Les métadonnées sont portées par des atomes particuliers, typés `mdta`. 
+Les métadonnées sont portées par des atomes particuliers, typés `meta`. 
 
-La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime.`
+La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime`.
 
 L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) indique comment sont alignées les métadonnées d'autres formats sur celles du format MOV.
 
