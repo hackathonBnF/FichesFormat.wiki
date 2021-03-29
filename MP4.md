@@ -1,4 +1,4 @@
-# MPEG-4 (conteneur) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MP4 (conteneur) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
