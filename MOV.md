@@ -1,7 +1,7 @@
 # Quicktime File Format (MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 
-Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 2009 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple.
+Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple.
 
 Le nom "MOV" provient de son extension .mov, bien que l'on en trouve également qui portent l'extension .qt.
 
@@ -13,7 +13,9 @@ Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Maci
 
 ## Relations à d’autres formats
 
-Il est la base du format conteneur MPEG-4 Partie 12, lui-même à la base du conteneur [MPEG-4 Partie 14](MPEG-4).
+Il est la base du format conteneur MP4 version 1, défini dans la partie 1 de la norme MPEG-4 ([ISO/IEC 14496-1:2001](https://www.iso.org/standard/55688.html)). La révision de cette partie de la norme donne naissance à la version 2 de MP4, publiée en 2003 dans la partie 14 de la norme ([ISO/IEC 14496-14:2003](https://www.iso.org/standard/38538.html)). Enfin, cette dernière est généralisée en 2004 pour créer la partie 12 ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html), définissant l'ISO Base Media File Format, qui sert de base à d'autres codecs vidéo ([MJPEG 2000](https://fr.wikipedia.org/wiki/MJPEG_2000), [3GP](https://fr.wikipedia.org/wiki/3GP), etc.). [La section '_History_' de la page Wikipédia anglophone sur MPEG-4 part 12](https://en.wikipedia.org/wiki/ISO/IEC_base_media_file_format#History) donne plus de détails à ce sujet.
+
+Il a été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
 
 ## Versions
 
@@ -27,7 +29,7 @@ Certains atomes embarquent du contenu tandis que d'autres servent à héberger d
 
 Par exemple, un [fichier video](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html#//apple_ref/doc/uid/TP40000939-CH204-SW1) au format MOV a un atome principal typé `moov` qui fait référence à des atomes techniques (par exemple, un profile `prfl`) et des atomes de pistes (`track`) qui portent les données. Les atomes de pistes peuvent contenir directement les données ou une simple référence à ces données localisées ailleurs.
 
-Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), on citera l'[Apple ProRes](ProRes).
+Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), on citera [DV](https://fr.wikipedia.org/wiki/Digital_Video), [Apple ProRes](ProRes), et [Avid DNxHD](DNxHD).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -54,7 +56,7 @@ L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime
 
 ## Outils
 
-L'environnement QuickTime d'Apple produit ces fichiers. Initialement (en 1989) uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992.
+L'environnement QuickTime d'Apple produit ces fichiers. Disponible lors de sa création uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
