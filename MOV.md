@@ -50,11 +50,11 @@ Les métadonnées sont portées par des atomes particuliers, typés `mdta`.
 
 La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime.`
 
-L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) explicite par exemple comment sont mappés les métadonnées d'autres formats vers le format MOV.
+L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) indique comment sont alignées les métadonnées d'autres formats sur celles du format MOV.
 
 ## Outils
 
-L'environnement QuickTime d'Apple sert à produire ces fichiers. Initialement (en 1989) uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992.
+L'environnement QuickTime d'Apple produit ces fichiers. Initialement (en 1989) uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
