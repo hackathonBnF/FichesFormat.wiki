@@ -15,7 +15,7 @@ Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Maci
 
 Il est la base du format conteneur MP4 version 1, défini dans la partie 1 de la norme MPEG-4 ([ISO/IEC 14496-1:2001](https://www.iso.org/standard/55688.html)). La révision de cette partie de la norme donne naissance à la version 2 de MP4, publiée en 2003 dans la partie 14 de la norme ([ISO/IEC 14496-14:2003](https://www.iso.org/standard/38538.html)). Enfin, cette dernière est généralisée en 2004 pour créer la partie 12 ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html), définissant l'ISO Base Media File Format, qui sert de base à d'autres codecs vidéo ([MJPEG 2000](https://fr.wikipedia.org/wiki/MJPEG_2000), [3GP](https://fr.wikipedia.org/wiki/3GP), etc.). [La section '_History_' de la page Wikipédia anglophone sur MPEG-4 part 12](https://en.wikipedia.org/wiki/ISO/IEC_base_media_file_format#History) donne plus de détails à ce sujet.
 
-La structure des conteneurs QTFF et MP4 est donc très similaire, mais certaines divergences font que ces deux formats ne [sont pas interchangeables](https://web.archive.org/web/20070510091152/http://lists.apple.com/archives/Streaming-server-developers/2001/Dec/msg00016.html).
+La structure des conteneurs MOV et MP4 est donc très similaire, mais certaines divergences font que ces deux formats ne [sont pas interchangeables](https://web.archive.org/web/20070510091152/http://lists.apple.com/archives/Streaming-server-developers/2001/Dec/msg00016.html).
 
 ## Versions
 
@@ -54,7 +54,7 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la complexité des fichiers étant plutôt liée à la diversité des formats de ses composants audio et vidéo.
 
-Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers QTFF qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
+Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers MOV qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
 
 La _Library of Congress_ rapporte dans sa description du format le fait que des fichiers Quicktime distribués par Apple iTunes comportent des **mesures techniques de protection** (CPO-PRO) imposant l'entrée de codes pour limiter leur lecture sur trois plateformes différentes au maximum.
 
@@ -68,7 +68,7 @@ L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime
 
 ## Outils
 
-L'environnement QuickTime d'Apple produit ces fichiers. Disponible lors de sa création uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992. Néanmoins, Apple [ne maintient plus la version Windows de Quicktime depuis 2016](https://helpx.adobe.com/fr/acrobat/kb/deprecated-quicktime-support-Windows.html) en raison de failles de sécurité.
+L'environnement QuickTime d'Apple produit ces fichiers. Disponible lors de sa création uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992. Néanmoins, Apple [ne maintient plus la version Windows de Quicktime depuis 2016](https://support.apple.com/kb/DL837?locale=fr_FR) en raison de failles de sécurité.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
