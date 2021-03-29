@@ -56,6 +56,8 @@ Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la co
 
 Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers QTFF qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
 
+La _Library of Congress_ rapporte dans sa description du format le fait que des fichiers Quicktime distribués par Apple iTunes comportent des **mesures techniques de protection** (CPO-PRO) imposant l'entrée de codes pour limiter leur lecture sur trois plateformes différentes au maximum.
+
 ## Métadonnées internes
 
 Les métadonnées sont portées par des atomes particuliers, typés `meta`. 
