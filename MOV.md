@@ -1,7 +1,7 @@
 # Quicktime File Format (MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 
-Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple.
+Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple, qui publie néanmoins ses spécifications.
 
 Le nom "MOV" provient de son extension .mov, bien que l'on en trouve également qui portent l'extension .qt.
 
@@ -15,13 +15,11 @@ Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Maci
 
 Il est la base du format conteneur MP4 version 1, défini dans la partie 1 de la norme MPEG-4 ([ISO/IEC 14496-1:2001](https://www.iso.org/standard/55688.html)). La révision de cette partie de la norme donne naissance à la version 2 de MP4, publiée en 2003 dans la partie 14 de la norme ([ISO/IEC 14496-14:2003](https://www.iso.org/standard/38538.html)). Enfin, cette dernière est généralisée en 2004 pour créer la partie 12 ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html), définissant l'ISO Base Media File Format, qui sert de base à d'autres codecs vidéo ([MJPEG 2000](https://fr.wikipedia.org/wiki/MJPEG_2000), [3GP](https://fr.wikipedia.org/wiki/3GP), etc.). [La section '_History_' de la page Wikipédia anglophone sur MPEG-4 part 12](https://en.wikipedia.org/wiki/ISO/IEC_base_media_file_format#History) donne plus de détails à ce sujet.
 
-Il a été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
-
 ## Versions
 
-Les spécifications de 2 versions du format ont été rendues publiques par Apple:
-* la version [classique](https://developer.apple.com/standards/classic-quicktime/) qui date de 2001
-* une version plus [moderne](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html#//apple_ref/doc/uid/TP40000939-CH202-TPXREF101) mise à jour en 2012
+Les spécifications de 2 versions du format ont été rendues publiques par Apple :
+* la version [classique](https://developer.apple.com/standards/classic-quicktime/) qui date de 2001 ;
+* une version plus [moderne](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html#//apple_ref/doc/uid/TP40000939-CH202-TPXREF101) mise à jour en 2012.
 
 ## Contenu
 Un fichier au format MOV est constitué d'un arbre d'atomes qui décrivent les différentes parties du fichier.
@@ -31,10 +29,13 @@ Par exemple, un [fichier video](https://developer.apple.com/library/archive/docu
 
 Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), on citera [DV](https://fr.wikipedia.org/wiki/Digital_Video), [Apple ProRes](ProRes), et [Avid DNxHD](DNxHD).
 
+Il a été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
+
+De même, il a été utilisé à partir de 1995 comme conteneur pour des images virtuelles à 360°, pionnières de la réalité virtuelle. Cet usage du conteneur, sous le nom « QTVR » (_Quicktime Virtual Reality_), est désormais considéré comme obsolète par Apple. Son usage est décrit par une [section des spécifications](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap3/qtff3.html#//apple_ref/doc/uid/TP40000939-CH205-BBCEBCIH).
+
 ## Organisme de maintenance et documentation de référence
 
-Apple maintient ce format.
-La documentation accessible est en ligne sur leur site. Voir la section [Versions](#Versions).
+Ce format est propriétaire, mais Apple a publié ses spécifications sur son site developper.apple.com. Voir la section [Versions](#Versions).
 
 ## Identifiants 
 
