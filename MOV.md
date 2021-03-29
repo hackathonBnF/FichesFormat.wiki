@@ -54,7 +54,7 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la complexité des fichiers étant plutôt liée à la diversité des formats de ses composants audio et vidéo.
 
-Afin de faciliter l'édition, le format permet de référencer les composants média. Certains fichiers QTFF ne sont donc pas **auto-suffisants** (CPO-AUT).
+Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers QTFF qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
 
 ## Métadonnées internes
 
