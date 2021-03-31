@@ -14,6 +14,8 @@ Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolut
 * version 4.5 (2001) : documentation d'une version 64 bits ;
 * version 5.2 (2003) : gestion du chiffrement AES ;
 * version 6.3.0 (2006) : gestion d'UTF-8 pour l'encodage des noms de fichiers.
+
+Dans l'en-tête du fichier, on trouve deux éléments de métadonnées indiquant la version du logiciel qui a créé le fichier (_Version made by_) et celle minimale pour en réaliser l'extraction (_Version needed to extract_).
 ## Contenu / Conteneur
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
 
