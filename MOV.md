@@ -5,7 +5,7 @@ Le format MOV ou _QuickTime File Format_ est un format conteneur pour des conten
 
 Apple a utilisé l'intitulé "Quicktime Movie" pour désigner l'usage de ce conteneur pour embarquer des images animées, d'où l'extension majoritaire `.mov`, bien que l'on trouve également des fichiers qui portent l'extension `.qt`.
 
-Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, video, texte (en particulier, pour les sous-titres).
+Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, video, texte (en particulier, pour les sous-titres), timecode.
 
 ## Sociabilité
 
@@ -79,4 +79,4 @@ De même, l'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la 
 ## Usage ou présence dans les collections de la BnF
 Quelques exemples existent dans le cadre de dons numériques, actuellement dans le Système Audiovisuel de la BnF.
 
-Des partenaires de la BnF (Centre Pompidou Virtuel ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
+Des partenaires de la BnF (Centre Pompidou ou Centre National du Cinéma) reçoivent ou produisent ce format pour les films numériques.
