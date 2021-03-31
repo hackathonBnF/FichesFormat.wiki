@@ -66,13 +66,15 @@ La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ic
 
 L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) de la spécification indique comment sont alignées les métadonnées d'autres formats sur celles du format MOV.
 
-## Outils
+## Outils connus par la BnF
 
-L'environnement QuickTime d'Apple produit ces fichiers. Disponible lors de sa création uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992. Néanmoins, Apple [ne maintient plus la version Windows de Quicktime depuis 2016](https://support.apple.com/kb/DL837?locale=fr_FR) en raison de failles de sécurité.
+L'environnement QuickTime d'Apple produit et lit ces fichiers. Disponible lors de sa création uniquement sur MacOs, il fonctionne aussi sous Windows depuis 1992. Néanmoins, Apple [ne maintient plus la version Windows de Quicktime depuis 2016](https://support.apple.com/kb/DL837?locale=fr_FR) en raison de failles de sécurité.
 
-L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
+La lecture est possible avec d'autres outils (VLC pour la vidéo ou XNView pour l'image) mais reste toujours partielle.
 
-L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MP4](MP4) [H.264](H264).
+Pour l'usage vidéo, l'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
+
+De même, l'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MP4](MP4) [H.264](H264).
 
 ## Usage ou présence dans les collections de la BnF
 Quelques exemples existent dans le cadre de dons numériques, actuellement dans le Système Audiovisuel de la BnF.
