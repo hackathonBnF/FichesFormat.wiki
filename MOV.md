@@ -27,13 +27,13 @@ Les spécifications de deux versions du format ont été rendues publiques par A
 Un fichier au format MOV est constitué d'un arbre d'atomes qui décrivent les différentes parties du fichier.
 Certains atomes embarquent du contenu tandis que d'autres servent à héberger des métadonnées techniques ou descriptives. Chaque atome est identifié par un type sur 4 octets (par exemple `avc1` pour du H.264 ou `mjpg` pour du Motion-JPEG). Selon la nature de son contenu, on parlera de QuickTime Video (ou movies), de QuickTime Audio ou même de QuickTime Image.
 
-Par exemple, un [fichier video](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html#//apple_ref/doc/uid/TP40000939-CH204-SW1) au format MOV a un atome principal typé `moov` qui fait référence à des atomes techniques (par exemple, un profile `prfl`) et des atomes de pistes (`track`) qui portent les données. Les atomes de pistes peuvent contenir directement les données ou une simple référence à ces données localisées ailleurs.
+Par exemple, un [fichier video](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap2/qtff2.html#//apple_ref/doc/uid/TP40000939-CH204-SW1) au format MOV a un atome principal typé `moov` qui fait référence à des atomes techniques (par exemple, un profile `prfl`) et des atomes de pistes (`trak`) qui portent les données. Les atomes de pistes peuvent contenir directement les données ou une simple référence à ces données localisées ailleurs.
 
-Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), on citera [DV](https://fr.wikipedia.org/wiki/Digital_Video), [Apple ProRes](ProRes), et [Avid DNxHD](DNxHD).
+Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), l'usage majoritaire en 2021 est l'utilisation du [Apple ProRes](ProRes).
 
 Le logiciel Apple iTunes l'a utilisé comme conteneur pour un flux audio seul.
 
-Il a également été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions .qti, voire .qtif ou .qif. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support ; néanmoins, le logiciel XnView permet de visualiser leur contenu.
+Il a également été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions `.qti`, voire `.qtif` ou `.qif`. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support.
 
 Enfin, il a été utilisé à partir de 1995 comme conteneur pour des images virtuelles à 360°, pionnières de la réalité virtuelle. Cet usage du conteneur, sous le nom « QTVR » (_Quicktime Virtual Reality_), est désormais considéré comme obsolète par Apple. Son usage est décrit par une [section des spécifications](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap3/qtff3.html#//apple_ref/doc/uid/TP40000939-CH205-BBCEBCIH).
 
@@ -43,20 +43,20 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 ## Identifiants 
 
-|  Registre   |   Identifiant    |
+|  Registre    |   Identifiant  |
 | :------------| :------------- |
 | Wikidata   |     [Q942350](https://www.wikidata.org/wiki/Q942350)    |
 | Bibliothèque du Congrès  |   [fdd000052](http://www.loc.gov/preservation/digital/formats/fdd/fdd000052.shtml)  |
 | PRONOM        |   [x-fmt/384](https://www.nationalarchives.gov.uk/PRONOM/x-fmt/384)     |
-| File Format        |   [QuickTime](http://fileformats.archiveteam.org/wiki/QuickTime)     |
+| Just Solve the File Format Problem  |   [QuickTime](http://fileformats.archiveteam.org/wiki/QuickTime)     |
 
 ## Caractéristiques techniques
 
 Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la complexité des fichiers étant plutôt liée à la diversité des formats de ses composants audio et vidéo.
 
-Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers MOV qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
+Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le fichier. Les fichiers MOV qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
 
-La _Library of Congress_ rapporte dans sa description du format le fait que des fichiers Quicktime distribués par Apple iTunes comportent des **mesures techniques de protection** (CPO-PRO) imposant l'entrée de codes pour limiter leur lecture sur trois plateformes différentes au maximum.
+La _Library of Congress_ rapporte dans sa description du format le fait que des fichiers Quicktime distribués par Apple iTunes comportent des **mesures techniques de protection** (CPO-PRO) imposant l'entrée de codes pour limiter leur lecture sur trois appareils différents au maximum.
 
 ## Métadonnées internes
 
@@ -64,7 +64,7 @@ Les métadonnées sont portées par des atomes particuliers, typés `meta`.
 
 La liste des clés utilisées par le logiciel QuickTime d'Apple est définie [ici](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/Metadata/Metadata.html#//apple_ref/doc/uid/TP40000939-CH1-SW37). Toutes ces clés commencent par le préfixe `com.apple.quicktime`.
 
-L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) indique comment sont alignées les métadonnées d'autres formats sur celles du format MOV.
+L'[annexe D](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFAppenD/QTFFAppenD.html#//apple_ref/doc/uid/TP40000939-CH211-TPXREF101) de la spécification indique comment sont alignées les métadonnées d'autres formats sur celles du format MOV.
 
 ## Outils
 
