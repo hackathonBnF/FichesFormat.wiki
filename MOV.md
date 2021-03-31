@@ -1,4 +1,4 @@
-# Quicktime File Format (MOV) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# Quicktime File Format (MOV) ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 
 Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple, qui publie néanmoins ses spécifications.
@@ -31,11 +31,14 @@ Par exemple, un [fichier video](https://developer.apple.com/library/archive/docu
 
 Parmi le [grand nombre de codecs audio et vidéo qu'il peut embarquer](https://en.wikipedia.org/wiki/QuickTime#QuickTime_framework), l'usage majoritaire en 2021 est l'utilisation du [Apple ProRes](ProRes).
 
-Le logiciel Apple iTunes l'a utilisé comme conteneur pour un flux audio seul.
+Le format MOV gère les _timecodes_ dans un atome spécifique typé `tmcd`.
 
-Il a également été utilisé comme conteneur pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions `.qti`, voire `.qtif` ou `.qif`. Cette utilisation est désormais considérée comme obsolète par Apple, dont les produits ont abandonné le support.
+### Usages obsolètes
 
-Enfin, il a été utilisé à partir de 1995 comme conteneur pour des images virtuelles à 360°, pionnières de la réalité virtuelle. Cet usage du conteneur, sous le nom « QTVR » (_Quicktime Virtual Reality_), est désormais considéré comme obsolète par Apple. Son usage est décrit par une [section des spécifications](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFChap3/qtff3.html#//apple_ref/doc/uid/TP40000939-CH205-BBCEBCIH).
+Le format conteneur MOV a été employé dans des usages divers, aujourd'hui (mars 2021) abandonnés :
+* pour un flux audio seul au format AAC, protégé par DRM, par le logiciel Apple iTunes avec l'extension .m4p,
+* pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions `.qti`, voire `.qtif` ou `.qif` (les produits Apple en ont désormais abandonné le support),
+* à partir de 1995 pour des images virtuelles à 360°, sous le nom « QTVR » (_Quicktime Virtual Reality_).
 
 ## Organisme de maintenance et documentation de référence
 
