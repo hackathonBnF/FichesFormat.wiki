@@ -3,13 +3,13 @@
 
 Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple, qui publie néanmoins ses spécifications.
 
-Apple a utilisé l'intitulé "Quicktime Movie" pour désigner l'usage de ce conteneur pour embarquer des images animées, d'où l'extension majoritaire .mov, bien que l'on trouve également des fichiers qui portent l'extension .qt.
+Apple a utilisé l'intitulé "Quicktime Movie" pour désigner l'usage de ce conteneur pour embarquer des images animées, d'où l'extension majoritaire `.mov`, bien que l'on trouve également des fichiers qui portent l'extension `.qt`.
 
 Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, video, texte (en particulier, pour les sous-titres).
 
 ## Sociabilité
 
-Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Macintosh (qui comprend en particulier les producteurs de vidéo) mais tend, en particulier pour la diffusion, à être remplacé par le MPEG-4, dont il est à la base et qui dispose d'une norme. Il est de ce fait moins universellement géré que MPEG-4, en particulier par les matériels : la Playstation Portable (PSP) et plusieurs lecteurs de DVD peuvent lire du MPEG-4 mais non du Quicktime File Format.
+Ce format reste répandu dans la communauté des utilisateurs d'ordinateurs Macintosh (qui comprend en particulier les producteurs de vidéo) mais tend, en particulier pour la diffusion, à être remplacé par le MP4, dont il est à la base et qui dispose d'une norme. Il est de ce fait moins universellement géré que MP4, en particulier par les matériels : la Playstation Portable (PSP) et plusieurs lecteurs de DVD peuvent lire du MP4 mais non du MOV.
 
 ## Relations à d’autres formats
 
