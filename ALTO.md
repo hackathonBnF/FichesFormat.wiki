@@ -57,7 +57,7 @@ La section `<Description>` du fichier XML ALTO, enfant en première position de 
 ## Outils
 ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer. La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
 
-Comme outils de production, on citera le "ABBYY FineReader Engine®", qui équipe la chaîne interne d'océrisation de la BnF, et "Tesseract", libre et _open source_.
+Comme outils de production, on citera le "ABBYY FineReader Engine®", qui équipe la chaîne interne d'océrisation de la BnF, et "Tesseract" (à partir de la version 4), libre et _open source_.
 
 La caractérisation d'ALTO, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 
