@@ -48,15 +48,15 @@ Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cepend
 
 ## Contenu
 EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://www.w3.org/publishing/epub32/epub-spec.html#sec-core-media-types) :
-- images : GIF, [JPEG](JFIF_JPEG), PNG, SVG
-- audio : [MPEG-1/2 layer III](MP3), [MPEG-4](H.264)
-- video : MPEG-4
-- Fonts : TTF, OTF, WOFF, WOFF2
+* images : GIF, [JPEG](JFIF), PNG, SVG ;
+* audio : [MPEG-1/2 layer III](MP3), MP4 AAC ;
+* vidéo : [H.264](H264) ;
+* polices : TTF, OTF, WOFF, WOFF2.
 
 Il est à noter qu'EPUB 3 laisse la porte ouverte à l'intégration d'autres formats, à la condition du signalement explicite dans le fichier « .opf » des formats de remplacement en cas de non prise en charge par le système de lecture (mécanisme du _manifest fallback_).
 
 ## Organisme de maintenance et documentation de référence
-Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le document _EPUB 3.2 W3C Community Group Final Report_ ([https://www.w3.org/publishing/epub3/index.html](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
+Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le document [_EPUB 3.2 W3C Community Group Final Report_](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
 
 Certaines versions d'EPUB ont également été portées par l'IDPF à l'ISO ; ainsi les spécifications d'EPUB 3.0 ont été publiées sous l'identifiant ISO/IEC TS 30135, et celles d'EPUB 3.0.1 sous l'identifiant ISO/IEC 23736. Une norme ISO sur l'accessibilité des EPUB est également à l'étude : [ISO/IEC DIS 23761](https://www.iso.org/standard/76860.html). Des spécifications techniques doivent compléter le paysage normatif autour d'EPUB : l'ISO/IEC TS 22424 définit une restriction du format EPUB pour sa préservation à long terme et son empaquetage avec des métadonnées METS et PREMIS, et l'ISO/IEC CD TS 23078 spécifie une technologie standard de DRM.
 
