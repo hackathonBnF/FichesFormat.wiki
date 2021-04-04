@@ -27,15 +27,13 @@ Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Adva
 
 La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
-Un document au format OpenDocument peut exister sous 2 formes&nbsp;:
+Un document au format OpenDocument peut exister sous deux formes&nbsp;:
 * généralement, un conteneur au format ZIP embarquant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
 * plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension `.fodt`. Cette forme n'est pas toujours reconnue par les logiciels d'édition (tels que Microsoft Office 2007 à 2013).
 
-Un fichier ODT présente au moins 1 fichier XML&nbsp;:
-* META-INF/manifest.xml&nbsp;: la liste de fichiers contenus dans le conteneur, avec leur type MIME et éventuellement l'information nécessaire à leur décompression ou leur déchiffrement.
+Un fichier ODT présente obligatoirement un fichier XML&nbsp;: `META-INF/manifest.xml` qui contient la liste de fichiers contenus dans le conteneur, avec leur type MIME et éventuellement l'information nécessaire à leur décompression ou leur déchiffrement.
 
-Optionnellement (mais fortement conseillé) un fichier portant le type mime&nbsp;:
-* mimetype&nbsp;: contient le type MIME du document (pour ODT&nbsp;: `application/vnd.oasis.opendocument.text`).
+Un fichier ODT comporte optionnellement (mais sa présence est fortement conseillée) un fichier `mimetype` qui contient le type MIME du document (pour ODT&nbsp;: `application/vnd.oasis.opendocument.text`).
 
 Le contenu est réparti dans les fichiers :
 * content.xml&nbsp;: le contenu à proprement parler du document&#x202F;;
