@@ -67,9 +67,9 @@ Les variantes sont les suivantes :
 
 ## Caractéristiques techniques
 
-Le poids d'un fichier PDF/A peut être sensiblement plus important que celui d'un PDF en raison des contenus obligatoires (polices, profils colorimétriques) ou des fichiers embarqués.
+Le **poids** (CPO-COM) d'un fichier PDF/A peut être sensiblement plus important que celui d'un PDF en raison des contenus obligatoires (polices, profils colorimétriques) ou des fichiers embarqués.
 
-Certaines dépendances externes peuvent malgré tout exister dans un fichier PDF/A : liens hypertextes vers une ressource web, ou encore action `GotoR` (lien vers un emplacement dans un autre fichier PDF).
+Certaines **dépendances externes** (CPO-AUT) peuvent malgré tout exister dans un fichier PDF/A : liens hypertextes vers une ressource web, ou encore action `GotoR` (lien vers un emplacement dans un autre fichier PDF).
 
 ## Métadonnées internes
 
