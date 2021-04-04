@@ -36,4 +36,4 @@ Les outils utilisés par la BnF sont les suivants :
 * pour la visualisation : [XnView](https://www.xnview.com/fr/).
 
 ## Usage ou présence dans les collections de la BnF
-Le format JPEG a été utilisé pendant une dizaine d'années pour la numérisation de pages couleur, il a ensuite été remplacé par le TIFF non compressé, puis par le [JPEG2000](JPEG2000). 
+Le format JPEG a été utilisé pendant une dizaine d'années pour la numérisation de pages couleur, il a ensuite été remplacé par le TIFF non compressé, puis par le [JPEG 2000](JPEG2000). 
