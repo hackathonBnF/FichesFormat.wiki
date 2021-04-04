@@ -1,12 +1,12 @@
 
 # Native FLAC ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
-Le format FLAC (*Free Lossless Audio Codec*) est à la fois un format conteneur et un codec audio ouverts permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_).
+Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_). Ce format est ouvert, documenté et libre de droits.
 Il s’agit d’un format adapté à une diffusion de type « streaming » qui est donc résilient aux altérations grâce à une structure en blocs. Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
 ## Sociabilité
 Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date à partir de laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 ## Contenu
-Il intègre le plus souvent des données audio LPCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 surround pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
+Il intègre le plus souvent des données audio LPCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 _surround_ pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
 
 Il peut également intégrer des flux audio d'autres codecs comme le [MQA](https://www.mqa.co.uk/), mais la BnF recommande que le flux audio soit encodé selon le codec FLAC.
 Le format FLAC permet d'embarquer un flux image fixe pour intégrer un visuel.
