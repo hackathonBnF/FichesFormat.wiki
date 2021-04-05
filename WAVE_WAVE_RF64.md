@@ -35,7 +35,7 @@ La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * Sur le WAVE RF64 : _MBWF / RF64: An extended File Format for Audio_, spécification technique EBUTech 3306, Genève : EBU/UER, 2009. http://archive.wikiwix.com/cache/?url=https%3A%2F%2Ftech.ebu.ch%2Fdocs%2Ftech%2Ftech3306-2009.pdf
 * Sur le WAVE RF64 : _Long-form file format for the international exchange of audio programme materials with metadata_, recommandation ITU-R BS.2088, International Telecommunications Union, 2019. https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-1-201910-I!!PDF-E.pdf
 
-La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf.
+La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf) pour la préservation à long terme.
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
