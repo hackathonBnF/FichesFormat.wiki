@@ -25,7 +25,7 @@ Le format WARC&nbsp;1.0 a fait l'objet d'une révision en 2017 pour préciser l'
 
 ## Contenu
 
-Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload)&#x202F;; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI (identifiant de l'enregistrement), la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client serveur pour chaque ressource collectée (fichier). Il existe huit types d'enregistrement WARC&nbsp;: «&nbsp;warcinfo&nbsp;», «&nbsp;response&nbsp;» (réponse), «&nbsp;resource&nbsp;» (ressource) , «&nbsp;request&nbsp;» (requête), «&nbsp;metadata&nbsp;» (metadonnés) , «&nbsp;[revisit](http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=18)&nbsp;», «&nbsp;conversion&nbsp;» et «&nbsp;continuation&nbsp;». Chacun de ces types correspond à un résultat particulier du processus de collecte. Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
+Un fichier WARC est la concaténation de plusieurs enregistrements WARC. Un enregistrement WARC se compose d'un en-tête (header) suivi d'un bloc de contenu (payload)&#x202F;; l'en-tête comporte des champs nommés obligatoires qui documentent l'URI (identifiant de l'enregistrement), la date, le type et la longueur de l'enregistrement et qui renseignent les échanges client-serveur pour chaque ressource collectée (fichier). Il existe huit types d'enregistrement WARC&nbsp;: «&nbsp;warcinfo&nbsp;», «&nbsp;response&nbsp;» (réponse), «&nbsp;resource&nbsp;» (ressource) , «&nbsp;request&nbsp;» (requête), «&nbsp;metadata&nbsp;» (metadonnés) , «&nbsp;[revisit](http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=18)&nbsp;», «&nbsp;conversion&nbsp;» et «&nbsp;continuation&nbsp;». Chacun de ces types correspond à un résultat particulier du processus de collecte. Les blocs de contenu d'un fichier WARC peuvent contenir des ressources de n'importe quel format sous forme binaire y compris les fichiers audio ou vidéo.
 
 
 ## Organisme de maintenance et documentation de référence
@@ -42,6 +42,7 @@ IIPC propose de la [documentation supplémentaire](https://iipc.github.io/warc-s
 | Wikidata                 | [Q7978505](https://www.wikidata.org/wiki/Q7978505)                                 |
 | Bibliothèque du Congrès  | [fdd000236](http://www.loc.gov/preservation/digital/formats/fdd/fdd000236.shtml)   |
 | PRONOM                   | WARC 1.0 [fmt/289](https://www.nationalarchives.gov.uk/pronom/fmt/289)<br />WARC 1.1 [fmt/1281](https://www.nationalarchives.gov.uk/pronom/fmt/1281)     |
+| Just Solve the File Format Problem      |   [WARC](http://fileformats.archiveteam.org/wiki/WARC)     |
 
 ## Caractéristiques techniques
 
@@ -53,7 +54,7 @@ Le format WARC ne définit pas de compression interne. Cependant la compression 
 > 
 > Lorsque cela est possible, cette propriété devrait être exploitée pour compresser chaque enregistrement d'un fichier WARC indépendamment. Cela résulte en un fichier GZIP valide dont les sections (produites enregistrement par enregistrement) sont par elles-mêmes des fichiers GZIP valides.
 > 
-> Les indexes externes au contenu du fichier WARC peuvent alors être utilisés pour enregistrer la position de départ de chaque enregistrement dans le fichier GZIP, permettant des accès aléatoires aux enregistrements individuels sans requérir la décompression de tous les enregistrements précédent. 
+> Les index externes au contenu du fichier WARC peuvent alors être utilisés pour enregistrer la position de départ de chaque enregistrement dans le fichier GZIP, permettant des accès aléatoires aux enregistrements individuels sans requérir la décompression de tous les enregistrements précédent. 
 > 
 > Notons que l'application d'une telle méthode ne produit aucun changement dans le contenu non compressé d'un enregistrement WARC individuel.
 > <footer><cite>Annexe&nbsp;D.2, <a href="http://bibnum.bnf.fr/warc/WARC_ISO_28500_version1-1_latestdraft.pdf#page=29">page&nbsp;29</a>
