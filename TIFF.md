@@ -1,13 +1,13 @@
 # TIFF ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
-Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section "Caractéristiques techniques" ci-dessous](#Caractéristiques)) sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
+Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section « Caractéristiques techniques » ci-dessous](#Caractéristiques)) sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
 ## Sociabilité
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
 Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour pallier des limitations du format (la taille maximale des fichiers est de 4 Go, et ces derniers ne peuvent embarquer nativement des coordonnées géographiques). On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
-* GeoTIFF pour les images géoréférencées.
-* BigTIFF pour les images de plus de 4 Go.
+* GeoTIFF pour les images géoréférencées ;
+* BigTIFF pour les images de plus de 4 Go ;
 * TIFF/EP (TIFF/Electronic Photography), format brut pour les photographies numériques.
 ## Versions
 La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
@@ -18,7 +18,7 @@ La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible su
 
 De très nombreuses ressources existent également, que la _Library of Congress_ a listées sur [sa description du format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#useful).
 
-La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/6/64/TIFF_Assessment_v1.3.pdf
+La British Library a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/6/64/TIFF_Assessment_v1.3.pdf) pour la préservation à long terme.
 
 Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses marchés de numérisation sont décrites dans [la section 4 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=9).
 
