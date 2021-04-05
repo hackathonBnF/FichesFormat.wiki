@@ -30,7 +30,7 @@ Concernant le lien avec les fichiers de contenu (images, texte, contenus audiovi
 
 Via des éléments `<mptr>` (_METS pointer_), des fichiers METS peuvent également pointer sur d'autres fichiers METS. Cette fonctionnalité permet de décrire des collections référençant les documents numériques qui les composent.
 
-Le format METS pouvant référencer de nombreux contenus externes (**dépendances**), il est nécessaire de veiller à la pérennité des liens et à la préservation de ces contenus. La solution la plus couramment adoptée est d'empaqueter dans un fichier conteneur le fichier METS et ses contenus référencés.
+Le format METS pouvant référencer de nombreux contenus externes (CPO-AUT), il est nécessaire de veiller à la pérennité des liens et à la préservation de ces contenus. La solution la plus couramment adoptée est d'empaqueter dans un fichier conteneur le fichier METS et ses contenus référencés.
 ## Organisme de maintenance et documentation de référence
 Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
 
@@ -47,10 +47,10 @@ L'unique format de sérialisation disponible pour METS est l'XML, bien qu'une ex
 
 Comme pour tout autre format de métadonnées, chaque organisation productrice est fortement encouragée à définir et à documenter son utilisation à travers un profil d'application. Cette bonne pratique est si pertinente pour METS en raison de sa flexibilité que le comité éditorial METS a proposé [un formalisme de description en XML des profils d'application du format](http://www.loc.gov/standards/mets/mets-profiles.html). La version 2 de ce formalisme propose d'embarquer dans la description du profil des contrôles exécutables par machine.
 
-Bien qu'apparemment transparent pour un utilisateur humain, le format METS est considérablement complexifié par l'usage d'identifiants internes au fichier pour faire le lien entre les composantes de la structure du document numérique décrites dans la section `<structMap>`, leurs métadonnées dans les sections `<dmdSec>`, `<rightsMD>`, `<techMD>`, `<digiprovMD>` et `<sourceMD>` et leurs représentations numériques dans la section `<fileSec>`. Cette particularité rend la lecture et le contrôle manuel des fichiers METS laborieux.
+Bien que théoriquement transparent pour un utilisateur humain (CPO-TRA), le format METS est considérablement complexifié par l'usage d'identifiants internes au fichier pour faire le lien entre les composantes de la structure du document numérique décrites dans la section `<structMap>`, leurs métadonnées dans les sections `<dmdSec>`, `<rightsMD>`, `<techMD>`, `<digiprovMD>` et `<sourceMD>` et leurs représentations numériques dans la section `<fileSec>`. Cette particularité rend la lecture et le contrôle manuel des fichiers METS laborieux.
 ## Métadonnées internes
 Le format METS peut embarquer des métadonnées auto-descriptives (date de création, de dernière modification, agents ayant contribué à l'élaboration du fichier) dans son élément initial `<metsHdr>` (en-tête).
-## Outils
+## Outils connus par la BnF
 METS étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
 ### Fichiers METS manifestes de Paquets d'informations
 Certains utilisateurs ont développé des outils spécifiquement pour METS, mais en raison de la flexibilité du format, ces derniers restent généralement très liés au profil d'application pour lequel ils ont été conçus. On peut cependant citer pour la visualisation l'outil [METS Flask](https://github.com/tw4l/METSFlask) développé par la société Artefactual dans son produit Archivematica. Un _fork_ de cet outil a été faite pour l'adapter au profil BnF : [METS Viewer](https://github.com/tledoux/spar-mets-viewer).
@@ -59,11 +59,11 @@ L'outil [Structify](http://dbis-halvar.uibk.ac.at/dokuwiki/doku.php?id=main:stru
 ### Caractérisation
 La caractérisation de METS, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 ### Validation
-La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/mets/mets.xsd) et de tous autres schémas de métadonnées contenues dans le fichier METS. Un profil d'application METS complète généralement ces exigences ; les contraintes qu'il édicte peuvent être encodées dans le langage [schematron](https://fr.wikipedia.org/wiki/Schematron) et embarquées dans un profil METS "actionnable" (c'est la méthode adoptée par la BnF, voir [les profils METS BnF pour la numérisation](http://bibnum.bnf.fr/mets/)).
+La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/mets/mets.xsd) et de tous autres schémas de métadonnées contenues dans le fichier METS. Un profil d'application METS complète généralement ces exigences ; les contraintes qu'il édicte peuvent être encodées dans le langage [schematron](https://fr.wikipedia.org/wiki/Schematron) et embarquées dans un profil METS « actionnable » (c'est la méthode adoptée par la BnF, voir [les profils METS BnF pour la numérisation](http://bibnum.bnf.fr/mets/)).
 
 ## Usage ou présence dans les collections de la BnF
 Depuis la mise en production de son magasin numérique SPAR en 2010, la BnF utilise METS comme format pivot de métadonnées pour enregistrer toutes les métadonnées techniques, de structure et de provenance utiles à la préservation à long terme au sein d'un paquet d'informations.
 
-Depuis 2015, l'utilisation de METS s'est étendue
+Depuis 2015, l'utilisation de METS s'est étendue :
 * pour les nouveaux marchés de numérisation, en remplacement de l'ancien format maison "refnum", comme format conteneur de métadonnées de numérisation ;
 * pour l'encodage de l'OLR appliqué à ses périodiques numérisés.
