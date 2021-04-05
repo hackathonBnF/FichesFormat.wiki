@@ -1,25 +1,22 @@
 # DAISY Digital Talking Book ![Statut](https://img.shields.io/badge/-validée-success)
 
-À ses débuts en Suède en 1994, DAISY (Digital Accessible Information SYstem) était un standard propriétaire. Depuis 1997 c’est une norme ouverte recourant à des formats de fichiers standardisés (XML notamment).
-
 ## Description
 
-DAISY Digital Talking Book (ou DAISY DTB) est un standard développé et maintenu par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus,  les fonctions de navigation, l'association d'une transcription sonore au texte et la description des éléments visuels. 
+DAISY Digital Talking Book (ou « DAISY DTB ») est un standard développé et maintenu par le [Consortium Daisy](https://daisy.org/) pour la production de contenus numériques accessibles pour les personnes en situation de handicap. Il met l'accent sur la description structurelle des contenus, les fonctions de navigation, l'association d'une transcription sonore au texte et la description des éléments visuels.
 
-Un livre numérique produit selon le standard DAISY est appelé Digital Talking Book (DTB) dans les spécifications NISO ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). On rencontre aussi l'appellation DAISY XML ou même DAISY.
+À ses débuts en Suède en 1994, DAISY (_Digital Accessible Information SYstem_) était un standard propriétaire. Depuis 1997 c’est une norme ouverte recourant à des formats de fichiers standardisés (XML notamment).
 
-DTBook (aussi appelé "XML DTBook" ou "DAISY XML") désigne le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques produit selon le standard DAISY. Il est défini par une DTD XML (DTBook Element Set, dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005.
+Un livre numérique produit selon le standard DAISY est appelé _Digital Talking Book_ (DTB) dans les spécifications NISO ([ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book](https://www.niso.org/publications/ansiniso-z3986-2005-r2012-specifications-digital-talking-book)). On rencontre aussi l'appellation DAISY XML ou même DAISY.
+
+DTBook (aussi appelé « XML DTBook » ou « DAISY XML ») désigne le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques produit selon le standard DAISY. Il est défini par une DTD XML (« DTBook Element Set », dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005.
 
 DAISY DTB est principalement utilisé selon trois déclinaisons : 
-- audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé "DAISY audio"),
-- audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio ("full DAISY") ,
-- texte seul, avec navigation : le texte complet est fourni, sans transcription audio (dans ce cas, il est courant de parler de format "DAISY texte").
-
+- audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé « DAISY audio »),
+- audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio (« full DAISY ») ,
+- texte seul, avec navigation : le texte complet est fourni, sans transcription audio (dans ce cas, il est courant de parler de format « DAISY texte »).
 
 ## Sociabilité
 Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. 
-
-La BnF utilise le formalisme DTBook pour la diffusion dans Gallica, sous forme accessible, des ouvrages patrimoniaux produits et également diffusés au format EPUB 3.
 
 ## Relations à d’autres formats
 DAISY et EPUB sont liés de par leur histoire : 
@@ -31,16 +28,15 @@ Le format est utilisé en versions [2](https://daisy.org/activities/standards/da
 
 ## Contenu
 Le standard DAISY définit un ensemble de composants formant un livre numérique DAISY : 
-- un manifeste au format OEBPS 1.2 (Open eBook Publication Structure 1.2), maintenu par l'IDPF,
+- un manifeste au format OEBPS (_Open eBook Publication Structure_) 1.2, maintenu par l'IDPF,
 - des contenus audio et images,
 - des contenus textuels conformes à la DTD XML [dtbook.dtd](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd), 
-- une table de navigation au format [NCX](http://www.daisy.org/z3986/2005/ncx-2005-1.dtd) (Navigation Control file for XML), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
-- un mécanisme de synchronisation audio/texte basé sur le langage [SMIL 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/) (Synchronized Multimedia Integration Language).
-
+- une table de navigation au format [NCX](http://www.daisy.org/z3986/2005/ncx-2005-1.dtd) (_Navigation Control file for XML_), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
+- un mécanisme de synchronisation audio/texte basé sur le langage [SMIL (_Synchronized Multimedia Integration Language_) 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/).
 
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
-DAISY DTB est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) Specifications for the Digital Talking Book).
+DAISY DTB est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) _Specifications for the Digital Talking Book_).
 
 ## Identifiants
 
@@ -52,16 +48,16 @@ DAISY DTB est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) Specifications for
 ## Caractéristiques techniques
 Outre les points évoqués supra, mentionnons :
 - le support des formats audio [MPEG-4 AAC](AAC), [MPEG-1/2 Layer III (MP3)](https://github.com/hackathonBnF/FichesFormat/wiki/MP3), [Linear PCM](https://github.com/hackathonBnF/FichesFormat/wiki/WAVE_WAVE_RF64)
-- le support des formats image [JPEG](JFIF_JPEG), PNG, SVG
-- le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la compression ZIP du format EPUB).
+- le support des formats image [JPEG](JFIF), PNG, SVG
+- le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la restriction ZIP du format EPUB).
 
 ## Métadonnées internes
-Des métadonnées descriptives peuvent être embarquées dans l'élément metadata du manifeste, selon le formalisme Dublin Core.
+Des métadonnées descriptives peuvent être embarquées dans l'élément `metadata` du manifeste, selon le formalisme Dublin Core.
 
 ## Outils
 Les contenus XML au format DTBook sont validés conformément à la [DTD dtbook 2005-3](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd).
 
-L’outil [Pipeline](http://www.daisy.org/pipeline), via le script "DTBookValidator.taskScript", vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
+L’outil [Pipeline](http://www.daisy.org/pipeline), via le script `DTBookValidator.taskScript`, vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
 
 >pipeline.bat scripts\verify\DTBookValidator.taskScript --input=fichier_a_valider.xml
 
