@@ -52,12 +52,12 @@ Un fichier XML ALTO contient deux types d'informations géométriques sur les ai
 Pour assurer a minima un lien avec cette dernière, il doit fournir dans sa section `<sourceImageInformation>` - au sein de `<Description>` (voir _infra_, Métadonnées internes) - un lien pérenne de récupération de cette image.
 
 ## Métadonnées internes
-La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et "taux OCR brut". Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la moyenne des valeurs des attributs `WC` (pour _Word Confidence_) de toutes les `<String>` et se renseigne dans une balise `<processingStepDescription>`.
+La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et « taux OCR brut ». Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la moyenne des valeurs des attributs `WC` (pour _Word Confidence_) de toutes les `<String>` et se renseigne dans une balise `<processingStepDescription>`.
 
-## Outils
+## Outils connus par la BnF
 ALTO étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer. La validation est réalisée à l'aide du [schéma XSD officiel](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
 
-Comme outils de production, on citera le "ABBYY FineReader Engine®", qui équipe la chaîne interne d'océrisation de la BnF, et "Tesseract" (à partir de la version 4), libre et _open source_.
+Comme outils de production, on citera ABBYY FineReader Engine®, qui équipe la chaîne interne d'océrisation de la BnF, et [Tesseract](https://github.com/tesseract-ocr/tesseract) (à partir de la version 4), libre et _open source_.
 
 La caractérisation d'ALTO, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 
