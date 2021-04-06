@@ -54,7 +54,7 @@ Outre les points évoqués supra, mentionnons :
 ## Métadonnées internes
 Des métadonnées descriptives peuvent être embarquées dans l'élément `metadata` du manifeste, selon le formalisme Dublin Core.
 
-## Outils
+## Outils connus par la BnF
 Les contenus XML au format DTBook sont validés conformément à la [DTD dtbook 2005-3](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd).
 
 L’outil [Pipeline](http://www.daisy.org/pipeline), via le script `DTBookValidator.taskScript`, vérifie la conformité du fichier DTBook à la DTD et sa cohérence (fichiers images, notes non référencées, liens sans cible, etc.).
