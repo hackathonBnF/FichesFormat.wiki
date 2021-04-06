@@ -1,16 +1,18 @@
 # TIFF ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
-Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section « Caractéristiques techniques » ci-dessous](#Caractéristiques)) sous une forme compressée ou non. Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert. Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
+Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté (CPO-DOC) pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section « Caractéristiques techniques » ci-dessous](#Caractéristiques)) sous une forme compressée ou non.
+
+Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert (CPO-LIB). Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
 ## Sociabilité
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
 Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour pallier des limitations du format (la taille maximale des fichiers est de 4 Go, et ces derniers ne peuvent embarquer nativement des coordonnées géographiques). On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
 * GeoTIFF pour les images géoréférencées ;
 * BigTIFF pour les images de plus de 4 Go ;
-* TIFF/EP (TIFF/Electronic Photography), format brut pour les photographies numériques.
+* TIFF/EP (_TIFF/Electronic Photography_), format brut pour les photographies numériques.
 ## Versions
-La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable. Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
+La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Contenu
 Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut accueillir des extensions pouvant accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
 ## Organisme de maintenance et documentation de référence
@@ -36,15 +38,15 @@ La spécification TIFF définit un ensemble de fonctionnalités minimales que to
 
 _Note : pour les images bitonales (noir et blanc), la BnF a utilisé dans les décennies passées la compression CCITT groupe 4, très efficace. La numérisation en noir et blanc n'étant plus d'actualité, on ne devrait rencontrer cette compression que dans des données anciennes._
 
-* **la variante multi-pages** permettant d'embarquer plusieurs images (nommées « IFD » pour _Image File Directory_ par le standard) dans le même fichier. Les outils logiciels prenant en charge uniquement la version « baseline » ne sont pas tenus de traiter les images suivant la première ; certains rencontrent des difficultés pour afficher les fichiers multi-pages. Ces données images successives peuvent avoir des contenus différents ou être des représentations alternatives d'un même contenu : ainsi la sortie TIFF de certains matériels de numérisation comprend-elle un second IFD qui était une version en basse définition du premier, destiné à être utilisé comme vignette.
+* **la variante multi-pages** permettant d'embarquer plusieurs images (nommées « IFD » pour _Image File Directory_ par le standard) dans le même fichier. Les outils logiciels prenant en charge uniquement la version _baseline_ ne sont pas tenus de traiter les images suivant la première ; certains rencontrent des difficultés pour afficher les fichiers multi-pages. Ces données images successives peuvent avoir des contenus différents ou être des représentations alternatives d'un même contenu : ainsi la sortie TIFF de certains matériels de numérisation comprend-elle un second IFD qui était une version en basse définition du premier, destiné à être utilisé comme vignette.
 
-La complexité et la transparence du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
+La complexité (CPO-SIM) et la transparence (CPO-TRA) du format TIFF dépendent de la compression utilisée. Dans sa version non compressée, le format reste simple et ne nécessite donc pas un niveau de compétence et d'équipement matériel et logiciel élevé.
 
 ## Métadonnées internes
 
 Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). Le [site _Aware Systems_](https://www.awaresystems.be/imaging/tiff/tifftags.html) est la référence sur les tags TIFF, y compris sur ceux propriétaires.
 
-La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux « tags TIFF » et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
+La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux tags TIFF et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
 En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
 ## Outils
