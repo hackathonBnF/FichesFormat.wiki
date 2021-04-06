@@ -28,11 +28,11 @@ Le format est utilisé en versions [2](https://daisy.org/activities/standards/da
 
 ## Contenu
 Le standard DAISY définit un ensemble de composants formant un livre numérique DAISY : 
-- un manifeste au format OEBPS (_Open eBook Publication Structure_) 1.2, maintenu par l'IDPF,
-- des contenus audio et images,
-- des contenus textuels conformes à la DTD XML [dtbook.dtd](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd), 
-- une table de navigation au format [NCX](http://www.daisy.org/z3986/2005/ncx-2005-1.dtd) (_Navigation Control file for XML_), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML,
-- un mécanisme de synchronisation audio/texte basé sur le langage [SMIL (_Synchronized Multimedia Integration Language_) 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/).
+* un manifeste au format OEBPS (_Open eBook Publication Structure_) 1.2, maintenu par l'IDPF ;
+* des contenus audio et images ;
+* des contenus textuels conformes à la DTD XML [dtbook.dtd](http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd) ;
+* une table de navigation au format [NCX](http://www.daisy.org/z3986/2005/ncx-2005-1.dtd) (_Navigation Control file for XML_), format également maintenu par le consortium DAISY. La table est généralement dérivée de façon automatique à partir des contenus XML ;
+* un mécanisme de synchronisation audio/texte basé sur le langage [SMIL (_Synchronized Multimedia Integration Language_) 2.0](https://www.w3.org/TR/2005/REC-SMIL2-20050107/).
 
 ## Organisme de maintenance et documentation de référence
 Le consortium DAISY est l'organisme de maintenance.
