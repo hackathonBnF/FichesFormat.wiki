@@ -49,7 +49,7 @@ Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à l
 La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux tags TIFF et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
 En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
-## Outils
+## Outils connus par la BnF
 * Pour la consultation, les principaux logiciels de traitement image le gèrent correctement (XnView, IrfanView, Photoshop, Gimp, ImageMagick, etc.).
 * Pour la manipulation et la conversion, la bibliothèque logicielle open source [LibTIFF](http://www.simplesystems.org/libtiff/) est complète et maintenue.  
 * Pour la caractérisation, [le module TIFF de l'outil JHOVE](http://jhove.openpreservation.org/modules/tiff/) est utilisé à la BnF et prend en charge l'extraction du profil ICC à partir de sa version 1.18. Il fournit un rapport technique complet incluant des métadonnées techniques pour les images au format [Metadata for Images in XML (MIX)](http://www.loc.gov/standards/mix/). On peut également citer d'autres outils permettant d'extraire certaines métadonnées : [Apache Tika](https://tika.apache.org/) et [Exiftool](https://exiftool.org/).
