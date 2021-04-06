@@ -21,7 +21,7 @@ Ce format local n'a pas reçu d'identifiant international.
 ## Métadonnées internes
 Le format tdmNum n'embarque pas de métadonnées internes, si ce n'est l'identifiant du document numérique dont il décrit la table des matières ou l'index. 
 
-## Outils
+## Outils connus par la BnF
 La validation du format est réalisée par le moyen d'un [schéma XSD](http://bibnum.bnf.fr/ns/tdmNum.xsd).
 
 La caractérisation de tdmNum, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
