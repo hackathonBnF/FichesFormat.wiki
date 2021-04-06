@@ -3,7 +3,7 @@ EPUB ![Statut](https://img.shields.io/badge/-validée-success)
 =============
 
 ## Description
-EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet d'empaqueter sous forme d'un fichier unique compressé des contenus textuels, audios et images.
+EPUB est un format ouvert de distribution et d'échange pour les publications et documents numériques. Il permet d'empaqueter sous forme d'un fichier unique compressé des contenus textuels, audio et images.
 
 Pour répondre à l'arrivée des nouveaux petits écrans mobiles (2004 : premier e-reader ; 2007 : premiers Kindle et iPhone ; 2010 : premier iPad) EPUB, dès sa normalisation en 2007, emprunte au web ses langages et sa logique fondamentale : ses contenus sont enrichis sémantiquement grâce à une structuration (X)HTML, et mis en forme grâce à CSS pour une adaptabilité maximale au dispositif d'affichage.
 
@@ -56,13 +56,13 @@ EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://ww
 Il est à noter qu'EPUB 3 laisse la porte ouverte à l'intégration d'autres formats, à la condition du signalement explicite dans le fichier « .opf » des formats de remplacement en cas de non prise en charge par le système de lecture (mécanisme du _manifest fallback_).
 
 ## Organisme de maintenance et documentation de référence
-Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le document [_EPUB 3.2 W3C Community Group Final Report_](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
+Jusqu'en février 2017, c'est l'IDPF (_International Digital Publishing Forum_) qui maintient et promeut le format. Relais est passé depuis au W3C, avec qui l'IDPF a fusionné à cette date. Le [document _EPUB 3.2 W3C Community Group Final Report_](https://www.w3.org/publishing/epub3/index.html)) est une bonne porte d'entrée vers la très riche documentation du W3C.
 
 Certaines versions d'EPUB ont également été portées par l'IDPF à l'ISO ; ainsi les spécifications d'EPUB 3.0 ont été publiées sous l'identifiant ISO/IEC TS 30135, et celles d'EPUB 3.0.1 sous l'identifiant ISO/IEC 23736. Une norme ISO sur l'accessibilité des EPUB est également à l'étude : [ISO/IEC DIS 23761](https://www.iso.org/standard/76860.html). Des spécifications techniques doivent compléter le paysage normatif autour d'EPUB : l'ISO/IEC TS 22424 définit une restriction du format EPUB pour sa préservation à long terme et son empaquetage avec des métadonnées METS et PREMIS, et l'ISO/IEC CD TS 23078 spécifie une technologie standard de DRM.
 
 On pourra aussi consulter :
-- une évaluation par la _British Library_ de tous les formats _ebook_ : [https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf)
-- une évaluation par la _British Library_ du format EPUB : [https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf](https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf)
+- une [évaluation par la _British Library_ de tous les formats _ebook_](https://wiki.dpconline.org/images/0/04/EBook_Summary_Assessment_v1.0.pdf) ;
+- une [évaluation par la _British Library_ du format EPUB](https://wiki.dpconline.org/images/7/73/EPUB_Assessment_v1.4a.pdf) ;
 
 ## Identifiants
 
@@ -74,7 +74,7 @@ PRONOM | [fmt/483](https://www.nationalarchives.gov.uk/pronom/fmt/483)
 Just Solve the File Format Problem | [EPUB](http://fileformats.archiveteam.org/wiki/EPUB)
 
 ## Caractéristiques techniques
-Une publication EPUB peut-être [tatouée numériquement](https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique) afin d'être rendue traçable, ou verrouillée par un DRM ([Digital Rights Management](https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques)), qui consiste en un **chiffrement complet** de son contenu opéré à la volée au moment du téléchargement depuis un site web.
+Une publication EPUB peut-être [tatouée numériquement](https://fr.wikipedia.org/wiki/Tatouage_num%C3%A9rique) afin d'être rendue traçable, ou verrouillée par un [DRM](https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques)), qui consiste en un **chiffrement complet** de son contenu opéré à la volée au moment du téléchargement depuis un site web.
 
 Si le verrou ACS4 d'Adobe a fait l'objet d'une adoption massive par les éditeurs français dès 2010, le consensus s'est inversé ces dernières années, et ACS4 cristallise aujourd'hui les reproches de nombreux acteurs de la chaîne du livre numérique, libraires et bibliothèques notamment : parcours de premier achat complexe, problèmes techniques liés au chiffrement, centralisation des données personnelles des usagers, coût transactionnel et coût unitaire élevés, incompatibilité avec l'accessibilité des contenus...
 
@@ -88,13 +88,13 @@ La deuxième - `<manifest>` - détaille les ressources de la publication. La tro
 Il serait vain ici de vouloir lister les gestionnaires de bibliothèques ou les lecteurs d'EPUB.
 
 Méritent, à notre sens, d'être signalés :
-- **InDesign**, comme logiciel PAO exportant le format.
-- **Sigil**, comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ([https://sigil-ebook.com/](https://sigil-ebook.com/)).
-- **Thorium**, comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab : [https://www.edrlab.org/software/thorium-reader/](https://www.edrlab.org/software/thorium-reader/)
+- **InDesign**, comme logiciel PAO exportant le format ;
+- [**Sigil**](https://sigil-ebook.com/), comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ;
+- [**Thorium**](https://www.edrlab.org/software/thorium-reader/), comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab.
 
-Par ailleurs, il existe un outil officiel de validation - **EPUBCheck** - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3 ([https://github.com/w3c/epubcheck](https://github.com/w3c/epubcheck)). L'outil réalise également une caractérisation qui produit nativement un rapport au format [XMP](https://www.adobe.com/products/xmp.html).
+Par ailleurs, il existe un outil officiel de validation - [**EPUBCheck**](https://github.com/w3c/epubcheck) - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3. L'outil réalise également une caractérisation qui produit nativement un rapport au format [XMP](https://www.adobe.com/products/xmp.html).
 
-On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : **Ace**, développé par le DAISY Consortium ([https://github.com/daisy/ace](https://github.com/daisy/ace)).
+On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : [**Ace**](https://github.com/daisy/ace), développé par le DAISY Consortium.
 
 ## Usage ou présence dans les collections de la BnF
 
