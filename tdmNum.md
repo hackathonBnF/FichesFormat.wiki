@@ -29,4 +29,4 @@ La caractérisation de tdmNum, comme celle des autres formats XML, est réalisé
 ## Usage ou présence dans les collections de la BnF
 Ce format est en usage dans le cadre des marchés et programmes de numérisation de la BnF. Il sert à transcrire les tables et index des ouvrages numérisés ainsi que les plages des enregistrements sonores. 
 
-La fonctionnalité de navigation au sein des documents  de Gallica ([ouvrage](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item), [son](https://gallica.bnf.fr/ark:/12148/bpt6k10802855)) utilise les transcriptions produites selon ce format. 
+La fonctionnalité de navigation au sein des documents  de Gallica ([exemple sur un ouvrage imprimé](https://gallica.bnf.fr/ark:/12148/bpt6k5421215z/f340.item), [exemple sur un document sonore](https://gallica.bnf.fr/ark:/12148/bpt6k10802855)) utilise les transcriptions produites selon ce format. 
