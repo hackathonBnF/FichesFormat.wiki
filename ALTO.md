@@ -3,7 +3,7 @@
 ## Description et sociabilité
 ALTO (_Analyzed Layout and Text Object_) est un schéma XML standardisé, qui permet de stocker les informations relatives à la structure physique et au texte extrait par [OCR](https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res) (_Optical Character Recognition_ : reconnaissance optique de caractères) d'une page d'un document numérisé (livre, revue ou journal).
 
-Très adapté à la conservation à long terme de ces données, ALTO a été adopté par de nombreuses institutions dans leur processus de conversion en mode texte de documents numérisés ; institutions au rang desquelles on compte la Bibliothèque du Congrès, l'Université de Harvard, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
+Très adapté à la conservation à long terme de ces données, ALTO a été adopté par de nombreuses institutions dans leur processus de conversion en mode texte de documents numérisés ; institutions au rang desquelles on compte la _Library of Congress_, l'Université de Harvard, les Bibliothèques nationales du Danemark, Finlande, France, Nouvelle-Zélande, Pays-Bas, Singapour, etc. (liste complète [ici](https://github.com/altoxml/documentation/wiki/implementers)).
 
 ALTO est au demeurant très utile pour l'exploitation et la valorisation des collections numériques. Les coordonnées matricielles qu'il contient peuvent par exemple servir de support à la génération de PDF multicouches ou au développement d'applications web de surlignage d’occurrences.
 
@@ -28,19 +28,19 @@ Versions antérieures :
 * [1.4](http://www.loc.gov/standards/alto/v1/alto-1-4.xsd) (août 2007).
 
 ## Contenu
-Un fichier XML ALTO est composé de 3 sections principales, sous la racine `<alto>` :
+Un fichier XML ALTO est composé de trois sections principales, sous la racine `<alto>` :
 * `<Description>` (voir _infra_, Métadonnées internes)
 * `<Styles>`
 * `<Layout>`
 
 La section `<Styles>` liste les polices de composition reconnues par le moteur OCR, avec certaines de leurs caractéristiques (taille, couleur, graisse...), et des informations sur la morphologie des paragraphes.
 
-La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : 5 aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
+La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : cinq aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
-Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la Bibliothèque du Congrès qui est l'agent officiel de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
+Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la _Library of Congress_ qui est l'agent officiel de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
 
-La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) ; et les versions du schéma sont hébergées par la [Bibliothèque du Congrès](http://www.loc.gov/standards/alto/).
+La documentation de référence est disponible sur le [GitHub du Comité](https://github.com/altoxml/documentation) et [les versions du schéma](http://www.loc.gov/standards/alto/) sont hébergées par la _Library of Congress_.
 
 ## Identifiants
 |  Registre   |   Identifiant    |
