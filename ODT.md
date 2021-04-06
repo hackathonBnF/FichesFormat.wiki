@@ -1,7 +1,7 @@
 # OpenDocument Text (ODT) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
-[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagées à ne pas restreindre par brevet l'utilisation du format.
+[OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) (ODF) est un format de données pour les applications bureautiques : traitement de texte, tableur, logiciel de présentation, de diagramme, de dessin et base de données bureautique. OpenDocument Text en est la variante dédiée au texte formaté. Il s'agit d'un format ouvert (CPO-DOC, CPO-LIB) : les entreprises Sun Microsystems et IBM, qui ont contribué au format, se sont engagées à ne pas restreindre par brevet l'utilisation du format.
 
 ## Sociabilité
 Ce format est reconnu par la plupart des logiciels libres d'édition bureautique ([OpenOffice](https://fr.wikipedia.org/wiki/Apache_OpenOffice), [LibreOffice](https://fr.wikipedia.org/wiki/LibreOffice), [AbiWord](https://fr.wikipedia.org/wiki/AbiWord), [KWord](https://fr.wikipedia.org/wiki/KWord),&nbsp;…). Certains logiciels propriétaires assurent une compatibilité partielle ([Microsoft Office](https://fr.wikipedia.org/wiki/Microsoft_Office) 2007 et versions suivantes, [Lotus Symphony](https://fr.wikipedia.org/wiki/IBM_Lotus_Symphony), [Google Docs](https://fr.wikipedia.org/wiki/Google_Docs,_Sheets,_Slides_et_Forms),&nbsp;…).
@@ -25,10 +25,10 @@ Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Adva
 |1.2    |29/09/2011|19/06/2015 |
 |1.3    |en cours  |N/A        |
 
-La British Library a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
+La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
 Un document au format OpenDocument peut exister sous deux formes&nbsp;:
-* généralement, un conteneur au format ZIP embarquant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
+* généralement, un conteneur au format [ZIP](ZIP) embarquant plusieurs fichiers XML et éventuellement du contenu binaire tel que des images ;
 * plus rarement, un simple fichier XML dit «&nbsp;à plat&nbsp;», signalé par l'extension `.fodt`. Cette forme n'est pas toujours reconnue par les logiciels d'édition (tels que Microsoft Office 2007 à 2013).
 
 Un fichier ODT présente obligatoirement un fichier XML&nbsp;: `META-INF/manifest.xml` qui contient la liste de fichiers contenus dans le conteneur, avec leur type MIME et éventuellement l'information nécessaire à leur décompression ou leur déchiffrement.
