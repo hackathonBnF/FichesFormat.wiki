@@ -92,7 +92,7 @@ Méritent, à notre sens, d'être signalés :
 - [**Sigil**](https://sigil-ebook.com/), comme éditeur open source, permettant la correction ou la création _ex nihilo_ du format ;
 - [**Thorium**](https://www.edrlab.org/software/thorium-reader/), comme lecteur pour Windows 10, MacOS et Linux, développé par EDRLab.
 
-Par ailleurs, il existe un outil officiel de validation - [**EPUBCheck**](https://github.com/w3c/epubcheck) - aujourd'hui dans sa version 4.2.4. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3. L'outil réalise également une caractérisation qui produit nativement un rapport au format [XMP](https://www.adobe.com/products/xmp.html).
+Par ailleurs, il existe un outil officiel de validation - [**EPUBCheck**](https://github.com/w3c/epubcheck) - aujourd'hui dans sa version 4.2.5. Exécutable en ligne de commande ou utilisable comme une bibliothèque Java, il vérifie la conformité d'un fichier aux spécifications du format, dont il prend en charge les versions 2 et 3. L'outil réalise également une caractérisation qui produit nativement un rapport au format [XMP](https://www.adobe.com/products/xmp.html).
 
 On peut lui adjoindre un autre outil de vérification, spécifiquement du codage de l'accessibilité : [**Ace**](https://github.com/daisy/ace), développé par le DAISY Consortium.
 
