@@ -1,19 +1,22 @@
 
 # Native FLAC ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
-Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_). Ce format est ouvert, documenté et libre de droits.
-Il s’agit d’un format adapté à une diffusion de type « streaming » qui est donc résilient aux altérations grâce à une structure en blocs. Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
+Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_). Ce format est ouvert, documenté (CPO-DOC) et libre de droits (CPO-LIB).
+
+Il s’agit d’un format adapté à une diffusion de type _streaming_ qui est donc résilient aux altérations grâce à une structure en blocs (CPO-ROB). Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
 ## Sociabilité
-Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date à partir de laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
+Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date après laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 ## Contenu
 Il intègre le plus souvent des données audio LPCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 _surround_ pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
 
 Il peut également intégrer des flux audio d'autres codecs comme le [MQA](https://www.mqa.co.uk/), mais la BnF recommande que le flux audio soit encodé selon le codec FLAC.
+
 Le format FLAC permet d'embarquer un flux image fixe pour intégrer un visuel.
 ### Organisme de maintenance et documentation de référence
 Le format FLAC est maintenu par la fondation à but non lucratif Xiph.org.
 Le site web officiel du format est https://xiph.org/flac/ (documentation accessible sur https://xiph.org/flac/format.html).
 En outre, le projet [CELLAR](https://datatracker.ietf.org/wg/cellar/charter/) vise à normaliser un format audiovisuel utilisant Matroska comme format conteneur, FFV1 comme codec vidéo et FLAC comme codec audio.
+
 La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/f/fe/FLAC_Assessment_v1.0.pdf.
 ## Identifiants
 |  Registre   |   Identifiant    |
@@ -35,4 +38,4 @@ Le format FLAC permet d'embarquer des métadonnées internes aux formats Vorbis 
 
 ## Usage ou présence dans les collections de la BnF
 
-Pour sa **sociabilité**, son caractère ouvert et sa **compacité**, liée à sa méthode de compression sans perte, FLAC a été adopté comme le format préféré de dépôt légal du son dématérialisé.
+Pour sa **sociabilité** (CPO-SOC), son caractère ouvert (CPO-DOC, CPO-LIB) et sa **compacité** (CPO-COM), liée à sa méthode de compression sans perte, FLAC a été adopté comme le format préféré de dépôt légal du son dématérialisé.
