@@ -68,7 +68,8 @@ Basé sur le conteneur ZIP, le format ODT bénéficie des mécanismes de gestion
 
 ## Métadonnées internes
 Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta.xml. Le formalisme adopte Dublin Core (préfixe « dc: ») et l'étend avec un jeu de métadonnées spécifique (préfixe « meta: »). Le format accepte également des métadonnées définies par l'utilisateur, qui suivent le formalisme RDF à partir de la version 1.2 d'ODF.
-## Outils
+
+## Outils connus par la BnF
 
 * De multiples outils d'**édition** existent, mais le formatage peut différer de l'un à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt »).
 * La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
