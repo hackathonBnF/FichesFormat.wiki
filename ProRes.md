@@ -6,17 +6,17 @@ Il offre un bon compromis entre qualité et compression.
 ## Sociabilité
 Ce format est très répandu pour la post-production de contenus vidéo, notamment pour le cinéma, mais aussi pour les documentaires et autres programmes destinés à la télévision, particulièrement dans sa famille de profils 422. Quoique moins répandus, ses profils 4444 sont notamment utilisés pour la réalisation de publicités.
 ## Relations à d’autres formats
-ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un conteneur QuickTime (extension de fichier .mov). Bien qu'il soit théoriquement possible de l'accompagner d'un flux audio compressé, la pratique très majoritaire est de l'encoder en PCM non compressé.
+ProRes n'est que le codec de compression vidéo ; il est quasiment toujours embarqué dans un [conteneur QuickTime](MOV) (extension de fichier .mov). Bien qu'il soit théoriquement possible de l'accompagner d'un flux audio compressé, la pratique très majoritaire est de l'encoder en PCM non compressé.
 
-Il a le même usage que le codec [Avid DNxHD](https://fr.wikipedia.org/wiki/DNxHD_codec).
+Il a le même usage que le codec [Avid DNxHD](DNxHD).
 ## Versions
 On distingue plusieurs profils du codec, introduits successivement par Apple. Les différences majeures entre les profils 422 et 4444 résident dans le débit (supérieur pour les profils 4444), la profondeur couleur (10 bits pour les profils 422, jusqu'à 12 bits pour les profils 4444, ce qui donne à ces derniers une plus grande précision dans la restitution des couleurs) et le sous-échantillonnage de la chrominance (4:2:2 pour les profils 422, 4:4:4 pour les profils 4444). Les profils sont les suivants, classés par niveau de qualité croissant :
-* 422 Proxy
-* 422 LT
-* 422
-* 422 HQ
-* 4444
-* 4444 XQ
+* 422 Proxy ;
+* 422 LT ;
+* 422 ;
+* 422 HQ ;
+* 4444 ;
+* 4444 XQ.
 
 ## Contenu
 Le flux vidéo d'un fichier ProRes peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
