@@ -4,6 +4,8 @@
 
 **MPEG-2** est la seconde génération de la norme du _Moving Picture Experts Group_ et qui travaille sur le projet *« Coding of Moving Pictures and audio »* et qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Cette fiche décrit à la fois le format conteneur et le format du flux vidéo.
 
+Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels (`video/mpv` pour _MPEG-1 or -2 Elementary Streams_, `video/mp2t` pour _MPEG-2 Transport Streamsç*_, `video/mp1s` pour _MPEG-1 Systems Streams_ et `video/mp2p` pour _MPEG-2 Program Streams_) ainsi que d'autres types MIME officieux.
+
 Il est normalisé à partir de 1994 sous l'identifiant ISO/IEC 13618 (CPO-DOC). Il s’inspire largement du premier standard **MPEG-1**, mais fait appel à des outils optimisés et adaptés aux besoins de production, stockage et diffusion de programmes audiovisuels de la SD (720 x 576) à la HD (1920 x 1080).
 
 La quasi-totalité des brevets portant sur le  format MPEG-2 a expiré, en 2018 pour les derniers d'entre eux en vigueur aux États-Unis (CPO-LIB).
@@ -16,27 +18,29 @@ MPEG-2 a largement été utilisé comme format de signaux de télévision numér
 Les fichiers MPEG-2 sont conservés dans ce format par la _Library of Congress_. Il était cependant question, en 2012, de migrations futures vers MXF avec un flux vidéo JPEG 2000 compressé sans perte, format actuellement utilisé par le Packard Campus.
 
 ## Relations à d’autres formats
-MPEG-2 ne doit pas être confondu avec [MPEG-1 layer II](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II), parfois abrégé en MP2, qui est un codec audio avec pertes.
+MPEG-2 ne doit pas être confondu avec [MPEG-1/2 layer II (MP2)](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II), parfois abrégé en MP2, qui est un codec audio avec pertes.
 ## Versions
-cet ensemble de standards répartis en profils et niveaux
+Le format MPEG-2 définit un certain nombre de profils et de niveaux. Tous les profils ne sont pas utilisés à égalité ; les profils suivants semblent les plus répandus (classés par niveau de qualité croissant) :
+* _Simple_, utilisé comme format de diffusion ;
+* _Main_, utilisé comme format de diffusion ou pour la production et la transmission _broadcast_ ;
+* _4:2:2_, utilisé pour la production et la transmission _broadcast_, parfois comme format de diffusion.
 ## Contenu
-Pour un format conteneur, s’il embarque des fichiers d’autres formats ou les codecs supportés pour les différents trains d'octets.
+Le plus souvent, le contenu sonore est aux formats [MPEG-1/2 layer II](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II) ou [MPEG-2 layer III (MP3)](MP3), bien que l'on trouve également d'autres codecs comme [AAC](AAC) ou [AC-3 (Dolby Digital](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital). La gestion du multi-canal dépend du codec utilisé.
 ## Organisme de maintenance et documentation de référence
 
 MPEG-2 est normalisé par la norme ISO/IEC 13618 : « Codage générique des images animées et du son associé ». Les aspects Systèmes (synchronisation, transport, stockage) décrivent le format conteneur et sont définis dans la partie 1 : [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html), correspondant strictement à la norme UIT H.222. Le format des flux audio et vidéo, en particulier la méthode de compression, est défini dans les parties 2, [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) (vidéo) et 3, [ISO/CEI 13818-3](https://www.iso.org/fr/standard/22991.html) (son), correspondant à la norme UIT H.262.
 
-Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue respectif dans la série de recommandations UIT-T qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
+Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue correspondant dans la série de recommandations UIT-T qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la _Library of Congress_, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org) .
-
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q28018471](https://www.wikidata.org/wiki/Q28018471)    |
-|   Bibliothèque du Congrès  |    [fdd000335](https://www.loc.gov/preservation/digital/formats/fdd/fdd000335.shtml) pour l' Encoding Family<br>[fdd000028](https://www.loc.gov/preservation/digital/formats/fdd/fdd000028.shtml) pour le codec vidéo (H.262)<br>[fdd000033](https://www.loc.gov/preservation/digital/formats/fdd/fdd000033.shtml) pour le Simple Profile<br>[fdd000032](https://www.loc.gov/preservation/digital/formats/fdd/fdd000032.shtml) pour le Main Profile<br>[fdd000338](https://www.loc.gov/preservation/digital/formats/fdd/fdd000338.shtml) pour le MPEG-1 and MPEG-2 Layer II Audio Encoding |
+|   Bibliothèque du Congrès  |    [fdd000335](https://www.loc.gov/preservation/digital/formats/fdd/fdd000335.shtml) pour la famille de formats<br>[fdd000033](https://www.loc.gov/preservation/digital/formats/fdd/fdd000033.shtml) pour le profil _Simple_<br>[fdd000032](https://www.loc.gov/preservation/digital/formats/fdd/fdd000032.shtml) pour le profil _Main_<br>[fdd000034](https://www.loc.gov/preservation/digital/formats/fdd/fdd000034.shtml) pour le profil _4:2:2_<br>[fdd000028](https://www.loc.gov/preservation/digital/formats/fdd/fdd000028.shtml) pour le codec vidéo (H.262) |
 | PRONOM        |   [x-fmt/386](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=660)     |
 | Just Solve the File Format Problem      |   [MPEG-2](http://fileformats.archiveteam.org/wiki/MPEG-2)     |
 ## Caractéristiques techniques
-Codecs, encodages, compression et tous autres paramètres ayant un impact sur la durabilité des données.
+**Mesures techniques de protection (CPO-PRO)** : MPEG-2 partage avec MPEG-4 les mêmes mécanismes de protection, décrits dans le document [Intellectual Property Management and Protection in MPEG Standards](https://datatracker.ietf.org/documents/LIAISON/file944.htm).
+
 > MPEG-2 est une norme actuellement en 9 parties. Les trois premières parties de MPEG-2 ont atteint le statut de norme internationale, d'autres parties sont à différents niveaux d'achèvement :
 * ISO/IEC 13818-1:2000 Information technology -- Generic coding of moving pictures and associated audio information: Systems 
 * ISO/IEC 13818-2:2000 Information technology -- Generic coding of moving pictures and associated audio information: Video 
@@ -58,7 +62,11 @@ Codecs, encodages, compression et tous autres paramètres ayant un impact sur la
 * ISO/IEC 13818-10:1999 Information technology -- Generic coding of moving pictures and associated audio information -- Part 10: Conformance extensions for Digital Storage Media Command and Control (DSM-CC) 
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+
+MPEG-2 spécifie des métadonnées techniques dans les en-têtes des _macroblocks_, des images, des séquences, etc. nécessaires à la lecture du flux vidéo.
+
+MPEG-2 n'a en revanche pas spécifié de formalisme pour des métadonnées descriptives, ce qui a conduit le groupe MPEG à normaliser MPEG-7 pour combler cette lacune.
+
 ## Outils connus par la BnF
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
