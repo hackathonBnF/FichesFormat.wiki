@@ -10,7 +10,7 @@ Il est normalisé à partir de 1994 sous l'identifiant ISO/IEC 13618 (CPO-DOC). 
 
 La quasi-totalité des brevets portant sur le  format MPEG-2 a expiré, en 2018 pour les derniers d'entre eux en vigueur aux États-Unis (CPO-LIB).
 
-Le format du flux vidéo est parfois également nommé « H.162 », identifiant de la norme strictement équivalente portée par l'[UIT](https://www.itu.int/fr/Pages/default.aspx).
+Le format du flux vidéo est parfois également nommé « H.262 », identifiant de la norme strictement équivalente portée par l'[UIT](https://www.itu.int/fr/Pages/default.aspx).
 ## Sociabilité
 
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et autres disques. Les chaînes de télévision, téléviseurs, lecteurs DVD et autres équipements sont souvent conçus selon cette norme.
