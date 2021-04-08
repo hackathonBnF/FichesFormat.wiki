@@ -79,3 +79,5 @@ On mentionnera également si l'une des versions de l'outil est préférable à u
 S’il en existe plusieurs pour une même fonction, le ou les outil(s) effectivement utilisé(s) par la BnF est (sont) identifiés par des caractères **gras**.
 
 ## Usage ou présence dans les collections de la BnF
+
+Avant de lui préférer le format [MP4](MP5) [H.264](H264) [AAC](AAC), la BnF a utilisé le format MPEG-2 H.262, avec un flux audio non compressé ou MP2.
