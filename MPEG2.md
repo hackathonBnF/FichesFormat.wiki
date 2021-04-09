@@ -70,7 +70,7 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 
 ## Usage ou présence dans les collections de la BnF
 
-Avant de lui préférer le format [MP4](MP5) [H.264](H264) [AAC](AAC), la BnF a utilisé depuis 1999 le format MPEG-2 H.262 selon les modalités suivantes.
+Avant de lui préférer le format [MP4](MP5) [H.264](H264), la BnF a utilisé depuis 1999 le format MPEG-2 H.262 selon les modalités suivantes.
 
 Avec un codec H.262 Main Profile @ Main Level (abrégé en MP@ML)
 * Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 6, 12, 15 Mb/s, avec un GOP de 12 et en CBR.
