@@ -1,7 +1,7 @@
 # MP4 (conteneur) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
-Le format **MP4** ou **MPEG-4 part 14** est un format conteneur pour des contenus multimédia.
+Le format **MP4**, ou **« MPEG-4 part 14 »**, est un format conteneur pour des contenus multimédia.
  
 Le format de fichier MP4 connu sous le nom de « version 1 » a été publié en 2001 sous la référence [ISO/IEC 14496-1:2001](https://www.iso.org/standard/34903.html), en tant que révision du MPEG-4 Partie 1 : _Systems_. 
 En 2003, la première version du format de fichier MP4 a été révisée et remplacée par le format de fichier MPEG-4 Partie 14 : Format de fichier MP4 ([ISO/IEC 14496-14:2003](https://www.iso.org/fr/standard/38538.html)), communément appelé format de fichier MPEG-4 « version 2 ».
