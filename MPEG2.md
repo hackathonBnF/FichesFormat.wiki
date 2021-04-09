@@ -15,16 +15,20 @@ Le format du flux vidéo est parfois également nommé « H.262 », identifian
 
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et d'autres disques optiques.
 
-A titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ces cassettes VHS.
+À titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ces cassettes VHS.
 
 ## Relations à d’autres formats
+
 MPEG-2 ne doit pas être confondu avec [MPEG-1/2 layer II (MP2)](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II), parfois abrégé en MP2, qui est un codec audio avec pertes.
+
+TODO : rappel du premier codec H261 et lien avec les codec video suivants H.263 (visio-conf) puis vraiment H264
+
 ## Versions
-La norme MPEG-2 définit plusieurs formats conteneurs selon l'usage prévu du contenu vidéo. On peut citer en particulier les conteneurs suivants.
+La norme MPEG-2 définit plusieurs formats **conteneurs** selon l'usage prévu du contenu vidéo. On peut citer en particulier les conteneurs suivants.
 * MPEG _Program Stream_ (« MPEG-PS », « PS » ou « _Program Stream_ ») pour des supports stables comme le DVD. Ce conteneur est défini par la norme MPEG-1 partie 1 et repris par la norme MPEG-2 partie 1 et son équivalent UIT H.222.0.
 * MPEG _Transport Stream_ (« MPEG-TS », « MTS » ou « _Transport Stream_ », extensions .ts ou .m2ts) pour des usages de diffusion _broadcast_ (télévision par câble ou satellite, notamment) où la transmission peut être instable. Ce conteneur est défini par la norme ISO/IEC 13818-1 (_Systems_) et son équivalent UIT H.222.0.
 
-Le codec vidéo MPEG-2 partie 2 définit un certain nombre de profils et de niveaux. Tous les profils ne sont pas utilisés à égalité ; les profils suivants semblent les plus répandus (classés par niveau de qualité croissant) :
+Le **codec vidéo** UIT H.262, défini dans la norme MPEG-2 partie 2, définit un certain nombre de profils et de niveaux. Tous les profils ne sont pas utilisés à égalité ; les profils suivants semblent les plus répandus (classés par niveau de qualité croissant) :
 * _Simple_, utilisé comme format de diffusion ;
 * _Main_, utilisé comme format de diffusion ou pour la production et la transmission _broadcast_ ;
 * _4:2:2_, utilisé pour la production et la transmission _broadcast_, parfois comme format de diffusion.
