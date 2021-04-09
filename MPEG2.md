@@ -77,6 +77,7 @@ Avec un codec H.262 Main Profile @ Main Level (abrégé en MP@ML)
 Avec un codec H.262 Main Profile @ High Level (abrégé en MP@HL)
 * Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 25 Mb/s, avec un GOP de 1 et en CBR.
 * Pour un signal HD (1440×1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 25 Mb/s, avec un GOP de 12 et en CBR.
+
 Avec un codec H.262 4:2:2 Profile @ Main Level (abrégé en 422P@ML)
 * Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:2 et des débits de 25 Mb/s, avec un GOP de 1 et en CBR.
 Les signaux audio sont encodés en MPEG-1 Layer II en 384 kb/s pour les encodages Main Profile et en L-PCM pour le 4:2:2 Profile.
