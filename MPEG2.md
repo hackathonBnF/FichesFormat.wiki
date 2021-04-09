@@ -46,7 +46,7 @@ Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT
 |  Registre   | Identifiant    |
 | :-----------| :------------- |
 | Wikidata    | [Q28018471](https://www.wikidata.org/wiki/Q28018471)    |
-| Bibliothèque du Congrès  |    [fdd000335](https://www.loc.gov/preservation/digital/formats/fdd/fdd000335.shtml) pour la famille de formats<br>[fdd000033](https://www.loc.gov/preservation/digital/formats/fdd/fdd000033.shtml) pour le profil _Simple_<br>[fdd000032](https://www.loc.gov/preservation/digital/formats/fdd/fdd000032.shtml) pour le profil _Main_<br>[fdd000034](https://www.loc.gov/preservation/digital/formats/fdd/fdd000034.shtml) pour le profil _4:2:2_<br>[fdd000028](https://www.loc.gov/preservation/digital/formats/fdd/fdd000028.shtml) pour le codec vidéo (H.262) |
+| Bibliothèque du Congrès  |    [fdd000335](https://www.loc.gov/preservation/digital/formats/fdd/fdd000335.shtml) pour la famille de formats conteneurs<br>[fdd000028](https://www.loc.gov/preservation/digital/formats/fdd/fdd000028.shtml) pour le codec vidéo (H.262) <br>[fdd000033](https://www.loc.gov/preservation/digital/formats/fdd/fdd000033.shtml) pour le profil _Simple_ du codec vidéo<br>[fdd000032](https://www.loc.gov/preservation/digital/formats/fdd/fdd000032.shtml) pour le profil _Main_ du codec vidéo<br>[fdd000034](https://www.loc.gov/preservation/digital/formats/fdd/fdd000034.shtml) pour le profil _4:2:2_ du codec vidéo|
 | PRONOM        |   [x-fmt/386](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=660)     |
 | Just Solve the File Format Problem      |   [MPEG-2](http://fileformats.archiveteam.org/wiki/MPEG-2)     |
 
