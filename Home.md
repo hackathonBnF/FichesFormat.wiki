@@ -30,7 +30,7 @@ Fiches format
   * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [H.264 (codec)](H264) ![Statut](https://img.shields.io/badge/-validée-success)
   * [Quicktime File Format (MOV) (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-validée-success)
-  * [MPEG-2](MPEG2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MPEG-2](MPEG2) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [MP4 (conteneur)](MP4) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
