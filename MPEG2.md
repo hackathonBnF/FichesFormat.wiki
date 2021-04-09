@@ -34,9 +34,10 @@ La norme MPEG-2 dans sa partie 2 décrit le **codec vidéo**, équivalent à l'U
 Cette fiche décrit les formats conteneurs MPEG-2 avec un flux vidéo au format MPEG-2 part 2 (H.262) et un flux audio au format MPEG-1/2 layer II (parfois appelé « MP2 »).
 
 Pour mémoire, on signalera que le conteneur MPEG-PS peut également contenir :
-* un flux vidéo au format MPEG-1 vidéo et, plus rarement, au format MPEG-4 partie 2 ;
-* un flux audio aux formats [MPEG-1/2 layer III (MP3)](MP3) et, plus rarement, [AAC](AAC) ou [AC-3 (Dolby Digital)](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital). La gestion du multi-canal dépend du codec utilisé.
+* un flux vidéo au format MPEG-1 vidéo ou, plus rarement, au format MPEG-4 partie 2 ;
+* un flux audio aux formats [MPEG-1/2 layer III (MP3)](MP3) ou, plus rarement, [AAC](AAC). La gestion du multi-canal dépend du codec utilisé.
 
+Les conteneurs MPEG-PS et MPEG-TS peuvent embarquer des données dans tout autre format sous la forme de _private streams_ à condition [d'enregistrer](https://smpte-ra.org/mpeg-ts-ids) auprès de la [_Society of Motion Picture and Television Engineers (SMPTE)_](https://en.wikipedia.org/wiki/Society_of_Motion_Picture_and_Television_Engineers) un identifiant de format (`format_identifier`). Cette méthode a notamment été utilisée pour intégrer dans des conteneurs MPEG des sous-titres ou du son au format [AC-3 (Dolby Digital)](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital).
 ## Organisme de maintenance et documentation de référence
 
 MPEG-2 est normalisé par la norme ISO/IEC 13818 : « Codage générique des images animées et du son associé », qui comporte, en avril 2021, onze parties. Celles concernées par cette fiche sont les parties 1 à 3. Les aspects Systèmes (synchronisation, transport, stockage) décrivent les formats conteneurs et sont définis dans la partie 1 : [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html), correspondant strictement à la norme UIT H.222.0. Le format des flux audio et vidéo, en particulier la méthode de compression, est défini dans les parties 2, [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) (vidéo) et 3, [ISO/CEI 13818-3](https://www.iso.org/fr/standard/22991.html) (son), correspondant à la norme UIT H.262.
