@@ -4,18 +4,18 @@
 
 **MPEG-2** est la seconde génération de la norme du _Moving Picture Experts Group_, intitulée *« Codage générique des images animées et du son associé »*, qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Cette fiche décrit à la fois les formats conteneurs MPEG-2, le format du flux vidéo H.262 (MPEG-2 part 2) et le format du flux audio MPEG-2 layer II (MPEG-2 part 3).
 
-Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels liés à chaque format conteneur (`video/mpv` pour _MPEG-1 or -2 Elementary Stream_, `video/mp2t` pour _MPEG-2 Transport Stream*_, `video/mp1s` pour _MPEG-1 Systems Stream_ et `video/mp2p` pour _MPEG-2 Program Stream_) ainsi que d'autres types MIME officieux.
+Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels liés à chaque format conteneur (`video/mpv` pour _MPEG-1 or -2 Elementary Stream_, `video/mp2t` pour _MPEG-2 Transport Stream*_, `video/mp1s` pour _MPEG-1 Systems Stream_ et `video/mp2p` pour _MPEG-2 Program Stream_), ainsi que d'autres types MIME (ceux-là officieux).
 
-Il est normalisé à partir de 1994 sous l'identifiant ISO/IEC 13618 (CPO-DOC). Il s’inspire largement du premier standard **MPEG-1**, mais fait appel à des outils optimisés et adaptés aux besoins de production, stockage et diffusion de programmes audiovisuels de la SD (720 x 576) à la HD (1920 x 1080).
+Ce format est normalisé à partir de 1994 sous l'identifiant ISO/IEC 13818 (CPO-DOC). Il s’inspire largement du premier standard **MPEG-1**, mais fait appel à des outils optimisés et adaptés aux besoins de production, stockage et diffusion de programmes audiovisuels de la SD (720 x 576) à la HD (1920 x 1080).
 
-La quasi-totalité des brevets portant sur le  format MPEG-2 a expiré, en 2018 pour les derniers d'entre eux en vigueur aux États-Unis (CPO-LIB).
+La quasi-totalité des brevets portant sur le format MPEG-2 a expiré, en 2018 pour les derniers d'entre eux en vigueur aux États-Unis (CPO-LIB).
 
 Le format du flux vidéo est parfois également nommé « H.262 », identifiant de la norme strictement équivalente portée par l'[UIT](https://www.itu.int/fr/Pages/default.aspx).
 ## Sociabilité
 
-MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et autres disques. Les chaînes de télévision, téléviseurs, lecteurs DVD et autres équipements sont souvent conçus selon cette norme.
+MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et d'autres disques optiques.
 
-Les fichiers MPEG-2 sont conservés dans ce format par la _Library of Congress_. Il était cependant question, en 2012, de migrations futures vers MXF avec un flux vidéo JPEG 2000 compressé sans perte, format actuellement utilisé par le Packard Campus.
+A titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ces cassettes VHS.
 
 ## Relations à d’autres formats
 MPEG-2 ne doit pas être confondu avec [MPEG-1/2 layer II (MP2)](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II), parfois abrégé en MP2, qui est un codec audio avec pertes.
@@ -34,7 +34,7 @@ Cette fiche décrit le format MPEG-PS avec un flux vidéo au format MPEG-2 part 
 Pour mémoire, on signalera que le conteneur MPEG-PS peut également contenir un flux audio aux formats [MPEG-1/2 layer II](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II) ou [MPEG-2 layer III (MP3)](MP3), bien que l'on trouve également d'autres codecs comme [AAC](AAC) ou [AC-3 (Dolby Digital](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital). La gestion du multi-canal dépend du codec utilisé.
 ## Organisme de maintenance et documentation de référence
 
-MPEG-2 est normalisé par la norme ISO/IEC 13618 : « Codage générique des images animées et du son associé », qui comporte, en avril 2021, onze parties. Celles concernées par cette fiche sont les parties 1 à 3. Les aspects Systèmes (synchronisation, transport, stockage) décrivent les formats conteneurs et sont définis dans la partie 1 : [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html), correspondant strictement à la norme UIT H.222. Le format du flux audio vidéo, en particulier la méthode de compression, est défini dans les parties 2, [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) (vidéo) et 3, [ISO/CEI 13818-3](https://www.iso.org/fr/standard/22991.html) (son), correspondant à la norme UIT H.262.
+MPEG-2 est normalisé par la norme ISO/IEC 13818 : « Codage générique des images animées et du son associé », qui comporte, en avril 2021, onze parties. Celles concernées par cette fiche sont les parties 1 à 3. Les aspects Systèmes (synchronisation, transport, stockage) décrivent les formats conteneurs et sont définis dans la partie 1 : [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html), correspondant strictement à la norme UIT H.222. Le format du flux audio vidéo, en particulier la méthode de compression, est défini dans les parties 2, [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) (vidéo) et 3, [ISO/CEI 13818-3](https://www.iso.org/fr/standard/22991.html) (son), correspondant à la norme UIT H.262.
 
 Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue correspondant dans la série de recommandations UIT-T qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
 ## Identifiants
