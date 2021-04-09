@@ -70,9 +70,15 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 
 ## Usage ou présence dans les collections de la BnF
 
-Avant de lui préférer le format [MP4](MP5) [H.264](H264) [AAC](AAC), la BnF a utilisé le format MPEG-2 H.262, avec un flux audio non compressé ou MP2 pour ses campagnes de numérisation des images animées.
+Avant de lui préférer le format [MP4](MP5) [H.264](H264) [AAC](AAC), la BnF a utilisé depuis 1999 le format MPEG-2 H.262 selon les modalités suivantes.
 
-Bien que datant de 2009, le document _Ecrire un cahier des charges de numérisation_...
-
-~~Pour la définition standard (SD) :
-* _Main profile_ @ _Main level_, avec une quantification de 8 bits, un débit constant de 6 ou 12 Mb/s, un sous-échantillonnage de la chrominance de 4:2:0 et un GOP de 12 ;~~
+Avec un codec H.262 Main Profile @ Main Level (abrégé en MP@ML)
+* Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 6, 12, 15 Mb/s, avec un GOP de 12 et en CBR.
+Avec un codec H.262 Main Profile @ High Level (abrégé en MP@HL)
+* Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:0 et des débits de 25 Mb/s, avec un GOP de 1 et en CBR.
+* Pour un signal HD (1440×1080), avec un sous-échantillonnage de la chrominance à 4:2:0 et un débit de 25 Mb/s, avec un GOP de 12 et en CBR.
+Avec un codec H.262 4:2:2 Profile @ Main Level (abrégé en 422P@ML)
+* Pour un signal SD (720×576), avec un sous-échantillonnage de la chrominance à 4:2:2 et des débits de 25 Mb/s, avec un GOP de 1 et en CBR.
+Les signaux audio sont encodés en MPEG-1 Layer II en 384 kb/s pour les encodages Main Profile et en L-PCM pour le 4:2:2 Profile.
+ 
+Dans les collections de la BnF sont présents, au titre du Dépôt légal ou de divers dons et dépôts, des documents dans un format conteneur MPEG-2 et encodés avec le codec H.262.
