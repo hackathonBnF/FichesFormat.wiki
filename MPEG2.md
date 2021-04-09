@@ -1,10 +1,10 @@
-# MPEG-2 (container) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MPEG-2 (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 
 **MPEG-2** est la seconde génération de la norme du _Moving Picture Experts Group_, intitulée *« Codage générique des images animées et du son associé »*, qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Cette fiche décrit à la fois les formats conteneurs MPEG-2, le format du flux vidéo H.262 (MPEG-2 part 2) et le format du flux audio MPEG-2 layer II (MPEG-2 part 3).
 
-Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels liés à chaque format conteneur (`video/mpv` pour _MPEG-1 or -2 Elementary Stream_, `video/mp2t` pour _MPEG-2 Transport Stream*_, `video/mp1s` pour _MPEG-1 Systems Stream_ et `video/mp2p` pour _MPEG-2 Program Stream_), ainsi que d'autres types MIME (ceux-là officieux).
+Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels liés à chaque format conteneur (`video/mpv` pour _MPEG-1 or -2 Elementary Stream_, `video/mp2t` pour _MPEG-2 Transport Stream_, `video/mp1s` pour _MPEG-1 Systems Stream_ et `video/mp2p` pour _MPEG-2 Program Stream_), ainsi que d'autres types MIME (ceux-là officieux).
 
 Ce format est normalisé à partir de 1994 sous l'identifiant ISO/IEC 13818 (CPO-DOC). Il s’inspire largement du premier standard **MPEG-1**, mais fait appel à des outils optimisés et adaptés aux besoins de production, stockage et diffusion de programmes audiovisuels de la SD (720 x 576) à la HD (1920 x 1080).
 
@@ -15,13 +15,10 @@ Le format du flux vidéo est parfois également nommé « H.262 », identifian
 
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et d'autres disques optiques.
 
-À titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ces cassettes VHS.
+À titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ses cassettes VHS.
 
 ## Relations à d’autres formats
-
-MPEG-2 ne doit pas être confondu avec [MPEG-1/2 layer II (MP2)](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II), parfois abrégé en MP2, qui est un codec audio avec pertes.
-
-_TODO_ : rappel du premier codec H261 et lien avec les codec video suivants H.263 (visio-conf) puis vraiment H264
+Le codec vidéo MPEG-2/H.262 est très similaire à celui défini dans la norme MPEG-1 partie 2. Il lui ajoute néanmoins la gestion du [mode entrelacé](https://fr.wikipedia.org/wiki/Entrelacement_(vid%C3%A9o)). Il est suivi par le codec [H.264](H264) qui est adapté à un plus grand nombre d'usages, dont la transmission réseau de vidéo HD. On notera que le codec H.263 ne répond pas aux mêmes besoins que les précédents car il a pour usage principal la visioconférence.
 
 ## Versions
 La norme MPEG-2 définit plusieurs formats **conteneurs** selon l'usage prévu du contenu vidéo. On peut citer en particulier les conteneurs suivants.
@@ -34,9 +31,11 @@ La norme MPEG-2 dans sa partie 2 décrit le **codec vidéo**, équivalent à l'U
 * _4:2:2_, utilisé pour la production et la transmission _broadcast_, parfois comme format de diffusion.
 
 ## Contenu
-Cette fiche décrit le format MPEG-PS avec un flux vidéo au format MPEG-2 part 2 (H.262) et un flux audio au format MPEG-1/2 layer II.
+Cette fiche décrit les formats conteneurs MPEG-2 avec un flux vidéo au format MPEG-2 part 2 (H.262) et un flux audio au format MPEG-1/2 layer II (parfois appelé « MP2 »).
 
-Pour mémoire, on signalera que le conteneur MPEG-PS peut également contenir un flux audio aux formats [MPEG-1/2 layer II](https://en.wikipedia.org/wiki/MPEG-1_Audio_Layer_II) ou [MPEG-2 layer III (MP3)](MP3), bien que l'on trouve également d'autres codecs comme [AAC](AAC) ou [AC-3 (Dolby Digital)](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital). La gestion du multi-canal dépend du codec utilisé.
+Pour mémoire, on signalera que le conteneur MPEG-PS peut également contenir :
+* un flux vidéo au format MPEG-1 vidéo et, plus rarement, au format MPEG-4 partie 2 ;
+* un flux audio aux formats [MPEG-1/2 layer III (MP3)](MP3) et, plus rarement, [AAC](AAC) ou [AC-3 (Dolby Digital)](https://fr.wikipedia.org/wiki/Dolby_Digital#Dolby_Digital). La gestion du multi-canal dépend du codec utilisé.
 
 ## Organisme de maintenance et documentation de référence
 
