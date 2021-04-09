@@ -25,10 +25,19 @@ La norme MPEG-2 définit plusieurs formats **conteneurs** selon l'usage prévu d
 * MPEG _Program Stream_ (« MPEG-PS », « PS » ou « _Program Stream_ ») pour des supports stables comme le DVD. Ce conteneur est défini par la norme MPEG-1 partie 1 et repris par la norme MPEG-2 partie 1 et son équivalent UIT H.222.0.
 * MPEG _Transport Stream_ (« MPEG-TS », « MTS » ou « _Transport Stream_ », extensions `.ts` ou `.m2ts`) pour des usages de diffusion _broadcast_ (télévision par câble ou satellite, notamment) où la transmission peut être instable. Ce conteneur est défini par la norme ISO/IEC 13818-1 (_Systems_) et son équivalent UIT H.222.0.
 
-La norme MPEG-2 dans sa partie 2 décrit le **codec vidéo**, équivalent à l'UIT H.262, et définit un certain nombre de profils et de niveaux. Tous les profils ne sont pas utilisés à égalité ; les profils suivants semblent les plus répandus (classés par niveau de qualité croissant) :
-* _Simple_, utilisé comme format de diffusion ;
-* _Main_, utilisé comme format de diffusion ou pour la production et la transmission _broadcast_ ;
-* _4:2:2_, utilisé pour la production et la transmission _broadcast_, parfois comme format de diffusion.
+La norme MPEG-2 dans sa partie 2 décrit le **codec vidéo**, équivalent à l'UIT H.262, et définit six profils et quatre niveaux. Tous les profils ne sont pas utilisés à égalité ; les profils suivants semblent les plus répandus (classés par niveau de qualité croissant).
+* _Simple Profile_, utilisé comme format de diffusion avec un sous-échantillonnage de la chrominance en 4:2:0. Il n’utilise pas d’image interpolée (B).
+* _Main Profile_ ou « MP », profil de base utilisé comme format de diffusion SD et HD ou pour la production et la transmission _broadcast_, avec un sous-échantillonnage de la chrominance en 4:2:0 avec la possibilité d’utiliser des images bidirectionnelles. Il est utilisé par le DVD et le Blu-ray, et les bouquets de programmes numériques.
+* _4:2:2 Profile_ ou « 422 », destiné à la production, la post-production et la transmission _broadcast_. Il permet d’encoder du 4:2:2 à haut débit et un GOP court ou un codage intra-image.
+
+Les 4 niveaux MPEG-2 déterminent la définition maximale de l’image :
+
+* _Low Level_ ou « LL » : n’accepte que les images à basse définition (format SIF MPEG-1) ;
+* _Main Level_ ou « ML » : niveau de base de la télévision standard de 720 x 576 ;
+* _High 1440_ ou « H14L » : niveau correspondant à une image haute définition à 1920 x 1440 points par ligne ;
+* _High Level_ ou « HL » : niveau correspondant à une image HD véritable, avec une pleine définition de 1920 x 1080.
+
+Seules douze combinaisons profil/niveau sont autorisées par la norme MPEG-2
 
 ## Contenu
 Cette fiche décrit les formats conteneurs MPEG-2 avec un flux vidéo au format MPEG-2 part 2 (H.262) et un flux audio au format MPEG-1/2 layer II (parfois appelé « MP2 »).
