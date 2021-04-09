@@ -1,4 +1,4 @@
-# MPEG-2 (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MPEG-2 (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -42,7 +42,9 @@ Les conteneurs MPEG-PS et MPEG-TS peuvent embarquer des données dans tout autre
 
 MPEG-2 est normalisé par la norme ISO/IEC 13818 : « Codage générique des images animées et du son associé », qui comporte, en avril 2021, onze parties. Celles concernées par cette fiche sont les parties 1 à 3. Les aspects Systèmes (synchronisation, transport, stockage) décrivent les formats conteneurs et sont définis dans la partie 1 : [ISO/CEI 13818-1](https://www.iso.org/fr/standard/74427.html), correspondant strictement à la norme UIT H.222.0. Le format des flux audio et vidéo, en particulier la méthode de compression, est défini dans les parties 2, [ISO/CEI 13818-2](https://www.iso.org/fr/standard/61152.html) (vidéo) et 3, [ISO/CEI 13818-3](https://www.iso.org/fr/standard/22991.html) (son), correspondant à la norme UIT H.262.
 
-Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T et ont un numéro de catalogue correspondant dans la série de recommandations UIT-T qui en diffuse [une version gratuite](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
+Les parties 1 et 2 de MPEG-2 ont été développées en collaboration avec l'UIT-T, qui en diffuse une version gratuite :
+* [H.222.0, équivalente à MPEG-2 partie 1](https://www.itu.int/rec/T-REC-H.222.0/en) ;
+* [H.262, équivalente à MPEG-2 partie 2](https://www.itu.int/rec/T-REC-H.262-201202-I/en).
 ## Identifiants
 |  Registre   | Identifiant    |
 | :-----------| :------------- |
