@@ -1,8 +1,8 @@
-# MPEG-2 H.262 MPEG-2 layer II ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MPEG-2 (container) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 
-**MPEG-2** est la seconde génération de la norme du _Moving Picture Experts Group_ et qui travaille sur le projet *« Coding of Moving Pictures and audio »* et qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Cette fiche décrit à la fois les formats conteneurs MPEG-2, le format du flux vidéo H.262 (MPEG-2 part 2) et le format du flux audio MPEG-2 layer II (MPEG-2 part 3).
+**MPEG-2** est la seconde génération de la norme du _Moving Picture Experts Group_, intitulée *« Codage générique des images animées et du son associé »*, qui définit les aspects de compression de l’image et du son, ainsi que le transport des données à travers des réseaux pour la télévision numérique. Cette fiche décrit à la fois les formats conteneurs MPEG-2, le format du flux vidéo H.262 (MPEG-2 part 2) et le format du flux audio MPEG-2 layer II (MPEG-2 part 3).
 
 Le type MIME le plus couramment utilisé, et reconnu par l'IETF, est `video/mpeg`, mais on note l'utilisation de quatre sous-types également officiels liés à chaque format conteneur (`video/mpv` pour _MPEG-1 or -2 Elementary Stream_, `video/mp2t` pour _MPEG-2 Transport Stream*_, `video/mp1s` pour _MPEG-1 Systems Stream_ et `video/mp2p` pour _MPEG-2 Program Stream_) ainsi que d'autres types MIME officieux.
 
