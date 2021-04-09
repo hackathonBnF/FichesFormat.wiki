@@ -30,7 +30,7 @@ La norme MPEG-2 dans sa partie 2 décrit le **codec vidéo**, équivalent à l'U
 * _Main Profile_ ou « MP », profil de base utilisé comme format de diffusion SD et HD ou pour la production et la transmission _broadcast_, avec un sous-échantillonnage de la chrominance en 4:2:0 avec la possibilité d’utiliser des images bidirectionnelles. Il est utilisé par le DVD et le Blu-ray, et les bouquets de programmes numériques.
 * _4:2:2 Profile_ ou « 422 », destiné à la production, la post-production et la transmission _broadcast_. Il permet d’encoder du 4:2:2 à haut débit et un GOP court ou un codage intra-image.
 
-Les quatre niveaux MPEG-2 déterminent la définition maximale de l’image :
+Les niveaux déterminent la définition maximale de l’image :
 
 * _Low Level_ ou « LL » : n’accepte que les images à basse définition (format SIF MPEG-1) ;
 * _Main Level_ ou « ML » : niveau de base de la télévision standard de 720 x 576 ;
