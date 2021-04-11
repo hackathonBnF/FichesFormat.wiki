@@ -14,7 +14,7 @@ Plusieurs variantes (extensions ou restrictions) du format TIFF ont été défin
 ## Versions
 La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Contenu
-Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut accueillir des extensions pouvant accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
+Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut donc accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
 
@@ -48,7 +48,7 @@ Outre le flux image, le format TIFF définit des « tags TIFF » décrivant à l
 
 La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux tags TIFF et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
-En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP).
+En outre, TIFF est extensible et permet d’embarquer des métadonnées internes dans différents formats (EXIF, [IPTC](IPTC), XMP). Les métadonnées EXIF se trouvent dans un _IFD_ distinct du(des) flux image.
 ## Outils connus par la BnF
 * Pour la consultation, les principaux logiciels de traitement image le gèrent correctement (XnView, IrfanView, Photoshop, Gimp, ImageMagick, etc.).
 * Pour la manipulation et la conversion, la bibliothèque logicielle open source [LibTIFF](http://www.simplesystems.org/libtiff/) est complète et maintenue.  
