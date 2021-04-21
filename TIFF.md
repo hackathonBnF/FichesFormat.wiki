@@ -18,9 +18,9 @@ Outre le flux image et d'éventuelles extensions intégrant des [métadonnées i
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
 
-De très nombreuses ressources existent également, que la _Library of Congress_ a listées sur [sa description du format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#useful).
+De très nombreuses ressources existent également, que la Bibliothèque du Congrès a listées sur [sa description du format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#useful).
 
-La British Library a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/6/64/TIFF_Assessment_v1.3.pdf) pour la préservation à long terme.
+La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/6/64/TIFF_Assessment_v1.3.pdf) pour la préservation à long terme.
 
 Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses marchés de numérisation sont décrites dans [la section 4 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=9).
 
