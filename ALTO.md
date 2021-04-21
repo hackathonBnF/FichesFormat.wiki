@@ -10,7 +10,7 @@ ALTO est au demeurant très utile pour l'exploitation et la valorisation des col
 ## Relations à d’autres formats
 Un fichier ALTO est un fichier XML.
 
-Il est conçu pour être utilisé comme un complément du [schéma XML METS](https://github.com/hackathonBnF/FichesFormat/wiki/METS) (_Metadata Encoding and Transmission Schema_). METS renseigne sur la structure logique de la page - nature sémantique des blocs de texte par exemple (titre, partie d'article, légende d'illustration, etc.) -, tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
+Il est conçu pour être utilisé comme un complément de [METS](METS) (_Metadata Encoding and Transmission Schema_), lorsque celui-ci est employé pour décrire la mise en page reconnue par OLR. METS renseigne alors sur la structure logique de la page (nature sémantique des blocs de texte, par exemple titre, partie d'article, légende d'illustration, etc.), tandis qu'ALTO localise des contenants (blocs, lignes, etc.) sur la matrice de l'image de la page.
 
 Lorsqu'ils coexistent, METS intègre dans sa `<structMap>` des références directes à des éléments de l'ALTO, des `<TextBlock>` par exemple. Mais les instances ALTO peuvent exister en tant que documents autonomes, indépendamment de METS. Sur l'utilisation conjointe d'ALTO et METS, on consultera [cette page](https://www.loc.gov/standards/alto/techcenter/use-with-mets.html).
 
@@ -35,7 +35,7 @@ Un fichier XML ALTO est composé de trois sections principales, sous la racine `
 
 La section `<Styles>` liste les polices de composition reconnues par le moteur OCR, avec certaines de leurs caractéristiques (taille, couleur, graisse...), et des informations sur la morphologie des paragraphes.
 
-La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : cinq aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les hyphens (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
+La section `<Layout>` expose le contenu lui-même, par page (élément `<Page>`). Chaque page se compose d'un `<PrintSpace>` encadré par des marges haute, droite, basse et gauche : cinq aires rectangulaires qui ne peuvent pas se chevaucher, où se répartissent les objets graphiques (`<Illustration>` et `<GraphicalElement>`) ou textuels identifiés par le moteur OCR lors de ses opérations de segmentation. Les `<TextBlock>` sont les unités essentielles de ces derniers. Ils sont divisés en lignes (`<TextLine>`) où le caractère espace (`<SP>`) sert à séparer les chaînes de caractères (`<String>`) et où les traits d'union (`<HYP>`) sont identifiés comme séparateurs de chaînes devant être fusionnées.
 
 ## Organisme de maintenance et documentation de référence
 Depuis 2009, c'est un [Comité éditorial](https://github.com/altoxml/board) mis en place par la Bibliothèque du Congrès qui est l'agent officiel de maintenance du schéma. Le Comité enrichit ce dernier et agit pour étendre son utilisation dans la communauté des bibliothèques numériques.
@@ -49,7 +49,7 @@ La documentation de référence est disponible sur le [GitHub du Comité](https:
 
 ## Caractéristiques
 Un fichier XML ALTO contient deux types d'informations géométriques sur les aires rectangulaires structurant la page océrisée : les coordonnées matricielles de leur coin supérieur gauche (attributs `HPOS` et `VPOS`) et leurs dimensions (attributs `HEIGHT` et `WIDTH`). L'exploitabilité de ces informations nécessite que l'ALTO soit accompagné, lors de son archivage, de l'image océrisée correspondante dans ses dimensions natives. 
-Pour assurer a minima un lien avec cette dernière, il doit fournir dans sa section `<sourceImageInformation>` - au sein de `<Description>` (voir _infra_, Métadonnées internes) - un lien pérenne de récupération de cette image.
+Pour assurer _a minima_ un lien avec cette dernière, il doit fournir dans sa section `<sourceImageInformation>` au sein de `<Description>` (voir _infra_, Métadonnées internes) un lien pérenne de récupération de cette image.
 
 ## Métadonnées internes
 La section `<Description>` du fichier XML ALTO, enfant en première position de la racine `<alto>`, contient des métadonnées auto-descriptives ; entre autres : décompte d'éléments, logiciel OCR utilisé, et « taux OCR brut ». Ce taux exprime la confiance auto-évaluée du moteur à reconnaître les caractères et reconstituer les chaînes ; techniquement, il est la moyenne des valeurs des attributs `WC` (pour _Word Confidence_) de toutes les `<String>` et se renseigne dans une balise `<processingStepDescription>`.
