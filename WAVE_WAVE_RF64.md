@@ -3,7 +3,7 @@
 ## Description
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
 
-En théorie propriétaire car développé et maintenu par des entreprises privées, la liberté d'utilisation du format WAVE et de ses dérivés, eux totalement libres car développés par [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home) est complète en raison de la disponibilité des spécifications (CPO-DOC) et l'absence de brevets portant sur ces formats (CPO-LIB).
+Le format WAVE est en théorie propriétaire car développé par des entreprises privées. En réalité, ce format et ses dérivés (WAVE RF64 et BWF notamment), eux totalement libres car maintenus par [l'EBU (_Eureopean Broadcast Union_)](https://www.ebu.ch/home), ne connaissent aucune restriction d'utilisation : leurs spécifications sont publiées (CPO-DOC) et aucun brevet ne porte sur eux (CPO-LIB).
 ## Sociabilité
 Le format WAVE est très largement géré par les logiciels et matériels audiovisuels. Il est devenu un standard _de facto_ et demeure aujourd'hui encore le format de prédilection pour la production musicale et audiovisuelle _broadcast_ et l’archivage du son, qu'il soit nativement numérique ou numérisé (voir les [Recommandations pour la production et la conservation des objets audionumériques produites par l'IASA TC-04](https://www.iasa-web.org/tc04-fr/2-cl%C3%A9s-du-num%C3%A9rique-principes)).
 
@@ -20,11 +20,11 @@ Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code
 
 Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux LPCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
 
-Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur un ou deux canaux. A partir de Windows 2000, le format supporte le multi-canal.
+Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur un ou deux canaux. À partir de Windows 2000, le format supporte le multi-canal.
 
 Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
 
-Le format WAVE étant basé sur RIFF, qui a une structure extensible, il peut être enrichi de _chunks_ comportant des données ou des métadonnées de nature très différente, éventuellement propriétaires. Ces données ne sont pas supportées par tous les lecteurs et outils de manipulation, mais ils ne compromettent généralement pas la lecture du flux audio.
+Le format WAVE reposant sur RIFF, qui a une structure extensible, il peut être enrichi de _chunks_ comportant des données ou des métadonnées de nature très différente, éventuellement propriétaires. Ces données ne sont pas supportées par tous les lecteurs et outils de manipulation, mais elles ne compromettent généralement pas la lecture du flux audio.
 ## Organisme de maintenance et documentation de référence
 La documentation du format RIFF/WAVE est accessible via les documents suivants :
 * [_Multimedia Programming Interface and Data Specifications 1.0_](http://www.tactilemedia.com/info/MCI_Control_Info.html) (voir pages 56-65) ;
@@ -44,7 +44,7 @@ La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpc
 ## Caractéristiques techniques
 Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
 
-Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple (CPO-SIM), et un des plus stables (CPO-STA). Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ (comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes (CPO-ROB).
+Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple (CPO-SIM), et un des plus stables (CPO-STA). Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes (CPO-ROB).
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
@@ -56,7 +56,7 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 
 Le [module WAVE du logiciel `JHOVE`](http://jhove.openpreservation.org/modules/wave/) permet de valider la conformité de la structure des fichiers RIFF/WAVE au regard des spécifications du format. Il est conseillé d'utiliser des versions du logiciel postérieures à la version 1.20, version à partir de laquelle il est capable d'identifier des fichiers WAVE tronqués. Néanmoins, le module ne contrôle pas le flux audio ; si ce dernier a été corrompu, JHOVE ne le signalera pas.
 
-Plusieurs initiatives, comme [_Lossless Audio Checker_](http://losslessaudiochecker.com/) visent à élaborer des outils capables d'analyser si un flux dans un codec audio sans perte n'a effectivement pas subi d'opérations de sur-échantillonnage (_upsampling_) d'interpolation ou de conversion depuis un flux compressé. Ces outils sont pour la plupart encore à un stade de développement bêta.
+Plusieurs initiatives comme [_Lossless Audio Checker_](http://losslessaudiochecker.com/) visent à élaborer des outils capables d'analyser si un flux dans un codec audio sans perte n'a effectivement pas subi d'opérations de sur-échantillonnage (_upsampling_) d'interpolation ou de conversion depuis un flux compressé. Ces outils sont pour la plupart encore à un stade de développement bêta.
 ## Usage ou présence dans les collections de la BnF
 La migration de supports opérée par la BnF ou par des prestataires sur les CD audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAVE conservés par la BnF. D’autres fichiers de ce type peuvent aussi avoir été reçus en dépôt légal sous forme nativement dématérialisée.
 
