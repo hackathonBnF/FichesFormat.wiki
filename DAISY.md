@@ -11,17 +11,17 @@ Un livre numérique produit selon le standard DAISY est appelé _Digital Talking
 DTBook (aussi appelé « XML DTBook » ou « DAISY XML ») désigne le formalisme XML défini par le standard pour encoder les contenus textuels des livres numériques produit selon le standard DAISY. Il est défini par une DTD XML (« DTBook Element Set », dtbook.dtd), également décrite dans les spécifications ANSI/NISO Z39.86-2005.
 
 DAISY DTB est principalement utilisé selon trois déclinaisons : 
-- audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé « DAISY audio »),
-- audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio (« full DAISY ») ,
+- audio avec navigation : le contenu audio est fourni, ainsi qu'une structure de navigation au sein du contenu (peut être appelé « DAISY audio ») ;
+- audio et texte synchronisé, avec navigation : le texte complet est fourni, et il est synchronisé avec sa transcription audio (« full DAISY ») ;
 - texte seul, avec navigation : le texte complet est fourni, sans transcription audio (dans ce cas, il est courant de parler de format « DAISY texte »).
 
 ## Sociabilité
 Le standard DAISY DTB est largement employé pour la création de contenus numériques accessibles sous la forme de livres audio synchronisés avec le plein texte. 
 
 ## Relations à d’autres formats
-DAISY et EPUB sont liés de par leur histoire : 
-- le Consortium DAISY a participé à la création du format EPUB au sein de l'[IDPF](http://idpf.org/) (désormais au sein du [W3C](https://www.w3.org/publishing/)). DTBook est un format de contenu accepté par EPUB 2.0,
-- le Consortium DAISY est fortement impliqué dans la création et la maintenance du format EPUB 3, nativement accessible. Il s’est maintenant engagé à utiliser EPUB 3 comme son format principal de distribution ; le standard DTBook n'a donc pas été inclus dans l'[EPUB 3](https://www.niso.org/niso-io/2011/03/epub-3).
+DAISY et EPUB sont historiquement liés.
+- Le Consortium DAISY a participé à la création du format EPUB au sein de l'[IDPF](http://idpf.org/) (désormais au sein du [W3C](https://www.w3.org/publishing/)). DTBook est un format de contenu accepté par EPUB 2.0.
+- Le Consortium DAISY est fortement impliqué dans la création et la maintenance du format EPUB 3, nativement accessible. Il s’est maintenant engagé à utiliser EPUB 3 comme son format principal de distribution ; le standard DTBook n'a donc pas été inclus dans l'[EPUB 3](https://www.niso.org/niso-io/2011/03/epub-3).
 
 ## Versions
 Le format est utilisé en versions [2](https://daisy.org/activities/standards/daisy/daisy-2) (2002) et [3](https://daisy.org/activities/standards/daisy/daisy-3/) (2005). Il n'est pas prévu de version 4.
@@ -47,8 +47,8 @@ DAISY DTB est un standard NISO (ANSI/NISO Z39.86-2005 (R2012) _Specifications fo
 
 ## Caractéristiques techniques
 Outre les points évoqués supra, mentionnons :
-- le support des formats audio [MPEG-4 AAC](AAC), [MPEG-1/2 Layer III (MP3)](https://github.com/hackathonBnF/FichesFormat/wiki/MP3), [Linear PCM](https://github.com/hackathonBnF/FichesFormat/wiki/WAVE_WAVE_RF64)
-- le support des formats image [JPEG](JFIF), PNG, SVG
+- le support des formats audio [MPEG-4 AAC](AAC), [MPEG-1/2 Layer III (MP3)](https://github.com/hackathonBnF/FichesFormat/wiki/MP3), [Linear PCM](https://github.com/hackathonBnF/FichesFormat/wiki/WAVE_WAVE_RF64) ;
+- le support des formats image [JPEG](JFIF), PNG, SVG ;
 - le standard ne prévoit pas de méthode de création d'un paquet numérique (telle la restriction ZIP du format EPUB).
 
 ## Métadonnées internes
@@ -66,7 +66,7 @@ Pipeline permet également de procéder à des [transformations de format](https
 La caractérisation de Daisy Digital Talking Book, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 
 ## Usage ou présence dans les collections de la BnF
-La BnF utilise le format DTBook, sans manifeste OEBPS ni table de navigation NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf))
+La BnF utilise le format DTBook, sans manifeste OEBPS ni table de navigation NCX, pour diffuser sur Gallica, sous une forme accessible, les contenus textuels des livres numériques produits au format EPUB 3. Cette production s'appuie sur un référentiel de numérisation ([Référentiel DAISY](https://www.bnf.fr/sites/default/files/2018-11/ref_num_daisy.pdf)).
 
 Ces formats sont téléchargeables dans la bibliothèque numérique [Gallica](https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&exactSearch=false&collapsing=false&version=1.2&query=(dc.format%20adj%20%22Format%20adaptable%22)&suggest=10&keywords=), en complément des livres numériques EPUB 3.
 
