@@ -17,8 +17,8 @@ Dans son usage d'encodage de l'OLR, les spécifications d'Europeana et de la BnF
 Depuis sa création en 2001, le format METS n'a pas subi de révision majeure. Les évolutions successives (au 13 mai 2020, la version en cours est la 1.12.1) ont été mineures et rétrocompatibles (tous les fichiers METS produits depuis la naissance du format sont donc valides au regard de la version actuelle).
 ## Contenu
 Les sections de métadonnées du format METS (métadonnées descriptives `<dmdSec>`, de provenance `<digiprovMD>`, de droits `<rightsMD>`, techniques `<techMD>` et de source `<sourceMD>`) sont extensibles : on peut y placer des métadonnées dans n'importe quel format XML, voire dans un format non XML comme du MARC ISO 2709. En particulier, il a été pensé en complémentarité directe avec d'autres standards développés par la communauté des bibliothèques numériques :
-* pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/),
-* pour les métadonnées de préservation (techniques et de provenance) : [PREMIS](http://www.loc.gov/standards/premis/),
+* pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/) ;
+* pour les métadonnées de préservation (techniques et de provenance) : [PREMIS](http://www.loc.gov/standards/premis/) ;
 * pour les métadonnées techniques de caractérisation :
   * [MIX](http://www.loc.gov/standards/mix/) (images),
   * [audioMD et videoMD](https://www.loc.gov/standards/amdvmd/index.html) (contenus audiovisuels),
@@ -34,7 +34,7 @@ Le format METS pouvant référencer de nombreux contenus externes (CPO-AUT), il 
 ## Organisme de maintenance et documentation de référence
 Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la Bibliothèque du Congrès.
 
-La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), basé sur la version 1.6. Une [introduction en français aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
+La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), fondé sur la version 1.6. Une [introduction en français aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
 
 Les deux usages principaux de METS à la BnF sont décrits par les référentiels de numérisation : le [référentiel d'enrichissement des métadonnées METS](https://www.bnf.fr/sites/default/files/2018-11/ref_num_metadonnees_mets.pdf) pour les fichiers de métadonnées de numérisation (« manifestes ») et le [référentiel d'enrichissement du texte](https://www.bnf.fr/sites/default/files/2018-11/ref_num_enr_texte.pdf) pour l'encodage de l'OLR.
 ## Identifiants
@@ -47,15 +47,15 @@ L'unique format de sérialisation disponible pour METS est XML, bien qu'une expr
 
 Comme pour tout autre format de métadonnées, chaque organisation productrice est fortement encouragée à définir et à documenter son utilisation à travers un profil d'application. Cette bonne pratique est si pertinente pour METS en raison de sa flexibilité que le comité éditorial METS a proposé [un formalisme de description en XML des profils d'application du format](http://www.loc.gov/standards/mets/mets-profiles.html). La version 2 de ce formalisme propose d'embarquer dans la description du profil des contrôles exécutables par machine.
 
-Bien que théoriquement transparent pour un utilisateur humain (CPO-TRA), le format METS est considérablement complexifié par l'usage d'identifiants internes au fichier pour faire le lien entre les composantes de la structure du document numérique décrites dans la section `<structMap>`, leurs métadonnées dans les sections `<dmdSec>`, `<rightsMD>`, `<techMD>`, `<digiprovMD>` et `<sourceMD>` et leurs représentations numériques dans la section `<fileSec>`. Cette particularité rend la lecture et le contrôle manuel des fichiers METS laborieux.
+Bien que théoriquement transparent pour un utilisateur humain (CPO-TRA), le format METS est considérablement compliqué par l'usage d'identifiants internes au fichier pour faire le lien entre les composantes de la structure du document numérique décrites dans la section `<structMap>`, leurs métadonnées dans les sections `<dmdSec>`, `<rightsMD>`, `<techMD>`, `<digiprovMD>` et `<sourceMD>` et leurs représentations numériques dans la section `<fileSec>`. Cette particularité rend la lecture et le contrôle manuel des fichiers METS laborieux.
 ## Métadonnées internes
 Le format METS peut embarquer des métadonnées auto-descriptives (date de création, de dernière modification, agents ayant contribué à l'élaboration du fichier) dans son élément initial `<metsHdr>` (en-tête).
 ## Outils connus par la BnF
 METS étant un format XML, il est indispensable de disposer d'un éditeur XML complet pour le manipuler, le valider et l'éditer.
 ### Fichiers METS manifestes de Paquets d'informations
-Certains utilisateurs ont développé des outils spécifiquement pour METS, mais en raison de la flexibilité du format, ces derniers restent généralement très liés au profil d'application pour lequel ils ont été conçus. On peut cependant citer pour la visualisation l'outil [METS Flask](https://github.com/tw4l/METSFlask) développé par la société Artefactual dans son produit Archivematica. Un _fork_ de cet outil a été faite pour l'adapter au profil BnF : [METS Viewer](https://github.com/tledoux/spar-mets-viewer).
+Certains utilisateurs ont développé des outils spécifiquement pour METS, mais en raison de la flexibilité du format, ces derniers restent généralement très liés au profil d'application pour lequel ils ont été conçus. On peut cependant citer pour la visualisation l'outil [METS Flask](https://github.com/tw4l/METSFlask) développé par la société Artefactual dans son produit Archivematica. Un _fork_ de cet outil a été fait pour l'adapter au profil BnF : [METS Viewer](https://github.com/tledoux/spar-mets-viewer).
 ### Fichiers METS d'OLR
-L'outil [Structify](http://dbis-halvar.uibk.ac.at/dokuwiki/doku.php?id=main:structify), développé par l'université d'Innsbruck et utilisé par Europeana dans le cadre du projet Europeana Newspapers, permet de réaliser la correction des contenus identifiés par OLR, d'y rajouter des métadonnées et d'exporter le résultat au format METS. La plateforme de transcription et d'annotation [Transkribus](https://transkribus.eu/Transkribus/) permet également d'importer et d'exporter des documents METS.
+L'outil [Structify](http://dbis-halvar.uibk.ac.at/dokuwiki/doku.php?id=main:structify), développé par l'université d'Innsbruck et utilisé par Europeana dans le cadre du projet Europeana Newspapers, permet de réaliser la correction des contenus identifiés par OLR, d'y ajouter des métadonnées et d'exporter le résultat au format METS. La plateforme de transcription et d'annotation [Transkribus](https://transkribus.eu/Transkribus/) permet également d'importer et d'exporter des documents METS.
 ### Caractérisation
 La caractérisation de METS, comme celle des autres formats XML, est réalisée par [le module XML de l'outil `Jhove`](https://jhove.openpreservation.org/modules/xml/). L'option `withTextMD` permet de produire une sortie au format textMD.
 ### Validation
