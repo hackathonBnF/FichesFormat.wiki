@@ -32,7 +32,7 @@ Via des éléments `<mptr>` (_METS pointer_), des fichiers METS peuvent égaleme
 
 Le format METS pouvant référencer de nombreux contenus externes (CPO-AUT), il est nécessaire de veiller à la pérennité des liens et à la préservation de ces contenus. La solution la plus couramment adoptée est d'empaqueter dans un fichier conteneur le fichier METS et ses contenus référencés.
 ## Organisme de maintenance et documentation de référence
-Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la _Library of Congress_.
+Le format METS est maintenu par un groupe international d'experts, le _METS Editorial Board_. Son [site web](http://www.loc.gov/standards/mets/mets-home.html) et tous les contenus liés à METS sont hébergés par la Bibliothèque du Congrès.
 
 La documentation de référence du format METS est constituée par le [_METS Primer_ (manuel)](http://www.loc.gov/standards/mets/METSPrimer.pdf), basé sur la version 1.6. Une [introduction en français aux principales caractéristiques du format](http://www.loc.gov/standards/mets/METSOverview.v2_fr.html) est également disponible.
 
