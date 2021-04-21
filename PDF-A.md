@@ -13,9 +13,9 @@ Pour une vue d'ensemble du format et de ses usages, on pourra consulter le docum
 La série de formats PDF/A est très largement utilisée et recommandée par de nombreuses organisations officielles et institutions de conservation aux États-Unis et en Europe. Les implémentations par des outils très largement répandus tels Microsoft Office, LibreOffice ou InDesign contribuent à la diffusion du format auprès du grand public.
 
 ## Relations à d'autres formats
-PDF/A est directement basé sur le format [PDF](PDF). Il hérite de ce fait des complexités et ambiguïtés du format PDF, bien que celles-ci aient été limitées dans la version 2.0 de PDF, dont dérive PDF/A-4.
+PDF/A est une stricte restriction du format [PDF](PDF). Il hérite de ce fait des complexités et ambiguïtés du format PDF, bien que celles-ci aient été limitées dans la version 2.0 de PDF, dont dérive PDF/A-4.
 
-Bien que non directement lié, le format PDF/UA-1 (pour _Universal Accessibility_), normalisé comme [ISO 14289-1:2014](https://www.iso.org/fr/standard/64599.html), impose et précise l'usage des balises PDF (« tags ») qui encodent la structure sémantique du PDF. De ce fait, la conformité à ce standard est recommandée par Adobe aux créateurs de PDF/A de variante « a ».
+Bien que non directement lié, le format PDF/UA-1 (pour _Universal Accessibility_), normalisé comme [ISO 14289-1:2014](https://www.iso.org/fr/standard/64599.html), impose et précise l'usage des balises PDF (_tags_) qui encodent la structure sémantique du PDF. De ce fait, la conformité à ce standard est recommandée par Adobe aux créateurs de PDF/A de variante « a ».
 
 ## Versions
 
@@ -29,24 +29,24 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 ## Contenu
 Les principales restrictions introduites par PDF/A sont les suivantes.
 * Il ne peut contenir que du texte ou des images à condition qu'elles ne soient pas compressées avec l'algorithme LZW.
-* Les formats audiovisuels ainsi que les interactions (Javascript, ...) sont par conséquent interdits.
+* Les formats audiovisuels ainsi que les interactions (Javascript, etc.) sont par conséquent interdits.
 * Les polices doivent être incluses dans le fichier (on relève de ce fait des risques potentiels si les polices en question sont protégées par le droit d'auteur).
 * L'inclusion des profils colorimétriques des images (généralement sous forme de profil ICC ou de spécification CIE Lab) et la présence de métadonnées au format XMP sont obligatoires.
 * Le chiffrement est interdit.
 
 Les contenus et fonctionnalités suivants sont introduits dans la version PDF/A-2 (ils étaient interdits dans la version PDF/A-1) :
-- format d'image JPEG 2000 (introduit en PDF 1.5),
-- gestion de la transparence,
-- introduction de spécifications sur la signature électronique (déjà possible pour PDF 1.4 et donc PDF/A-1, mais sans précision sur sa forme) selon le format [PAdES](https://fr.wikipedia.org/wiki/PAdES),
+- format d'image JPEG 2000 (introduit en PDF 1.5) ;
+- gestion de la transparence ;
+- introduction de spécifications sur la signature électronique (déjà possible pour PDF 1.4 et donc PDF/A-1, mais sans précision sur sa forme) selon le format [PAdES](https://fr.wikipedia.org/wiki/PAdES) ;
 - possibilité d'inclure des fichiers PDF/A-1 ou PDF/A-2, pour permettre la création d'un unique fichier PDF/A-2 issu de plusieurs d'entre eux.
 
 Apport de la version PDF/A-3 :
-- possibilité d'inclure n'importe quel fichier associé au document ou à une de ses pages, à condition de fournir un type MIME et la relation entre le contenu associé et le contenu principal basée sur une liste fermée (« source », « data », « alternative », « supplement », « unspecified »). Les logiciels de lecture de PDF/A ne sont tenus que de permettre l'extraction du contenu attaché. L'objectif initial était de pouvoir ajouter le fichier d'origine, avant migration vers PDF/A, mais, cette liberté ayant été employée à des usages divers, elle est aujourd'hui considérée comme faisant porter un risque de préservation supplémentaire. Elle est donc généralement déconseillée par les spécialistes de la préservation numérique.
+- possibilité d'inclure n'importe quel fichier associé au document ou à une de ses pages, à condition de fournir un type MIME et la relation entre le contenu associé et le contenu principal selon une liste fermée (_source_, _data_, _alternative_, _supplement_, _unspecified_). Les logiciels de lecture de PDF/A ne sont tenus que de permettre l'extraction du contenu attaché. L'objectif initial était de pouvoir ajouter le fichier d'origine, avant migration vers PDF/A, mais, cette liberté ayant été employée à des usages divers, elle est aujourd'hui considérée comme faisant porter un risque de préservation supplémentaire. Elle est donc généralement déconseillée par les spécialistes de la préservation numérique.
 
 Du fait du caractère restrictif du PDF/A, le choix de la version à utiliser est directement lié au contenu que l'on cherche à porter ; les versions successives de PDF/A ne remplacent en aucune façon leur prédécesseur.
 
 ## Organisme de maintenance et documents de référence
-Les formats PDF/A sont maintenus par Adobe et normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_
+Les formats PDF/A sont maintenus par Adobe et normalisés par l'ISO, voir le paragraphe _[Versions](#Versions)_.
 
 [Requête sur les variantes du format et leur norme ISO associée](https://w.wiki/LtE) sur Wikidata.
 
@@ -63,7 +63,7 @@ PRONOM | | [fmt/354](https://www.nationalarchives.gov.uk/pronom/fmt/354) (b)<br/
 Les variantes sont les suivantes :
 - « b », pour « basic », correspond aux exigences minimales pour la restitution à long terme de l'apparence visuelle de la mise en page.
 - « u », pour « unicode », ajoute à la variante « b » l'exigence de disposer pour tout le texte d'un équivalent en Unicode pour permettre la recherche et l'extraction du texte.
-- « a », pour « accessible », ajoute des exigences sémantiques - « tags » - pour documenter, comme dans un format de balisage, la nature des contenus (titres, tableaux, listes, etc.), leur organisation logique au sein du document, décrit comme une structure arborescente, et son ordre de lecture, notamment en vue de favoriser l'accessibilité.
+- « a », pour « accessible », ajoute des exigences sémantiques (_tags_) pour documenter, comme dans un format de balisage, la nature des contenus (titres, tableaux, listes, etc.), leur organisation logique au sein du document, décrit comme une structure arborescente, et son ordre de lecture, notamment en vue de favoriser l'accessibilité.
 
 ## Caractéristiques techniques
 
@@ -73,7 +73,7 @@ Certaines **dépendances externes** (CPO-AUT) peuvent malgré tout exister dans 
 
 ## Métadonnées internes
 
-La présence de métadonnées internes au format [XMP](XMP), basé sur le formalisme [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework), est obligatoire.
+La présence de métadonnées internes au format [XMP](XMP), reposant sur le formalisme [RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework), est obligatoire.
 
 Outre les centaines de propriétés définies par XMP, ce format est extensible à des métadonnées déterminées par l'utilisateur, mais PDF/A impose, dans ce cas, que ces propriétés soient documentées par l'inclusion d'un schéma d'extension (_XMP Extension Schema Description_).
 
