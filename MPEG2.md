@@ -15,7 +15,7 @@ Le format du flux vidéo est parfois également nommé « H.262 », identifian
 
 MPEG-2 a largement été utilisé comme format de signaux de télévision numérique transmis par ondes hertziennes, câble et satellite. Il spécifie également le format des films et programmes distribués sur DVD et d'autres disques optiques.
 
-À titre d'exemple, la _Library of Congress_ a utilisé ce format pour la numérisation de ses cassettes VHS.
+À titre d'exemple, la Bibliothèque du Congrès a utilisé ce format pour la numérisation de ses cassettes VHS.
 
 ## Relations à d’autres formats
 Le codec vidéo MPEG-2/H.262 est très similaire à celui défini dans la norme MPEG-1 partie 2. Il lui ajoute néanmoins la gestion du [mode entrelacé](https://fr.wikipedia.org/wiki/Entrelacement_(vid%C3%A9o)). Il est suivi par le codec [H.264](H264) qui est adapté à un plus grand nombre d'usages, dont la transmission réseau de vidéo HD. On notera que le codec H.263 ne répond pas aux mêmes besoins que les précédents car il a pour usage principal la visioconférence.
