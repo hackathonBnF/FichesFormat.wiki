@@ -5,7 +5,7 @@ Le format MOV ou _QuickTime File Format_ est un format conteneur pour des conten
 
 Apple a utilisé l'intitulé « Quicktime Movie » pour désigner l'usage de ce conteneur pour embarquer des images animées, d'où l'extension majoritaire `.mov`, bien que l'on trouve également des fichiers qui portent l'extension `.qt`.
 
-Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, texte (en particulier, pour les sous-titres), timecode.
+Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, texte (en particulier, pour les sous-titres), _timecode_.
 
 ## Sociabilité
 
@@ -36,8 +36,8 @@ Le format MOV gère les _timecodes_ dans un atome spécifique typé `tmcd`.
 ### Usages obsolètes
 
 Le format conteneur MOV a été employé dans des usages divers, aujourd'hui (mars 2021) abandonnés :
-* pour un flux audio seul au format [AAC](AAC), protégé par DRM, par le logiciel Apple iTunes avec l'extension .m4p,
-* pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions `.qti`, voire `.qtif` ou `.qif` (les produits Apple en ont désormais abandonné le support),
+* pour un flux audio seul au format [AAC](AAC), protégé par DRM, par le logiciel Apple iTunes avec l'extension .m4p ;
+* pour des images fixes sous le nom [QTIF](http://fileformats.archiveteam.org/wiki/QTIF) et les extensions `.qti`, voire `.qtif` ou `.qif` (les produits Apple en ont désormais abandonné le support) ;
 * à partir de 1995 pour des images virtuelles à 360°, sous le nom « QTVR » (_Quicktime Virtual Reality_).
 
 ## Organisme de maintenance et documentation de référence
