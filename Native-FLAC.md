@@ -3,7 +3,7 @@
 ## Description
 Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_). Ce format est ouvert, documenté (CPO-DOC) et libre de droits (CPO-LIB).
 
-Il s’agit d’un format adapté à une diffusion de type _streaming_ qui est donc résilient aux altérations grâce à une structure en blocs (CPO-ROB). Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
+Il s’agit d’un format adapté à une diffusion en _streaming_, donc résilient aux altérations grâce à une structure en blocs (CPO-ROB). Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
 ## Sociabilité
 Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date après laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 ## Contenu
