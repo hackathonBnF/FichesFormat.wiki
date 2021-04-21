@@ -73,7 +73,7 @@ MPEG-2 n'a en revanche pas spécifié de formalisme pour des métadonnées descr
 
 ## Outils connus par la BnF
 
-Un outil de manipulation et de transcodage est [`ffmpeg`](https://ffmpeg.org).
+Pour la manipulation et le transcodage, la BnF utilise l’outil [`ffmpeg`](https://ffmpeg.org).
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
