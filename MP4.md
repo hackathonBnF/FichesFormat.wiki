@@ -7,9 +7,9 @@ Le format de fichier MP4 connu sous le nom de « version 1 » a été publié 
 En 2003, la première version du format de fichier MP4 a été révisée et remplacée par le format de fichier MPEG-4 Partie 14 : Format de fichier MP4 ([ISO/IEC 14496-14:2003](https://www.iso.org/fr/standard/38538.html)), communément appelé format de fichier MPEG-4 « version 2 ».
 Le format de fichier MP4 a été généralisé dans le format _ISO Base Media File_ ([ISO/IEC 14496-12:2004](https://www.iso.org/fr/standard/38539.html) ou [ISO/IEC 15444-12:2004](https://www.iso.org/fr/standard/38612.html)), qui définit une structure générale pour les fichiers médias.
 
-Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement basé sur le format de fichier [MOV](MOV). La structure de MPEG-4 Partie 14 est très proche de celle du format de fichier MOV, mais impose en outre la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
+Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IEC 14496-12 est directement fondé sur le format de fichier [MOV](MOV). La structure de MPEG-4 Partie 14 est très proche de celle du format de fichier MOV, mais impose en outre la prise en charge des descripteurs d'objets initiaux (IOD) et d'autres caractéristiques MPEG.
 
-Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, images texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le _streaming_ en ligne.
+Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, image, texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le _streaming_ en ligne.
 
 L’extension de fichier officielle est **.mp4**. D'autres extensions de fichiers sont également utilisées, telles que .m4v, .m4p, .m4b, .m4e, .m4r ou .m4a, pour signifier qu'un seul type de données est embarqué.
 
@@ -24,9 +24,9 @@ Enfin, son caractère multi-plateforme lui assure un support généralisé tant 
 Directement inspiré du format [MOV](MOV) d'Apple, qui a permis l'élaboration de la norme _ISO Base Media File Format_ (ISO MPEG-4 Part 12), le MP4 en est une extension, normalisé sous la dénomination MPEG-4 Part 14.
 
 En tant que format conteneur pour les contenus multimédia, il peut embarquer un grand nombre de codecs audio et vidéo mais aussi textuels (pour les sous-titres). On peut citer notamment :
-- vidéo : H.265, [H.264](H264) ou MPEG-4 Part 2
-- son: : [AAC](AAC), MPEG-4 Part 3 ou [MP3](MP3)
-- sous-titres : [MPEG-4 Timed Text](https://fr.wikipedia.org/wiki/MPEG-4_Partie_17)
+- vidéo : H.265, [H.264](H264) ou MPEG-4 Part 2 ;
+- son : [AAC](AAC), MPEG-4 Part 3 ou [MP3](MP3) ;
+- sous-titres : [MPEG-4 Timed Text](https://fr.wikipedia.org/wiki/MPEG-4_Partie_17).
 ## Versions
 
 Formellement, il existe deux versions du format.
@@ -43,14 +43,14 @@ Les différents types de boîte doivent être référencés dans le registre off
 
 ## Organisme de maintenance et documentation de référence
 
-Développé par le Motion Picture Experts Group (MPEG) en tant que groupe de travail ISO/IEC JTC-1 (JTC1/SC29/WG11), le standard est porté par l'ISO.
+Développé par le _Motion Picture Experts Group_ (MPEG) en tant que groupe de travail ISO/IEC JTC-1 (JTC1/SC29/WG11), le standard est porté par l'ISO.
 
 1e date|Date actuelle|Version|Norme|Description
 ---------|----|-------|-----|-----------
 2001|2010|MP4 file format version 1|ISO/IEC [14496-1:2010](https://www.iso.org/standard/55688.html)|MPEG-4 Part 1 (Systems), First edition
 2003|2020|MP4 file format version 2|ISO/IEC [14496-14:2020](https://www.iso.org/standard/79110.html)|MPEG-4 Part 14 (MP4 file format), Second edition 
 
-Un résumé conséquent de chaque partie de la norme MPEG-4 est disponible sur le site https://mpeg.chiariglione.org/standards/mpeg-4.
+Un [résumé conséquent de chaque partie de la norme MPEG-4](https://mpeg.chiariglione.org/standards/mpeg-4) est disponible sur l'ancien site officiel du _Moving Picture Experts Group_.
 ## Identifiants
 
 |  Registre   |   Identifiant    |
@@ -67,7 +67,7 @@ Il est aisément extensible par l'utilisation de boîtes de type nouveau ou de t
 
 Le concept de boîte étant très générique, il est possible de gérer un très grand nombre de types de contenu et d'usage. Par exemple, l'ajout de boîtes de type `hint` autorise un usage en flux (_streaming_) des données.
 
-Des **mesures techniques de protection** (CPO-PRO) peuvent être incluses en chiffrant les flux de données. Ce chiffrement est indiqué en utilisant des types de boîtes différentes (par exemple, `encv` pour les données video ou `enca` pour l'audio) et en spécifiant les méthodes en utilisant le standard IPMP (_Intellectual Property Management and Protection_).
+Des **mesures techniques de protection** (CPO-PRO) peuvent être incluses en chiffrant les flux de données. Ce chiffrement est indiqué en utilisant des types de boîtes différents (par exemple, `encv` pour les données video ou `enca` pour l'audio) et en spécifiant les méthodes en utilisant le standard IPMP (_Intellectual Property Management and Protection_).
 La résilience à l'erreur est facilitée par la séparation entre métadonnées et données. Elle est néanmoins très dépendante du protocole de transport ainsi que des codecs sous-jacents.
 
 Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers MP4 qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
