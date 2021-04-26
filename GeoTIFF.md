@@ -1,0 +1,44 @@
+# GeoTIFF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+
+_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
+
+## Description
+GeoTIFF est un format standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier [TIFF](TIFF) 6.0 conforme.
+
+## Sociabilité
+Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+## Relations à d’autres formats
+Le format est une restriction du format [TIFF](TIFF) 6.0.
+## Versions
+
+_Baseline GeoTIFF 1.0_
+
+## Contenu 
+
+GeoTIFF utilise uniquement six _tags_ TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml).
+
+## Organisme de maintenance et documentation de référence
+Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
+## Identifiants
+On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
+
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
+|   Bibliothèque du Congrès  |    [fdd000279](https://www.loc.gov/preservation/digital/formats/fdd/fdd000279.shtml)   |
+| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
+| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+## Caractéristiques techniques
+On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+
+La bibliothèque logicielle GDAL citée plus bas publie [un corpus d'exemples de fichiers GeoTIFF](https://download.osgeo.org/geotiff/samples/).
+
+## Outils connus par la BnF
+
+* Caractérisation ;
+* **Validation** : le [module TIFF de JHOVE](https://jhove.openpreservation.org/modules/tiff/) reconnaît la présence des tags GeoTIFF et l'identifie comme un profil de TIFF.
+* **Édition** : l'édition et la production de fichiers GeoTIFF est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque _open source_ [GDAL](https://gdal.org/) gère l'ensemble des formats matriciels ou vectoriels géographiques, dont GeoTIFF. Enfin, [à partir de sa version 2.10.24, nommée « version cartographe »](https://linuxfr.org/news/gimp-2-10-24-version-cartographe), le logiciel libre GIMP est capable d'importer les tags TIFF spécifiés par GeoTIFF.
+
+On mentionnera  si l'une des versions de l'outil est préférable à une autre.
+## Usage ou présence dans les collections de la BnF
+Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
