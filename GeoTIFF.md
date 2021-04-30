@@ -36,9 +36,9 @@ La bibliothèque logicielle GDAL citée plus bas publie [un corpus d'exemples de
 
 ## Outils connus par la BnF
 
-* Caractérisation ;
-* **Validation** : le [module TIFF de JHOVE](https://jhove.openpreservation.org/modules/tiff/) reconnaît la présence des tags GeoTIFF et l'identifie comme un profil de TIFF.
-* **Édition** : l'édition et la production de fichiers GeoTIFF est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque logicielle _open source_ [libgeotiff](https://github.com/OSGeo/libgeotiff), bâtie sur libtiff, permet de lire et d'écrire des tags GeoTIFF dans les fichiers TIFF. La bibliothèque _open source_ [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GeoTIFF. Enfin, [à partir de sa version 2.10.24, nommée « version cartographe »](https://linuxfr.org/news/gimp-2-10-24-version-cartographe), le logiciel libre GIMP est capable d'importer les tags TIFF spécifiés par GeoTIFF.
+* **Caractérisation** : le [module TIFF de JHOVE](https://jhove.openpreservation.org/modules/tiff/) liste l'ensemble des _tags_ GeoTIFF présents dans le fichier.
+* **Validation** : le [module TIFF de JHOVE](https://jhove.openpreservation.org/modules/tiff/) reconnaît la présence des _tags_ GeoTIFF et l'identifie comme un profil de TIFF. _Note : on relève des bogues lors de la validation de certains fichiers GeoTIFF avec les versions de JHOVE antérieures à 1.24._
+* **Édition** : l'édition et la production de fichiers GeoTIFF est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque logicielle _open source_ [libgeotiff](https://github.com/OSGeo/libgeotiff), bâtie sur libtiff, permet de lire et d'écrire des tags GeoTIFF dans les fichiers TIFF. La bibliothèque _open source_ [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GeoTIFF. Enfin, [à partir de sa version 2.10.24, nommée « version cartographe »](https://linuxfr.org/news/gimp-2-10-24-version-cartographe), le logiciel libre GIMP est capable d'importer les _tags_ TIFF spécifiés par GeoTIFF.
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
