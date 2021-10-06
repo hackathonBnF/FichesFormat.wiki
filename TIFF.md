@@ -15,6 +15,8 @@ Plusieurs variantes (extensions ou restrictions) du format TIFF ont été défin
 La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Contenu
 Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut donc accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
+
+Outre les images binarisées et en niveaux de gris, le format TIFF gère de multiples modèles de couleur : RGB et Palette dans sa version _baseline_ et, via des extensions décrites dans la spécification, les modèles CMJN, YCbCr et CIE L*a*b*, entre autres. Il arrive, notamment pour les besoins spécifiques des métiers de l'impression, que l'on rencontre des flux images avec des canaux supplémentaires, par exemple images 32 bits avec trois canaux RGB associés à un canal de transparence alpha, ou images  avec quatre canaux CMJN associés à un ou plusieurs canaux en [tons directs](https://fr.wikipedia.org/wiki/Ton_direct).
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
 
