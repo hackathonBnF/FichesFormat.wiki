@@ -11,14 +11,14 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 Le format est une restriction du format [TIFF](TIFF) 6.0.
 ## Versions
 
-_Baseline GeoTIFF 1.0_
+Sa version 1.0, publiée en 2000, est toujours celle en vigueur.
 
 ## Contenu 
 
 GeoTIFF utilise uniquement six _tags_ TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml).
 
 ## Organisme de maintenance et documentation de référence
-Le standard GeoTIFF dispose d'[un site officiel](https://trac.osgeo.org/geotiff).
+Le standard GeoTIFF dispose d'[un site officiel](https://trac.osgeo.org/geotiff). Sa spécification est [publiée](http://geotiff.maptools.org/spec/geotiffhome.html).
 
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
