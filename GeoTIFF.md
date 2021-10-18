@@ -18,7 +18,7 @@ Sa version 1.0, publiée en 2000, est toujours celle en vigueur.
 GeoTIFF utilise uniquement six _tags_ TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml).
 
 ## Organisme de maintenance et documentation de référence
-Le standard GeoTIFF dispose d'[un site officiel](https://trac.osgeo.org/geotiff). Sa spécification est [publiée](http://geotiff.maptools.org/spec/geotiffhome.html).
+Le standard GeoTIFF dispose d'[un site officiel](https://trac.osgeo.org/geotiff). Le format est maintenu par l'_Open Geospatial Consortium_ qui publie [sa spécification](http://docs.opengeospatial.org/is/19-008r4/19-008r4.html). _Quid de [ce document](http://geotiff.maptools.org/spec/geotiffhome.html) ?_
 
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
