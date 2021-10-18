@@ -1,12 +1,12 @@
 # GeoTIFF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
-
 ## Description
 GeoTIFF est un format standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier [TIFF](TIFF) 6.0 conforme.
 
+Développé au début des années 1990, sa version stabilisée date de 1995 (CPO-STA). Il tire parti du caractère ouvert et extensible du format TIFF sur lequel il est fondé.
+
 ## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+Le format GeoTIFF est utilisé pour partager des données cartographiques dans de nombreuses communautés liées aux études géospatiales et aux sciences de la Terre (CPO-OUT).
 ## Relations à d’autres formats
 Le format est une restriction du format [TIFF](TIFF) 6.0.
 ## Versions
@@ -16,6 +16,8 @@ Sa version 1.0, publiée en 2000, est toujours celle en vigueur.
 ## Contenu 
 
 GeoTIFF utilise uniquement six _tags_ TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml).
+
+Comme [TIFF](TIFF), GeoTIFF est extensible et peut donc contenir des extensions ou des IFD propriétaires. Cette pratique est néanmoins déconseillée par la spécification elle-même.
 
 ## Organisme de maintenance et documentation de référence
 Le standard GeoTIFF dispose d'[un site officiel](https://trac.osgeo.org/geotiff). Le format est maintenu par l'_Open Geospatial Consortium_ qui publie [sa spécification](http://docs.opengeospatial.org/is/19-008r4/19-008r4.html). _Quid de [ce document](http://geotiff.maptools.org/spec/geotiffhome.html) ?_
