@@ -20,7 +20,7 @@ Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code
 
 Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux LPCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
 
-Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur un ou deux canaux. À partir de Windows 2000, le format supporte le multi-canal.
+Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur un ou deux canaux. À partir de Windows 2000 et sa version _WAVE Format Extensible_, le format supporte le multi-canal (et en particulier la présence de deux « pistes » audio alternatives, l'une stéréo, l'autre _surround_).
 
 Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
 
