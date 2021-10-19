@@ -16,13 +16,13 @@ L'emploi du format WAVE a été conçu pour le système d'exploitation Windows e
 
 **Sony WAVE64** : le nom parfois utilisé de [« WAVE64 »](http://fileformats.archiveteam.org/wiki/Sony_Wave64) désigne une variante __propriétaire__ de WAVE développée par Sony.
 ## Contenu
-Le plus souvent, le format WAVE embarque des flux audio LPCM (_linear pulse-code modulation_) sans perte, mais il peut aussi contenir des flux audio compressés (avec perte) de type [MP3](MP3), [AC-3](https://fr.wikipedia.org/wiki/Dolby_Digital), [MQA](https://www.mqa.co.uk/), [ATRAC](https://fr.wikipedia.org/wiki/Adaptive_Transform_Acoustic_Coding) ou [ADPCM](https://fr.wikipedia.org/wiki/Adaptive_Differential_Pulse_Code_Modulation). L'utilisation d'un conteneur WAVE pour transporter un flux audio compressé est néanmoins déconseillée : outre que le conteneur n'est pas particulièrement adapté à cette utilisation, elle peut induire en erreur l'utilisateur sur la nature du flux contenu.
+Le plus souvent, le format WAVE embarque des flux audio PCM (_pulse-code modulation_) sans perte, mais il peut aussi contenir des flux audio compressés (avec perte) de type [MP3](MP3), [AC-3](https://fr.wikipedia.org/wiki/Dolby_Digital), [MQA](https://www.mqa.co.uk/), [ATRAC](https://fr.wikipedia.org/wiki/Adaptive_Transform_Acoustic_Coding) ou [ADPCM](https://fr.wikipedia.org/wiki/Adaptive_Differential_Pulse_Code_Modulation). L'utilisation d'un conteneur WAVE pour transporter un flux audio compressé est néanmoins déconseillée : outre que le conteneur n'est pas particulièrement adapté à cette utilisation, elle peut induire en erreur l'utilisateur sur la nature du flux contenu.
 
-Les données audio LPCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux LPCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
+Les données audio PCM ont une profondeur d’échantillonnage de 4 à 32 bits. Les caractéristiques du flux PCM les plus courantes sont 16 bits / 44,1 kHz (qualité CD) et 24 bits / 88,2, 96 ou 192 kHz (haute qualité).
 
 Jusqu'à Windows 2000, le format WAVE pouvait comprendre des données audio sur un ou deux canaux. À partir de Windows 2000 et sa version _WAVE Format Extensible_, le format supporte le multi-canal (et en particulier la présence de deux « pistes » audio alternatives, l'une stéréo, l'autre _surround_).
 
-Le format WAVE peut également embarquer des flux LPCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
+Le format WAVE peut également embarquer des flux PCM « très haute définition » avec une profondeur d'échantillonnage sur 24 bits et des fréquences d’échantillonnage de 352,8 kHz à 384 kHz. Ce type de flux audio, nommé DXD, est souvent utilisé dans les étapes intermédiaires de production de fichiers [DSD](DSD).
 
 Le format WAVE reposant sur RIFF, qui a une structure extensible, il peut être enrichi de _chunks_ comportant des données ou des métadonnées de nature très différente, éventuellement propriétaires. Ces données ne sont pas supportées par tous les lecteurs et outils de manipulation, mais elles ne compromettent généralement pas la lecture du flux audio.
 ## Organisme de maintenance et documentation de référence
@@ -37,14 +37,14 @@ La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpc
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q217570](https://www.wikidata.org/wiki/Q217570) pour le format de fichier RIFF/WAVE<br>[Q3241497](https://www.wikidata.org/wiki/Q3241497) pour le codec LPCM<br>[Q3928266](https://www.wikidata.org/wiki/Q3928266) pour le format de fichier WAVE RF64    |
-|   Bibliothèque du Congrès  |    [fdd000001](http://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml) pour le format de fichier RIFF/WAVE<br>[fdd000011](http://www.loc.gov/preservation/digital/formats/fdd/fdd000011.shtml) pour le codec LPCM  |
+| Wikidata   |     [Q217570](https://www.wikidata.org/wiki/Q217570) pour le format de fichier RIFF/WAVE<br>[Q3241497](https://www.wikidata.org/wiki/Q3241497) pour le codec PCM<br>[Q3928266](https://www.wikidata.org/wiki/Q3928266) pour le format de fichier WAVE RF64    |
+|   Bibliothèque du Congrès  |    [fdd000001](http://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml) pour le format de fichier RIFF/WAVE<br>[fdd000011](http://www.loc.gov/preservation/digital/formats/fdd/fdd000011.shtml) pour le codec PCM  |
 | PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)  pour le format RIFF/WAVE<br>[fmt/712](https://www.nationalarchives.gov.uk/PRONOM/fmt/712)  pour le format RF64   |
 | Just Solve the File Format Problem      |   [WAVE](http://fileformats.archiveteam.org/wiki/WAVE)     |
 ## Caractéristiques techniques
-Le flux audio LPCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
+Le flux audio PCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
 
-Le format WAVE contenant un flux non compressé LPCM est le format audio le plus simple (CPO-SIM), et un des plus stables (CPO-STA). Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes (CPO-ROB).
+Le format WAVE contenant un flux non compressé PCM est le format audio le plus simple (CPO-SIM), et un des plus stables (CPO-STA). Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes (CPO-ROB).
 ## Métadonnées internes
 Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
@@ -60,8 +60,8 @@ Plusieurs initiatives comme [_Lossless Audio Checker_](http://losslessaudiocheck
 ## Usage ou présence dans les collections de la BnF
 La migration de supports opérée par la BnF ou par des prestataires sur les CD audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAVE conservés par la BnF. D’autres fichiers de ce type peuvent aussi avoir été reçus en dépôt légal sous forme nativement dématérialisée.
 
-La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (LPCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAVE et stocké sur cartouches LTO.
+La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (PCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAVE et stocké sur cartouches LTO.
 
 Des fonds originaux de la BnF d’enregistrements musicaux, collectes, conférences et entretiens ont été enregistrés au format WAVE. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
 
-Depuis 2009, l’ensemble des fichiers audio de numérisation patrimoniale sont au format WAVE (LPCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAVE RF64. Pour des enregistrements devant conserver des informations de synchronisation par _timecode_, le format de fichier BWF a été retenu.
+Depuis 2009, l’ensemble des fichiers audio de numérisation patrimoniale sont au format WAVE (PCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAVE RF64. Pour des enregistrements devant conserver des informations de synchronisation par _timecode_, le format de fichier BWF a été retenu.
