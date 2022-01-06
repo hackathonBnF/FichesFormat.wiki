@@ -9,6 +9,8 @@ L'expression traditionnelle du format (IIM) tend à être progressivement rempla
 IPTC définit deux ensembles : [IPTC Core](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata#iptc-core-schema-1-2-specifications) et [IPTC Extended](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata#iptc-extension-schema-1-4-specifications).
 ## Documents de référence
 IPTC est maintenu par l'_International Press Telecommunications Council_. Son site officiel est [https://iptc.org/standards/photo-metadata/iptc-standard/](https://iptc.org/standards/photo-metadata/iptc-standard/).
+
+Un document non officiel de correspondance entre les éléments de métadonnées IPTC et le libellé utilisé par plusieurs logiciels est disponible sur le site [www.controlledvocabulary.com](http://www.controlledvocabulary.com/imagedatabases/iptc_core_mapped.pdf).
 ## Identifiants
 
 |  Registre   |   Identifiant    |
