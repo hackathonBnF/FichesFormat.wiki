@@ -18,5 +18,6 @@ Un document non officiel de correspondance entre les éléments de métadonnées
 | Wikidata   |     [Q776915](https://www.wikidata.org/wiki/Q776915)    |
 | Just Solve the File Format Problem   |     [IPTC](http://fileformats.archiveteam.org/wiki/IPTC)    |
 ## Caractéristiques techniques
+IPTC définit un ensemble d'éléments de métadonnées internes ; chacun d'entre eux définit pour sa valeur une longueur limitée en octets (la longueur maximale en nombre de caractères dépend donc du nome d'octets sur lesquels le codage de caractères choisi encode un caractère). IPTC définit une cardinalité (caractères obligatoire et répétable d'un élément de métadonnées) ; si l'élément peut avoir plusieurs valeurs, elles doivent être séparées par des virgules.
 ## Outils de visualisation et de production
 Les gratuiciels [**XnView**](https://www.xnview.com/fr/) et [IrfanView](https://www.irfanview.com/) permettent de lire et d'éditer les métadonnées IPTC IIM via une interface, ainsi que l'outil [ExifTool](https://exiftool.org/) en ligne de commande.
