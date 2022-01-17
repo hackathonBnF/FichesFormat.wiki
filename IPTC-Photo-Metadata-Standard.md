@@ -10,6 +10,8 @@ IPTC définit deux ensembles : [IPTC Core](https://www.iptc.org/std/photometadat
 ## Documents de référence
 IPTC est maintenu par l'_International Press Telecommunications Council_. Son site officiel est [https://iptc.org/standards/photo-metadata/iptc-standard/](https://iptc.org/standards/photo-metadata/iptc-standard/).
 
+La _Federal Agencies Digitization Guidelines Initiative (FADGI)_ [détermine le sous-ensemble de métadonnées IPTC (ou XMP) exigées et optionnelles attendu dans une image issue de la numérisation](http://www.digitizationguidelines.gov/guidelines/digitize-tiff.html).
+
 Un document non officiel de correspondance entre les éléments de métadonnées IPTC et le libellé utilisé par plusieurs logiciels est disponible sur le site [www.controlledvocabulary.com](http://www.controlledvocabulary.com/imagedatabases/iptc_core_mapped.pdf).
 ## Identifiants
 
