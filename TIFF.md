@@ -12,7 +12,9 @@ Plusieurs variantes (extensions ou restrictions) du format TIFF ont été défin
 * BigTIFF pour les images de plus de 4 Go ;
 * TIFF/EP (_TIFF/Electronic Photography_), format brut pour les photographies numériques.
 ## Versions
-La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes. Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
+La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depuis lors office de version de référence, bien que l'on puisse trouver des fichiers dans les versions précédentes - il arrive que des TIFF contenant des images non compressées soient créés en version 5.0. Les versions successives de TIFF étant toutes rétrocompatibles, un fichier TIFF d'une version antérieure à la version 6.0 est également conforme à la version 6.0.
+
+Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Contenu
 Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut donc accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
 
