@@ -1,7 +1,7 @@
 # DSD ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format DSD
+Le format DSD (Direct Stream Digital) est une marque et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SACD), certain Blu-ray audio et dans le monde de la production et de l'édition audio dématérialisée de très haute qualité.
 
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
 
