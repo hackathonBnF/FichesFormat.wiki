@@ -25,6 +25,7 @@ Fiches format
   * [MPEG 2/4 Audio (AAC)](AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Native FLAC](Native-FLAC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WAVE / WAVE RF64](WAVE_WAVE_RF64) ![Statut](https://img.shields.io/badge/-validée-success)
+  * [DSD] ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Image animée
   * [ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
   * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
