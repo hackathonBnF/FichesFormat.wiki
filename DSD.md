@@ -1,7 +1,13 @@
 # DSD ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format DSD (Direct Stream Digital) est une marque et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SACD), certain Blu-ray audio et dans le monde de la production et de l'édition audio dématérialisée de très haute qualité.
+Le DSD (Direct Stream Digital) est une marque, un codec et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SACD), certain Blu-ray audio et dans le monde de la production et de l'édition audio dématérialisée de très haute qualité.
+
+Le codec One-bit Delta Sigma (ou Sigma Delta) Audio Modulation DSD utilise la modulation par densité d'impulsions et le signal est stocké sous forme de données audio numériques en delta-sigma, une séquence de valeurs binaires uniques à des fréquences élevées.
+
+Le support d'édition est le Super Audio CD (SACD), développé par SONY et Philips est documenté dans le Scarlet Book de 1999. 
+Le format de fichier associé est les DSDIFF est utilisé dans le monde de la production musical.
+
 
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
 
@@ -28,10 +34,10 @@ Le format WAVE peut également embarquer des flux PCM « très haute définition
 
 Le format WAVE reposant sur RIFF, qui a une structure extensible, il peut être enrichi de _chunks_ comportant des données ou des métadonnées de nature très différente, éventuellement propriétaires. Ces données ne sont pas supportées par tous les lecteurs et outils de manipulation, mais elles ne compromettent généralement pas la lecture du flux audio.
 ## Organisme de maintenance et documentation de référence
-La documentation du format RIFF/WAVE est accessible via les documents suivants :
-* [_Multimedia Programming Interface and Data Specifications 1.0_](http://www.tactilemedia.com/info/MCI_Control_Info.html) (voir pages 56-65) ;
-* [_New Multimedia Data Types and Data Techniques_](https://web.archive.org/web/20060216051416/https://www.microsoft.com/whdc/device/audio/multichaud.mspx) (voir pages 12-22) ;
-* [_Multiple Channel Audio Data and WAVE Files_](http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html) ;
+La documentation du format DSDIFF est accessible via les documents suivants :
+* [_Direct Stream Digital Interchange File Format , DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
+* [_Direct Stream Digital Stream File , DSDSF - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
+* [_DSD Disc Format Specification , SACD - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSDDiscFormatSpecs.pdf) ;
 * Sur le WAVE RF64 : [_MBWF / RF64: An extended File Format for Audio_](http://archive.wikiwix.com/cache/?url=https%3A%2F%2Ftech.ebu.ch%2Fdocs%2Ftech%2Ftech3306-2009.pdf), spécification technique EBUTech 3306, Genève : EBU/UER, 2009 ;
 * Sur le WAVE RF64 : [_Long-form file format for the international exchange of audio programme materials with metadata_](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-1-201910-I!!PDF-E.pdf), recommandation ITU-R BS.2088, International Telecommunications Union, 2019.
 
@@ -39,10 +45,10 @@ La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpc
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q217570](https://www.wikidata.org/wiki/Q217570) pour le format de fichier RIFF/WAVE<br>[Q3241497](https://www.wikidata.org/wiki/Q3241497) pour le codec PCM<br>[Q3928266](https://www.wikidata.org/wiki/Q3928266) pour le format de fichier WAVE RF64    |
-|   Bibliothèque du Congrès  |    [fdd000001](http://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml) pour le format de fichier RIFF/WAVE<br>[fdd000011](http://www.loc.gov/preservation/digital/formats/fdd/fdd000011.shtml) pour le codec PCM  |
-| PRONOM        |   [fmt/6](https://www.nationalarchives.gov.uk/PRONOM/fmt/6)  pour le format RIFF/WAVE<br>[fmt/712](https://www.nationalarchives.gov.uk/PRONOM/fmt/712)  pour le format RF64   |
-| Just Solve the File Format Problem      |   [WAVE](http://fileformats.archiveteam.org/wiki/WAVE)     |
+| Wikidata   |     [Q1227499](https://www.wikidata.org/wiki/Q1227499) pour DSD   |
+|   Bibliothèque du Congrès  |    [fdd000245](https://www.loc.gov/preservation/digital/formats/fdd/fdd000245.shtml) pour le format de fichier DSDIFF<br>[fdd000230](https://www.loc.gov/preservation/digital/formats/fdd/fdd000230.shtml) pour le codec DSD  |
+| PRONOM        |    |
+| Just Solve the File Format Problem      |   [DSD](http://fileformats.archiveteam.org/wiki/DSD)     |
 ## Caractéristiques techniques
 Le flux audio PCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
 
