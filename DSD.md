@@ -1,12 +1,13 @@
 # DSD ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le DSD (Direct Stream Digital) est une marque, un codec et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SACD), certain Blu-ray audio et dans le monde de la production et de l'édition audio dématérialisée de très haute qualité.
+Le DSD (Direct Stream Digital) est une marque, un codec et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SACD), certain Blu-ray audio et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité.
 
-Le codec One-bit Delta Sigma (ou Sigma Delta) Audio Modulation DSD utilise la modulation par densité d'impulsions et le signal est stocké sous forme de données audio numériques en delta-sigma, une séquence de valeurs binaires uniques à des fréquences élevées.
+Le DSD utilise le codec One-bit Delta Sigma (ou Sigma Delta) Audio Modulation. La conversion du signal audio est basé sur le principe de modulation par densité d'impulsions (PDM) et le signal est stocké sous forme de données audio numériques en delta-sigma, une séquence de valeurs binaires uniques à des fréquences très élevées.
+Il existe plusieurs "qualités" des DSD. Le DSD64 est le plus ancien et est utilisé dans le SACD, puis est apparu le DSD128 ou double-rate DSD, le DSD256 ou quad-rate DSD, et le DSD512 ou octuple-rate DSD. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois et 512 fois la fréquence utilisé pour CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz et 22,4 MHz.
 
-Le support d'édition est le Super Audio CD (SACD), développé par SONY et Philips est documenté dans le Scarlet Book de 1999. 
-Le format de fichier associé est les DSDIFF est utilisé dans le monde de la production musical.
+Le premier support d'édition DSD stéréo et multicanal est le Super Audio CD (SACD) développé par SONY et PHILIPS et est documenté dans le Scarlet Book de 1999. 
+Le format de fichier associé est les DSDIFF (Direct Stream Digital Interchange File Format) et est utilisé dans le monde de la production musical. Le format DSD Stream File mis au point par SONY apparait en 2005 et est présent sur les SACD . Il est très similaire au précédant mais inclue différentes métadonnées comme par exemples les jaquettes et supporte la norme ID3v2.
 
 
 Le format WAVE (_Waveform Audio File Format_) dit également « WAV » en raison de son extension de fichier .wav est un format conteneur mis au point par Microsoft et IBM en 1991 afin de transporter des flux audio. Le format WAVE est construit conformément à la structure [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format), c'est pourquoi on parle aussi parfois de « RIFF/WAVE ».
@@ -38,8 +39,7 @@ La documentation du format DSDIFF est accessible via les documents suivants :
 * [_Direct Stream Digital Interchange File Format , DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
 * [_Direct Stream Digital Stream File , DSDSF - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
 * [_DSD Disc Format Specification , SACD - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSDDiscFormatSpecs.pdf) ;
-* Sur le WAVE RF64 : [_MBWF / RF64: An extended File Format for Audio_](http://archive.wikiwix.com/cache/?url=https%3A%2F%2Ftech.ebu.ch%2Fdocs%2Ftech%2Ftech3306-2009.pdf), spécification technique EBUTech 3306, Genève : EBU/UER, 2009 ;
-* Sur le WAVE RF64 : [_Long-form file format for the international exchange of audio programme materials with metadata_](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2088-1-201910-I!!PDF-E.pdf), recommandation ITU-R BS.2088, International Telecommunications Union, 2019.
+
 
 La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf) pour la préservation à long terme.
 ## Identifiants
