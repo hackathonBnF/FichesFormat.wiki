@@ -5,8 +5,6 @@ Le **DSD** (Direct Stream Digital) est une marque et un procédé de stockage de
 
 Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée modulation Sigma Delta (SDM) sur un bit à un fréquence très élevée. La conversion du signal audio est basé sur le principe de modulation par densité d'impulsions (PDM) et le signal est stocké sous forme de données audio numériques en delta-sigma, une séquence de valeurs binaires uniques à des fréquences très élevées.
 
-Il existe plusieurs "qualités" de DSD. Le DSD64 est le plus ancien et est utilisé dans le SACD, puis est apparu le DSD128 ou double-rate DSD, le DSD256 ou quad-rate DSD, le DSD512 ou octuple-rate DSD et le DSD1024. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisé pour CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45.158 MHz.
-
 Le premier support d'édition DSD stéréo et multicanal est le Super Audio CD (SA-CD) développé par SONY et PHILIPS et est documenté dans le Scarlet Book de 1999. 
 Le format conteneur de fichier d'enregistrement et d'échange est le **DSDIFF** (Direct Stream Digital Interchange File Format), son extension de fichier .dff et est utilisé dans le monde de la production musical. 
 Le format conteneur **DSD Stream File** mis au point par SONY apparait en 2005, son extension de fichier .dsf et est présent sur les SA-CD . Il est très similaire au précédant mais inclue différentes métadonnées comme par exemples les jaquettes et supporte la norme ID3v2.
@@ -26,7 +24,7 @@ L'emploi du format DSDIFF peut être fait sur des système d'exploitation Window
 
 Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs (« fs » signifiant Frequency Sampling et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur 1 bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
 
-Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SACD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisé pour CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45.158 MHz.
+Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SACD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisé pour CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
 
 Le DSD peut contenir des informations audio numériques non-compressées (DSD) ou compressées sans perte appelée Direct Stream Transfer (DST) et fournir de 1 à 6 canaux (multicanal).
@@ -35,6 +33,7 @@ Le DSD peut contenir des informations audio numériques non-compressées (DSD) o
 ## Organisme de maintenance et documentation de référence
 La documentation du format DSDIFF est accessible via les documents suivants :
 * [_Direct Stream Digital Interchange File Format , DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
+* [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
 * [_Direct Stream Digital Stream File , DSDSF - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
 * [_DSD Disc Format Specification , SACD - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSDDiscFormatSpecs.pdf) ;
 
