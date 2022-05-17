@@ -46,11 +46,10 @@ La documentation du format DSDIFF est accessible via les documents suivants :
 | Just Solve the File Format Problem      |   [DSD](http://fileformats.archiveteam.org/wiki/DSD)     |
 ## Caractéristiques techniques
 
-**A reprendre**
+Les fichiers DSDIFF sont d'une taille importante. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et ou l’objectif est de conservé un signal de très haute qualité et très peu manipulé.
+ 
+Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulable, en ce qui concerne des traitements audionumériques de postproduction. Ces opérations nécessitent le plus souvent une opération de conversion en LPCM aux formats DXD ou WAVE.
 
-Le flux audio PCM étant non compressé, les fichiers RIFF/WAVE sont d'une taille conséquente. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et où, pour des besoins d'édition audio par exemple, les processus de compression / décompression sont problématiques.
-
-Le format WAVE contenant un flux non compressé PCM est le format audio le plus simple (CPO-SIM), et un des plus stables (CPO-STA). Il est également assez robuste, la plupart des lecteurs étant capables de restituer un flux audio partiellement altéré. Néanmoins,  contrairement aux formats destinés à être diffusés en _streaming_ comme [MP3](MP3) et [FLAC](FLAC), il ne permet pas d'embarquer des empreintes numériques internes (CPO-ROB).
 ## Métadonnées internes
 
 **A reprendre**
