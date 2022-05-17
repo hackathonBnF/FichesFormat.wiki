@@ -27,7 +27,7 @@ Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréque
 Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SACD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
 
-Le DSD peut contenir des informations audio numériques non-compressées (DSD) ou compressées sans perte appelée Direct Stream Transfer (DST) et fournir de 1 à 6 canaux (signal multicanal).
+Le DSD peut contenir des informations audio numériques non-compressées (DSD) ou compressées sans perte appelée Direct Stream Transfer (DST) et fournir de 2 à 6 canaux (signal multicanal).
 
 
 ## Organisme de maintenance et documentation de référence
