@@ -27,7 +27,7 @@ Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréque
 Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SACD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
 
-Le DSD peut contenir des informations audio numériques non-compressées (DSD) ou compressées sans perte appelée Direct Stream Transfer (DST) et fournir de 2 à 6 canaux (signal multicanal).
+Le DSD peut contenir des informations audio numériques non-compressées (DSD) ou compressées sans perte appelée Direct Stream Transfer (DST) et fournir de 2 à 6 canaux (stéréo et/ou signal multicanal).
 
 
 ## Organisme de maintenance et documentation de référence
@@ -52,27 +52,15 @@ Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulab
 
 ## Métadonnées internes
 
-**A reprendre**
+Le format WAVE peut embarquer divers métadonnées internes selon le formalisme DSDIFF Version 1.5.
 
-Le format WAVE peut embarquer des métadonnées internes selon le formalisme [RIFF tags](https://exiftool.org/TagNames/RIFF.html).
 
-La _Federal Agencies Digitization Guidelines Initiative_ produit une [recommandation](http://www.digitizationguidelines.gov/audio-visual/documents/BWF_Embed_Guideline_v3_2021.pdf) visant à insérer des métadonnées minimales d'identification dans les fichiers WAVE issus d'une numérisation. Le sous-ensemble des RIFF tags défini par ces recommandations est éditable par l'outil [`BWF MetaEdit`](https://mediaarea.net/BWFMetaEdit). Cette recommandation, dans sa version 3 _draft_ au 22 avril 2021, présente des bonnes pratiques pour indiquer des points d'intérêt spécifiques (_cue points_) dans le flux audio, en utilisant les _chunks_ `cue ` et `adtl` (_associated data list_). Ces points peuvent être utilisés pour associer des métadonnées à une partie du flux ; ni la norme ni la recommandation ne limitent le type des métadonnées qui peuvent être ainsi insérées (techniques, comme une erreur de lecture du support original, ou descriptives, comme un changement d'orateur).
-
-Le format étant extensible, il arrive parfois que l'on trouve également des _chunks_ comportant des métadonnées internes aux formats ID3 ou XMP.
 ## Outils
-
-**A reprendre**
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
 ## Usage ou présence dans les collections de la BnF
 
-**A reprendre**
+En 2018, une opération exceptionnelle de numérisation de bandes « master » audio analogiques originales et de très grandes qualités ont conduit à l’utilisation du format DSD256. Dans le même temps, une conversion en  WAVE (PCM - 24 bits - 96 kHz) a été réalisée pour des besoins de consultation et de facilité de postproduction.
 
-La migration de supports opérée par la BnF ou par des prestataires sur les CD audio (pressés) et les CD-R reçus par dépôt légal est à l'origine d’un très grand nombre de fichiers WAVE conservés par la BnF. D’autres fichiers de ce type peuvent aussi avoir été reçus en dépôt légal sous forme nativement dématérialisée.
-
-La première campagne de numérisation du plan de sauvegarde de la BnF débuté en 1997 était conservée sur CD-R (Gold). L’ensemble de ces documents numérisés au format « CD » (PCM - 16 bits - 44,1 kHz) a été par la suite transféré au format WAVE et stocké sur cartouches LTO.
-
-Des fonds originaux de la BnF d’enregistrements musicaux, collectes, conférences et entretiens ont été enregistrés au format WAVE. Ils peuvent être issus de numérisation ou de recopie de supports numériques, comme par exemple de cassettes R-DAT.
-
-Depuis 2009, l’ensemble des fichiers audio de numérisation patrimoniale sont au format WAVE (PCM - 24 bits - 96 kHz). Pour des enregistrements de longue durée, les fichiers sont au format WAVE RF64. Pour des enregistrements devant conserver des informations de synchronisation par _timecode_, le format de fichier BWF a été retenu.
+Par ailleurs sont présents dans les collections des supports SA-CD édités et entrés par dépôt légal. Pour le moment, seul la couche « CD » a été recopiée (PCM - 16 bits - 44,1 kHz) et sauvegardée au format WAVE.
