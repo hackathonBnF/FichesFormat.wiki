@@ -1,4 +1,4 @@
-# DSDIFF (DSD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# DSD Interchange File Format ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 Le **DSD** (Direct Stream Digital) est une marque et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SA-CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité.
