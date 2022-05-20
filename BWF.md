@@ -17,7 +17,27 @@ On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et
 
 Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
-Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
+La documentation du format BWF est accessible via les documents suivants :
+* [_EBU Tech 3285, Specification of the Broadcast Wave Format (BWF) Version 2_](https://tech.ebu.ch/docs/tech/tech3285.pdf) ;
+* [_EBU Tech 3285s1-1997 BWF, Supplement 1 : MPEG audio_](https://tech.ebu.ch/docs/tech/tech3285s1.pdf) ;
+* [_EBU Tech 3285s2-2001 BWF, Supplement 2 : Capturing Report_](https://tech.ebu.ch/docs/tech/tech3285s2.pdf) ;
+* [_EBU Tech 3285s3-2001 BWF, Supplement 3 : Peak Envelope Chunk_](https://tech.ebu.ch/docs/tech/tech3285s3.pdf) ;
+* [_EBU Tech 3285s4-2003 BWF, Supplement 4 : For audio data in excess 4 Go - link Chunk_](https://tech.ebu.ch/docs/tech/tech3285s4.pdf) ;
+* [_EBU Tech 3285s5-2018 BWF, Supplement 5 : Storing and transferring metadata as XML - axml Chunk_](https://tech.ebu.ch/docs/tech/tech3285s5.pdf) ;
+* [_EBU Tech 3285s6-2009 BWF, Supplement 6 : Dolby Metadata, - dbmd chunk_](https://tech.ebu.ch/docs/tech/tech3285s6.pdf) ;
+* [_EBU Tech 3285s7-2009 BWF, Supplement 7 : ID references from each track in a BWF ADM - chna Chunk_](https://tech.ebu.ch/docs/tech/tech3285s7.pdf) ;
+* [_EBU Tech 3352 : THE CARRIAGE OF IDENTIFIERS IN THE BROADCAST WAVE FORMAT (BWF)_](https://tech.ebu.ch/docs/tech/tech3352.pdf) ;
+* [_EBU Tech 3306 RF64 : An extended file format for audio data_](https://tech.ebu.ch/docs/tech/tech3306.pdf) ;
+* [_EBU Tech 3364 : Audio Definition Model (ADM) metadata specification_](https://tech.ebu.ch/docs/tech/tech3364v2_0.pdf) ;
+
+Recommendations de l'EBU : 
+* [_R97-1999 : Exchange of sound programmes as BWF files on CD and DVD_](https://tech.ebu.ch/docs/r/r097.pdf) ;
+* [_R98-1999 : Format for the CodingHistory filed in BWF files_](https://tech.ebu.ch/docs/r/r098.pdf) ;
+* [_R085-2004 : Use of the Broadcast Wave Format for exchange of audio data_](https://tech.ebu.ch/docs/r/r085.pdf) ;
+* [_R111-2007 : Multichannel use of the BWF audio file format (MBWF)_](https://tech.ebu.ch/docs/r/r111.pdf) ;
+* [_R099-2011 : Unique Source Identifier (USID) for use in the field of the Broadcast Wave Format_](https://tech.ebu.ch/docs/r/r099.pdf) ;
+
+La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf) pour la préservation à long terme.
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
