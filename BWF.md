@@ -57,7 +57,9 @@ La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpc
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+
+Le chunk <chna> a pour objectif de lier chaque piste du fichier BWF avec ses métadonnées ADM (_Audio Definition Model_) associées et permet un accès plus rapide aux ID ADM. Les spécifications des métadonnées ADM sont définies dans la norme  [ITU-R BS 2076-2](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-2-201910-I!!PDF-E.pdf) de l'ITU.
+
 ## Outils connus par la BnF
 Le [module WAVE de l'outil JHOVE](http://jhove.openpreservation.org/modules/wave/) intègre dans son processus de validation des contrôles liés à la [spécification EBU de WAVE, versions 0 à 2](https://tech.ebu.ch/docs/tech/tech3285.pdf), mais ceux-ci se limitent à identifier la version de BWF.
 
