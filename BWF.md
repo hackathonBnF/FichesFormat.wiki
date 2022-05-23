@@ -13,7 +13,7 @@ Les fichiers RIFF sont constitués de blocs de base appelés "chunks". Un chunk 
 
 Pour le moment, seuls les fichiers PCM linéaires et les fichiers de code MPEG sont pris en charge par BWF.
 
-Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Go). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby ou toute donnée XML.
+Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Go). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby, les métadonnées ADM (_Audio Definition Model_) ou toute donnée XML.
 
 ## Relations à d’autres formats
 On précise ici
@@ -58,11 +58,28 @@ La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpc
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 
-Le chunk <chna> a pour objectif de lier chaque piste du fichier BWF avec ses métadonnées ADM (_Audio Definition Model_) associées et permet un accès plus rapide aux ID ADM. Les spécifications des métadonnées ADM sont définies dans la norme  [ITU-R BS 2076-2](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-2-201910-I!!PDF-E.pdf) de l'ITU.
+Dans la Vesion 2 du BWF, le chunk spécial d'extension « bext » peut contenir un nombre important de champs : _Description, Originator, OriginatorReference, OriginationDate, OriginationTime, TimeReferenceLow, TimeReferenceHigh, Version, SMPTE UMID (Unique Material Identifier), LoudnessValue, LoudnessRange, MaxTruePeakLevel, MaxMomentaryLoudness, MaxShortTermLoudness_.
+
+Dans le chunk « bext », le champ (_CodingHistory_)  contient des détails sur l'ensemble des éléments utilisés lors  du transfert d’un document.
+
+Dans le chunk « levl », contient des informations sur les niveaux de crête des signaux audio dans le fichier.
+
+Dans le chunk « axml », permet le stockage et le transfert de métadonnées au format XML 1.0 ou ultérieur.
+
+Dans le chunk « qlty », le champ (_Quality Report_) contient des informations décrivant tous les événements pertinents affectant la qualité du signal sonore enregistré.
+
+Dans le chunk « qlty », le champ (_Cue Sheet_) est une liste d'événements marqués d'un horodatage exact et d'une description plus poussée du signal sonore.
+
+Le chunk « chna » a pour objectif de lier chaque piste du fichier BWF avec ses métadonnées ADM (_Audio Definition Model_) associées et permet un accès plus rapide aux ID ADM. Les spécifications des métadonnées ADM sont définies dans la norme  [ITU-R BS 2076-2](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.2076-2-201910-I!!PDF-E.pdf) de l'ITU.
 
 ## Outils connus par la BnF
 Le [module WAVE de l'outil JHOVE](http://jhove.openpreservation.org/modules/wave/) intègre dans son processus de validation des contrôles liés à la [spécification EBU de WAVE, versions 0 à 2](https://tech.ebu.ch/docs/tech/tech3285.pdf), mais ceux-ci se limitent à identifier la version de BWF.
 
 L'outil BWFMetaEdit, développé par MediaArea, permet de visualiser et d'éditer [toutes les métadonnées internes RIFF/WAVE et BWF recommandées par la _Federal Agencies Digital Guidelines Initiative (FADGI)_ pour les métadonnées internes des fichiers BWF issus de la numérisation](http://www.digitizationguidelines.gov/guidelines/digitize-embedding.html).
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+Lors des dernières campagnes de transfert de cassette DAT, la BnF a utilisé le format BWF afin de récupérer dans un standard reconnu un certain nombre d’information documentaire et technique. Elle s’inspire des recommandations de la Federal Agencies Digitization Guidelines Initiative (FADGI) et définit les valeurs attendues pour les métadonnées spécifiques au format BWF, ainsi que quelques métadonnées définies par le standard RIFF pour le chunk « INFO ».
+
+Métadonnées internes attendues : Originator (nom du producteur), OriginatorReference (Identifiant préférentiel attribué par le producteur), OriginationDate (date de création du fichier), Version (version de BWF), CodingHistory (ensemble des éléments décrivant chaque opération importante réalisée sur le fichier), IARL (lieu d'archivage), INAM (titre au moment de la dématérialisation/numérisation) et ICOP (provenance si connue).
+Sont aussi attendue des informations de  MediaTimePoint (_timestamp_) et MediaDuration permettant la synchronisation de fichiers issus de transferts de DAT avec _timecode_.
+
+Des fichiers au format BWF sont présents dans les collections de la BnF. Ils proviennent généralement de de dons comprenant des enregistrements issus d’enregistreurs audio professionnels ou de pistes audio séparées liées à des documents vidéo.
