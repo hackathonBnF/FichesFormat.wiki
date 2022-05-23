@@ -3,9 +3,18 @@
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
-## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+
+Le format **BWF** (_Broadcast Wave Format_) a été mis au point par [l'EBU](https://www.ebu.ch/home) _Project Group P/DAPA (Digital Audio Production and Archiving_), en étroite collaboration avec l'industrie audio. Il vise à fournir un moyen d'échanger des programmes musicaux ou documents audionumériques entre différents environnements de radiodiffusion, et entre des équipements basés sur différentes plates-formes informatiques. Cela permet de s’affranchir des différences dans les formats de fichiers natifs ou propriétaires ; des différents systèmes d'exploitation des fabricants ; et du mauvais formalisme ou intégration des métadonnées présentes dans les fichiers audio.
+
+Le BWF est un format de fichier pour les données audio, compatible avec le modèle ISO-OSI pour l'échange d'informations.
+Le format Broadcast Wave Format est basé sur le format de fichier audio **WAVE** et spécifié dans le [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format) de Microsoft.
+
+Les fichiers RIFF sont constitués de blocs de base appelés "chunks". Un chunk est un bloc de données, contenant généralement un ou plusieurs types d'informations spécifiques. Chaque fichier BWF est composé d’un en-tête de fichier suivi d'un certain nombre de chunks dont certains sont obligatoires comme le chunk spécial d'extension <bext>  et d'autres sont facultatifs.
+
+Pour le moment, seuls les fichiers PCM linéaires et les fichiers de code MPEG sont pris en charge par BWF.
+
+Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Go). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby ou toute donnée XML.
+
 ## Relations à d’autres formats
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
