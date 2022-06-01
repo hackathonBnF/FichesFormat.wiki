@@ -1,11 +1,11 @@
 # DSD Interchange File Format ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le **DSD** (Direct Stream Digital) est une marque et un procédé de stockage des signaux audio numérique, inventé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SA-CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité.
+Cette fiche décrit à la fois le codec audio DSD (_Direct Stream Digital_) et le format de fichier DSD IFF (_DSD Interchange File Format_). Le **DSD** est une marque et un procédé de stockage numérique des signaux audio commercialisé par Philips et Sony en 1999. Il est utilisé sur les Super Audio CD (SA-CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité.
 
-Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée modulation Sigma Delta (SDM) sur un bit à un fréquence très élevée. La conversion du signal audio est basé sur le principe de modulation par densité d'impulsions (PDM) et le signal est stocké sous forme de données audio numériques en delta-sigma, une séquence de valeurs binaires uniques à des fréquences très élevées.
+Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée [modulation Sigma Delta (SDM)](https://www.thdstudio.com/Conversion-Delta-Sigma.htm) sur un bit à une fréquence très élevée.
 
-Le premier support d'édition DSD stéréo et multicanal est le Super Audio CD (SA-CD). Développé par SONY et PHILIPS et est documenté dans le Scarlet Book de 1999. 
+Le premier support d'édition DSD stéréo et multicanal est le Super Audio CD (SA-CD). Développé par Sony et Philips et est documenté dans le Scarlet Book de 1999. 
 Le format conteneur de fichier d'enregistrement et d'échange est le **DSDIFF** (Direct Stream Digital Interchange File Format), son extension de fichier .dff et est utilisé dans le monde de la production musical. 
 Le format conteneur **DSD Stream File** mis au point par SONY apparait en 2005, son extension de fichier .dsf et est présent sur les SA-CD . Il est très similaire au précédant mais inclue différentes métadonnées comme par exemples les jaquettes et supporte la norme ID3v2.
 
@@ -36,6 +36,9 @@ La documentation du format DSDIFF est accessible via les documents suivants :
 * [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
 * [_Direct Stream Digital Stream File , DSDSF - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
 * [_DSD Disc Format Specification , SACD - SONY_](https://dsd-guide.com/sites/default/files/white-papers/DSDDiscFormatSpecs.pdf) ;
+* [_Super Audio CD System Description, part 1: Physical Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP1phy_200%20contents/page/n3/mode/2up)
+* [_Super Audio CD System Description, part 2: Audio Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP2audio_200%20contents/)
+* [_Super Audio CD System Description, part 3: Copy-protection Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP3copy_210_content/)
 
 ## Identifiants
 |  Registre   |   Identifiant    |
