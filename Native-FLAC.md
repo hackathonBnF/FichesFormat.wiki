@@ -1,13 +1,13 @@
 
 # Native FLAC ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
-Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio LPCM (_linear pulse-code modulation_). Ce format est ouvert, documenté (CPO-DOC) et libre de droits (CPO-LIB).
+Cette fiche décrit à la fois le format de fichier « Native FLAC » (*Free Lossless Audio Codec*) et le codec audio FLAC permettant une compression sans perte d’un flux audio PCM (_pulse-code modulation_). Ce format est ouvert, documenté (CPO-DOC) et libre de droits (CPO-LIB).
 
 Il s’agit d’un format adapté à une diffusion en _streaming_, donc résilient aux altérations grâce à une structure en blocs (CPO-ROB). Chacun des blocs dispose d’une empreinte numérique embarquée de type [MD5](https://fr.wikipedia.org/wiki/MD5).
 ## Sociabilité
 Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date après laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 ## Contenu
-Il intègre le plus souvent des données audio LPCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 _surround_ pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
+Il intègre le plus souvent des données audio PCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 _surround_ pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
 
 Il peut également intégrer des flux audio d'autres codecs comme le [MQA](https://www.mqa.co.uk/), mais la BnF recommande que le flux audio soit encodé selon le codec FLAC.
 
@@ -25,7 +25,7 @@ La _British Library_ a réalisé une évaluation de ce format pour la préservat
 |   Bibliothèque du Congrès  |    [fdd000198](https://www.loc.gov/preservation/digital/formats/fdd/fdd000198.shtml) (version 1.1.2)   |
 | PRONOM        |   [fmt/279](https://www.nationalarchives.gov.uk/PRONOM/fmt/279) (version 1.2.1)     |
 ## Caractéristiques techniques
-La compression mise en œuvre par le codec FLAC permet de réduire de 30 à 70% la taille d'un flux LPCM. La réduction de taille est dépendante de la source : plus le signal est constitué d’ondes régulières (sons naturels), meilleure est la compression. Il s'agit d'une compression sans perte : si l'on encode un fichier WAVE en FLAC puis qu'on le décode à nouveau vers WAVE, le flux audio décodé est strictement équivalent (a la même empreinte numérique) que le fichier WAVE originel.
+La compression mise en œuvre par le codec FLAC permet de réduire de 30 à 70% la taille d'un flux PCM. La réduction de taille est dépendante de la source : plus le signal est constitué d’ondes régulières (sons naturels), meilleure est la compression. Il s'agit d'une compression sans perte : si l'on encode un fichier WAVE en FLAC puis qu'on le décode à nouveau vers WAVE, le flux audio décodé est strictement équivalent (a la même empreinte numérique) que le fichier WAVE originel.
 
 *Note : afin de conserver les métadonnées RIFF d'origine dans le fichier FLAC, on veillera à employer l'option `--keep-foreign-metadata` à l'encodage et au décodage.*
 ## Outils connus par la BnF
