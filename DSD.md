@@ -1,12 +1,14 @@
-# DSD Interchange File Format ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# DSD ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Cette fiche décrit à la fois le codec audio DSD (_Direct Stream Digital_) et le format de fichier DSD IFF (_DSD Interchange File Format_).
+Cette fiche décrit à la fois :
+* le codec audio DSD (_Direct Stream Digital_) ;
+* le format de fichier conteneur DSD IFF (_DSD Interchange File Format_) ;
+* le format de fichier conteneur DSF (_DSD Stream File_).
 
 Le **DSD** est une marque et un procédé de stockage numérique des signaux audio commercialisé par Philips et Sony en 1999. Il est utilisé sur les [Super Audio CD (SA-CD)](https://fr.wikipedia.org/wiki/Super_Audio_CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité. Développé par des entreprises privées, le format est propriétaire mais sa spécification est publiée par Philips. Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée [modulation Sigma Delta (SDM)](https://www.thdstudio.com/Conversion-Delta-Sigma.htm) sur un bit à une fréquence très élevée.
 
-Le format conteneur est nommé **DSDIFF** (_Direct Stream Digital Interchange File Format_) est utilisé dans le monde de la production musical. 
-Le format conteneur **DSD Stream File** mis au point par SONY apparait en 2005, son extension de fichier .dsf et est présent sur les SA-CD . Il est très similaire au précédant mais inclue différentes métadonnées comme par exemples les jaquettes et supporte la norme ID3v2.
+Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, extension : .dff), mis au point par Philips en 2000, est utilisé dans le monde de la production musicale. Le format conteneur **DSF** (_DSD Stream File_, extension : .dsf) mis au point par Sony apparaît en 2005 est très similaire au précédent mais est optimisé pour l'échange par _streaming_ et inclut des métadonnées au format ID3v2 permettant notamment d'embarquer des visuels.
 
 ## Sociabilité
 
@@ -18,6 +20,8 @@ L'emploi du format DSDIFF peut être fait sur des système d'exploitation Window
 
 ## Relations à d’autres formats
 Le DSD Interchange File Format est une spécialisation du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format).
+
+Le format de flux audio DSD dispose d'une compression sans perte permettant de réduire de 50 à 70% la taille du flux.
 
 Afin de permettre l'édition et le mastering, le signal DSD doit être temporairement converti en [DXD](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité.
 
@@ -35,7 +39,7 @@ Le DSD peut contenir des informations audio numériques non compressées (DSD) o
 
 ## Organisme de maintenance et documentation de référence
 La documentation du format DSDIFF est accessible via les documents suivants :
-* [_Direct Stream Digital Interchange File Format , DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
+* [_Direct Stream Digital Interchange File Format, DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
 * [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
 * [_DSF File Format Specification_, Sony, v. 1.01](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
 * [_Super Audio CD System Description, part 2: Audio Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP2audio_200%20contents/).
