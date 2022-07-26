@@ -25,7 +25,7 @@ Tous les visualiseurs n’étant pas à même de traiter correctement des fichie
 
 Si la BnF est amenée à convertir en JFIF des photographies numériques livrées dans d'autres formats, elle n'appliquera pas de compression en plus de celle directement issue de l'algorithme.
 
-L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment « Baseline » et « Progressive ». Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de niveaux (_scans_) de précision croissante, qui sont successivement chargés par le navigateur. Ce mode, quoique augmentant légèrement le poids de l'image, la rend plus résiliente car une altération sur un des _scans_ n'affecte pas les autres (*CPO-ROB*). Il est donc appréciable dans une perspective de préservation à long terme.
+L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment « Baseline » et « Progressive ». Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de niveaux (_scans_) de précision croissante, qui sont successivement chargés par le navigateur. Ce mode, quoique augmentant légèrement le poids de l'image, la rend plus résiliente car une altération sur un des _scans_ n'affecte pas les autres (**CPO-ROB**). Il est donc appréciable dans une perspective de préservation à long terme.
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
 ## Outils connus par la BnF
