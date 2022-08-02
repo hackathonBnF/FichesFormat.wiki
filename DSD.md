@@ -12,7 +12,7 @@ Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, ex
 
 ## Sociabilité
 
-Le premier support d'édition DSD stéréo et multicanal est le Super Audio CD (SA-CD).
+Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD est désormais également utilisé pour l'échange de son nativement dématérialisé.
 
 Le format DSDIFF est géré par les logiciels et matériels audiovisuels. Il est utilisé pour la production musicale et l’archivage du son, qu'il soit nativement numérique ou numérisé.
 
@@ -38,11 +38,12 @@ Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est u
 Le DSD peut contenir des informations audio numériques non compressées (DSD) ou compressées sans perte appelée _Direct Stream Transfer_ (DST) et fournir de 2 à 6 canaux (stéréo et/ou signal multicanal).
 
 ## Organisme de maintenance et documentation de référence
-La documentation du format DSDIFF est accessible via les documents suivants :
-* [_Direct Stream Digital Interchange File Format, DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
+La documentation de référence sur les formats utilisant DSD est accessible via les documents suivants :
+* Spécification du DSD IFF : [_Direct Stream Digital Interchange File Format, DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
+* Spécification du format conteneur générique IFF : [_"EA IFF 85" Standard for Interchange Format Files_](https://www.martinreddy.net/gfx/2d/IFF.txt) ;
 * [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
-* [_DSF File Format Specification_, Sony, v. 1.01](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
-* [_Super Audio CD System Description, part 2: Audio Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP2audio_200%20contents/).
+* Spécification du DSF : [_DSF File Format Specification_, Sony, v. 1.01](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
+* Spécification du DSD dans un SA-CD : [_Super Audio CD System Description, part 2: Audio Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP2audio_200%20contents/).
 
 ## Identifiants
 
