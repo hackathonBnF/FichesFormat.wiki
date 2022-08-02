@@ -38,7 +38,7 @@ Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est u
 Le DSD peut contenir des informations audio numériques non compressées (DSD) ou compressées sans perte appelée _Direct Stream Transfer_ (DST) et fournir de 2 à 6 canaux (stéréo et/ou signal multicanal).
 
 ## Organisme de maintenance et documentation de référence
-La documentation de référence sur les formats utilisant DSD est accessible via les documents suivants :
+La documentation de référence sur les formats utilisant DSD est maintenue par les entreprises Philips et Sony. La spécification IFF est disponible sur plusieurs sites de particuliers.
 * Spécification du DSD IFF : [_Direct Stream Digital Interchange File Format, DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
 * Spécification du format conteneur générique IFF : [_"EA IFF 85" Standard for Interchange Format Files_](https://www.martinreddy.net/gfx/2d/IFF.txt) ;
 * [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
