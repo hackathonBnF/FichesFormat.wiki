@@ -2,7 +2,7 @@
 
 ## Description
 Cette fiche décrit à la fois :
-* le codec audio DSD (_Direct Stream Digital_) ;
+* le format de flux audio DSD (_Direct Stream Digital_) et sa variante compressée, DST (_Direct Stream Transfer_) ;
 * le format de fichier conteneur DSD IFF (_DSD Interchange File Format_) ;
 * le format de fichier conteneur DSF (_DSD Stream File_).
 
@@ -21,8 +21,6 @@ L'emploi du format DSDIFF peut être fait sur des système d'exploitation Window
 ## Relations à d’autres formats
 Le DSD Interchange File Format est une spécialisation du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format).
 
-Le format de flux audio DSD dispose d'une compression sans perte permettant de réduire de 50 à 70% la taille du flux.
-
 Afin de permettre l'édition et le mastering, le signal DSD doit être temporairement converti en [DXD](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité.
 
 ## Versions
@@ -31,11 +29,13 @@ La version actuelle du format DSD est 1.5, stabilisée depuis 2004.
 
 ## Contenu
 
-Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs (« fs » signifiant Frequency Sampling et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur 1 bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
+Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs (« fs » signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur 1 bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
 
-Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SACD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec réciproquement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
+Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
-Le DSD peut contenir des informations audio numériques non compressées (DSD) ou compressées sans perte appelée _Direct Stream Transfer_ (DST) et fournir de 2 à 6 canaux (stéréo et/ou signal multicanal).
+Les conteneurs DSD IFF et DSF peuvent comporter de 2 à 6 canaux (stéréo et/ou signal multicanal).
+
+Le format de flux audio DSD est non compressé. Une variante compressée sans perte, décrite dans les mêmes spécifications que le DSD sous le nom [DST (_Direct Stream Transfer_)](https://fr.wikipedia.org/wiki/Direct_Stream_Digital#Technologie_de_compression_sans_pertes_:_le_DST), permet de réduire de 50 à 70% la taille du flux.
 
 ## Organisme de maintenance et documentation de référence
 La documentation de référence sur les formats utilisant DSD est maintenue par les entreprises Philips et Sony. La spécification IFF, développée initialement par _Electronic Arts_, est diffusée par différentes tierces personnes.
@@ -47,8 +47,6 @@ La documentation de référence sur les formats utilisant DSD est maintenue par 
 
 ## Identifiants
 
-Extension : .dff.
-
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q1227499](https://www.wikidata.org/wiki/Q1227499) pour DSD   |
@@ -57,7 +55,7 @@ Extension : .dff.
 | Just Solve the File Format Problem      |   [DSD](http://fileformats.archiveteam.org/wiki/DSD)     |
 ## Caractéristiques techniques
 
-Les fichiers DSDIFF sont d'une taille importante. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et ou l’objectif est de conserver un signal de très haute qualité et très peu manipulé. Une méthode de compression sans perte, [DST](https://fr.wikipedia.org/wiki/Direct_Stream_Digital#Technologie_de_compression_sans_pertes_:_le_DST), est utilisée afin de réduire par un facteur 2 ou 3 le poids du signal DSD.
+Les fichiers DSDIFF sont d'une taille importante. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et ou l’objectif est de conserver un signal de très haute qualité et très peu manipulé. 
 
 Le flux audio DSD compressé (DST) peut comprendre une empreinte CRC par _frame_.
  
