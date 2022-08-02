@@ -6,22 +6,22 @@ Cette fiche décrit à la fois :
 * le format de fichier conteneur DSD IFF (_DSD Interchange File Format_) ;
 * le format de fichier conteneur DSF (_DSD Stream File_).
 
-Le **DSD** est une marque et un procédé de stockage numérique des signaux audio commercialisé par Philips et Sony en 1999. Il est utilisé sur les [Super Audio CD (SA-CD)](https://fr.wikipedia.org/wiki/Super_Audio_CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité. Développé par des entreprises privées, le format est propriétaire mais sa spécification est publiée par Philips. Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée [modulation Sigma Delta (SDM)](https://www.thdstudio.com/Conversion-Delta-Sigma.htm) sur un bit à une fréquence très élevée.
+Le **DSD** est une marque et un procédé de stockage numérique des signaux audio commercialisé par Philips et Sony en 1999. Il est utilisé sur les [Super Audio CD (SA-CD)](https://fr.wikipedia.org/wiki/Super_Audio_CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité. Développé par des entreprises privées, le format est propriétaire mais sa spécification est publiée par Philips. Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée [modulation Sigma Delta (SDM)](https://www.thdstudio.com/Conversion-Delta-Sigma.htm) sur un bit à une fréquence très élevée. Concurrent du PCM 24 bits / 96 kHz, le DSD est jugé plus fidèle par les audiophiles.
 
 Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, extension : .dff), mis au point par Philips en 2000, est utilisé dans le monde de la production musicale. Le format conteneur **DSF** (_DSD Stream File_, extension : .dsf) mis au point par Sony apparaît en 2005 est très similaire au précédent mais est optimisé pour l'échange par _streaming_ et inclut des métadonnées au format ID3v2 permettant notamment d'embarquer des visuels.
 
 ## Sociabilité
 
-Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD est désormais également utilisé pour l'échange de son nativement dématérialisé.
+Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD était dans la décennie 2000 embarqué en DSD IFF exclusivement à l'étape de production. Il est désormais également utilisé pour l'échange de son nativement dématérialisé, souvent contenu dans un conteneur DSF. Malgré l'élargissement de ces usages, le format reste relativement spécialisé et est destiné aux professionnels ou aux audiophiles.
 
-Le format DSDIFF est géré par les logiciels et matériels audiovisuels. Il est utilisé pour la production musicale et l’archivage du son, qu'il soit nativement numérique ou numérisé.
+Le format DSD IFF est géré par les logiciels et matériels audiovisuels. Il est utilisé pour la production musicale et l’archivage du son, qu'il soit nativement numérique ou numérisé.
 
-L'emploi du format DSDIFF peut être fait sur des système d'exploitation Windows, Mac et Linux
+L'emploi du format DSD IFF peut être fait sur des système d'exploitation Windows, Mac et Linux. _Pas assez précis à mon avis._
 
 ## Relations à d’autres formats
 Le DSD Interchange File Format est une spécialisation du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format).
 
-Afin de permettre l'édition et le mastering, le signal DSD doit être temporairement converti en [DXD](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité.
+Afin de permettre l'édition et le mastering, le signal DSD doit être temporairement converti en [DXD (_Digital eXtreme Definition)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité.
 
 ## Versions
 
@@ -31,9 +31,9 @@ La version actuelle du format DSD est 1.5, stabilisée depuis 2004.
 
 Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs (« fs » signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur 1 bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
 
-Il existe plusieurs "qualités" de DSD. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
+La fréquence d'échantillonnage du DSD peut varier. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
-Les conteneurs DSD IFF et DSF peuvent comporter de 2 à 6 canaux (stéréo et/ou signal multicanal).
+Le conteneur DSD IFF est conçu pour embarquer 2, 5 ou 6 canaux (stéréo ou 5.1 le plus souvent).
 
 Le format de flux audio DSD est non compressé. Une variante compressée sans perte, décrite dans les mêmes spécifications que le DSD sous le nom [DST (_Direct Stream Transfer_)](https://fr.wikipedia.org/wiki/Direct_Stream_Digital#Technologie_de_compression_sans_pertes_:_le_DST), permet de réduire de 50 à 70% la taille du flux.
 
@@ -50,20 +50,22 @@ La documentation de référence sur les formats utilisant DSD est maintenue par 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q1227499](https://www.wikidata.org/wiki/Q1227499) pour DSD   |
-|   Bibliothèque du Congrès  |    [fdd000245](https://www.loc.gov/preservation/digital/formats/fdd/fdd000245.shtml) pour le format de fichier DSDIFF<br>[fdd000230](https://www.loc.gov/preservation/digital/formats/fdd/fdd000230.shtml) pour le codec DSD  |
+|   Bibliothèque du Congrès  |    [fdd000245](https://www.loc.gov/preservation/digital/formats/fdd/fdd000245.shtml) pour le format de fichier DSD IFF<br>[fdd000230](https://www.loc.gov/preservation/digital/formats/fdd/fdd000230.shtml) pour le format de flux audio DSD  |
 | PRONOM        |    |
 | Just Solve the File Format Problem      |   [DSD](http://fileformats.archiveteam.org/wiki/DSD)     |
 ## Caractéristiques techniques
 
-Les fichiers DSDIFF sont d'une taille importante. Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint et ou l’objectif est de conserver un signal de très haute qualité et très peu manipulé. 
+Les fichiers DSDIFF sont d'une taille importante (un contenu en DSD64 est environ dix fois plus lourd que le même contenu en PCM non compressé 16 bits / 44,1 kHz). Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint (**CPO-COM**) et ou l’objectif est de conserver un signal de très haute qualité et très peu manipulé. 
 
-Le flux audio DSD compressé (DST) peut comprendre une empreinte CRC par _frame_.
+Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulable, en ce qui concerne des traitements audionumériques de postproduction. Ces opérations nécessitent le plus souvent une opération de conversion en PCM dans des formats conteneurs DXD ou WAVE.
+
+Comme la plupart des formats destinés à être échangés, le flux audio DSD compressé (DST) comprend un mécanisme interne de contrôle d'intégrité sous la forme d'une empreinte CRC par _frame_ (**CPO-ROB**).
  
-Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulable, en ce qui concerne des traitements audionumériques de postproduction. Ces opérations nécessitent le plus souvent une opération de conversion en LPCM aux formats DXD ou WAVE.
+Comme tout format basé sur IFF, DSD IFF est limité à un poids de 4 Go. Pour contourner cette limite, les outils peuvent découper les contenus en plusieurs fichiers DSD IFF. Ces fichiers complémentaires sont repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc.
 
 ## Métadonnées internes
 
-Le format conteneur DSD IFF, comme tout format basé sur le standard IFF, peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DSD IFF comportant des métadonnées internes sont rares.
+Le format conteneur DSD IFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). En outre, comme tout format basé sur le standard IFF, peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DSD IFF comportant des métadonnées internes sont rares. En outre, la spécification DSD IFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DSD IFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft ».
 
 Le format conteneur DSF, en revanche, est conçu pour embarquer des métadonnées internes au format ID3v2.
 
