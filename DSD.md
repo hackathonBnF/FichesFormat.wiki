@@ -64,8 +64,9 @@ Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulab
 
 ## Métadonnées internes
 
-Le format WAVE peut embarquer divers métadonnées internes selon le formalisme DSDIFF Version 1.5.
+Le format conteneur DSD IFF, comme tout format basé sur le standard IFF, peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DSD IFF comportant des métadonnées internes sont rares.
 
+Le format conteneur DSF, en revanche, est conçu pour embarquer des métadonnées internes au format ID3v2.
 
 ## Outils
 
