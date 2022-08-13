@@ -4,7 +4,7 @@
 ZIP est un format de fichier conteneur générique permettant d'empaqueter et, éventuellement, de compresser **sans perte** un ensemble de fichiers. Le format utilise, dans la grande majorité des cas, la méthode de compression sans perte _Deflate_, méthode de compression simple et générique qui agit sur la redondance des données.
 
 ## Sociabilité
-L'utilisation du format ZIP est massive dans tous les secteurs. Les principaux systèmes d'exploitation gèrent désormais nativement le format.
+L'utilisation du format ZIP est massive dans tous les secteurs. Ce format a longtemps été majoritairement employé par les systèmes Windows, tandis que ceux fondés sur Unix (GNU/Linux et Ma OS) lui préféraient des paquets TAR compressés avec les algorithmes GZIP et BZIP2. Désormais, même ces derniers gèrent nativement le format ZIP.
 
 ## Relations à d’autres formats
 
