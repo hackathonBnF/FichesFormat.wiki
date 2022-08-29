@@ -8,7 +8,7 @@ Cette fiche décrit à la fois :
 
 Le **DSD** est une marque et un procédé de stockage numérique des signaux audio commercialisé par Philips et Sony à partir de 1999. Il est utilisé sur les [Super Audio CD (SA-CD)](https://fr.wikipedia.org/wiki/Super_Audio_CD) et dans le monde de la production, de l'archivage et de l'édition audio dématérialisée de très haute qualité. Développé par des entreprises privées, le format est propriétaire (**CPO-LIB**) mais sa spécification est publiée par Philips (**CPO-DOC**). Le DSD utilise la méthode d'encodage des signaux analogiques en signaux numériques appelée [modulation Sigma Delta (SDM)](https://www.thdstudio.com/Conversion-Delta-Sigma.htm) sur un bit à une fréquence très élevée. Concurrent du PCM 24 bits / 96 kHz, le DSD est jugé plus fidèle par les audiophiles.
 
-Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, extension : .dff), mis au point par Philips en 2000, est utilisé dans le monde de la production musicale. Le format conteneur **DSF** (_DSD Stream File_, extension : .dsf) mis au point par Sony apparaît en 2005 est très similaire au précédent mais est optimisé pour l'échange par _streaming_ et inclut des métadonnées au format ID3v2 permettant notamment d'embarquer des visuels.
+Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, extension : .dff), mis au point par Philips en 2000, est utilisé dans le monde de la production musicale. Le format conteneur **DSF** (_DSD Stream File_, extension : .dsf) mis au point par Sony apparaît en 2005. Il est très similaire au précédent mais est optimisé pour l'échange par _streaming_ et inclut des métadonnées au format ID3v2 permettant notamment d'embarquer des visuels.
 
 ## Sociabilité
 
