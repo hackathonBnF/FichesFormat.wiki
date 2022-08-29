@@ -75,7 +75,7 @@ Le chunk « chna » a pour objectif de lier chaque piste du fichier BWF avec ses
 ## Outils connus par la BnF
 Le [module WAVE de l'outil JHOVE](http://jhove.openpreservation.org/modules/wave/) intègre dans son processus de validation des contrôles liés à la [spécification EBU de WAVE, versions 0 à 2](https://tech.ebu.ch/docs/tech/tech3285.pdf), mais ceux-ci se limitent à identifier la version de BWF.
 
-L'outil BWFMetaEdit, développé par MediaArea, permet de visualiser et d'éditer [toutes les métadonnées internes RIFF/WAVE et BWF recommandées par la _Federal Agencies Digital Guidelines Initiative (FADGI)_ pour les métadonnées internes des fichiers BWF issus de la numérisation](http://www.digitizationguidelines.gov/guidelines/digitize-embedding.html).
+L'outil [BWF MetaEdit](https://mediaarea.net/BWFMetaEdit), développé par MediaArea, permet de visualiser et d'éditer [toutes les métadonnées internes RIFF/WAVE et BWF recommandées par la _Federal Agencies Digital Guidelines Initiative (FADGI)_ pour les métadonnées internes des fichiers BWF issus de la numérisation](http://www.digitizationguidelines.gov/guidelines/digitize-embedding.html).
 ## Usage ou présence dans les collections de la BnF
 Lors des dernières campagnes de transfert de cassette DAT, la BnF a utilisé le format BWF afin de récupérer dans un standard reconnu un certain nombre d’information documentaire et technique. Elle s’inspire des recommandations de la Federal Agencies Digitization Guidelines Initiative (FADGI) et définit les valeurs attendues pour les métadonnées spécifiques au format BWF, ainsi que quelques métadonnées définies par le standard RIFF pour le chunk « INFO ».
 
