@@ -1,4 +1,4 @@
-# DSD ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# DSD ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Cette fiche décrit à la fois :
@@ -77,4 +77,4 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 
 En 2018, une opération exceptionnelle de numérisation de bandes « master » audio analogiques originales et de très grande qualité ont conduit à l’utilisation du format DSD256. Dans le même temps, une conversion en WAVE (PCM - 24 bits - 96 kHz) a été réalisée pour des besoins de consultation et de facilité de postproduction.
 
-Par ailleurs sont présents dans les collections des supports SA-CD édités et entrés par dépôt légal. Pour le moment, seul la couche « CD » a été recopiée (PCM - 16 bits - 44,1 kHz) et sauvegardée au format WAVE.
+Par ailleurs sont présents dans les collections des supports SA-CD édités et entrés par dépôt légal. Pour le moment, seule la couche « CD » a été recopiée (PCM - 16 bits - 44,1 kHz) et sauvegardée au format WAVE.
