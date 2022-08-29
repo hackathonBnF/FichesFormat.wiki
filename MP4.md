@@ -68,7 +68,8 @@ Il est aisément extensible par l'utilisation de boîtes de type nouveau ou de t
 Le concept de boîte étant très générique, il est possible de gérer un très grand nombre de types de contenu et d'usage. Par exemple, l'ajout de boîtes de type `hint` autorise un usage en flux (_streaming_) des données.
 
 Des **mesures techniques de protection** (CPO-PRO) peuvent être incluses en chiffrant les flux de données. Ce chiffrement est indiqué en utilisant des types de boîtes différents (par exemple, `encv` pour les données video ou `enca` pour l'audio) et en spécifiant les méthodes en utilisant le standard IPMP (_Intellectual Property Management and Protection_).
-La résilience à l'erreur est facilitée par la séparation entre métadonnées et données. Elle est néanmoins très dépendante du protocole de transport ainsi que des codecs sous-jacents.
+
+La tolérance à l'erreur (**CPO-ROB**) est augmentée par la séparation entre métadonnées et données. Elle est néanmoins très dépendante du protocole de transport ainsi que des codecs utilisés.
 
 Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le ficher. Les fichiers MP4 qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
 
@@ -84,7 +85,7 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de et vers ce format.
 
 ## Usage ou présence dans les collections de la BnF
-Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec H.264. 
+Depuis quelques années la BnF numérise certains documents avec un conteneur MP4  et un codec [H.264](H264). 
 
 Par ailleurs, le MP4 est utilisé pour la diffusion sur Gallica.
 
