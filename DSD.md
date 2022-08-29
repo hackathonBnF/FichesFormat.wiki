@@ -21,7 +21,7 @@ L'emploi du format DFF peut être fait sur des système d'exploitation Windows, 
 ## Relations à d’autres formats
 Le DSD Interchange File Format est une spécialisation du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format).
 
-Afin de permettre l'édition et le mastering, le signal DSD doit être temporairement converti en [DXD (_Digital eXtreme Definition)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité.
+Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un format contenant un flux audio PCM à une profondeur de 24 bits et à une fréquence d'échantillonnage de 352,8 kHz.
 
 ## Versions
 
