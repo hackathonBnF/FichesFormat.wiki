@@ -15,7 +15,7 @@ Le format conteneur **DFF** (_Direct Stream Digital Interchange File Format_, ex
 Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD était dans la décennie 2000 échangé dans un conteneur DFF exclusivement à l'étape de production. Il est désormais également utilisé pour l'échange de son nativement dématérialisé, souvent embarqué dans un conteneur DSF. Malgré l'élargissement de ces usages, le format reste relativement spécialisé et est destiné aux professionnels ou aux audiophiles.
 
 ## Relations à d’autres formats
-Le format conteneur DFF est une spécialisation du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format).
+Les formats conteneurs DFF et DSF sont inspirés du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format), dont ils héritent la structure en ```chunk``` mais sans les limites de taille.
 
 Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un format contenant un flux audio PCM à une profondeur de 24 bits et à une fréquence d'échantillonnage de 352,8 kHz.
 
@@ -32,7 +32,7 @@ Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréque
 
 La fréquence d'échantillonnage du DSD peut varier. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
-Les conteneurs DFF et DSF sont conçus pour embarquer 1 à 6 canaux (stéréo ou 5.1 le plus souvent).
+Les conteneurs DFF et DSF sont conçus pour embarquer de 1 à 6 canaux (stéréo ou 5.1 le plus souvent).
 
 Le format de flux audio DSD est non compressé. Une variante compressée sans perte, décrite dans les mêmes spécifications que le DSD sous le nom [DST (_Direct Stream Transfer_)](https://fr.wikipedia.org/wiki/Direct_Stream_Digital#Technologie_de_compression_sans_pertes_:_le_DST), permet de réduire de 50 à 70% la taille du flux.
 
@@ -62,13 +62,11 @@ Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulab
 
 Comme la plupart des formats destinés à être échangés, le flux audio DSD compressé (DST) comprend un mécanisme interne de contrôle d'intégrité sous la forme d'une empreinte CRC par _frame_ (**CPO-ROB**).
  
-Comme tout format basé sur IFF, DFF est limité à un poids de 4 Gio. Pour contourner cette limite, les outils peuvent découper les contenus en plusieurs fichiers DFF. Ces fichiers complémentaires sont repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc. (**CPO-AUT**).
-
-_Quid du DSF ?_
+_affirmation erronée, les tailles des chunks DSF et DFF sont en 64 bits_ Comme tout format basé sur IFF, DFF est limité à un poids de 4 Gio. Pour contourner cette limite, les outils peuvent découper les contenus en plusieurs fichiers DFF. Ces fichiers complémentaires sont repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc. (**CPO-AUT**).
 
 ## Métadonnées internes
 
-Le format conteneur DSD IFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). En outre, comme tout format basé sur le standard IFF, il peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DFF comportant des métadonnées internes sont rares. En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft ».
+Le format conteneur DFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). ~~En outre, comme tout format basé sur le standard IFF, il peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DFF comportant des métadonnées internes sont rares~~. En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft ».
 
 Le format conteneur DSF, en revanche, est conçu pour embarquer des métadonnées internes au format ID3v2.
 
