@@ -16,9 +16,10 @@ Lorsqu'ils coexistent, METS intègre dans sa `<structMap>` des références dire
 
 ## Versions
 Les schémas ALTO sont mis à jour avec des nombres entiers quand leurs modifications interrompent la compatibilité descendante (version 1 à 2, par exemple), et des décimales quand elles ne l'interrompent pas (4.0 à 4.1, par exemple).
-Depuis juillet 2020, le schéma est dans sa version [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd).
+Depuis juin 2022, le schéma est dans sa version [4.3](http://www.loc.gov/standards/alto/v4/alto-4-3.xsd).
 
 Versions antérieures :
+* [4.2](http://www.loc.gov/standards/alto/v4/alto-4-2.xsd) (juillet 2020) ;
 * [4.1](http://www.loc.gov/standards/alto/v4/alto-4-1.xsd) (mai 2019) ;
 * [4.0](http://www.loc.gov/standards/alto/v4/alto-4-0.xsd) (janvier 2018) ;
 * [3.1](http://www.loc.gov/standards/alto/v3/alto-3-1.xsd) (janvier 2016) ;
