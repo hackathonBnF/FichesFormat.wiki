@@ -3,7 +3,7 @@
 ## Description
 Microsoft PST, ou « Personal folders file », est un format **propriétaire** (CPO-LIB) mais **documenté** (CPO-DOC) permettant d'enregistrer des messageries électroniques, leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
 
-L'usage principal du format est de disposer d'une sauvegarde locale, éventuellement accessible hors ligne, des messageries.
+L'usage principal du format est de disposer d'une sauvegarde locale, éventuellement accessible hors ligne, de messageries.
 ## Sociabilité
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
@@ -19,16 +19,14 @@ Dans le cas d'un format conteneur, on précisera les formats ou les codecs embar
 ## Organisme de maintenance et documentation de référence
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
-
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
+Extension : `.pst`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q29651120](https://www.wikidata.org/wiki/Q29651120)    |
+|   Bibliothèque du Congrès  |    [fdd000377](https://www.loc.gov/preservation/digital/formats/fdd/fdd000377.shtml) (version 1997-2002)<br/>[fdd000378](https://www.loc.gov/preservation/digital/formats/fdd/fdd000378.shtml) (version 2003-...)   |
+| PRONOM        |   [x-fmt/248](https://www.nationalarchives.gov.uk/PRONOM/x-fmt/248) (version 1997-2002)<br/>[x-fmt/249](https://www.nationalarchives.gov.uk/PRONOM/x-fmt/249) (version 2003-...) |
+| Just Solve the File Format Problem      |   [Personal_Folder_File](http://fileformats.archiveteam.org/wiki/Personal_Folder_File)     |
 ## Caractéristiques techniques
 Le format étant binaire, sa **transparence** (CPO-TRA) est limitée ; son utilisation est soumise à la disponibilité d'un logiciel adapté à sa restitution.
 
