@@ -28,7 +28,7 @@ Les versions actuelles des formats sont les suivantes (**CPO-STA**) :
 
 ## Contenu
 
-Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs (« fs » signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur un bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
+Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs («&nbsp;fs&nbsp;» signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur un bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
 
 La fréquence d'échantillonnage du DSD peut varier. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
@@ -60,11 +60,11 @@ Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulab
 
 Comme la plupart des formats destinés à être échangés, le flux audio DSD compressé (DST) comprend un mécanisme interne de contrôle d'intégrité sous la forme d'une empreinte CRC par _frame_ (**CPO-ROB**).
  
-Pour permettre l'interopérabilité entre les différents systèmes de fichiers qui peuvent imposer des limites de taille (par exemple les systèmes de fichiers FAT32 ou HFS limitent la taille unitaire de chaque fichier à un maximum de 4 Gio), le format conteneur DSDIFF prévoit un mécanisme de fichiers complémentaires  repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc. (**CPO-AUT**)
+Pour permettre l'interopérabilité entre les différents systèmes de fichiers qui peuvent imposer des limites de taille (par exemple les systèmes de fichiers FAT32 ou HFS limitent la taille unitaire de chaque fichier à un maximum de 4 Gio), le format conteneur DSDIFF prévoit un mécanisme de fichiers complémentaires  repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension `.df1`, le second `.df2`, etc. (**CPO-AUT**)
 
 ## Métadonnées internes
 
-Le format conteneur DSDIFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft »  (**CPO-AUT**).
+Le format conteneur DSDIFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension `.dft` (**CPO-AUT**).
 
 Le format conteneur DSF, en revanche, est conçu pour embarquer des métadonnées internes au format ID3v2.
 
