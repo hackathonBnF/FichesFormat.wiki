@@ -17,7 +17,7 @@ Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD 
 ## Relations à d’autres formats
 Les formats conteneurs DSDIFF et DSF sont inspirés du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format), dont ils héritent la structure en `chunk` mais sans les limites de taille.
 
-Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un flux audio PCM à une profondeur d'au moins 24 bits et à une fréquence d'échantillonnage de 352,8 kHz, embarqué dans un conteneur FLAC ou [WAVE](WAVE_WAVE_RF64).
+Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un flux audio PCM à une profondeur d'au moins 24 bits et à une fréquence d'échantillonnage de 352,8 kHz, embarqué dans un conteneur [FLAC](FLAC) ou [WAVE](WAVE_WAVE_RF64).
 
 ## Versions
 
