@@ -1,4 +1,4 @@
-# DSD ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# DSD  ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Cette fiche décrit à la fois :
@@ -17,7 +17,7 @@ Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD 
 ## Relations à d’autres formats
 Les formats conteneurs DSDIFF et DSF sont inspirés du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format), dont ils héritent la structure en `chunk` mais sans les limites de taille.
 
-Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un format contenant un flux audio PCM à une profondeur d'au moins 24 bits et à une fréquence d'échantillonnage de 352,8 kHz.
+Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un flux audio PCM à une profondeur d'au moins 24 bits et à une fréquence d'échantillonnage de 352,8 kHz, embarqué dans un conteneur FLAC ou [WAVE](WAVE_WAVE_RF64).
 
 ## Versions
 
@@ -28,7 +28,7 @@ Les versions actuelles des formats sont les suivantes (**CPO-STA**) :
 
 ## Contenu
 
-Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs («&nbsp;fs&nbsp;» signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage d’un SA-CD est donc de 2 822 400 bits par seconde, et quantifié sur un bit unique, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
+Le DSD utilise une technique de numérisation Sigma-Delta à très haute fréquence d’échantillonnage. Le DSD64 pour 64 fs («&nbsp;fs&nbsp;» signifiant _Frequency Sampling_ et 1 fs = échantillonnage CD-audio = 44100 Hz). L’échantillonnage du DSD64, quantifié sur un bit unique, est donc de 2 822 400 bits par seconde, ce qui offre une bande passante allant jusqu’à 80 kHz voire 100 kHz et une plage dynamique de 120 dB.
 
 La fréquence d'échantillonnage du DSD peut varier. Le **DSD64** est le plus ancien et est utilisé dans le SA-CD, puis est apparu le **DSD128** ou double-rate DSD, le **DSD256** ou quad-rate DSD, le **DSD512** ou octuple-rate DSD et le **DSD1024**. Leurs noms correspondent respectivement à 64 fois, 128 fois, 256 fois, 512 et 1024 fois la fréquence utilisée pour le CD-audio, avec respectivement des fréquences d’échantillonnage de 2,8 MHz, 5,6 MHz, 11,2 MHz, 22,57 MHz et 45,158 MHz.
 
