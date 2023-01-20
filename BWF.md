@@ -13,7 +13,7 @@ Les fichiers RIFF sont constitués de blocs de base appelés "chunks". Un chunk 
 
 Pour le moment, seuls les fichiers PCM linéaires et les fichiers de code MPEG sont pris en charge par BWF.
 
-Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Go). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby, les métadonnées ADM (_Audio Definition Model_) ou toute donnée XML.
+Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Gio). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby, les métadonnées ADM (_Audio Definition Model_) ou toute donnée XML.
 
 ## Relations à d’autres formats
 On précise ici
