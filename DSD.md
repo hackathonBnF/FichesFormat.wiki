@@ -17,7 +17,7 @@ Originellement conçu pour encoder du son sur le Super Audio CD (SA-CD), le DSD 
 ## Relations à d’autres formats
 Les formats conteneurs DSDIFF et DSF sont inspirés du format [_Interchange File Format_](https://fr.wikipedia.org/wiki/Interchange_file_format), dont ils héritent la structure en `chunk` mais sans les limites de taille.
 
-Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un format contenant un flux audio PCM à une profondeur de 24 bits et à une fréquence d'échantillonnage de 352,8 kHz.
+Afin de permettre l'édition et le mastering, le signal DSD doit être converti en [DXD (_Digital eXtreme Definition_)](https://fr.wikipedia.org/wiki/Digital_eXtreme_Definition) pour être traité. Le DXD est un format contenant un flux audio PCM à une profondeur d'au moins 24 bits et à une fréquence d'échantillonnage de 352,8 kHz.
 
 ## Versions
 
@@ -36,15 +36,13 @@ Les conteneurs DSDIFF et DSF sont conçus pour embarquer de 1 à 6 canaux (stér
 
 Le format de flux audio DSD est non compressé. Une variante compressée sans perte, décrite dans les mêmes spécifications que le DSD sous le nom [DST (_Direct Stream Transfer_)](https://fr.wikipedia.org/wiki/Direct_Stream_Digital#Technologie_de_compression_sans_pertes_:_le_DST), permet de réduire de 50 à 70% la taille du flux.
 
-_A revoir : la compression DST est obligatoire pour le multicanal et optionnelle pour le stéréo. Revoir l'ensemble de la fiche avec cette information._
-
 ## Organisme de maintenance et documentation de référence
 La documentation de référence sur les formats utilisant DSD est maintenue par les entreprises Philips et Sony. La spécification IFF, développée initialement par _Electronic Arts_, est diffusée par différentes tierces personnes.
 * Spécification du DSD dans un SA-CD : [_Super Audio CD System Description, part 2: Audio Specification_](https://archive.org/details/super-audio-cd-system-description/SACDspecP2audio_200%20contents/) ;
+* Spécification du format conteneur générique IFF : [_"EA IFF 85" Standard for Interchange Format Files_](https://www.martinreddy.net/gfx/2d/IFF.txt) ;
 * Spécification du DSDIFF : [_Direct Stream Digital Interchange File Format, DSDIFF Version 1.5 - PHILIPS_](https://dsd-guide.com/sites/default/files/white-papers/DSDIFF_1.5_Spec.pdf) ;
 * Spécification du DSF : [_DSF File Format Specification_, Sony, v. 1.01](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf) ;
-* [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf) ;
-* Spécification du format conteneur générique IFF : [_"EA IFF 85" Standard for Interchange Format Files_](https://www.martinreddy.net/gfx/2d/IFF.txt).
+* [_Recommended usage of DSDIFF version 1.5 - PHILIPS_](https://www.sonicstudio.com/pdf/dsd/DSDIFF_1.5_RecommendedUsage.pdf).
 
 ## Identifiants
 
@@ -58,15 +56,15 @@ La documentation de référence sur les formats utilisant DSD est maintenue par 
 
 Les fichiers DSDIFF sont d'une taille importante, même comparés à leur équivalent en WAVE non compressé « HD ». Le format est donc particulièrement adapté dans les cas où l'espace de stockage n'est pas contraint (**CPO-COM**) et où l’objectif est de conserver un signal de très haute qualité et très proche d'un éventuel original analogique.
 
-Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulable, en ce qui concerne des traitements audionumériques de postproduction. Ces opérations nécessitent le plus souvent une opération de conversion en PCM dans des formats conteneurs DXD ou WAVE. _Revérifier : le DXD semble être un conteneur très proche du RIFF/WAVE avec un signal audio PCM à la fréquence / profondeur définie._
+Par ailleurs, il est à noter que le signal DSD est plus difficilement manipulable, en ce qui concerne des traitements audionumériques de postproduction. Ces opérations nécessitent le plus souvent une opération de conversion en PCM dans des formats conteneurs DXD ou WAVE.
 
 Comme la plupart des formats destinés à être échangés, le flux audio DSD compressé (DST) comprend un mécanisme interne de contrôle d'intégrité sous la forme d'une empreinte CRC par _frame_ (**CPO-ROB**).
  
-Pour permettre l'interopérabilité entre les différents _systèmes de fichiers_ qui peuvent imposés des limites de taille (par exemple les systèmes de fichiers FAT32 ou HFS limitent la taille unitaire de chaque fichier à un maximum de 4Gio), le format conteneur DSDIFF prévoit un mécanisme de fichiers complémentaires  repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc. (**CPO-AUT**)
+Pour permettre l'interopérabilité entre les différents systèmes de fichiers qui peuvent imposer des limites de taille (par exemple les systèmes de fichiers FAT32 ou HFS limitent la taille unitaire de chaque fichier à un maximum de 4 Gio), le format conteneur DSDIFF prévoit un mécanisme de fichiers complémentaires  repérables à leur extension qui comprend un numéro séquentiel : le premier aura pour extension « .df1 », le second « .df2 », etc. (**CPO-AUT**)
 
 ## Métadonnées internes
 
-Le format conteneur DSDIFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). ~~En outre, comme tout format basé sur le standard IFF, il peut embarquer des métadonnées internes basiques dans un _chunk_ `info`, comme le format [WAVE](WAVE). Néanmoins, il ne s'agit pas d'une pratique courante et les fichiers DFF comportant des métadonnées internes sont rares~~. En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft ».
+Le format conteneur DSDIFF prévoit deux éléments de métadonnées internes (_Artist_ et _Title_). En outre, la spécification DFF prévoit que les quelques métadonnées internes, en particulier les marqueurs indiquant des points d'attention dans le flux audio (début et fin de plage, par exemple) puissent être échangés séparément du flux audio afin de faciliter la mise à jour. Ces fichiers DFF ne comportant pas de flux audio sont appelés _Time Files_ et identifiés par leur extension « .dft »  (**CPO-AUT**).
 
 Le format conteneur DSF, en revanche, est conçu pour embarquer des métadonnées internes au format ID3v2.
 
