@@ -23,7 +23,7 @@ Extension : `.pst`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q29651120](https://www.wikidata.org/wiki/Q29651120)    |
+| Wikidata   |     [Q29651120](https://www.wikidata.org/wiki/Q29651120) (famille de formats)<br/> [Q29651210](https://www.wikidata.org/wiki/Q29651210) (version 1997-2002) <br/>[Q29651228](https://www.wikidata.org/wiki/Q29651228) (version 2003-...)    |
 |   Bibliothèque du Congrès  |    [fdd000377](https://www.loc.gov/preservation/digital/formats/fdd/fdd000377.shtml) (version 1997-2002)<br/>[fdd000378](https://www.loc.gov/preservation/digital/formats/fdd/fdd000378.shtml) (version 2003-...)   |
 | PRONOM        |   [x-fmt/248](https://www.nationalarchives.gov.uk/PRONOM/x-fmt/248) (version 1997-2002)<br/>[x-fmt/249](https://www.nationalarchives.gov.uk/PRONOM/x-fmt/249) (version 2003-...) |
 | Just Solve the File Format Problem      |   [Personal_Folder_File](http://fileformats.archiveteam.org/wiki/Personal_Folder_File)     |
@@ -34,11 +34,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
+[Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires.
 
-On mentionnera  si l'une des versions de l'outil est préférable à une autre.
+Des bibliothèques logicielles ont été développées pour manipuler des fichiers PST, notamment en [Java](https://github.com/rjohnsondev/java-libpst).
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
