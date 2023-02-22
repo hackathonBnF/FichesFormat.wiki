@@ -11,7 +11,9 @@ On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
-La version du format créée par le pack Office dans sa version 1997-2002 repose sur un encodage de caractères ANSI ; depuis 2003, le format repose sur Unicode. En outre, la taille maximale des fichiers est différente entre les deux versions (de 2 Go pour la version 1997-2002, 20 Go pour les versions 2003 et 2007, 50 Go à partir de la version 2010).
+La variante du format créée par le pack Office dans sa version 1997-2002 repose sur un encodage de caractères ANSI ; depuis 2003, le format repose sur Unicode. En outre, la taille maximale des fichiers est différente entre les deux versions (de 2 Go pour la version 1997-2002, 20 Go pour les versions 2003 et 2007, 50 Go à partir de la version 2010).
+
+Le format est mature mais toujours évolutif (**CPO-STA**) : au 1er janvier 2023, huit révisions majeures ont été réalisées depuis la version de 2010 (numérotée 1.0).
 ## Contenu / Conteneur
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
 
