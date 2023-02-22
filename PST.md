@@ -1,11 +1,11 @@
 # Microsoft PST ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Microsoft PST, ou « Personal folders file », est un format **propriétaire** (CPO-LIB) mais **documenté** (CPO-DOC) permettant d'enregistrer des messageries électroniques, leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
+Microsoft PST, ou « Personal folders file », est un format **propriétaire** (CPO-LIB) mais **documenté** (CPO-DOC) permettant d'enregistrer des messageries électroniques, leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi contacts, entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
 
 L'usage principal du format est de disposer d'une sauvegarde locale, éventuellement accessible hors ligne, de messageries.
 ## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+Le format est très largement adopté par les particuliers et les administrations (**CPO-SOC**) du fait du caractère longtemps hégémonique du client de messagerie Outlook Express et du logiciel de serveur de messagerie Microsoft Exchange Server, qui restent aujourd'hui encore parmi les logiciels de leur type les plus utilisés (**CPO-OUT**).
 ## Relations à d’autres formats
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
