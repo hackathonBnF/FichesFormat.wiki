@@ -17,7 +17,7 @@ On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et
 
 Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
-Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
+La société Microsoft reste l'organisation de maintenance du format et publie sa spécification ([version actuelle](https://msdn.microsoft.com/en-us/library/ff385210.aspx), [version archivée](https://web.archive.org/web/20220924063046/https://msdn.microsoft.com/en-us/library/ff385210.aspx)).
 ## Identifiants
 Extension : `.pst`.
 
