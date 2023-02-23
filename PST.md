@@ -33,6 +33,8 @@ Extension : `.pst`.
 Le format étant binaire et sa structure éclatée, sa **transparence** (CPO-TRA) et sa simplicité (**CPO-SIM**) sont limitées ; son utilisation est soumise à la disponibilité d'un logiciel adapté à sa restitution. En outre, le texte des messages peut être chiffré et un mot de passe peut être exigé pour lire le contenu du message. Toutefois, ce mot de passe étant enregistré sous forme d'une empreinte CRC-32 dans le fichier, cette protection est jugée faible (**CPO-PRO**).
 
 Le format PST est autonome (**CPO-AUT**) : il embarque l'ensemble des contenus nécessaires pour représenter une messagerie.
+
+Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur taille maximale (**CPO-ROB**). Microsoft fournit avec Outlook Express un outil de réparation appelé scanpst.exe.
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
