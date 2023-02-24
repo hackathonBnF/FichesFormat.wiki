@@ -38,6 +38,7 @@ Fiches format
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [PST](PST) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats conteneurs génériques
   * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
