@@ -2,8 +2,7 @@ MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-MBOX est un format ouvert de stockage de courriel.
-
+MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
 
 ## Sociabilité
 Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird, KMail, RoundCube, ...) mais aussi comme format de sauvegarde ou d'export (par exemple, GMail propose une fonction de récupération des mails au format mbox).
