@@ -36,7 +36,7 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 
 ## Caractéristiques techniques
 
-Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément (**CPO-ROB**). Afin de limiter ce risque, des mécanismes de verrouillage de l'édition ont été développés, mais la multiplicité de ces mécanismes produit est également source de risques.
+Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément (**CPO-ROB**). Afin de limiter ce risque, des mécanismes de verrouillage de l'édition ont été développés, mais la multiplicité de ces mécanismes produit est également source de risques. En outre, le format ne définissant pas de taille maximale, des fichiers MBOX très volumineux peuvent exister, et ces derniers sont davantage soumis au risque de corruption.
 
 ## Métadonnées internes
 
