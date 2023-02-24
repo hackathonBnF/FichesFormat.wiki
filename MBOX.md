@@ -38,6 +38,8 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 
 Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément (**CPO-ROB**). Afin de limiter ce risque, des mécanismes de verrouillage de l'édition ont été développés, mais la multiplicité de ces mécanismes produit est également source de risques. En outre, le format ne définissant pas de taille maximale, des fichiers MBOX très volumineux peuvent exister, et ces derniers sont davantage soumis au risque de corruption.
 
+MBOX ne définit pas de mécanisme de protection (**CPO-PRO**) ni de méthode de [caviardage](https://en.wikipedia.org/wiki/Redaction). Les applications qui gèrent ces fonctionnalités ne peuvent donc pas les exprimer dans les structures officielles du format.
+
 ## Métadonnées internes
 
 Le format inclut nativement l'en-tête de chaque mail qui fournit ainsi l'ensemble des métadonnées de description du mail (par exemple, les attributs optionnels `Subject`, `Comments` ou `Keywords`).
