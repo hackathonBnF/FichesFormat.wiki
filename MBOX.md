@@ -36,6 +36,8 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 
 ## Caractéristiques techniques
 
+Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément. Le verrouillage de l'édition est donc un mécanisme obligatoire (**CPO-ROB**).
+
 ## Métadonnées internes
 
 Le format inclut nativement l'en-tête de chaque mail qui fournit ainsi l'ensemble des métadonnées de description du mail (par exemple, les attributs optionnels `Subject`, `Comments` ou `Keywords`).
