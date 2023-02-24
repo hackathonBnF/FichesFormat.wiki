@@ -13,7 +13,7 @@ Les courriels peuvent embarqués sous forme de pièces jointes tout type d'autre
 
 ## Versions
 
-Plusieurs variantes du format existent qui sont incompatibles entre elles. Les plus populaires sont : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`. 
+Plusieurs variantes du format existent qui sont incompatibles entre elles. Les plus populaires sont : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`. Cette complexité entraîne des difficultés d'identification du format.
 
 ## Contenu
 
