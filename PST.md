@@ -34,7 +34,7 @@ Le format étant binaire et sa structure éclatée, sa **transparence** (CPO-TRA
 
 Le format PST est autonome : il embarque l'ensemble des contenus nécessaires pour représenter une messagerie. Néanmoins, il arrive régulièrement que les fichiers PST soient accompagnés de fichiers PAB (_Personal Address Book_) qui contiennent séparément les contacts (**CPO-AUT**).
 
-Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur taille maximale (**CPO-ROB**). Microsoft fournit avec Outlook Express un outil de réparation appelé scanpst.exe.
+Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur taille maximale (**CPO-ROB**). Microsoft fournit avec Outlook Express un outil de réparation appelé scanpst.exe. La vérification d'intégrité de ces fichiers peut également être compromise par le fait que l'ouverture de ces fichiers par leur application de lecture les modifie systématiquement.
 
 On notera également qu'il est impossible de lancer une analyse antivirus sur les fichiers PST à moins qu'ils soient ouverts dans une application Microsoft (Outlook ou Exchange).
 ## Métadonnées internes
