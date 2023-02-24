@@ -1,4 +1,4 @@
-# Microsoft PST ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Microsoft PST ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Microsoft PST, ou « Personal folders file », est un format **propriétaire** (CPO-LIB) mais **documenté** (CPO-DOC) permettant d'enregistrer des messageries électroniques, leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi contacts, entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
@@ -38,7 +38,9 @@ Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur
 
 On notera également qu'il est impossible de lancer une analyse antivirus sur les fichiers PST à moins qu'ils soient ouverts dans une application Microsoft (Outlook ou Exchange).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+L'en-tête du fichier comprend une déclaration du format et de sa version, permettant une identification aisée par l'ensemble des outils dédiés à cette tâche.
+
+Chaque item contenu dans un PST comprend également un en-tête comprenant de nombreuses propriétés. Concernant les messages, outre les champs habituels de description visibles dans un client de messagerie, l'en-tête en comprend de nombreux autres décrivant l'historique de gestion du message dans le logiciel.
 ## Outils connus par la BnF
 [Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires. La conversion vers [MBOX](MBOX) est aussi assurée par la bibliothèque [libpst](https://www.five-ten-sg.com/libpst/).
 
