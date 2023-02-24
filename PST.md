@@ -38,7 +38,7 @@ Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-[Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires.
+[Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires. La conversion vers [MBOX](MBOX) est aussi assurée par la bibliothèque [libpst](https://www.five-ten-sg.com/libpst/).
 
 Des bibliothèques logicielles ont été développées pour manipuler des fichiers PST, notamment en [Java](https://github.com/rjohnsondev/java-libpst) et en C ([libpff](https://github.com/libyal/libpff)). En outre, Microsoft avait développé en 2010 deux outils utiles pour la visualisation ([PST View Tool]()) et la manipulation du format ([PST File Format SDK](https://github.com/enrondata/microsoft-pst-sdk), en C#). Leur maintenance semble être interrompue.
 ## Usage ou présence dans les collections de la BnF
