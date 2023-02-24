@@ -9,7 +9,7 @@ Bien que le format soit propriétaire, Microsoft le diffuse sous une licence rel
 ## Sociabilité
 Le format est très largement adopté par les particuliers et les administrations (**CPO-SOC**) du fait du caractère longtemps hégémonique du client de messagerie Outlook Express et du logiciel de serveur de messagerie Microsoft Exchange Server, qui restent aujourd'hui encore parmi les logiciels de leur type les plus utilisés (**CPO-OUT**).
 ## Versions
-La variante du format créée par le pack Office dans sa version 1997-2002 repose sur un encodage de caractères ANSI ; depuis 2003, le format repose sur Unicode. En outre, la taille maximale des fichiers est différente entre les deux versions (de 2 Go pour la version 1997-2002, 20 Go pour les versions 2003 et 2007, 50 Go à partir de la version 2010).
+La variante du format créée par le pack Office dans sa version 1997-2002 repose sur un encodage de caractères ANSI ; depuis 2003, le format repose sur Unicode. En outre, la taille maximale des fichiers est différente entre les deux versions (de 2 Gio pour la version 1997-2002, 20 Go pour les versions 2003 et 2007, 50 Go à partir de la version 2010).
 
 Le format est mature mais toujours évolutif (**CPO-STA**) : au 1er janvier 2023, huit révisions majeures ont été réalisées depuis la première version 1.0 publiée de la spécification en 2010.
 ## Contenu
