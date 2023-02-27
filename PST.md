@@ -36,6 +36,8 @@ Le format PST est autonome : il embarque l'ensemble des contenus nécessaires po
 
 Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur taille maximale (**CPO-ROB**). Microsoft fournit avec Outlook Express un outil de réparation appelé scanpst.exe. La vérification d'intégrité de ces fichiers peut également être compromise par le fait que l'ouverture de ces fichiers par leur application de lecture les modifie systématiquement.
 
+Conçu comme un format de sauvegarde local de données personnelles, il est généralement jugé inadapté aux usages professionnels. Son accès en lecture et écriture est en outre coûteux en ressources disque.
+
 On notera également qu'il est impossible de lancer une analyse antivirus sur les fichiers PST à moins qu'ils soient ouverts dans une application Microsoft (Outlook ou Exchange).
 ## Métadonnées internes
 L'en-tête du fichier comprend une déclaration du format et de sa version, permettant une identification aisée par l'ensemble des outils dédiés à cette tâche.
@@ -45,5 +47,9 @@ Chaque item contenu dans un PST comprend également un en-tête comprenant de no
 [Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires. La conversion vers [MBOX](MBOX) est aussi assurée par la bibliothèque [libpst](https://www.five-ten-sg.com/libpst/).
 
 Des bibliothèques logicielles ont été développées pour manipuler des fichiers PST, notamment en [Java](https://github.com/rjohnsondev/java-libpst) et en C ([libpff](https://github.com/libyal/libpff)). En outre, Microsoft avait développé en 2010 deux outils utiles pour la visualisation ([PST View Tool]()) et la manipulation du format ([PST File Format SDK](https://github.com/enrondata/microsoft-pst-sdk), en C#). Leur maintenance semble être interrompue.
+
+Des initiatives lancées par la communauté de la préservation numérique prennent en charge le traitement de ce format :
+* [RATOM, pour _Review, Appraisal, Triage of Mails_](https://ratom.web.unc.edu/) combine des outils d'évaluation et de tri de messages électroniques PST et [MBOX](MBOX).
+* [Mailbag](https://archives.albany.edu/mailbag/) propose un formalisme d'empaquetage standard d'une messagerie conservée sous de multiples formats (PST est l'un d'eux) - faisant ainsi état de l'absence d'un format idéal de préservation des messageries, et un outil _open source_ pour produire des paquets conformes à la spécification. La spécification s'appuie sur le standard [BagIt](https://www.rfc-editor.org/rfc/rfc8493).
 ## Usage ou présence dans les collections de la BnF
 La BnF ne conserve actuellement pas de messageries au format PST.
