@@ -36,6 +36,7 @@ Fiches format
   * [MP4 (conteneur)](MP4) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
+  * [WEBARCHIVE](WEBARCHIVE) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [PST](PST) ![Statut](https://img.shields.io/badge/-à_valider-blue)
