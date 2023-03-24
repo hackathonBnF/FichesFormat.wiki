@@ -10,6 +10,8 @@ Ce format est essentiellement utilisé et reconnu par le navigateur web Safari, 
 
 On trouve cependant le programme [Webarchive Folderizer](http://www.splook.com/Software/WebArchive_Folderizer.html) ainsi que [pywebarchive](https://github.com/bmjcode/pywebarchive) qui servent à en extraire les données.
 
+Étant donnée que le format est basé sur property list, on peut utiliser les bibliothèques manipulant ce format pour l'analyse, tel que [binplist de Google](https://github.com/google/binplist).
+
 ## Relations à d’autres formats
 Le format est une extension de la version binaire du format [Property list](https://en.wikipedia.org/wiki/Property_list) d'Apple.
 
