@@ -40,6 +40,7 @@ Fiches format
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [PST](PST) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [NSF](NSF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats conteneurs génériques
   * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Formats de métadonnées
