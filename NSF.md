@@ -1,11 +1,5 @@
-# Structure des fiches Format ![Statut](https://img.shields.io/badge/-validée-success)
-
-Positionner l'un des statut d'avancement à côté du titre en recopiant le code fourni :
-* ![Statut](https://img.shields.io/badge/-en_cours-yellow) `![Statut](https://img.shields.io/badge/-en_cours-yellow)`
-* ![Statut](https://img.shields.io/badge/-à_valider-blue) `![Statut](https://img.shields.io/badge/-à_valider-blue)`
-* ![Statut](https://img.shields.io/badge/-validée-success) `![Statut](https://img.shields.io/badge/-validée-success)`
-
-_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
+NSF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+=============
 
 ## Description
 Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
