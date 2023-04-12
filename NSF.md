@@ -23,22 +23,16 @@ L'utilitaire d'exportation pour Lotus Notes version 6.x répertorié sur le site
 ## Organisme de maintenance et documentation de référence
 La société HCL Domino reste l'organisation de maintenance du format et publie sa spécification.
 
-Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
-* Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
-
-Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
-
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
+Extension : .nsf
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q29167431](https://www.wikidata.org/wiki/Q29167431)    |
+| Bibliothèque du Congrès   |    [fdd000433](https://www.loc.gov/preservation/digital/formats/fdd/fdd000433.shtml)   |
+| Just Solve the File Format Problem      |   [Notes_Storage_Facility](http://fileformats.archiveteam.org/wiki/Notes_Storage_Facility)     |
 
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
