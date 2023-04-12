@@ -7,7 +7,9 @@ NSF ou « Notes Storage Facility » est un format de fichier propriétaire de ba
 Les fichiers NSF sont des fichiers de base de données pris en charge à la fois par IBM Lotus Notes (logiciel client) et IBM Domino (logiciel serveur).
 
 ## Sociabilité
+La première implémentation de Lotus Domino dans le monde de l'entreprise remonte à 1989, lorsque la société PricewaterhouseCoopers décide de l'utiliser pour la gestion de la messagerie de ses 10 000 collaborateurs.
 
+Depuis, les exemples d'utilisation de ce logiciel sont nombreux, de Cegetel à EDF en passant par Michelin, Bull, la Fnac, Air France, Alstom, Alfa Laval, Steria, Valeo, Lafarge SA, LCL, les Galeries Lafayette, Naval Group, BNP Paribas, World Vision, Vinci, Total, Caterpillar, Videotron, Caisses Desjardins, la Caisse nationale d'assurance vieillesse des travailleurs salariés (CNAVTS), Eurocopter, Benetton Group, la Française des jeux, Bombardier aéronautique, SOPREMA, le Real Madrid, la Bibliothèque nationale de France, La Banque Postale.
 
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
