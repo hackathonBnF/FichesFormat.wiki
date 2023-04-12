@@ -24,7 +24,6 @@ L'utilitaire d'exportation pour Lotus Notes version 6.x répertorié sur le site
 La société HCL Domino reste l'organisation de maintenance du format et publie sa spécification.
 
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
 Extension : .nsf
 
