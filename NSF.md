@@ -11,7 +11,6 @@ La première implémentation de Lotus Domino dans le monde de l'entreprise remon
 
 Depuis, les exemples d'utilisation de ce logiciel sont nombreux, de Cegetel à EDF en passant par Michelin, Bull, la Fnac, Air France, Alstom, Alfa Laval, Steria, Valeo, Lafarge SA, LCL, les Galeries Lafayette, Naval Group, BNP Paribas, World Vision, Vinci, Total, Caterpillar, Videotron, Caisses Desjardins, la Caisse nationale d'assurance vieillesse des travailleurs salariés (CNAVTS), Eurocopter, Benetton Group, la Française des jeux, Bombardier aéronautique, SOPREMA, le Real Madrid, la Bibliothèque nationale de France, La Banque Postale.
 
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
