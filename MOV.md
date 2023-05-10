@@ -21,7 +21,7 @@ La structure des conteneurs MOV et MP4 est donc très similaire, mais certaines 
 
 Les spécifications de deux versions du format ont été rendues publiques par Apple :
 * la version [classique](https://developer.apple.com/standards/classic-quicktime/) qui date de 2001 ;
-* une version plus [moderne](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html#//apple_ref/doc/uid/TP40000939-CH202-TPXREF101) mise à jour en 2012.
+* une version plus [moderne](https://developer.apple.com/library/archive/documentation/QuickTime/QTFF/QTFFPreface/qtffPreface.html) mise à jour en 2012.
 
 ## Contenu
 Un fichier au format MOV est constitué d'un arbre d'atomes qui décrivent les différentes parties du fichier.
