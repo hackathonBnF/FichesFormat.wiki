@@ -75,6 +75,8 @@ L'environnement QuickTime d'Apple produit et lit ces fichiers. Disponible lors d
 
 La lecture est possible avec d'autres outils (VLC pour la vidéo ou XnView pour l'image) mais reste toujours partielle.
 
+L'identification du format est rendue complexe par l'absence de [signature numérique](https://fr.wikipedia.org/wiki/Nombre_magique_(programmation)#Indicateur_de_format) et par la présence possible de l'atome obligatoire `moov` à l'extrême fin du fichier. Les outils tels que [DROID](https://www.nationalarchives.gov.uk/information-management/manage-information/policy-process/digital-continuity/file-profiling-tool-droid/) et [Unix File](https://darwinsys.com/file/) peuvent de ce fait échouer à renvoyer un résultat positif.
+
 Pour l'usage vidéo, l'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. Au 1er février 2021, la sortie MPEG-7 de l'outil `MediaInfo` ne contient pas toutes les métadonnées de caractérisation souhaitées par la BnF.
 
 De même, l'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MP4](MP4) [H.264](H264).
