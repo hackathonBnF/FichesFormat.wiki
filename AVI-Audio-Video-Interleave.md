@@ -8,6 +8,8 @@ Des extensions au format conteneur AVI ont été développées par le groupe Mat
 Le format conteneur AVI permet de réunir en un seul fichier une piste vidéo et 99 pistes audio au maximum, en utilisant différents codecs vidéo et audio. 
 Les fichiers AVI ont l’extension `.avi`.
 
+--
+Des réserves sont émises car certaines informations, par exemple la date originelle de création, le Timecode, peuvent être perdues lors du «réemballage» (rewrapping) des autres containers dans les métadonnées AVI.
 
 ## Relations à d’autres formats
 On précise ici
@@ -15,12 +17,20 @@ On précise ici
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
 Les spécifications de deux versions du format ont été rendues publiques par Microsoft et Matrox OpenDML:
-* la version [1.0](https://web.archive.org/web/20160317062723) Multimedia Programming Interface and Data Specifications 1.0 third party
-* la version [1.02](http://www.morgan-multimedia.com/download/odmlff2.pdf) OpenDML AVI File Format Extensions Version 1.02
+* la version [1.0](https://web.archive.org/web/20160317062723/http:/www.kk.iij4u.or.jp/~kondo/wave/mpidata.txt) Multimedia Programming Interface and Data Specifications 1.0 third party
+* la version [1.02](https://web.archive.org/web/20191226055430/http://www.morgan-multimedia.com/download/odmlff2.pdf) OpenDML AVI File Format Extensions Version 1.02
 
 [AVI RIFF File Reference](https://docs.microsoft.com/en-us/windows/win32/directshow/avi-riff-file-reference) Documentation from Microsoft.
 
 [DV Data in the AVI File Format](https://learn.microsoft.com/en-us/windows/win32/directshow/dv-data-in-the-avi-file-format) Documentation from Microsoft.
+
+[wiki.multimedia](https://wiki.multimedia.cx/index.php/Microsoft_Audio/Video_Interleaved)
+
+[AVI format documentation](http://www.alexander-noe.com/video/documentation/avi.pdf)
+
+[John McGowan's AVI Overview](http://www.jmcgowan.com/avi.html)
+
+[Type-1 vs. Type-2 DV AVI Files](https://learn.microsoft.com/en-us/windows/win32/directshow/type-1-vs--type-2-dv-avi-files) Documentation from Microsoft.
 
 ## Contenu / Conteneur
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
