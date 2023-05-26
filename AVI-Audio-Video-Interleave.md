@@ -1,13 +1,27 @@
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
-## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+
+Le format AVI ou _Audio Video Interleave_ est un format conteneur pour des contenus vidéo et audio. Créé en novembre 1992 par Microsoft, il appartient à la famille des formats Windows Media. Il s'agit d'un format propriétaire maintenu par Microsoft, qui publie néanmoins ses spécifications. 
+Le format AVI s'aparente au _Resource Interchange File Format_ (RIFF). 
+
+Des extensions au format conteneur AVI ont été développées par le groupe Matrox OpenDML en février 1996. OpenDML permet notamment de dépasser la limite des 2 Go que le vieux format AVI imposait, ou encore d'ajouter un tag spécifiant le ratio de l'image. Elles sont soutenues par Microsoft et la norme est appelée officieusement « AVI 2.0 ».
+
+Le format conteneur AVI permet de réunir en un seul fichier une piste vidéo et 99 pistes audio au maximum, en utilisant différents codecs vidéo et audio. 
+Les fichiers AVI ont l’extension `.avi`.
+
+
 ## Relations à d’autres formats
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
-S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
+Les spécifications de deux versions du format ont été rendues publiques par Microsoft et Matrox OpenDML:
+* la version [1.0](https://web.archive.org/web/20160317062723) Multimedia Programming Interface and Data Specifications 1.0 third party
+* la version [1.02](http://www.morgan-multimedia.com/download/odmlff2.pdf) OpenDML AVI File Format Extensions Version 1.02
+
+[AVI RIFF File Reference](https://docs.microsoft.com/en-us/windows/win32/directshow/avi-riff-file-reference) Documentation from Microsoft.
+
+[DV Data in the AVI File Format](https://learn.microsoft.com/en-us/windows/win32/directshow/dv-data-in-the-avi-file-format) Documentation from Microsoft.
+
 ## Contenu / Conteneur
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
 
