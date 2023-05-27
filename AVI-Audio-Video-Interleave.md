@@ -44,9 +44,24 @@ Les spécifications de deux versions du format ont été rendues publiques par M
 
 ## Contenu / Conteneur
 
-_On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
+Bibliothèque du Congrès :
 
-_Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux_
+[AVI avec codec Cinepak](https://www.loc.gov/preservation/digital/formats/fdd/fdd000062.shtml)
+
+[AVI avec codec DivX](https://www.loc.gov/preservation/digital/formats/fdd/fdd000068.shtml)
+
+[AVI avec codec Indeo](https://www.loc.gov/preservation/digital/formats/fdd/fdd000061.shtml)
+
+[AVI avec codec DV (Digital Video)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000190.shtml)
+
+[AVI avec codec Motion JPEG Video](https://www.loc.gov/preservation/digital/formats/fdd/fdd000060.shtml)
+
+[AVI OpenDML avec codec FFV1](https://www.loc.gov/preservation/digital/formats/fdd/fdd000349.shtml)
+
+[AVI OpenDML avec codec V210](https://www.loc.gov/preservation/digital/formats/fdd/fdd000240.shtml)
+
+[AVI OpenDML avec codec UYUV](https://www.loc.gov/preservation/digital/formats/fdd/fdd000367.shtml)
+
 
 ## Organisme de maintenance et documentation de référence
 
