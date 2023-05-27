@@ -96,11 +96,13 @@ Comme le format DVD vidéo, les fichiers AVI prennent en charge les flux audio e
 La plupart des fichiers AVI utilisent aujourd'hui les extensions OpenDML de 1996
 
 ## Outils connus par la BnF
-_On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :_
-_- la caractérisation ;_
-_- la validation du format ;_
-_- et, le cas échéant, la production ou la migration._
 
-_On mentionnera  si l'une des versions de l'outil est préférable à une autre._
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
+
+L'outil [`ffmpeg`](https://www.ffmpeg.org/) permet le décodage et la conversion de et vers ce format.
+
 ## Usage ou présence dans les collections de la BnF
-_Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement._
+
+Depuis quelques années la BnF numérise certains documents avec un conteneur AVI  et un codec ????
+
+Dans les collections de la BnF sont présents, au titre du Dépôt légal ou de divers dons et dépôts, **quelques (?)** documents au format AVI et actuellement sauvegardées dans le Système Audiovisuel de la BnF.
