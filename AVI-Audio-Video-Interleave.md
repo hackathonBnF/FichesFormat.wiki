@@ -14,7 +14,8 @@ Les fichiers AVI ont l’extension `.avi`.
 -----------
 Des réserves sont émises car certaines informations, par exemple la date originelle de création, le Timecode, peuvent être perdues lors du «réemballage» (rewrapping) des autres containers dans les métadonnées AVI.
 
-Limitations : LOC
+**Limitations : info LOC**
+
 Tous les codecs vidéo et audio ne sont pas autorisés et certaines fonctionnalités sont limitées
 
 L’AVI ne fournit pas de moyen normalisé pour coder les informations relatives au format d'image, ce qui a pour conséquence que les anciens lecteurs ne peuvent pas sélectionner automatiquement le bon format d'image. La spécification OpenDML (AVI 2.0) plus récente le fait.
