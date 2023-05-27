@@ -45,6 +45,11 @@ Les spécifications de deux versions du format ont été rendues publiques par M
 
 ## Contenu / Conteneur
 
+Wikipedia :
+
+[Video container support for **video coding formats** et Video container support for **audio coding formats**](https://en.wikipedia.org/wiki/Comparison_of_video_container_formats)
+
+
 Bibliothèque du Congrès :
 
 [AVI avec codec Cinepak](https://www.loc.gov/preservation/digital/formats/fdd/fdd000062.shtml)
