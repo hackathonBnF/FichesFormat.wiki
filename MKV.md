@@ -1,24 +1,38 @@
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
-## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+
+Le format MKV ou Matroska est un format conteneur multimédia open source et basé sur la structure EBML (Extensible Binary Meta Language). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur pouvant encapsuler dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données "complexes"(logos, des boutons et des commandes).
+
+En 2010, il a été annoncé que le format audio/vidéo WebM serait basé sur un profil du format de conteneur Matroska avec la vidéo VP8 et l'audio Vorbis.
+
+En octobre 2014, Microsoft confirme que Windows 10 prendrait en charge le format Matroska.
+
+versions 1, 2, 3 et 4 de Matroska
+
+Les versions 1 à 3 de Matroska ne sont plus maintenues.
+
+Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des sous-titres ou de l'audio), .mk3d pour la vidéo stéréoscopique, .mka pour les fichiers audio uniquement (peuvent inclure des sous-titres), et .mks pour les sous-titres uniquement.
+
 ## Relations à d’autres formats
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+_On précise ici_
+_- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;_
+_- si le format a des ancêtres et/ou des successeurs officiels._
 ## Versions
-S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
+
+versions 1, 2, 3 et 4 de Matroska
+
+Les versions 1 à 3 de Matroska ne sont plus maintenues.
+
 ## Contenu / Conteneur
-On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
+_On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
 
-Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
+_Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux._
 ## Organisme de maintenance et documentation de référence
-Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
 
-Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
-* Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
+[Matroska Media Container — Homepage](https://www.matroska.org/index.html)
 
-Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
+[Matroska v4 element specification](https://matroska.org/technical/elements.html)
+
+
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
