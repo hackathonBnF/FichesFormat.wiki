@@ -27,7 +27,7 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
 | Wikidata   |     [Q223535](https://www.wikidata.org/wiki/Q223535)    |
-| Bibliothèque du Congrès  |   [fdd000342](https://www.loc.gov/preservation/digital/formats/fdd/fdd000342.shtml)<br>[fdd000374](https://www.loc.gov/preservation/digital/formats/fdd/fdd000374.shtml) pour le MKV avec V210<br>[fdd000343](https://www.loc.gov/preservation/digital/formats/fdd/fdd000343.shtml) pour le MKV avec FFV1  |
+| Bibliothèque du Congrès  |   [fdd000342](https://www.loc.gov/preservation/digital/formats/fdd/fdd000342.shtml)<br>[fdd000374](https://www.loc.gov/preservation/digital/formats/fdd/fdd000374.shtml) MKV avec codec V210<br>[fdd000343](https://www.loc.gov/preservation/digital/formats/fdd/fdd000343.shtml)  MKV avec codec FFV1  |
 | PRONOM        |   [fmt/569](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1357)     |
 | Just Solve the File Format Problem  |   [MKV](http://fileformats.archiveteam.org/wiki/MKV)     |
 
