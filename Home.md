@@ -28,7 +28,7 @@ Fiches format
   * [BWF](BWF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [DSD](DSD)  ![Statut](https://img.shields.io/badge/-validée-success)
 * Image animée
-  * [AVI (conteneur)](AVI)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [Audio Video Interleave (conteneur)](AVI)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [MKV (conteneur)](MKV)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [V210 (codec)](V210)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [FFV1 (codec)](FFV1)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
