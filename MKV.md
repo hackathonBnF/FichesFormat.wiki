@@ -1,3 +1,5 @@
+# Matroska (conteneur)
+
 ## Description
 
 Le format MKV ou Matroska est un format conteneur multimédia open source et basé sur la structure EBML (Extensible Binary Meta Language). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur pouvant encapsuler dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données "complexes"(logos, des boutons et des commandes).
@@ -50,6 +52,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
+Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html).
+
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
