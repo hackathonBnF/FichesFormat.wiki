@@ -1,3 +1,5 @@
+# Audio Video Interleave (conteneur)
+
 ## Description
 
 Le format AVI ou _Audio Video Interleave_ est un format conteneur pour des contenus vidéo et audio. Créé en novembre 1992 par Microsoft, il appartient à la famille des formats Windows Media. Il s'agit d'un format propriétaire maintenu par Microsoft qui publie néanmoins ses spécifications. 
