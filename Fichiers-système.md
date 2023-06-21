@@ -2,23 +2,34 @@
 
 Ds_store (Desktop Services Store)
 Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
-Généré par les systèmes d’exploitation macOS
+Qid : Q307271
 PUID : fmt/394
 Type MIME: application/octet-stream
+Généré par les systèmes d’exploitation macOS
 
 
 Desktop.ini 
-Description : à venir
+Extension : ini
+Description : configuration file used on Microsoft Windows systems to change how folders are displayed
+Qid : Q4037242
 Pas de PUID trouvé
 Type MIME: text/plain
 Généré par les systèmes d’exploitation Windows
 
 Thumbs.db
-Description : à venir
-Pas de PUID trouvé
+Description : aspect of the Windows operating system
+PUID : fmt/682
 Type MIME: application/octet-stream
 Généré par les systèmes d’exploitation Windows
 
-Bridge sort
 
+Bridge sort
+Description : "L'extension de fichier BRIDGESORT est utilisée pour les fichiers générés par Adobe Bridge, un logiciel de gestion de données numériques développé par Adobe Systems Incorporated. Bridge est distribué dans le cadre d'Adobe Creative Suite.
+Les fichiers BRIDGESORT sont utilisés par Adobe Bridge pour stocker les données d'indexation des fichiers image utilisées pour le tri. Les fichiers peuvent être triés selon diverses mesures telles que le nom de fichier, la date ou l'extension de fichier. BRIDGESORT est un fichier caché par défaut. La suppression du fichier BRIDGESORT rétablit le réglage par défaut de l'algorithme de tri et un nouveau BRIDGESORT est généré automatiquement au lancement d'Adobe Bridge"
+Et : "Adobe Systems Incorporated a créé le fichier Adobe Bridge Cabinet (BRIDGESORT) pour la suite de logiciels Adobe Bridge CC. L'analyse des données de visiteurs montre que ces fichiers Adobe Bridge Cabinet sont typiquement visibles sur les machines d'utilisateurs Windows 10 en China. La plupart de ces utilisateurs utilisent le navigateur web Google Chrome"
+Mixer les 2 descriptions ?
+
+Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  file-extension.org et https://www.fileviewpro.com/fr/file-extension-bridgesort/
+Pas de numéro d'identification
+ 
 Extensions associées utiles à ce document ?
