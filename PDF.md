@@ -21,7 +21,7 @@ Dans le cas où la présence des polices dans le fichier fait craindre une récu
 ## Organisme de maintenance et documentation de référence
 _Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme._
 
-Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore [une documentation conséquente sur les risques de préservation posés par le format PDF](). On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
+Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
 Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
 ## Identifiants
@@ -45,6 +45,6 @@ _On citera dans cette section les outils que la BnF considère comme particuliè
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 
-On  
+[Un billet du blog Bitsgalore](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools) précédemment cité réunit une liste très complète d'outils pour travailler avec le format PDF.
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
