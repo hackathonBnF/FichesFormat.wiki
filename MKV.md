@@ -50,7 +50,7 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
 ## Outils connus par la BnF
 Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html).
 
