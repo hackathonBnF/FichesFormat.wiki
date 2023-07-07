@@ -4,9 +4,9 @@
 
 Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
 
-Qid : Q307271
+QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
-PUID : fmt/394
+PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)
 
 Type MIME: application/octet-stream
 
@@ -19,7 +19,7 @@ Extension : ini
 
 Description : configuration file used on Microsoft Windows systems to change how folders are displayed
 
-Qid : Q4037242
+QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
 
 Pas de PUID trouvé
 
@@ -28,9 +28,12 @@ Type MIME: text/plain
 Généré par les systèmes d’exploitation Windows
 
 **Thumbs.db**
+
 Description : aspect of the Windows operating system
 
-PUID : fmt/682
+QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
+
+PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
 Type MIME: application/CDFV2
 
@@ -49,8 +52,8 @@ Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  fil
 
 Pas de numéro d'identification
  
-**Liens vers des listes de formats ignorés par les outils de backup**
+**Liens vers des listes de fichiers ignorés par les outils de backup**
 
-* 	https://www.toptal.com/developers/gitignore/api/linux,macos,windows
-* 	https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
-* 	https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
+* https://www.toptal.com/developers/gitignore/api/linux,macos,windows
+* https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
+* https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
