@@ -32,7 +32,7 @@ Description : aspect of the Windows operating system
 
 PUID : fmt/682
 
-Type MIME: application/octet-stream
+Type MIME: application/CDFV2
 
 Généré par les systèmes d’exploitation Windows
 
