@@ -1,6 +1,7 @@
 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 **.Ds_store** (Desktop Services Store)
+
 Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
 
 Qid : Q307271
@@ -12,7 +13,8 @@ Type MIME: application/octet-stream
 Généré par les systèmes d’exploitation macOS
 
 
-**Desktop.ini**
+**[dD]esktop.ini**
+
 Extension : ini
 
 Description : configuration file used on Microsoft Windows systems to change how folders are displayed
@@ -36,6 +38,7 @@ Généré par les systèmes d’exploitation Windows
 
 
 **Bridge sort**
+
 Description : "L'extension de fichier BRIDGESORT est utilisée pour les fichiers générés par Adobe Bridge, un logiciel de gestion de données numériques développé par Adobe Systems Incorporated. Bridge est distribué dans le cadre d'Adobe Creative Suite.
 Les fichiers BRIDGESORT sont utilisés par Adobe Bridge pour stocker les données d'indexation des fichiers image utilisées pour le tri. Les fichiers peuvent être triés selon diverses mesures telles que le nom de fichier, la date ou l'extension de fichier. BRIDGESORT est un fichier caché par défaut. La suppression du fichier BRIDGESORT rétablit le réglage par défaut de l'algorithme de tri et un nouveau BRIDGESORT est généré automatiquement au lancement d'Adobe Bridge"
 
@@ -47,6 +50,7 @@ Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  fil
 Pas de numéro d'identification
  
 **Liens vers des listes de formats ignorés par les outils de backup**
+
 * 	https://www.toptal.com/developers/gitignore/api/linux,macos,windows
 * 	https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
 * 	https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
