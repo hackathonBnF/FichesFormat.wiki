@@ -1,4 +1,7 @@
+## Enumération de fichiers système 
+
 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+
 
 **.Ds_store** (Desktop Services Store)
 
@@ -8,22 +11,13 @@ QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
 PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)
 
-Type MIME: application/octet-stream
-
 Généré par les systèmes d’exploitation macOS
 
-
 **[dD]esktop.ini**
-
-Extension : ini
 
 Description : configuration file used on Microsoft Windows systems to change how folders are displayed
 
 QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
-
-Pas de PUID trouvé
-
-Type MIME: text/plain
 
 Généré par les systèmes d’exploitation Windows
 
@@ -35,10 +29,7 @@ QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
 
 PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
-Type MIME: application/CDFV2
-
 Généré par les systèmes d’exploitation Windows
-
 
 **Bridge sort**
 
