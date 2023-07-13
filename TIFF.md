@@ -20,7 +20,7 @@ Outre le flux image et d'éventuelles extensions intégrant des [métadonnées i
 
 Outre les images binarisées et en niveaux de gris, le format TIFF gère de multiples modèles de couleur : RGB et Palette dans sa version _baseline_ et, via des extensions décrites dans la spécification, les modèles CMJN, YCbCr et CIE L*a*b*, entre autres. Il arrive, notamment pour les besoins spécifiques des métiers de l'impression, que l'on rencontre des flux images avec des canaux supplémentaires, par exemple images 32 bits avec trois canaux RGB associés à un canal de transparence alpha, ou images  avec quatre canaux CMJN associés à un ou plusieurs canaux en [tons directs](https://fr.wikipedia.org/wiki/Ton_direct).
 ## Organisme de maintenance et documentation de référence
-La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://www.adobe.io/open/standards/TIFF.html).
+La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://developer.adobe.com/content/dam/udp/en/open/standards/tiff/TIFF6.pdf) ([version archivée](https://web.archive.org/web/20210108174645/https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf)).
 
 De très nombreuses ressources existent également, que la Bibliothèque du Congrès a listées sur [sa description du format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#useful).
 
