@@ -1,6 +1,4 @@
-## Enumération de fichiers système 
-
-![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Énumération de fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 On énumère ici un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont notamment comme caractéristique d'avoir un nom fixé qui lui confère un statut ou une fonction particulière vis-à-vis du système. Ils doivent être compris comme des fichiers opaques, reconnaissables uniquement à leur nom, en ignorant totalement leur format et leur contenu. (En particulier les systèmes d'exploitation sont tout à fait légitimes à en changer la forme entre deux versions, sans en changer ni le nom ni la fonction.) Dans le contexte de la préservation numérique, on souhaitera en général ignorer ces fichiers. Dans un contexte plus « forensic » on s'y intéresserait probablement plus.
 
