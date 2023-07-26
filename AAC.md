@@ -17,7 +17,7 @@ La partie 3 de la norme MPEG-4 définit une variante de ce format, ALS (pour Aud
 
 AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sambling Rate profile (AAC-SSR)_. Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, parmi lesquels on peut citer :
 * HE-AAC (pour _High efficiency_), aussi appelé AAC+, défini en 2003 et sa version 2, définie en 2004, permettent de conserver une qualité satisfaisante à des débits réduits, notamment pour le _streaming_ ;
-* xHE-AAC,  permet de conserver une qualité satisfaisantes à des débits encore plus réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles ;
+* xHE-AAC,  permet de conserver une qualité satisfaisante à des débits encore plus réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles ;
 * AAC-LD (pour _Low delay_), AAC-ELD (pour _Enhanced Low Delay_) et AAC-ELD version 2, optimisé pour les secteurs de la téléphonie et de la visioconférence.
 
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
