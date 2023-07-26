@@ -1,11 +1,11 @@
 # MPEG 2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**.
+L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**. Il est universellement utilisé dans des applications de _streaming_ et de distribution en ligne.
 
 En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement acceptable, notamment comme flux audio synchronisé à un contenu vidéo compressé.
 ## Sociabilité
 
-Le format AAC est très répandu, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi ce format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) l'utilise également, dans sa version HE-ACC version 2.
+Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi ce format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) l'utilise également, dans sa version HE-ACC version 2.
 
 ## Relations à d'autres formats
 
@@ -13,14 +13,13 @@ Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3
 
 ## Versions
 
-Il existe plusieurs types de profils :
--	AAC (1997)
--	AAC-LC (_Low Complexity_) à faible complexité (1999) 
--	HE-AAC, en ajoutant le SBR (_Spectral Band Replication_) (2003) aussi appelé AAC+
--	HE-AAC version 2, en ajoutant le PS (_Parametric Stereo_) (2004) aussi appelé eAAC+
--	HD-AAC, codec hybride qui contient à la fois le flux AAC-LC avec perte et le flux SLS (_Scalable Lossless Coding_)  sans perte (2009)
--	xHE-AAC, codec pour la diffusion audio et vidéo par streaming adaptative et la radio numérique
--	AAC-LD ; AAC-ELD et AAC-ELD version 2, codec audio optimisé pour les domaine de la vidéo-conférence et dans la téléphonie mobile
+AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sambling Rate profile (AAC-SSR)_. Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, parmi lesquels on peut citer :
+* AAC-ER (pour _Error resilient_) ;
+* HE-AAC (pour _High efficiency_), en ajoutant le SBR (_Spectral Band Replication_) (2003) aussi appelé AAC+
+* HE-AAC version 2, en ajoutant le PS (_Parametric Stereo_) (2004) aussi appelé eAAC+
+* HD-AAC (pour _High Definition_), codec hybride qui contient à la fois le flux AAC-LC avec perte et le flux SLS (_Scalable Lossless Coding_)  sans perte (2009)
+* xHE-AAC, codec pour la diffusion audio et vidéo par streaming adaptative et la radio numérique
+* AAC-LD (pour _Low delay_) ; AAC-ELD et AAC-ELD version 2, codec audio optimisé pour les domaine de la vidéo-conférence et dans la téléphonie mobile
 
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
@@ -42,6 +41,8 @@ Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.
 | Just Solve the File Format Problem      |   [AAC](http://fileformats.archiveteam.org/wiki/AAC)     |
 
 ## Caractéristiques techniques
+
+_Mentionner AAC-ER pour robustesse_
 
 Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
