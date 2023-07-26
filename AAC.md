@@ -28,7 +28,7 @@ Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4
 AAC supporte le multi-canal.
 
 ## Organisme de maintenance et documentation de référence
-Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
+Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, _sous-partie 4 ??? c'est ce qu'affirme la fiche Wikipédia anglaise, ce qui signifierait que les extensions dans les autres sous-parties ne sont pas du AAC à proprement parler..._).
 
 Normes ISO :
 
