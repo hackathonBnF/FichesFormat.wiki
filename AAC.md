@@ -5,7 +5,7 @@ L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-
 En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement acceptable, notamment comme flux audio synchronisé à un contenu vidéo compressé.
 ## Sociabilité
 
-Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi ce format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) l'utilise également, dans sa version HE-ACC version 2.
+Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-ACC version 2. De nombreuses consoles l'adoptent aussi et il est supporté nativement par la très grande majorité des navigateurs web.
 
 ## Relations à d'autres formats
 
@@ -27,6 +27,8 @@ Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté
 
 ## Conteneur
 Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4](MP4), [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Il peut de même être associé à une grande variété de codecs vidéo.
+
+AAC supporte le multi-canal.
 
 ## Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
