@@ -9,7 +9,7 @@ Il existe plusieurs types de profils :
 -	HE-AAC version 2, en ajoutant le PS (_Parametric Stereo_) (2004) aussi appelé eAAC+
 -	HD-AAC, codec hybride qui contient à la fois le flux AAC-LC avec perte et le flux SLS (_Scalable Lossless Coding_)  sans perte (2009)
 -	xHE-AAC, codec pour la diffusion audio et vidéo par streaming adaptative et la radio numérique
--       AAC-LD; AAC-ELD et AAC-ELD version 2, codec audio optimisé pour les domaine de la vidéo-conférence et dans la téléphonie mobile
+-	AAC-LD ; AAC-ELD et AAC-ELD version 2, codec audio optimisé pour les domaine de la vidéo-conférence et dans la téléphonie mobile
 
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
