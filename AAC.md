@@ -1,6 +1,6 @@
 ## MPEG 2/4 Audio (AAC) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ### Description
-L’AAC (_Advanced Audio Coding_) est défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un codec audio avec perte offrant un meilleur rapport qualité/débit que l'ancien MPEG-1/2 Audio Layer 3 (MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby en vue de remplacer le MP3.
+L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio audio avec perte offrant un meilleur rapport qualité/débit que l'ancien MPEG-1/2 Audio Layer 3 (MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby en vue de remplacer le MP3.
 
 Il existe plusieurs types de profils :
 -	AAC (1997)
@@ -15,7 +15,7 @@ En raison de sa compression avec pertes, le format AAC n'est pas recommandé com
 ### Sociabilité
 Codec « ouvert » mais son utilisation reste soumise à redevances.
 
-Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format.
+Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) utilise la version HE-ACC version 2.
 
 Sa qualité audio est réputée comme supérieure à celle du MP3 pour un débit équivalent.
 
