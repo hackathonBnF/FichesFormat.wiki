@@ -11,6 +11,8 @@ Le format AAC est un standard internationalement répandu et adopté, notamment 
 
 Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3).
 
+La partie 3 de la norme MPEG-4 définit une variante de ce format, ALS (pour Audio Lossless Coding, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adoptée et ne dispose donc pas d'un bon support logiciel.
+
 ## Versions
 
 AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sambling Rate profile (AAC-SSR)_. Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, parmi lesquels on peut citer :
