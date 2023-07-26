@@ -29,6 +29,8 @@ Outre les données audio, les données AAC permettent d'embarquer un flux image 
 ### Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
 
+[ISO/IEC 14496-3:2001(E)](https://raw.githubusercontent.com/wiki/ossrs/srs/doc/ISO_IEC_14496-3-AAC-2001.pdf) Information technology — Coding of audio-visual objects — Part 3: Audio Technologies de l'information — Codage des objets audiovisuels — Partie 3: Codage audio
+
 [xHE-AAC](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/xheaac.html) page du Fraunhofer Institute for Integrated Circuits IIS
 
 ### Identifiants
