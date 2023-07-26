@@ -5,13 +5,7 @@ L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-
 En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement acceptable, notamment comme flux audio synchronisé à un contenu vidéo compressé.
 ## Sociabilité
 
-Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) utilise la version HE-ACC version 2.
-
-Sa qualité audio est réputée comme supérieure à celle du MP3 pour un débit équivalent.
-
-De plus, ce format peut être protégé par des DRM, ce qui lui a permis de se trouver une place très importante dans les services de ventes en ligne (Apple - Fairplay - iTunes).
-
-L'AAC est aussi largement utilisé dans divers flux vidéo (H.264, 3GP, 3G2, AVI, FLV, F4V, MKV, M2TS, MXF,…)
+Le format AAC est très répandu, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi ce format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) l'utilise également, dans sa version HE-ACC version 2.
 
 ## Relations à d'autres formats
 
@@ -31,7 +25,8 @@ Il existe plusieurs types de profils :
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
 ## Conteneur
-Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia, entre autres le [MP4](MP4), le [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes) et le [MKV](MKV).
+Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4](MP4), [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Il peut de même être associé à une grande variété de codecs vidéo.
+
 ## Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
 
@@ -45,14 +40,16 @@ Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.
 | Wikidata   |     [Q337594](https://www.wikidata.org/wiki/Q337594)  |
 |   Bibliothèque du Congrès  |     [fdd000036](https://www.loc.gov/preservation/digital/formats/fdd/fdd000036.shtml) AAC_MP2 : Advanced Audio Coding (MPEG-2)<br>[fdd000112](https://www.loc.gov/preservation/digital/formats/fdd/fdd000112.shtml) AAC_ADIF : Advanced Audio Coding (MPEG-2), Audio Data Interchange Format<br>[fdd000114](https://www.loc.gov/preservation/digital/formats/fdd/fdd000114.shtml) AAC_MP4 : Advanced Audio Coding (MPEG-4)<br>[fdd000233](https://www.loc.gov/preservation/digital/formats/fdd/fdd000233.shtml) AAC_MP4_LC : AAC (MPEG-4) Low Complexity Object<br>[fdd000234](https://www.loc.gov/preservation/digital/formats/fdd/fdd000234.shtml) MP4_FF_2_AAC : MPEG-4 File Format, V.2, with Advanced Audio Coding<br>[fdd000110](https://www.loc.gov/preservation/digital/formats/fdd/fdd000110.shtml) QTA_AAC : QuickTime Audio, AAC Codec     |
 | Just Solve the File Format Problem      |   [AAC](http://fileformats.archiveteam.org/wiki/AAC)     |
+
 ## Caractéristiques techniques
+
 Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
 On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
 Différentes extensions existent : .mp4 (MPEG-4), .m4a (MPEG-4 Audio), m4b (MPEG-4 Audio Book), .m4p (MPEG-4 protégé avec l’Apple FairPlay DRM) ou m4r (MPEG-4 Audio _ringtone_  pour téléphone portable).
 
-Les fichiers AAC peuvent intégrer des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (Fairplay) de 2003 à 2009.
+Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009.
 ## Outils
 De très nombreux outils permettent la lecture de fichiers AAC. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers AAC.
 
