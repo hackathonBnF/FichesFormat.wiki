@@ -31,12 +31,7 @@ Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q337594](https://www.wikidata.org/wiki/Q337594)  |
-|   Bibliothèque du Congrès  |     [fdd000036](https://www.loc.gov/preservation/digital/formats/fdd/fdd000036.shtml) AAC_MP2 : Advanced Audio Coding (MPEG-2)
-|   |   [fdd000112](https://www.loc.gov/preservation/digital/formats/fdd/fdd000112.shtml) AAC_ADIF : Advanced Audio Coding (MPEG-2), Audio Data Interchange Format
-[fdd000114](https://www.loc.gov/preservation/digital/formats/fdd/fdd000114.shtml) AAC_MP4 : Advanced Audio Coding (MPEG-4)
-[fdd000233](https://www.loc.gov/preservation/digital/formats/fdd/fdd000233.shtml) AAC_MP4_LC : AAC (MPEG-4) Low Complexity Object
-[fdd000234](https://www.loc.gov/preservation/digital/formats/fdd/fdd000234.shtml) MP4_FF_2_AAC : MPEG-4 File Format, V.2, with Advanced Audio Coding
-[fdd000110](https://www.loc.gov/preservation/digital/formats/fdd/fdd000110.shtml) QTA_AAC : QuickTime Audio, AAC Codec     |
+|   Bibliothèque du Congrès  |     [fdd000036](https://www.loc.gov/preservation/digital/formats/fdd/fdd000036.shtml) AAC_MP2 : Advanced Audio Coding (MPEG-2)<br>[fdd000112](https://www.loc.gov/preservation/digital/formats/fdd/fdd000112.shtml) AAC_ADIF : Advanced Audio Coding (MPEG-2), Audio Data Interchange Format<br>[fdd000114](https://www.loc.gov/preservation/digital/formats/fdd/fdd000114.shtml) AAC_MP4 : Advanced Audio Coding (MPEG-4)<br>[fdd000233](https://www.loc.gov/preservation/digital/formats/fdd/fdd000233.shtml) AAC_MP4_LC : AAC (MPEG-4) Low Complexity Object<br>[fdd000234](https://www.loc.gov/preservation/digital/formats/fdd/fdd000234.shtml) MP4_FF_2_AAC : MPEG-4 File Format, V.2, with Advanced Audio Coding<br>[fdd000110](https://www.loc.gov/preservation/digital/formats/fdd/fdd000110.shtml) QTA_AAC : QuickTime Audio, AAC Codec     |
 | PRONOM        |   [fmt/924](https://www.nationalarchives.gov.uk/PRONOM/fmt/924)     |
 | Just Solve the File Format Problem      |   [AAC](http://fileformats.archiveteam.org/wiki/AAC)     |
 ### Caractéristiques techniques
