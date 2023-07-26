@@ -31,7 +31,7 @@ Il existe plusieurs types de profils :
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
 ## Conteneur
-Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia, entre autres le [MP4](MP4), le [Quicktime File Format](MOV) et le [MKV](MKV).
+Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia, entre autres le [MP4](MP4), le [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes) et le [MKV](MKV).
 ## Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
 
