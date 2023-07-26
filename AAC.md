@@ -1,6 +1,23 @@
 # MPEG 2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
-L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio audio avec perte offrant un meilleur rapport qualité/débit que l'ancien MPEG-1/2 Audio Layer 3 (MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby en vue de remplacer le MP3.
+L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/).
+
+En raison de sa compression avec pertes, le format AAC n'est pas recommandé comme format de données en vue de la préservation à long terme, mais sa robustesse, sa simplicité en font un format qui ne devrait pas poser de problèmes de pérennisation à moyen terme.
+## Sociabilité
+
+Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) utilise la version HE-ACC version 2.
+
+Sa qualité audio est réputée comme supérieure à celle du MP3 pour un débit équivalent.
+
+De plus, ce format peut être protégé par des DRM, ce qui lui a permis de se trouver une place très importante dans les services de ventes en ligne (Apple - Fairplay - iTunes).
+
+L'AAC est aussi largement utilisé dans divers flux vidéo (H.264, 3GP, 3G2, AVI, FLV, F4V, MKV, M2TS, MXF,…)
+
+## Relations à d'autres formats
+
+Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3).
+
+## Versions
 
 Il existe plusieurs types de profils :
 -	AAC (1997)
@@ -13,17 +30,6 @@ Il existe plusieurs types de profils :
 
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
-En raison de sa compression avec pertes, le format AAC n'est pas recommandé comme format de données en vue de la préservation à long terme, mais sa robustesse, sa simplicité en font un format qui ne devrait pas poser de problèmes de pérennisation à moyen terme.
-## Sociabilité
-Codec « ouvert » mais son utilisation reste soumise à redevances (https://www.via-la.com/licensing/aac/).
-
-Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) utilise la version HE-ACC version 2.
-
-Sa qualité audio est réputée comme supérieure à celle du MP3 pour un débit équivalent.
-
-De plus, ce format peut être protégé par des DRM, ce qui lui a permis de se trouver une place très importante dans les services de ventes en ligne (Apple - Fairplay - iTunes).
-
-L'AAC est aussi largement utilisé dans divers flux vidéo (H.264, 3GP, 3G2, AVI, FLV, F4V, MKV, M2TS, MXF,…)
 ## Conteneur
 Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia, entre autres le [MP4](MP4), le [Quicktime File Format](MOV) et le [MKV](MKV).
 ## Organisme de maintenance et documentation de référence
