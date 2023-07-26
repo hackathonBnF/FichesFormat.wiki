@@ -7,13 +7,14 @@ Il existe plusieurs types de profils :
 -	AAC-LC (_Low Complexity_) à faible complexité (1999) 
 -	HE-AAC, en ajoutant le SBR (_Spectral Band Replication_) (2003) aussi appelé AAC+
 -	HE-AAC version 2, en ajoutant le PS (_Parametric Stereo_) (2004) aussi appelé eAAC+
--	HD-AAC, Codec hybride qui contient à la fois le flux AAC-LC avec perte et le flux SLS (_Scalable Lossless Coding_)  sans perte (2009)
+-	HD-AAC, codec hybride qui contient à la fois le flux AAC-LC avec perte et le flux SLS (_Scalable Lossless Coding_)  sans perte (2009)
+-	xHE-AAC, codec pour la diffusion audio et vidéo par streaming adaptative et la radio numérique
 
 Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
 En raison de sa compression avec pertes, le format AAC n'est pas recommandé comme format de données en vue de la préservation à long terme, mais sa robustesse, sa simplicité en font un format qui ne devrait pas poser de problèmes de pérennisation à moyen terme.
 ### Sociabilité
-Codec « ouvert » mais son utilisation reste soumise à redevances.
+Codec « ouvert » mais son utilisation reste soumise à redevances (https://www.via-la.com/licensing/aac/).
 
 Le AAC est de plus en plus répandu et largement soutenu par Apple qu’il l’a choisi comme principal format de fichier pour ces baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. En 2006 Sony adopte lui aussi se format. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (Digital Audio Broadcasting +) utilise la version HE-ACC version 2.
 
@@ -26,6 +27,8 @@ L'AAC est aussi largement utilisé dans divers flux vidéo (H.264, 3GP, 3G2, AVI
 Outre les données audio, les données AAC permettent d'embarquer un flux image pour intégrer un visuel.
 ### Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
+
+[xHE-AAC](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/xheaac.html) page du Fraunhofer Institute for Integrated Circuits IIS
 
 ### Identifiants
 |  Registre   |   Identifiant    |
