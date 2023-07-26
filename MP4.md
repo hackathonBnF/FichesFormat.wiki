@@ -35,7 +35,7 @@ Formellement, il existe deux versions du format.
 
 ## Contenu
 
-Les données vidéo, audio, image ou texte sont embarquées dans des « boîtes » (_boxes_, analogues aux « atomes » du MOV). Chacune d'entre elles est identifiée par un type sur quatre octets (parfois désigné sous le vocable de _fourcc_) : par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
+Les données vidéo, audio, image (par exemple pour embarquer un visuel) ou texte sont embarquées dans des « boîtes » (_boxes_, analogues aux « atomes » du MOV). Chacune d'entre elles est identifiée par un type sur quatre octets (parfois désigné sous le vocable de _fourcc_) : par exemple `avc1` pour du H.264 ou `mp4a` pour la partie son avec `esds` indiquant le codec à utiliser.
 
 Ces boîtes sont organisées sous forme d'arborescence. Le format MP4 est conçu pour séparer les métadonnées, qui sont toutes décrites dans une arborescence qui commence à la boite racine typée `moov`, et les données qui sont incluses dans une ou des boîtes typées `mdat`, potentiellement dans des fichiers séparés.
 
