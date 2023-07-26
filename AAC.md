@@ -33,7 +33,18 @@ AAC supporte le multi-canal.
 ## Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3).
 
-[ISO/IEC 14496-3:2001(E)](https://raw.githubusercontent.com/wiki/ossrs/srs/doc/ISO_IEC_14496-3-AAC-2001.pdf) Information technology — Coding of audio-visual objects — Part 3: Audio Technologies de l'information — Codage des objets audiovisuels — Partie 3: Codage audio
+Normes ISO :
+
+[ISO/IEC 13818-7:2006](https://www.iso.org/fr/standard/43345.html) specifies MPEG-2 Advanced Audio Coding (AAC)
+
+[ISO/IEC 14496-1:2010](https://www.iso.org/fr/standard/55688.html) Information technology - Coding of audio-visual objects -- Part 1: Systems
+
+[ISO/IEC 14496-3:2019](https://www.iso.org/fr/standard/76383.html) Information technology - Coding of audio-visual objects -- Part 3: Audio [PDF](https://raw.githubusercontent.com/wiki/ossrs/srs/doc/ISO_IEC_14496-3-AAC-2001.pdf)
+
+[ISO/IEC 14496-12:2022](https://www.iso.org/fr/standard/83102.html) Information technology - Coding of audio-visual objects -- Part 12: ISO base media file format
+
+[ISO/IEC 14496-14:2020](https://www.iso.org/fr/standard/79110.html) Information technology - Coding of audio-visual objects -- Part 14: MP4 file format
+
 
 [xHE-AAC](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/xheaac.html) page du Fraunhofer Institute for Integrated Circuits IIS
 
