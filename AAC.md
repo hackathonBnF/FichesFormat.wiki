@@ -79,6 +79,12 @@ Outils possibles : à valider !
 
 [`Foobar2000`](https://www.foobar2000.org/) et [`File Integrity Verifier plugin`](http://www.foobar2000.org/components/view/foo_verifier)
 
+AAC AUDIO VALIDATION
+https://www.jongbel.com/automated-validation/aac-audio-validation/
+
+AAC Audio ES Viewer
+https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
+
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 ## Métadonnées internes
 Un fichier AAC permet d'embarquer des métadonnées dans divers formats non standards (iTunes, 3gp, MP4 ID3v2,…) et un flux XMP (_Extensible Metadata Platform_).
