@@ -2,7 +2,7 @@
 ## Description
 L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**. Il est conçu pour être transmis sur des réseaux à faible bande passante, donc universellement utilisé dans des applications de _streaming_ et de distribution en ligne, mais il est possible de l'utiliser avec un débit et donc une qualité plus élevés.
 
-En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement acceptable, notamment comme flux audio synchronisé à un contenu vidéo compressé.
+En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement accepté, notamment comme flux audio synchronisé à un contenu vidéo compressé.
 ## Sociabilité
 
 Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-ACC version 2. Enfin, de nombreuses consoles de jeu l'adoptent et il est supporté nativement par la très grande majorité des navigateurs web.
@@ -19,8 +19,6 @@ AAC dispose de nombreux profils permettant de gérer de multiples extensions et 
 * HE-AAC (pour _High efficiency_), aussi appelé AAC+, défini en 2003 et sa version 2, définie en 2004, permettent de conserver une qualité satisfaisante à des débits réduits, notamment pour le _streaming_ ;
 * xHE-AAC,  permet de conserver une qualité satisfaisante à des débits encore plus réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles ;
 * AAC-LD (pour _Low delay_), AAC-ELD (pour _Enhanced Low Delay_) et AAC-ELD version 2, optimisé pour les secteurs de la téléphonie et de la visioconférence.
-
-Dès 2003, la nomenclature de la famille AAC change pour obtenir plus de clarté, on commence à voir apparaître AAC, AAC+, eAAC+ et HD-AAC. En 2007, Apple a lancé une version AAC en 256 kb/s sous le nom d’iTunes Plus2.
 
 ## Conteneur
 Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4](MP4), [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Il peut de même être associé à une grande variété de codecs vidéo.
@@ -60,14 +58,14 @@ Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 k
 
 On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
-Différentes extensions existent : .mp4 (MPEG-4), .m4a (MPEG-4 Audio), m4b (MPEG-4 Audio Book), .m4p (MPEG-4 protégé avec l’Apple FairPlay DRM) ou m4r (MPEG-4 Audio _ringtone_  pour téléphone portable).
-
 Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009.
 ## Outils
 De très nombreux outils permettent la lecture de fichiers AAC. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers AAC.
 
+Il faut noter que tous les décodeurs ne parviennent pas forcément à lire tous les profils d'AAC (en particulier, les décodeurs fondés sur les profils définis par la norme MPEG-2 partie 7 ne sont pas toujours capables de lire les fichiers AAC dont le profil est défini dans la norme MPEG-4 parie 3).
+
 Outils possibles : à valider !
- 
+
 [`AAC Stream Analysis`](https://sourceforge.net/projects/aacstreamanalysis/)
 
 [`mp4v2`](https://code.google.com/archive/p/mp4v2/) (divers outils : mp4chaps, mp4art, mp4file, mp4info, mp4track)
