@@ -11,8 +11,6 @@ Le conteneur MP4 principalement spécifié par la norme de fichier média ISO/IE
 
 Ce format permet d'embarquer plusieurs pistes (_tracks_) qui peuvent contenir des données de plusieurs types : audio, vidéo, image, texte (en particulier, pour les sous-titres). Comme la plupart des formats de conteneurs modernes, il permet le _streaming_ en ligne.
 
-L’extension de fichier officielle est **.mp4**. D'autres extensions de fichiers sont également utilisées, telles que .m4v, .m4p (pour « protected », protégé par DRM), .m4b (pour « book », livres audio Apple), .m4e, .m4r ou .m4a (pour « audio », contenu audio seul).
-
 ## Sociabilité
 
 Ce format est très largement utilisé pour diffuser de la vidéo sur le web. Normalisé, il concilie facilité de production, compression efficace et diffusion aisée. Il fait partie des formats [reconnus](https://developer.mozilla.org/zh-TW/docs/Web/HTML/Supported_media_formats#mp4_h.264_(aac_or_mp3)) par les navigateurs dans la balise `<video>`.
@@ -51,7 +49,10 @@ Développé par le _Motion Picture Experts Group_ (MPEG) en tant que groupe de t
 2003|2020|MP4 file format version 2|ISO/IEC [14496-14:2020](https://www.iso.org/standard/79110.html)|MPEG-4 Part 14 (MP4 file format), Second edition 
 
 Un [résumé conséquent de chaque partie de la norme MPEG-4](https://mpeg.chiariglione.org/standards/mpeg-4) est disponible sur l'ancien site officiel du _Moving Picture Experts Group_.
+
 ## Identifiants
+
+L’extension de fichier officielle est **.mp4**. D'autres extensions de fichiers sont également utilisées, telles que .m4v, .m4p (pour « protected », protégé par DRM), .m4b (pour « book », livres audio Apple), .m4e, .m4r (pour « ringtone », sonnerie de téléphone) ou .m4a (pour « audio », contenu audio seul).
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
