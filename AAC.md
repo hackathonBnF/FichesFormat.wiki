@@ -3,6 +3,13 @@
 L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (Part 7) puis MPEG-4 (Part 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**. Il est conçu pour être transmis sur des réseaux à faible bande passante, donc universellement utilisé dans des applications de _streaming_ et de distribution en ligne, mais il est possible de l'utiliser avec un débit et donc une qualité plus élevés.
 
 En raison de sa compression avec pertes, le format AAC n'est pas habituellement considéré comme un format de données de préservation, mais l'efficacité de sa compression, son caractère documenté et sa large adoption en font un format généralement accepté, notamment comme flux audio synchronisé à un contenu vidéo compressé.
+
+## Qualité et caractéristiques du flux
+
+Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
+
+On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
+
 ## Sociabilité
 
 Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-ACC version 2. Enfin, de nombreuses consoles de jeu l'adoptent et il est supporté nativement par la très grande majorité des navigateurs web.
@@ -22,8 +29,6 @@ AAC dispose de nombreux profils permettant de gérer de multiples extensions et 
 
 ## Conteneur
 Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4](MP4), [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Il peut de même être associé à une grande variété de codecs vidéo.
-
-AAC supporte le multi-canal.
 
 ## Organisme de maintenance et documentation de référence
 Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, _sous-partie 4 ??? c'est ce qu'affirme la fiche Wikipédia anglaise, ce qui signifierait que les extensions dans les autres sous-parties ne sont pas du AAC à proprement parler..._).
@@ -53,10 +58,6 @@ Normes ISO :
 ## Caractéristiques techniques
 
 AAC dispose de mécanismes de correction d'erreur spécifiques (**CPO-ROB**). En outre, un paramétrage optionnel d'AAC, AAC-ER (pour _Error resilient_) le rend particulièrement robuste en cas de transmission via un réseau de qualité variable.
-
-Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
-
-On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
 Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009.
 ## Outils
