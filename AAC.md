@@ -6,7 +6,7 @@ En raison de sa compression avec pertes, le format AAC n'est pas habituellement 
 
 ## Qualité et caractéristiques du flux
 
-Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
+Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 96 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut donc être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 320 kbit/s en fonction du taux et du mode de compression choisi.
 
 On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
@@ -28,25 +28,21 @@ AAC dispose de nombreux profils permettant de gérer de multiples extensions et 
 * AAC-LD (pour _Low delay_), AAC-ELD (pour _Enhanced Low Delay_) et AAC-ELD version 2, optimisé pour les secteurs de la téléphonie et de la visioconférence.
 
 ## Conteneur
-Le codec AAC peut être embarqué dans de nombreux conteneurs multimédia : [MP4](MP4), [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Il peut de même être associé à une grande variété de codecs vidéo.
+La norme MPEG-2 partie 7 spécifie deux formats conteneurs pour le flux audio AAC :
+* ADIF (_Audio Data Interchange Format_), simple en-tête suivi du flux brut AAC, utilisé pour l'échange de fichiers (extension `.aac`) ;
+* ADTS (_Audio Data Transport Stream_), très proche des conteneurs _Transport Stream_ MPEG-1/2, qui définit des en-têtes pour chaque _frame_ et permet ainsi la resynchronisation, donc le _streaming_.
+
+À partir de la norme MPEG-4 partie 3, le codec AAC est plus généralement embarqué dans d'autres conteneurs multimédia : [MP4](MP4) le plus souvent, mais aussi [Quicktime File Format](MOV) (en particulier par Apple pour ses fichiers .m4p diffusés par iTunes), [MKV](MKV), [AVI](AVI), 3GP, 3G2, FLV, F4V, M2TS, MXF, etc. Pour le _streaming_, la norme MPEG-4 partie 3 définit également un format conteneur pour un flux AAC non multiplexé : _Low Overhead Audio Stream_ (LOAS), et sa version multiplexée, _Low Overhead Audio Transport Multiplex_ (LATM).
+
+Il peut de même être associé à une grande variété de codecs vidéo.
 
 ## Organisme de maintenance et documentation de référence
-Le codec est normalisé par le groupe [Moving Picture Experts Group](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les standards ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, _sous-partie 4 ??? c'est ce qu'affirme la fiche Wikipédia anglaise, ce qui signifierait que les extensions dans les autres sous-parties ne sont pas du AAC à proprement parler..._).
+Le format est normalisé par le groupe [_Moving Picture Experts Group_](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les nromes ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, dont la sous-partie 4 définit l'AAC-LC et les autres sous-parties des extensions de ce dernier).
 
 Normes ISO :
 
-[ISO/IEC 13818-7:2006](https://www.iso.org/fr/standard/43345.html) specifies MPEG-2 Advanced Audio Coding (AAC)
-
-[ISO/IEC 14496-1:2010](https://www.iso.org/fr/standard/55688.html) Information technology - Coding of audio-visual objects -- Part 1: Systems
-
-[ISO/IEC 14496-3:2019](https://www.iso.org/fr/standard/76383.html) Information technology - Coding of audio-visual objects -- Part 3: Audio [PDF](https://raw.githubusercontent.com/wiki/ossrs/srs/doc/ISO_IEC_14496-3-AAC-2001.pdf)
-
-[ISO/IEC 14496-12:2022](https://www.iso.org/fr/standard/83102.html) Information technology - Coding of audio-visual objects -- Part 12: ISO base media file format
-
-[ISO/IEC 14496-14:2020](https://www.iso.org/fr/standard/79110.html) Information technology - Coding of audio-visual objects -- Part 14: MP4 file format
-
-
-[xHE-AAC](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/xheaac.html) page du Fraunhofer Institute for Integrated Circuits IIS
+* MPEG-2 partie 7 : [ISO/IEC 13818-7:2006](https://www.iso.org/fr/standard/43345.html) « Generic coding of moving pictures and associated audio information — Part 7: Advanced Audio Coding (AAC) » ;
+* MPEG-4 partie 3 : [ISO/IEC 14496-3:2019](https://www.iso.org/fr/standard/76383.html) « Coding of audio-visual objects — Part 3: Audio ».
 
 ## Identifiants
 |  Registre   |   Identifiant    |
