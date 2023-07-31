@@ -11,7 +11,7 @@ Le format AAC est un standard internationalement répandu et adopté, notamment 
 
 Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3).
 
-La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (pour _Audio Lossless Coding_, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adopté et ne dispose donc pas d'un bon support logiciel.
+La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (pour _Audio Lossless Coding_, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adopté et ne dispose donc pas d'un bon support logiciel. Autre format lié, le HD-AAC, fondé sur la sous-partie 12 de la norme MPEG-4 partie 3 (_Scalable Lossless Encoding_) permet d'embarquer un flux AAC standard (compressé avec pertes) et un flux non compressé, permettant une diffusion adaptée à la bande passante.
 
 ## Versions
 
