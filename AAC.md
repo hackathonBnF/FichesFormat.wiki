@@ -77,7 +77,7 @@ https://www.jongbel.com/automated-validation/aac-audio-validation/
 AAC Audio ES Viewer
 https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
 
-L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo). _Note : des fichiers HE-AAC et HE-AAC v2, vus par MediaInfo comme "AAC LC SBR" et "AAC LC SBR PS" (profil : "High-Efficiency AAC (v2)@L2", commercial name : "HE-AAC(V2)") mais seulement comme "AAC" dans la sortie MPEG-7. Est-ce suffisant comme précision ?_
 ## Métadonnées internes
 Un fichier AAC permet d'embarquer des métadonnées dans divers formats non standards (iTunes, 3gp, MP4 ID3v2,…) et un flux XMP (_Extensible Metadata Platform_).
 ## Usage ou présence dans les collections de la BnF
