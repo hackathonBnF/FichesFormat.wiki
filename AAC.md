@@ -6,7 +6,7 @@ En raison de sa compression avec pertes, le format AAC n'est pas habituellement 
 
 ## Qualité et caractéristiques du flux
 
-Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 192 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut donc être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 526 kbit/s en fonction du taux et du mode de compression choisi.
+Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 192 kHz avec un nombre de canaux audio pouvant aller jusqu’à 48. Un fichier AAC peut donc être mono, double mono, stéréo, joint stéréo ou multicanal. Les canaux peuvent être groupés (cas du joint stéréo et du multicanal) pour tirer parti de la corrélation intercanal et augmenter la compression. Le débit binaire peut varier entre 16 et 529 kbit/s en fonction du taux et du mode de compression choisi.
 
 On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
