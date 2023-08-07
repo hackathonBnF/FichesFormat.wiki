@@ -65,13 +65,13 @@ Bien que tous les décodeurs ne parviennent pas forcément à exploiter l'ensemb
 
 Outils possibles : à valider !
 
-[`AAC Stream Analysis`](https://sourceforge.net/projects/aacstreamanalysis/)
+[`AAC Stream Analysis`](https://sourceforge.net/projects/aacstreamanalysis/) _Il s'agit d'un outil basé sur [faad2](https://github.com/knik0/faad2), cité plus bas, je ne le mentionnerais donc pas._
 
-[`mp4v2`](https://code.google.com/archive/p/mp4v2/) (divers outils : mp4chaps, mp4art, mp4file, mp4info, mp4track)
+[`mp4v2`](https://code.google.com/archive/p/mp4v2/) (divers outils : mp4chaps, mp4art, mp4file, mp4info, mp4track) _Cela correspond plutôt à une bibliothèque pour MP4 plus que pour AAC._
 
-[`faad`](https://www.audiocoding.com/faad2.html)(_Free Advanced Audio Decoder_)
+[`faad`](https://www.audiocoding.com/faad2.html)(_Free Advanced Audio Decoder_) _Le lien ne répond plus. Voir l'entrepôt Github : https://github.com/knik0/faad2._
 
-[`Foobar2000`](https://www.foobar2000.org/) et [`File Integrity Verifier plugin`](http://www.foobar2000.org/components/view/foo_verifier)
+[`Foobar2000`](https://www.foobar2000.org/) et [`File Integrity Verifier plugin`](http://www.foobar2000.org/components/view/foo_verifier) _L'outil global est un lecteur multimédia, mais l'integrity verifier est peut-êre intéressant s'il fait mieux que MediaInfo... ?_
 
 AAC AUDIO VALIDATION
 https://www.jongbel.com/automated-validation/aac-audio-validation/
