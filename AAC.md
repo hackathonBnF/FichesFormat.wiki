@@ -80,10 +80,10 @@ AAC Audio ES Viewer
 https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo). _Note : des fichiers HE-AAC et HE-AAC v2, vus par MediaInfo comme "AAC LC SBR" et "AAC LC SBR PS" (profil : "High-Efficiency AAC (v2)@L2", commercial name : "HE-AAC(V2)") mais seulement comme "AAC" dans la sortie MPEG-7. Est-ce suffisant comme précision ?_
-## Métadonnées internes
-Un fichier AAC permet d'embarquer des métadonnées descriptives internes dans divers formats (iTunes, 3gp, MP4 ID3v2,…) et un flux XMP (_Extensible Metadata Platform_).
 
-En outre, les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
+## Métadonnées internes
+Les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
+
 ## Usage ou présence dans les collections de la BnF
 La BnF applique une politique de migration de support reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers audio AAC conservés par la BnF.
 
