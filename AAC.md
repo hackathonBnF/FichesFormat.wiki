@@ -10,6 +10,8 @@ Les données audio AAC ont des fréquences d’échantillonnage de 8 kHz à 192 
 
 On notera également que différents modes de compression sont utilisables : CBR (_Constant bitrate_) pour un débit fixe, VBR (_Variable bitrate_) pour un débit variable.
 
+Un flux AAC est constitué d'_objects_, qui peuvent être de [différents types](https://en.wikipedia.org/wiki/MPEG-4_Part_3#MPEG-4_Audio_Object_Types) ; les profils (extensions) d'AAC définissent quels _objects_ peuvent être embarqués. Ainsi, le profil AAC-LC n'autorise (dans sa version décrite par la norme MPEG-2 partie 7) que des _objects_ de type "AAC _Low Complexity_".
+
 ## Sociabilité
 
 Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de _streaming_. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-AAC version 2. Enfin, de nombreuses consoles de jeu l'adoptent et il est supporté nativement par la très grande majorité des navigateurs web.
@@ -53,13 +55,13 @@ Normes ISO :
 
 ## Caractéristiques techniques
 
-AAC dispose de mécanismes de correction d'erreur spécifiques (**CPO-ROB**). En outre, un paramétrage optionnel d'AAC, AAC-ER (pour _Error resilient_) le rend particulièrement robuste en cas de transmission via un réseau de qualité variable.
+AAC dispose de mécanismes de correction d'erreur (**CPO-ROB**). En outre, un paramétrage optionnel d'AAC, AAC-ER (pour _Error resilient_) le rend particulièrement résilient en cas de transmission via un réseau de qualité variable.
 
-Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009.
+Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009 (**CPO-PRO**).
 ## Outils
-De très nombreux outils permettent la lecture de fichiers AAC. La BnF utilise le logiciel [VLC](https://www.videolan.org/vlc/) pour diffuser tous les fichiers audiovisuels, y compris les fichiers AAC.
+De très nombreux outils permettent la lecture de fichiers AAC.
 
-Il faut noter que tous les décodeurs ne parviennent pas forcément à lire tous les profils d'AAC (en particulier, les décodeurs fondés sur les profils définis par la norme MPEG-2 partie 7 ne sont pas toujours capables de lire les fichiers AAC dont le profil est défini dans la norme MPEG-4 parie 3).
+Bien que tous les décodeurs ne parviennent pas forcément à exploiter l'ensemble des _objects_ de tous les profils AAC, ces derniers sont conçus comme des extensions, permettant ainsi au moins la lecture des _objects_ de base AAC-LC.
 
 Outils possibles : à valider !
 
@@ -79,6 +81,14 @@ https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo). _Note : des fichiers HE-AAC et HE-AAC v2, vus par MediaInfo comme "AAC LC SBR" et "AAC LC SBR PS" (profil : "High-Efficiency AAC (v2)@L2", commercial name : "HE-AAC(V2)") mais seulement comme "AAC" dans la sortie MPEG-7. Est-ce suffisant comme précision ?_
 ## Métadonnées internes
-Un fichier AAC permet d'embarquer des métadonnées dans divers formats non standards (iTunes, 3gp, MP4 ID3v2,…) et un flux XMP (_Extensible Metadata Platform_).
+Un fichier AAC permet d'embarquer des métadonnées descriptives internes dans divers formats (iTunes, 3gp, MP4 ID3v2,…) et un flux XMP (_Extensible Metadata Platform_).
+
+En outre, les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
 ## Usage ou présence dans les collections de la BnF
-La BnF applique une politique de migration de support reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers audio AAC conservés par la BnF. En outre, certains flux vidéo comportent des éléments audio au format AAC.
+La BnF applique une politique de migration de support reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers audio AAC conservés par la BnF.
+
+_Je ne comprends pas bien ces deux phrases. On dirait qu'on a numérisé en AAC, ce qui n'est pas le cas !_
+
+En outre, certains flux vidéo comportent des éléments audio au format AAC.
+
+_A préciser._
