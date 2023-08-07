@@ -12,7 +12,7 @@ On notera également que différents modes de compression sont utilisables : CBR
 
 ## Sociabilité
 
-Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de streaming. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-AAC version 2. Enfin, de nombreuses consoles de jeu l'adoptent et il est supporté nativement par la très grande majorité des navigateurs web.
+Le format AAC est un standard internationalement répandu et adopté, notamment parce qu'il a été largement soutenu par Apple qui l’a choisi comme principal format de fichier pour ses baladeurs iPod, dans son logiciel iTunes ou sa plateforme de _streaming_. Apple est suivi par de nombreuses autres plateformes de _streaming_ audio (Youtube Music, Spotify). En 2006 Sony adopte lui aussi ce format pour ses baladeurs. La RNT (radio numérique terrestre) dans son système de radio diffusion DAB+ (_Digital Audio Broadcasting +_) l'utilise également, dans sa version HE-AAC version 2. Enfin, de nombreuses consoles de jeu l'adoptent et il est supporté nativement par la très grande majorité des navigateurs web.
 
 ## Relations à d'autres formats
 
@@ -22,7 +22,7 @@ La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (po
 
 ## Versions
 
-AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sambling Rate profile (AAC-SSR)_. Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, extensions de la norme mais qui restent rétro-compatibles. Parmi ces derniers on peut citer :
+AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sampling Rate profile_ (AAC-SSR). Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, extensions de la norme mais qui restent rétro-compatibles. Parmi ces derniers on peut citer :
 * HE-AAC (pour _High efficiency_), aussi appelé AAC+, défini en 2003 et sa version 2, définie en 2004, permettent de conserver une qualité satisfaisante à des débits réduits, notamment pour le _streaming_ ;
 * xHE-AAC,  permet de conserver une qualité satisfaisante à des débits encore plus réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles ;
 * AAC-LD (pour _Low delay_), AAC-ELD (pour _Enhanced Low Delay_) et AAC-ELD version 2, optimisé pour les secteurs de la téléphonie et de la visioconférence.
@@ -37,7 +37,7 @@ La norme MPEG-2 partie 7 spécifie deux formats conteneurs pour le flux audio AA
 Il peut de même être associé à une grande variété de codecs vidéo.
 
 ## Organisme de maintenance et documentation de référence
-Le format est normalisé par le groupe [_Moving Picture Experts Group_](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les nromes ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, dont la sous-partie 4 définit l'AAC-LC et les autres sous-parties des extensions de ce dernier).
+Le format est normalisé par le groupe [_Moving Picture Experts Group_](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient les nromes ISO/CEI 13818-7 (MPEG-2 Partie 7) et ISO/CEI 14496-3 (MPEG-4 Partie 3, en particulier la sous-partie 4 qui définit l'AAC-LC).
 
 Normes ISO :
 
