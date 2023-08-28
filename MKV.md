@@ -1,18 +1,12 @@
-# Matroska (conteneur)
+# Matroska (MKV) (conteneur)
 
 ## Description
 
-Le format MKV ou Matroska est un format conteneur multimédia open source et basé sur la structure EBML (Extensible Binary Meta Language). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur pouvant encapsuler dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données "complexes"(logos, des boutons et des commandes).
+Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur multimédia open source et basé sur la structure EBML (Extensible Binary Meta Language). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur pouvant encapsuler dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données "complexes"(logos, des boutons et des commandes).
 
 En 2010, il a été annoncé que le format audio/vidéo WebM serait basé sur un profil du format de conteneur Matroska avec la vidéo VP8 et l'audio Vorbis.
 
 En octobre 2014, Microsoft confirme que Windows 10 prendrait en charge le format Matroska.
-
-versions 1, 2, 3 et 4 de Matroska
-
-Les versions 1 à 3 de Matroska ne sont plus maintenues.
-
-Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des sous-titres ou de l'audio), .mk3d pour la vidéo stéréoscopique, .mka pour les fichiers audio uniquement (peuvent inclure des sous-titres), et .mks pour les sous-titres uniquement.
 
 ## Relations à d’autres formats
 _On précise ici_
@@ -34,11 +28,8 @@ _Dans le cas d'un format conteneur, on précisera les formats ou les codecs emba
 
 [Matroska v4 element specification](https://matroska.org/technical/elements.html)
 
-
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
-
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
+Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des sous-titres ou de l'audio), .mk3d pour la vidéo stéréoscopique, .mka pour les fichiers audio uniquement (peuvent inclure des sous-titres), et .mks pour les sous-titres uniquement.
 
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
@@ -52,7 +43,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
 ## Outils connus par la BnF
-La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images) vers un fichier MKV [FFV1](FFV1) [FLAC](FLAC). (Cette transformation est intégralement réversible.)
+La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images en [TIFF](TIFF) ou [DPX](https://fr.wikipedia.org/wiki/Digital_Picture_Exchange)) vers un fichier MKV [FFV1](FFV1) [FLAC](FLAC). (Cette transformation est intégralement réversible.)
 
 Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html).
 
