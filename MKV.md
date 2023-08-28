@@ -52,6 +52,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
 ## Outils connus par la BnF
+La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images) vers un fichier MKV [FFV1](FFV1) [FLAC](FLAC). (Cette transformation est intégralement réversible.)
+
 Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html).
 
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
