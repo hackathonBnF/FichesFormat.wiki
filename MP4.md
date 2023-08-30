@@ -48,6 +48,8 @@ Développé par le _Motion Picture Experts Group_ (MPEG) en tant que groupe de t
 2001|2010|MP4 file format version 1|ISO/IEC [14496-1:2010](https://www.iso.org/standard/55688.html)|MPEG-4 Part 1 (Systems), First edition
 2003|2020|MP4 file format version 2|ISO/IEC [14496-14:2020](https://www.iso.org/standard/79110.html)|MPEG-4 Part 14 (MP4 file format), Second edition 
 
+En complément, dans la mesure où MP4 est une extension du format _ISO Base Media File Format_, la partie 12 de la norme MPEG-4 ([ISO/IEC 14496-12](https://www.iso.org/fr/standard/38539.html)) est également nécessaire pour disposer d'une documentation complète sur le format.
+
 Un [résumé conséquent de chaque partie de la norme MPEG-4](https://mpeg.chiariglione.org/standards/mpeg-4) est disponible sur l'ancien site officiel du _Moving Picture Experts Group_.
 
 ## Identifiants
