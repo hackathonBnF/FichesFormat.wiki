@@ -87,7 +87,7 @@ Les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
 ## Usage ou présence dans les collections de la BnF
 La BnF applique une politique de migration de support reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers audio AAC conservés par la BnF.
 
-_Je ne comprends pas bien ces deux phrases. On dirait qu'on a numérisé en AAC, ce qui n'est pas le cas !_
+_Je ne comprends pas bien ces deux phrases. On dirait qu'on a dématérialisé des disques optiques en AAC, or à ma connaissance c'est dans des vidéos numérisées qu'on trouve des flux AAC, non ?_
 
 En outre, certains flux vidéo comportent des éléments audio au format AAC.
 
