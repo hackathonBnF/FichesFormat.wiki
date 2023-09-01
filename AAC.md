@@ -85,10 +85,6 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 Les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
 
 ## Usage ou présence dans les collections de la BnF
-La BnF applique une politique de migration de support reçus par dépôt légal. Le transfert du contenu des supports optiques est à l'origine des fichiers audio AAC conservés par la BnF.
+Le format AAC est prescrit comme flux audio pour le dépôt légal de la vidéo.
 
-_Je ne comprends pas bien ces deux phrases. On dirait qu'on a dématérialisé des disques optiques en AAC, or à ma connaissance c'est dans des vidéos numérisées qu'on trouve des flux AAC, non ?_
-
-En outre, certains flux vidéo comportent des éléments audio au format AAC.
-
-_A préciser._
+En outre, la politique de numérisation de la vidéo a demandé du AAC pour les flux audio de ses vidéos numérisées à partir de 2012. Cette politique se poursuit sauf dans certains cas particuliers (voir référentiel vidéo).
