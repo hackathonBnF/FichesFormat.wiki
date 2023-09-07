@@ -1,4 +1,4 @@
-# MPEG 1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-validée-success)
+# MPEG-1/2 Audio Layer III (MP3) ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 MPEG-1/2 Audio Layer III, plus connu sous son abréviation « MP3 », est la spécification audio des standards MPEG-1 et MPEG-2. Il s'agit d'un format de compression audio avec perte fondé sur des recherches psycho-acoustiques menées par le _Fraunhofer Institute_ à partir de la fin des années 1980. La méthode d'encodage repose sur des filtres visant à éliminer les informations sonores peu perceptibles par l'oreille humaine. Elle permet une réduction importante de la taille du flux de données audio (CPO-COM) tout en conservant une qualité de restitution couramment jugée acceptable, et donne le choix du débit selon le compromis taille-qualité souhaité. Depuis 2017, tous les brevets du _Fraunhofer Institute_ portant sur ce format sont arrivés à échéance ; il est donc désormais totalement libre de droits (CPO-LIB).
 
