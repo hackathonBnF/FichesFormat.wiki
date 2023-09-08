@@ -18,6 +18,15 @@ Le PDF peut embarquer en totalité ou partiellement les polices de caractères u
 
 Dans le cas où la présence des polices dans le fichier fait craindre une récupération de ces polices, il est possible d'embarquer uniquement le sous-ensemble des caractères effectivement utilisés dans les éléments textuels, ou bien même de vectoriser le texte.
 
+### Images
+Les images embarquées dans un PDF peuvent être encodées selon différents algorithmes de compression :
+* Réversibles, adaptés aux images binarisées : CCITT Groupe 4, JBIG2 ;
+* Réversibles, adaptés à tout type de données : Deflate, LZW, RLE ;
+* Avec pertes : JPEG ;
+* Avec ou sans pertes : JPEG 2000.
+
+Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` dont les valeurs seront respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
+
 ## Organisme de maintenance et documentation de référence
 _Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme._
 
