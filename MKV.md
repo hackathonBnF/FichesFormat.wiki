@@ -47,6 +47,8 @@ La société MediaArea, sponsorisée par de nombreuses institutions de conservat
 
 Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html).
 
+L'outil [mkvtoolnix](https://www.matroska.org/downloads/mkvtoolnix.html) permet de créer des conteneurs MKV à partir de contenus audiovisuels (`mkvmerge`), d'analyser un fichier MKV et ses pistes (`mkvinfo`), d'en extraire des flux (`mkvextract`) et d'en éditer les métadonnées internes (`mkvpropedit`).
+
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
