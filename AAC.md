@@ -60,25 +60,13 @@ AAC dispose de mécanismes de correction d'erreur (**CPO-ROB**). En outre, un pa
 
 Les flux AAC peuvent être protégés par des mécanismes de gestion des droits numériques (DRM), notamment ceux diffusés par iTunes (via le DRM propriétaire d'Apple, [Fairplay](https://en.wikipedia.org/wiki/FairPlay)) de 2003 à 2009 (**CPO-PRO**).
 ## Outils
-De très nombreux outils permettent la lecture de fichiers AAC.
-
-Bien que tous les décodeurs ne parviennent pas forcément à exploiter l'ensemble des _objects_ de tous les profils AAC, ces derniers sont conçus comme des extensions, permettant ainsi au moins la lecture des _objects_ de base AAC-LC.
-
-Outils possibles : à valider !
-
-[`AAC Stream Analysis`](https://sourceforge.net/projects/aacstreamanalysis/) _Il s'agit d'un outil basé sur [faad2](https://github.com/knik0/faad2), cité plus bas, je ne le mentionnerais donc pas._
-
-[`mp4v2`](https://code.google.com/archive/p/mp4v2/) (divers outils : mp4chaps, mp4art, mp4file, mp4info, mp4track) _Cela correspond plutôt à une bibliothèque pour MP4 plus que pour AAC._
+De très nombreux outils permettent la lecture de fichiers AAC, ou du moins de leur partie AAC-LC, tous les lecteurs n'étant pas en mesure d'exploiter les extensions complémentaires.
 
 [`faad`](https://www.audiocoding.com/faad2.html)(_Free Advanced Audio Decoder_) _Le lien ne répond plus. Voir l'entrepôt Github : https://github.com/knik0/faad2._
 
 [`Foobar2000`](https://www.foobar2000.org/) et [`File Integrity Verifier plugin`](http://www.foobar2000.org/components/view/foo_verifier) _L'outil global est un lecteur multimédia, mais l'integrity verifier est peut-êre intéressant s'il fait mieux que MediaInfo... ?_
 
-AAC AUDIO VALIDATION
-https://www.jongbel.com/automated-validation/aac-audio-validation/
-
-AAC Audio ES Viewer
-https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
+On notera l'existence d'outils payants existent pour valider et analyser des flux audio AAC : [AAC AUDIO VALIDATION](https://www.jongbel.com/automated-validation/aac-audio-validation/) et [AAC Audio ES Viewer](https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/). **Ils sont ici cités à titre informatif, la BnF ne les ayant pas testés.**
 
 L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC.
 
