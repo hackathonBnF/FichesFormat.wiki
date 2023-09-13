@@ -78,4 +78,4 @@ Les en-têtes de chaque _frame_ intègrent des métadonnées techniques. Optionn
 ## Usage ou présence dans les collections de la BnF
 Le format AAC est prescrit comme flux audio pour le dépôt légal de la vidéo.
 
-En outre, la politique de numérisation de la vidéo a demandé du AAC pour les flux audio de ses vidéos numérisées à partir de 2012. Cette politique se poursuit sauf dans certains cas particuliers (voir référentiel vidéo).
+L'AAC est également le format du flux audio demandé à partir de 2012 par la BnF pour la numérisation des images animées. Le [référentiel de numérisation sur les formats vidéo](https://www.bnf.fr/fr/les-referentiels-de-numerisation-de-la-bnf) décrit les paramètres demandés dans ce cas, ainsi que les cas particuliers où le [FLAC](FLAC) lui est préféré.
