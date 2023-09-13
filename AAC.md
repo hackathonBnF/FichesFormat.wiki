@@ -70,7 +70,7 @@ On notera l'existence d'outils payants existent pour valider et analyser des flu
 
 L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC.
 
-L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo). _Note : des fichiers HE-AAC et HE-AAC v2, vus par MediaInfo comme "AAC LC SBR" et "AAC LC SBR PS" (profil : "High-Efficiency AAC (v2)@L2", commercial name : "HE-AAC(V2)") mais seulement comme "AAC" dans la sortie MPEG-7. Est-ce suffisant comme précision ?_
+L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
 ## Métadonnées internes
 Les en-têtes de chaque _frame_ intègrent des métadonnées techniques. Optionnellement, l'empreinte numérique au format CRC-32 de la _frame_ y est spécifiée.
