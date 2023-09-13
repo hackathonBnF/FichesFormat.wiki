@@ -20,13 +20,14 @@ Le format AAC est un standard internationalement répandu et adopté, notamment 
 
 Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3).
 
+Le format [Unified Speech and Audio Coding (USAC)](https://en.wikipedia.org/wiki/Unified_Speech_and_Audio_Coding), décrit dans les normes MPEG-D (ISO/IEC 23003-3) et MPEG-4 partie 3 (ISO/IEC 14496-3:2009/Amd 3), permet de conserver une qualité satisfaisante à des débits très réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles. Bien que son nom commercial soit "xHE-AAC" (Extended High Efficiency AAC) il s'agit d'un format d'encodage différent de l'AAC.
+
 La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (pour _Audio Lossless Coding_, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adopté et ne dispose donc pas d'un bon support logiciel. Autre format lié, le HD-AAC, fondé sur la sous-partie 12 de la norme MPEG-4 partie 3 (_Scalable Lossless Encoding_) permet d'embarquer un flux AAC standard (compressé avec pertes) et un flux non compressé, permettant une diffusion adaptée à la bande passante.
 
 ## Versions
 
 AAC dispose de nombreux profils permettant de gérer de multiples extensions et de répondre à différents usages. Il est également caractérisé par des niveaux (_levels_) définissant la fréquence d'échantillonnage et le nombre de flux audio décodés simultanément. La partie 7 de la norme MPEG-2 définissait en 1997 trois profils : _Low Complexity_ (AAC-LC), la plus utilisée, la plus simple et la plus couramment gérée par les outils ; _Main profile_ et _Scalable Sampling Rate profile_ (AAC-SSR). Après la publication de la norme MPEG-4 en 1999, de nombreux autres profils sont développés, extensions de la norme mais qui restent rétro-compatibles. Parmi ces derniers on peut citer :
 * HE-AAC (pour _High efficiency_), aussi appelé AAC+, défini en 2003 et sa version 2, définie en 2004, permettent de conserver une qualité satisfaisante à des débits réduits, notamment pour le _streaming_ ;
-* xHE-AAC,  permet de conserver une qualité satisfaisante à des débits encore plus réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles ;
 * AAC-LD (pour _Low delay_), AAC-ELD (pour _Enhanced Low Delay_) et AAC-ELD version 2, optimisé pour les secteurs de la téléphonie et de la visioconférence.
 
 ## Conteneur
@@ -78,6 +79,8 @@ https://www.jongbel.com/automated-validation/aac-audio-validation/
 
 AAC Audio ES Viewer
 https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/
+
+L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo). _Note : des fichiers HE-AAC et HE-AAC v2, vus par MediaInfo comme "AAC LC SBR" et "AAC LC SBR PS" (profil : "High-Efficiency AAC (v2)@L2", commercial name : "HE-AAC(V2)") mais seulement comme "AAC" dans la sortie MPEG-7. Est-ce suffisant comme précision ?_
 
