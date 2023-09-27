@@ -47,6 +47,8 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 
 L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à celui des images [JPEG 2000](JPEG2000).
 
+Chaque image (_frame_) du flux FFV1 est découpé en _slices_ qui peuvent disposer chacune d'une empreinte CRC-32 (CPO-ROB).
+
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
