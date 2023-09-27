@@ -5,7 +5,7 @@
 Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur multimédia open source et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données « complexes » (logos, des boutons et des commandes).
 
 ## Sociabilité
-La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo.
+La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo.
 
 En octobre 2014, Microsoft confirme que Windows 10 prendrait en charge le format Matroska.
 
@@ -17,18 +17,16 @@ Le format vidéo WebM est basé sur un profil du format de conteneur Matroska, c
 
 ## Versions
 
-versions 1, 2, 3 et 4 de Matroska
+La version actuelle de Matroska est la version 4. Les versions 1 à 3 ne sont plus maintenues.
 
-Les versions 1 à 3 de Matroska ne sont plus maintenues.
-
-## Contenu / Conteneur
+## Contenu
 _On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
 
 _Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux._
 
 ## Organisme de maintenance et documentation de référence
 
-Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France. En outre, la communauté de la préservation numérique a lancé un processus de normalisation auprès de l'IETF porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea.
+Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France (le développeur principal, Steve Lhomme, étant français). En outre, la communauté de la préservation numérique a lancé un processus de normalisation auprès de l'IETF porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea.
 
 [Matroska Media Container — Homepage](https://www.matroska.org/index.html)
 
