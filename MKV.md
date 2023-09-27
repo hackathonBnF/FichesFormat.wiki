@@ -1,17 +1,20 @@
-# Matroska (MKV) (conteneur)
+# Matroska (MKV) (conteneur) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 
-Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur multimédia open source et basé sur la structure EBML (Extensible Binary Meta Language). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur pouvant encapsuler dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données "complexes"(logos, des boutons et des commandes).
+Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur multimédia open source et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données « complexes » (logos, des boutons et des commandes).
 
-En 2010, il a été annoncé que le format audio/vidéo WebM serait basé sur un profil du format de conteneur Matroska avec la vidéo VP8 et l'audio Vorbis.
+## Sociabilité
+La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo.
 
 En octobre 2014, Microsoft confirme que Windows 10 prendrait en charge le format Matroska.
 
 ## Relations à d’autres formats
-_On précise ici_
-_- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;_
-_- si le format a des ancêtres et/ou des successeurs officiels._
+
+Le format Matroska s'appuie sur le format [EBML](https://fr.wikipedia.org/wiki/Extensible_Binary_Meta_Language).
+
+Le format vidéo WebM est basé sur un profil du format de conteneur Matroska, complété par un flux vidéo au format VP8 et un flux audio au format Vorbis.
+
 ## Versions
 
 versions 1, 2, 3 et 4 de Matroska
@@ -22,7 +25,10 @@ Les versions 1 à 3 de Matroska ne sont plus maintenues.
 _On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
 
 _Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux._
+
 ## Organisme de maintenance et documentation de référence
+
+Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France. En outre, la communauté de la préservation numérique a lancé un processus de normalisation auprès de l'IETF porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea.
 
 [Matroska Media Container — Homepage](https://www.matroska.org/index.html)
 
@@ -43,6 +49,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
 ## Outils connus par la BnF
+
+La _Matroska Development Tema_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format.
 
 L'outil [mkvtoolnix](https://www.matroska.org/downloads/mkvtoolnix.html) permet de créer des conteneurs MKV à partir de contenus audiovisuels (`mkvmerge`), d'analyser un fichier MKV et ses pistes (`mkvinfo`), d'en extraire des flux (`mkvextract`) et d'en éditer les métadonnées internes (`mkvpropedit`).
 
