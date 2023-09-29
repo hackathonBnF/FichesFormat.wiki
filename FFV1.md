@@ -2,13 +2,15 @@
 
 ## Description
 
-Créé en 2003 par le développeur Michael Niedermayer, FFV1 est un format de flux audio _open source_ qui définit un algorithme de compression sans perte intra-trame _(la compression est interne à chaque image, à l'inverse de la compression inter-trames, qui élimine la redondance sur une succession d'images)_. Cette compression permet d'atteindre un ratio de compression de 40 % par rapport au même flux non compressé.
+Créé en 2003 par le développeur Michael Niedermayer, FFV1 est un format de flux audio _open source_ qui définit un algorithme de compression sans perte intra-trame _(la compression est interne à chaque image, à l'inverse de la compression inter-trames, qui élimine la redondance sur une succession d'images)_. Cette compression permet d'atteindre un ratio de compression de 40 % par rapport au même flux non compressé. FFV1 s'appuie sur des technologies éprouvées et déjà anciennes pour éviter les risques liés aux brevets logiciels (**CPO-LIB**).
 
 _Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format._
 
 ## Qualité et caractéristiques du flux
 
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
+
+FFV1 gère les images en niveaux de gris, YUV et RVB, avec ou sans canal alpha (transparence), sans limitation en matière de profondeur d'échantillonnage (en pratique, on constate des valeurs de 8 à 16 bits par composante).
 
 ## Sociabilité
 
@@ -19,12 +21,19 @@ On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
-S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
-## Contenu / Conteneur
+
+Les versions 0, 1 et 3 ont existé (la version 2 ayant été abandonnée avant d'être publiée).
+
+Contrairement à [AVC/H.264](H264) ou [ProRes](ProRes), le format FFV1 ne définit pas de profils de performance.
+
+## Conteneur
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
 
 Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
+
+Depuis 2021, FFV1 fait l'objet d'une RFC (norme d'Internet maintenue par l'IETF) : [RFC 8493](https://www.rfc-editor.org/rfc/rfc9043), de statut _informational_.
+
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
 
 Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
@@ -45,7 +54,7 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 
 ## Caractéristiques techniques
 
-L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à celui des images [JPEG 2000](JPEG2000).
+L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à l'algorithme [JPEG 2000](JPEG2000) sans perte, donc plus rapide que lui et avec un ratio de compression légèrement supérieur (**CPO-COM**).
 
 Chaque image (_frame_) du flux FFV1 est découpé en pavés (_slices_) qui peuvent disposer chacune d'une empreinte CRC-32 (CPO-ROB).
 
@@ -53,6 +62,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
+FFV1 est le codec privilégié de l'outil libre ffmpeg.
+
 La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images en [TIFF](TIFF) ou [DPX](https://fr.wikipedia.org/wiki/Digital_Picture_Exchange)) vers un fichier [MKV](MKV) FFV1 [FLAC](FLAC). (Cette transformation est intégralement réversible.)
 
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
