@@ -64,11 +64,9 @@ De très nombreux outils permettent la lecture de fichiers AAC, ou du moins de l
 
 [`faad`](https://www.audiocoding.com/faad2.html)(_Free Advanced Audio Decoder_) _Le lien ne répond plus. Voir l'entrepôt Github : https://github.com/knik0/faad2._
 
-[`Foobar2000`](https://www.foobar2000.org/) et [`File Integrity Verifier plugin`](http://www.foobar2000.org/components/view/foo_verifier) _L'outil global est un lecteur multimédia, mais l'integrity verifier est peut-êre intéressant s'il fait mieux que MediaInfo... ?_
-
 On notera l'existence d'outils payants existent pour valider et analyser des flux audio AAC : [AAC AUDIO VALIDATION](https://www.jongbel.com/automated-validation/aac-audio-validation/) et [AAC Audio ES Viewer](https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/). **Ils sont ici cités à titre informatif, la BnF ne les ayant pas testés.**
 
-L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC.
+L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC. Le plugin [`File Integrity Verifier`](http://www.foobar2000.org/components/view/foo_verifier) de l'outil [`Foobar2000`](https://www.foobar2000.org/), fondé sur ffmpeg, est capable d'évaluer l'intégrité de flux audio, dont ceux au format AAC, que ceux-ci disposent d'empreintes numériques CRC-32 ou MD5 embarquées ou non.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
