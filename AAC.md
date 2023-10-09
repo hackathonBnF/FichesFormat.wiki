@@ -1,4 +1,4 @@
-# MPEG-2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MPEG-2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 ## Description
 L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (partie 7) puis MPEG-4 (partie 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**. Il est conçu pour être transmis sur des réseaux à faible bande passante, donc universellement utilisé dans des applications de _streaming_, de distribution en ligne ou de télévision sur support mobile, mais il est possible de l'utiliser avec un débit et donc une qualité plus élevés.
 
