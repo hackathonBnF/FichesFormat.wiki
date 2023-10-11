@@ -2,16 +2,12 @@
 
 ## Description
 
-FFV1 (FF Video Codec 1)  est un codec vidéo sans perte et open-source qui a été développé spécifiquement pour la conservation à long terme des archives audiovisuelles. Il utilise une compression sans perte, ce qui signifie qu'il permet de conserver toute la qualité d'une vidéo d'origine tout en réduisant considérablement la taille du fichier.
+FFV1 est un codec vidéo sans perte et open-source qui a été développé spécifiquement pour la conservation à long terme des archives audiovisuelles. Il utilise une compression sans perte, ce qui signifie qu'il permet de conserver toute la qualité d'une vidéo d'origine tout en réduisant considérablement la taille du fichier.
+
 L'avantage principal du FFV1 est sa fiabilité et sa réversibilité. En effet, il permet de stocker et de restituer les vidéos exactement comme elles étaient à l'origine, sans aucune perte de qualité ou altération, même après de nombreuses manipulations.
 FFV1 utilise une compression intra-cadre, ce qui signifie que chaque image est compressée séparément plutôt que d'utiliser des informations de référence entre les images successives. Cela permet d'éviter la propagation des erreurs de compression d'une image à une autre.
 
-
-
-
 Créé en 2003 par le développeur Michael Niedermayer afin de disposer d'un format de flux audio _open source_ pour le logiciel [`ffmpeg`](https://ffmpeg.org/), FFV1 définit un algorithme de compression sans perte intra-trame _(la compression est interne à chaque image, à l'inverse de la compression inter-trames, qui élimine la redondance sur une succession d'images)_. Cette compression permet d'atteindre un ratio de compression de 40 % par rapport au même flux non compressé. FFV1 s'appuie sur des technologies éprouvées et déjà anciennes pour éviter les risques liés aux brevets logiciels (**CPO-LIB**).
-
-_Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format._
 
 ## Qualité et caractéristiques du flux
 
@@ -24,14 +20,9 @@ FFV1 gère les images en niveaux de gris, YUV et RVB, avec ou sans canal alpha (
 FFV1 est également compatible avec de nombreux logiciels et systèmes d'exploitation, ce qui facilite son utilisation et son intégration dans les workflows de conservation et de diffusion des archives audiovisuelles.
 En résumé, le FFV1 est un codec vidéo sans perte très performant et fiable, qui garantit la conservation à long terme des vidéos tout en permettant une réduction significative de la taille des fichiers. C'est une solution idéale pour les projets d'archivage et de préservation du patrimoine audiovisuel.
 
+Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire (VLC, Windows Media Player) ou l'exploiter (VirtualDub, outil de montage simple).
 
-
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
-
-## Relations à d’autres formats
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+FFV1 est très largement utilisé par les institutions de conservation pour les images animées (New York Public Library, British Film Institute, la Cinémathèque française, etc.) et les prestataires de numérisation vidéo (par ex., [MWA Services](https://www.mwa-services.net/)).
 
 ## Versions
 
