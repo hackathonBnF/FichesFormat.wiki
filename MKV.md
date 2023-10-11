@@ -2,12 +2,12 @@
 
 ## Description
 
-Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur multimédia open source et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo, audio, d’images, de sous-titres, des métadonnées ainsi que d'autres types de données tels que des données « complexes » (logos, des boutons et des commandes).
+Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur audiovisuel _open source_ et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo et audio, d'images et de sous-titres, ainsi que des métadonnées et d'autres types de données tels que des données « complexes » (logos, des boutons et des commandes). _de quoi s'agit-il et comment les repère-t-on si présents ?_
 
 ## Sociabilité
 La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo.
 
-En octobre 2014, Microsoft confirme que Windows 10 prendrait en charge le format Matroska.
+En octobre 2014, Microsoft a confirmé que Windows 10 prendrait en charge le format Matroska.
 
 ## Relations à d’autres formats
 
@@ -23,6 +23,8 @@ La version actuelle de Matroska est la version 4. Les versions 1 à 3 ne sont pl
 _On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
 
 _Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux._
+
+Ange Albertini a réalisé [une description visuelle de la structure d'un fichier MKV](https://github.com/corkami/pics/blob/master/binary/mkv.png).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -48,7 +50,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
 ## Outils connus par la BnF
 
-La _Matroska Development Tema_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format.
+La _Matroska Development Team_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format.
 
 L'outil [mkvtoolnix](https://www.matroska.org/downloads/mkvtoolnix.html) permet de créer des conteneurs MKV à partir de contenus audiovisuels (`mkvmerge`), d'analyser un fichier MKV et ses pistes (`mkvinfo`), d'en extraire des flux (`mkvextract`) et d'en éditer les métadonnées internes (`mkvpropedit`).
 
