@@ -1,4 +1,4 @@
-# MPEG-2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# MPEG-2/4 Audio (AAC) (codec) ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 L’AAC (_Advanced Audio Coding_) est un codec audio défini dans la norme MPEG-2 (partie 7) puis MPEG-4 (partie 3). Il s'agit d'un algorithme de compression audio avec perte offrant un meilleur rapport qualité/débit que l'ancien [MPEG-1/2 Audio Layer 3 (MP3)](MP3). Il a été conçu en 1997 par le Fraunhofer-Institut en collaboration avec AT&T, Sony et Dolby. Il s'agit d'un codec documenté et normalisé à l'ISO **(CPO-DOC)** mais [son utilisation reste soumise à redevances](https://www.via-la.com/licensing/aac/) **(CPO-LIB)**. Il est conçu pour être transmis sur des réseaux à faible bande passante, donc universellement utilisé dans des applications de _streaming_, de distribution en ligne ou de télévision sur support mobile, mais il est possible de l'utiliser avec un débit et donc une qualité plus élevés.
 
@@ -62,11 +62,9 @@ Les flux AAC peuvent être protégés par des mécanismes de gestion des droits 
 ## Outils
 De très nombreux outils permettent la lecture de fichiers AAC, ou du moins de leur partie AAC-LC, tous les lecteurs n'étant pas en mesure d'exploiter les extensions complémentaires.
 
-[`faad`](https://www.audiocoding.com/faad2.html)(_Free Advanced Audio Decoder_) _Le lien ne répond plus. Voir l'entrepôt Github : https://github.com/knik0/faad2._
-
 On notera l'existence d'outils payants existent pour valider et analyser des flux audio AAC : [AAC AUDIO VALIDATION](https://www.jongbel.com/automated-validation/aac-audio-validation/) et [AAC Audio ES Viewer](https://www.jongbel.com/manual-analysis/aac-audio-es-viewer/). **Ils sont ici cités à titre informatif, la BnF ne les ayant pas testés.**
 
-L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC. Ffmpeg s'appuyant sur une bibliothèque AAC développée par le Fraunhofer Institut et soumise à des brevets logiciels aux États-Unis, il est nécessaire de spécifier l'option `--enable-nonfree` pour l'utiliser.
+L'outil _open source_ [ffmpeg](https://ffmpeg.org/) et ses outils liés (ffplay, ffprobe) permettent de lire, encoder et analyser les flux audio AAC. Ffmpeg s'appuyant sur une bibliothèque AAC développée par le Fraunhofer Institut et soumise à des brevets logiciels aux États-Unis, il est nécessaire de s'assurer de disposer d'une version compilée avec l'option `--enable-nonfree` pour utiliser cette version officielle.
 
 Le plugin [`File Integrity Verifier`](http://www.foobar2000.org/components/view/foo_verifier) de l'outil [`Foobar2000`](https://www.foobar2000.org/), fondé sur ffmpeg, est capable d'évaluer l'intégrité de flux audio, dont ceux au format AAC, que ceux-ci disposent d'empreintes numériques CRC-32 ou MD5 embarquées ou non.
 
