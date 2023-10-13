@@ -17,9 +17,8 @@ Le texte des messages contenus dans un PST peut être encodé de trois manières
 
 Le format PST peut embarquer tout type de fichier en pièce jointe. Une table des fichiers attachés permet de savoir aisément si chaque message en contient.
 
-_Quel mode d'encapsulation ? Base64 dans le corps du message ?_
 ## Organisme de maintenance et documentation de référence
-La société Microsoft reste l'organisation de maintenance du format et publie sa spécification ([version actuelle](https://msdn.microsoft.com/en-us/library/ff385210.aspx), [version archivée](https://web.archive.org/web/20220924063046/https://msdn.microsoft.com/en-us/library/ff385210.aspx)).
+La société Microsoft reste l'organisation de maintenance du format et publie sa spécification ([version actuelle](https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-pst/141923d5-15ab-4ef1-a524-6dce75aae546), [version archivée](https://web.archive.org/web/20220924063046/https://msdn.microsoft.com/en-us/library/ff385210.aspx)).
 ## Identifiants
 Extension : `.pst`.
 
@@ -39,10 +38,12 @@ Les fichiers PST peuvent s'altérer, en particulier s’ils sont proches de leur
 Conçu comme un format de sauvegarde local de données personnelles, il est généralement jugé inadapté aux usages professionnels. Son accès en lecture et écriture est en outre coûteux en ressources disque.
 
 On notera également qu'il est impossible de lancer une analyse antivirus sur les fichiers PST à moins qu'ils soient ouverts dans une application Microsoft (Outlook ou Exchange).
+
 ## Métadonnées internes
 L'en-tête du fichier comprend une déclaration du format et de sa version, permettant une identification aisée par l'ensemble des outils dédiés à cette tâche.
 
 Chaque item contenu dans un PST comprend également un en-tête comprenant de nombreuses propriétés. Concernant les messages, outre les champs habituels de description visibles dans un client de messagerie, l'en-tête en comprend de nombreux autres décrivant l'historique de gestion du message dans le logiciel.
+
 ## Outils connus par la BnF
 [Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires. La conversion vers [MBOX](MBOX) est aussi assurée par la bibliothèque [libpst](https://www.five-ten-sg.com/libpst/).
 
@@ -51,5 +52,6 @@ Des bibliothèques logicielles ont été développées pour manipuler des fichie
 Des initiatives lancées par la communauté de la préservation numérique prennent en charge le traitement de ce format :
 * [RATOM, pour _Review, Appraisal, Triage of Mails_](https://ratom.web.unc.edu/) combine des outils d'évaluation et de tri de messages électroniques PST et [MBOX](MBOX).
 * [Mailbag](https://archives.albany.edu/mailbag/) propose un formalisme d'empaquetage standard d'une messagerie conservée sous de multiples formats (PST est l'un d'eux) - faisant ainsi état de l'absence d'un format idéal de préservation des messageries, et un outil _open source_ pour produire des paquets conformes à la spécification. La spécification s'appuie sur le standard [BagIt](https://www.rfc-editor.org/rfc/rfc8493).
+
 ## Usage ou présence dans les collections de la BnF
 La BnF ne conserve actuellement pas de messageries au format PST.
