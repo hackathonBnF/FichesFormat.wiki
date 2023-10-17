@@ -116,15 +116,12 @@ L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch
 Chaque image (_frame_) du flux FFV1 est découpé en pavés (_slices_) qui peuvent disposer chacune d'une empreinte CRC-32 (CPO-ROB). Ce découpage permet également le [_multi-threading_](https://fr.wikipedia.org/wiki/Multithreading), donc l'accélération des processus d'encodage et décodage si le matériel le permet.
 
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
-
-|               |                               | Résolution SD (720 x 576) |                       | Résolution HD (1920 x 1080) |                           |
+|               |                               | Résolution SD (720 x 576) |  | Résolution HD (1920 x 1080) |                           |
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
 |               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids estimé pour 1 heure |
 | V210          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
-|---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------
 |
-| FFV1          | 25                            | 201 Mb/s                           | 91 Go                              | 754 Mb/s     | 339 Go                    
-
+| FFV1          | 25                            | 201 Mb/s                           | 91 Go                              | 754 Mb/s     | 339 Go                    |
 
 ## Métadonnées internes
 
