@@ -36,12 +36,18 @@ Les versions de FFV1 sont les suivantes :
 3.0 : Version majeure de FFV1, publiée en 2013. Elle a ajouté de nouvelles fonctionnalités, telles que la prise en charge des images en niveaux de gris et des images avec des palettes de couleurs.
 
 4.0 : Version majeure de FFV1, publiée en 2016. Elle a apporté des améliorations supplémentaires, notamment une meilleure gestion des erreurs et un encodage plus efficace.
+
 4.1 : Version mineure de FFV1, publiée en 2017. Elle a corrigé des bugs et optimisé certaines fonctionnalités.
+
 4.2 : Version mineure de FFV1, publiée en 2018. Elle a apporté des améliorations mineures, principalement au niveau de la compression.
+
 4.3 : Version mineure de FFV1, publiée en 2019. Elle a ajouté de nouvelles options de compression et a introduit la possibilité d'inclure des métadonnées supplémentaires.
+
 4.4 : Version mineure de FFV1, publiée en 2020. Elle a amélioré la compression et a ajouté la prise en charge de la couleur 12 bits.
+
 4.5 : Version mineure de FFV1, publiée en 2021. Elle a ajouté des options de compression supplémentaires et a amélioré la prise en charge de la vidéo HDR (High Dynamic Range).
 Il convient de noter que ces informations peuvent être sujettes à des modifications ultérieures, car de nouvelles versions de FFV1 peuvent être publiées.
+
 Il convient de noter que FFV1 est développé et maintenu par la fondation FFmpeg, et ces versions représentent les points de référence principaux de l'évolution du codec, cependant les différentes versions sont incompatible entre elles.
 
 
@@ -93,6 +99,7 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 Le découpage de l’image (Slices)
 
 Les différents découpages autorisés sont :
+
 4 6 9 12 15 16 20 24 25 28 30 35 36 40 42 45 48 49 54 56 60 63 64 66 70 72 77 80 81 84 88 90 91 96 99 100 104 108 110 112 117 120 121 126 130 132 135 140 143 144 150 153 154 156 160 165 168 169 170 176 180 182 187 190 192 195 196 198 204 208 209 210 216 220 221 224 225 228 231 234 238 240 247 252 255 256 260 264 266 270 272 273 276 280 285 286 288 289 294 299 300 304 306 308 312 315 320 322 323 324 325 330 336 340 342 345 350 352 357 360 361 364 368 374 375 378 380 384 390 391 396 399 400 405 408 414 416 418 420 425 432 435 437 440 441 442 448 450 456 459 460 462 464 468 475 476 480 483 484 486 493 494 496 500 504 506 510 513 520 522 525 527 528 529 532 540 544 546 550 551 552 558 560 561 567 570 572 575 576 580 588 589 594 598 600 608 609 612 616 620 621 624 625 627 630 638 640 644 646 648 650 651 660 665 667 672 675 676 680 682 684 690 693 696 700 702 703 704 713 714 720 725 726 728 729 735 736 740 744 748 750 754 756 759 760 768 770 775 777 780 782 783 784 792 798 800 805 806 810 812 814 816 819 825 828 832 836 837 840 841 850 851 858 861 864 868 870 874 875 880 884 888 891 896 897 899 900 902 910 912 918 920 924 925 928 930 936 943 945 946 950 952 957 960 961 962 966 972 975 980 984 986 988 989 990 992 999 1000 1008 1012 1014 1015 1020 1023
 
 A noter que plus le découpage est important et plus l’encodeur (et le décodeur) utilisera des ressources machine et le temps de codage / décodage sera important.
@@ -118,8 +125,11 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 
 L'outil FFPLAY est capable de lire divers types de fichiers audio et vidéo. Il prend en charge de nombreux codecs et formats de conteneurs, à fortiori les codecs de FFMPEG.
 FFMPEG permet aussi de convertir tout type de fichier pivot dans le codec FFV1 pour toutes les versions.
+
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [MediaInfo](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
+
 L'outil [ffmpeg](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MP4](https://github.com/hackathonBnF/FichesFormat/wiki/MP4) [H.264](https://github.com/hackathonBnF/FichesFormat/wiki/H264).
+
 Le logiciel MediaConch de MediaArea permet de valider les fichiers FFV1, ce logiciel est proposé en GUI et en CLI. MKV Validator permet de valider des fichiers MKV.
 
 
