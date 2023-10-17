@@ -118,7 +118,7 @@ Chaque image (_frame_) du flux FFV1 est découpé en pavés (_slices_) qui peuve
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 |               |                               | Résolution SD (720 x 576) |  | Résolution HD (1920 x 1080) |                           |
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
-|               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids estimé pour 1 heure |
+|               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids  |
 | V210          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
 |
 | FFV1          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
