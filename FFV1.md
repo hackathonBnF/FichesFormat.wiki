@@ -119,8 +119,8 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 |               |                               | Résolution SD (720 x 576) |  | Résolution HD (1920 x 1080) |                           |
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
 |               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids  |
-| V210          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
-
+| V210          | 25                            | 221 Mb/s                            | 98 Go                              | 350 Mb/s     | 157 Go                    |
+                |
 | FFV1          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
 
 ## Métadonnées internes
