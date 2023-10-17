@@ -120,7 +120,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 |---------------|-------------------------------|------------------------------------|------------------------------------|--------------|---------------------------|
 |               | Cadence en images par seconde | Débit                              | Poids estimé pour 1 heure          | Débit (Mb/s) | Poids estimé pour 1 heure |
 | V210          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
-estimé pour 1 heure |
+|
 | FFV1          | 25                            | 93 Mb/s                            | 42 Go                              | 350 Mb/s     | 157 Go                    |
 
 ## Métadonnées internes
