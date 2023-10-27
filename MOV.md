@@ -57,7 +57,7 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 Le conteneur et sa structure sont relativement **transparents** (CPO-TRA), la complexité des fichiers étant plutôt liée à la diversité des formats de ses composants audio et vidéo.
 
-Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le fichier. Les fichiers MOV qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT).
+Afin de faciliter l'édition, le format permet de référencer les composants média sans les embarquer dans le fichier. Les fichiers MOV qui utilisent cette fonctionnalité ne sont donc pas **auto-suffisants** (CPO-AUT). En outre, une dépendance envers un fichier _resource fork_ est identifiée pour d'anciens fichiers QTFF : la lecture sur des systèmes Mac plus récents et la préservation peuvent être compromises par le fait que l'atome `moov`, obligatoire, est conservé dans le fichier _resource fork_ (voir à ce propos [le billet de Tyler Thorsted, "Quicktime MOOV"](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/)).
 
 La Bibliothèque du Congrès rapporte dans sa description du format le fait que des fichiers Quicktime distribués par Apple iTunes comportent des **mesures techniques de protection** (CPO-PRO) imposant l'entrée de codes pour limiter leur lecture sur trois appareils différents au maximum.
 
