@@ -53,12 +53,12 @@ IBM DeveloperWorks explique que le chiffrement complet de la base de données (d
 
 Les informations de sécurité sont stockées dans le fichier d'ID Lotus Notes, se terminant généralement par une extension *.id. Les informations de sécurité ainsi que le mot de passe de l'utilisateur permettent d'accéder à un serveur et à des informations personnelles cryptées.
 
-La longueur de la clé de chiffrement est limitée de manière appropriée pour atteindre un équilibre entre la durée du processus de chiffrement et la sécurité. Conformément aux lois américaines actuelles sur l'exportation, IBM Notes ne prend en charge qu'une seule version de Notes PKI avec des clés symétriques de 128 bits, des clés publiques de 1 024 bits et aucun facteur de réduction de la charge de travail.
-
 **Indépendance / autonomie** (CPO-AUT)
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Les messages électroniques produits sous Lotus Notes comportent un nombre important de métadonnées. Elles sont au nombre de 103.
+
+...
 
 ## Outils connus par la BnF
 Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels IBM Lotus Notes et Domino.
