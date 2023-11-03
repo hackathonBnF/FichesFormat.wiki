@@ -34,18 +34,34 @@ Extension : .nsf
 | Just Solve the File Format Problem      |   [Notes_Storage_Facility](http://fileformats.archiveteam.org/wiki/Notes_Storage_Facility)     |
 
 ## Caractéristiques techniques
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+
+**Compacité** (CPO-COM)
+
+**Simplicité** (CPO-SIM)
+
+**Mécanismes de protection** (CPO-PRO)
+
+**Robustesse** (CPO-ROB)
+
+**Transparence** (CPO-TRA)
+
+Les fichiers NSF sont binaires. 
+
+Le chiffrement est bien pris en charge et a une longue histoire dans Notes depuis la version 1.0 qui a introduit le chiffrement du courrier et des ports. L'utilisation du chiffrement a été étendue dans la version 2.0 avec le chiffrement des documents et des clés secrètes pour le chiffrement au niveau du champ. Le chiffrement des bases de données et de leur conception a été ajouté dans la version 4.0, et la version 4.5 incluait le chiffrement des documents avec des clés publiques. Avec les e-mails, seul le champ Corps en texte brut est chiffré sous forme de texte chiffré, et non les champs Objet, Expéditeur et Date. Les messages électroniques peuvent être cryptés avant l'envoi, après réception ou avant enregistrement. Le cryptage des messages électroniques est réalisé grâce à un ensemble de clés publiques et privées pour crypter et déchiffrer les données, ainsi que pour valider les signatures numériques. Les clés publique et privée d'un ensemble sont mathématiquement liées les unes aux autres et sont uniques à l' ID utilisateur. La clé publique est stockée dans le certificat Notes. Le certificat est stocké dans l'ID utilisateur et dans l'annuaire Domino. La clé privée est stockée uniquement dans l'ID utilisateur. Les messages chiffrés envoyés par d'autres personnes utilisent la clé publique du certificat du destinataire prévu situé dans l'annuaire Domino. Lorsqu'un message crypté est reçu, la clé privée de l'ID utilisateur déchiffre les données.
+
+IBM DeveloperWorks explique que le chiffrement complet de la base de données (défini dans le champ DBCREATE_ENCRYPT_) est étiqueté comme None, Simple, Medium, Strong, ajoutant que « plus le chiffrement est fort, plus il faut de temps pour ouvrir la base de données. Tant que vous n'utilisez pas de disque compression, dans la plupart des cas, la meilleure option est le cryptage moyen en raison de son équilibre entre sécurité et accès rapide ; cependant, si vous utilisez la compression de disque, sélectionnez un cryptage simple pour que la compression de disque fonctionne efficacement."
+
+Les informations de sécurité sont stockées dans le fichier d'ID Lotus Notes, se terminant généralement par une extension *.id. Les informations de sécurité ainsi que le mot de passe de l'utilisateur permettent d'accéder à un serveur et à des informations personnelles cryptées.
+
+La longueur de la clé de chiffrement est limitée de manière appropriée pour atteindre un équilibre entre la durée du processus de chiffrement et la sécurité. Conformément aux lois américaines actuelles sur l'exportation, IBM Notes ne prend en charge qu'une seule version de Notes PKI avec des clés symétriques de 128 bits, des clés publiques de 1 024 bits et aucun facteur de réduction de la charge de travail.
+
+**Indépendance / autonomie** (CPO-AUT)
+
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 
 ## Outils connus par la BnF
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
-
-On mentionnera  si l'une des versions de l'outil est préférable à une autre.
+Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels IBM Lotus Notes et Domino.
 
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
-***
+Il n'y a pas de fichiers nsf dans les collections de la BnF s'agissant d'un format utilisé dans le cadre de la production administrative de l'établissement. En effet, l'ensemble des agents et prestataires extérieurs de l'institution qui disposent d'une messagerie électronique utilisent de ce fait ce format.
