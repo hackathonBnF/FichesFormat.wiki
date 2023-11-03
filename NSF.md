@@ -64,4 +64,4 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels IBM Lotus Notes et Domino.
 
 ## Usage ou présence dans les collections de la BnF
-Il n'y a pas de fichiers nsf dans les collections de la BnF s'agissant d'un format utilisé dans le cadre de la production administrative de l'établissement. En effet, l'ensemble des agents et prestataires extérieurs de l'institution qui disposent d'une messagerie électronique utilisent de ce fait ce format.
+Il n'y a pas de fichiers NSF dans les collections de la BnF s'agissant d'un format utilisé dans le cadre de la production administrative de l'établissement. En effet, l'ensemble des agents et prestataires extérieurs de l'institution qui disposent d'une messagerie électronique utilisent de ce fait ce format.
