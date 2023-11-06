@@ -37,38 +37,22 @@ Extension : .nsf
 
 ## Caractéristiques techniques
 
-**Compacité** (CPO-COM)
+Le format NSF est binaire. Il s'agit d'un format propriétaire : il n'existe pas de documentation officielle sur le format ni de rétro-ingénierie connue (**CPO-TRA**).
 
-**Simplicité** (CPO-SIM)
-
-**Mécanismes de protection** (CPO-PRO)
-
-**Robustesse** (CPO-ROB)
-
-**Transparence** (CPO-TRA)
-
-Les fichiers NSF sont binaires. 
-
-Le chiffrement est bien pris en charge et a une longue histoire dans Notes depuis la version 1.0 qui a introduit le chiffrement du courrier et des ports. L'utilisation du chiffrement a été étendue dans la version 2.0 avec le chiffrement des documents et des clés secrètes pour le chiffrement au niveau du champ. Le chiffrement des bases de données et de leur conception a été ajouté dans la version 4.0, et la version 4.5 incluait le chiffrement des documents avec des clés publiques. Avec les e-mails, seul le champ Corps en texte brut est chiffré sous forme de texte chiffré, et non les champs Objet, Expéditeur et Date. Les messages électroniques peuvent être cryptés avant l'envoi, après réception ou avant enregistrement. Le cryptage des messages électroniques est réalisé grâce à un ensemble de clés publiques et privées pour crypter et déchiffrer les données, ainsi que pour valider les signatures numériques. Les clés publique et privée d'un ensemble sont mathématiquement liées les unes aux autres et sont uniques à l' ID utilisateur. La clé publique est stockée dans le certificat Notes. Le certificat est stocké dans l'ID utilisateur et dans l'annuaire Domino. La clé privée est stockée uniquement dans l'ID utilisateur. Les messages chiffrés envoyés par d'autres personnes utilisent la clé publique du certificat du destinataire prévu situé dans l'annuaire Domino. Lorsqu'un message crypté est reçu, la clé privée de l'ID utilisateur déchiffre les données.
-
-IBM DeveloperWorks explique que le chiffrement complet de la base de données (défini dans le champ DBCREATE_ENCRYPT_) est étiqueté comme None, Simple, Medium, Strong, ajoutant que « plus le chiffrement est fort, plus il faut de temps pour ouvrir la base de données. Tant que vous n'utilisez pas de disque compression, dans la plupart des cas, la meilleure option est le cryptage moyen en raison de son équilibre entre sécurité et accès rapide ; cependant, si vous utilisez la compression de disque, sélectionnez un cryptage simple pour que la compression de disque fonctionne efficacement."
-
-Les informations de sécurité sont stockées dans le fichier d'ID Lotus Notes, se terminant généralement par une extension *.id. Les informations de sécurité ainsi que le mot de passe de l'utilisateur permettent d'accéder à un serveur et à des informations personnelles cryptées.
-
-**Indépendance / autonomie** (CPO-AUT)
+Le chiffrement est bien pris en charge et a une longue histoire dans Notes depuis la version 1.0 qui a introduit le chiffrement du courrier et des ports. L'utilisation du chiffrement a été étendue dans la version 2.0 avec le chiffrement des documents et des clés secrètes pour le chiffrement au niveau du champ. Le chiffrement des bases de données et de leur conception a été ajouté dans la version 4.0, et la version 4.5 incluait le chiffrement des documents avec des clés publiques. Avec les e-mails, seul le champ Corps en texte brut est chiffré sous forme de texte chiffré, et non les champs Objet, Expéditeur et Date. Les messages électroniques peuvent être cryptés avant l'envoi, après réception ou avant enregistrement. Le cryptage des messages électroniques est réalisé grâce à un ensemble de clés publiques et privées pour crypter et déchiffrer les données, ainsi que pour valider les signatures numériques. Les clés publique et privée d'un ensemble sont mathématiquement liées les unes aux autres et sont uniques à l' ID utilisateur. La clé publique est stockée dans le certificat Notes. Le certificat est stocké dans l'ID utilisateur et dans l'annuaire Domino. La clé privée est stockée uniquement dans l'ID utilisateur. Les messages chiffrés envoyés par d'autres personnes utilisent la clé publique du certificat du destinataire prévu situé dans l'annuaire Domino. Lorsqu'un message crypté est reçu, la clé privée de l'ID utilisateur déchiffre les données (**CPO-PRO**).
 
 ## Métadonnées internes
 Les messages électroniques produits sous Lotus Notes comportent un nombre infini de métadonnées, ces dernières étant paramétrables.
 
 Les plus importantes sont les suivantes :
 
-- "Body" : corps du message
-- "DeliveredDate" : date de réception 
-- "From" : expéditeur
-- "Posted_Date" : date d'envoi
-- "Sendto" : destinataire(s)
-- "Subject" : objet du message
-
+- `Body` : corps du message
+- `CopyTo` : destinataires en copie
+- `DeliveredDate` : date de réception 
+- `From` : expéditeur
+- `Posted_Date` : date d'envoi
+- `SendTo` : destinataire(s)
+- `Subject` : objet du message
 
 ## Outils connus par la BnF
 Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels Lotus Notes et Domino.
