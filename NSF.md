@@ -47,7 +47,7 @@ Les messages électroniques produits sous Lotus Notes comportent un nombre infin
 Les plus importantes sont les suivantes :
 
 - `Body` : corps du message
-- `CopyTo` : destinataires en copie
+- `CopyTo` : destinataire(s) en copie
 - `DeliveredDate` : date de réception 
 - `From` : expéditeur
 - `PostedDate` : date d'envoi
