@@ -50,7 +50,7 @@ Les plus importantes sont les suivantes :
 - `CopyTo` : destinataires en copie
 - `DeliveredDate` : date de réception 
 - `From` : expéditeur
-- `Posted_Date` : date d'envoi
+- `PostedDate` : date d'envoi
 - `SendTo` : destinataire(s)
 - `Subject` : objet du message
 
