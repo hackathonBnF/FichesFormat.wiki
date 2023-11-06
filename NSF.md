@@ -4,12 +4,14 @@ NSF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
 NSF ou « Notes Storage Facility » est un format de fichier propriétaire de base de données utilisé par le logiciel HCL Notes, ce dernier étant à l'origine nommé IBM Lotus Notes. Il est cependant rebaptisé en 2013 IBM Notes, puis HCL Notes à partir d'octobre 2018. Le format de fichier NSF est utilisé pour stocker différents types d'objets tels que les e-mails, les entrées d'agendas, les tâches, les contacts de messagerie et les messages instantanés.
 
-Les fichiers NSF sont des fichiers de base de données pris en charge à la fois par IBM Lotus Notes (logiciel client) et IBM Domino (logiciel serveur).
+Les fichiers NSF sont des fichiers de base de données pris en charge à la fois par Lotus Notes (logiciel client) et Domino (logiciel serveur).
 
 ## Sociabilité
 La première implémentation de Lotus Domino dans le monde de l'entreprise remonte à 1989, lorsque la société PricewaterhouseCoopers décide de l'utiliser pour la gestion de la messagerie de ses 10 000 collaborateurs.
 
 Depuis, les exemples d'utilisation de ce logiciel sont nombreux, de Cegetel à EDF en passant par Michelin, Bull, la Fnac, Air France, Alstom, Alfa Laval, Steria, Valeo, Lafarge SA, LCL, les Galeries Lafayette, Naval Group, BNP Paribas, World Vision, Vinci, Total, Caterpillar, Videotron, Caisses Desjardins, la Caisse nationale d'assurance vieillesse des travailleurs salariés (CNAVTS), Eurocopter, Benetton Group, la Française des jeux, Bombardier aéronautique, SOPREMA, le Real Madrid, la Bibliothèque nationale de France, La Banque Postale.
+
+Aujourd'hui, le format NSF est clairement en perte de vitesse et n'est plus le format privilégié pour la gestion des messageries électroniques.
 
 ## Versions
 Le serveur Domino prend en charge les clients de messagerie POP3 et IMAP et, via un produit d'extension (prise en charge de la messagerie HCL pour Microsoft Outlook), peut prendre en charge l'accès natif pour les clients Microsoft Outlook.
@@ -56,12 +58,20 @@ Les informations de sécurité sont stockées dans le fichier d'ID Lotus Notes, 
 **Indépendance / autonomie** (CPO-AUT)
 
 ## Métadonnées internes
-Les messages électroniques produits sous Lotus Notes comportent un nombre important de métadonnées. Elles sont au nombre de 103.
+Les messages électroniques produits sous Lotus Notes comportent un nombre infini de métadonnées, ces dernières étant paramétrables.
 
-...
+Les plus importantes sont les suivantes :
+
+- "Body" : corps du message
+- "DeliveredDate" : date de réception 
+- "From" : expéditeur
+- "Posted_Date" : date d'envoi
+- "Sendto" : destinataire(s)
+- "Subject" : objet du message
+
 
 ## Outils connus par la BnF
-Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels IBM Lotus Notes et Domino.
+Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels Lotus Notes et Domino.
 
 ## Usage ou présence dans les collections de la BnF
 Il n'y a pas de fichiers NSF dans les collections de la BnF s'agissant d'un format utilisé dans le cadre de la production administrative de l'établissement. En effet, l'ensemble des agents et prestataires extérieurs de l'institution qui disposent d'une messagerie électronique utilisent de ce fait ce format.
