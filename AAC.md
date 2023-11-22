@@ -49,7 +49,7 @@ Normes ISO :
 
 ## Identifiants
 
-Plusieurs types MIME sont associés aux flux AAC selon le conteneur qui les embarque : audio/aac, audio/mp4 (AAC dans un conteneur MP4), audio/x-m4a (notamment pour les fichiers MP4 AAC LC issus d'iTunes), audio/x-hx-aac-adif (AAC dans un conteneur ADIF), audio/x-hx-aac-adts (AAC dans un conteneur ADTS), etc.
+Plusieurs types MIME sont associés aux flux AAC selon le conteneur qui les embarque : audio/aac (type MIME officiel enregistré par l'IANA), audio/mp4 (AAC dans un conteneur MP4), audio/x-m4a (notamment pour les fichiers MP4 AAC LC issus d'iTunes), audio/x-hx-aac-adif (AAC dans un conteneur ADIF), audio/x-hx-aac-adts (AAC dans un conteneur ADTS), etc.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
