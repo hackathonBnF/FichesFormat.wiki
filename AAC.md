@@ -22,7 +22,7 @@ Le format de flux audio AAC a été conçu dans le but de remplacer le [MP3](MP3
 
 Le format [Unified Speech and Audio Coding (USAC)](https://en.wikipedia.org/wiki/Unified_Speech_and_Audio_Coding), décrit dans les normes MPEG-D (ISO/IEC 23003-3) et MPEG-4 partie 3 (ISO/IEC 14496-3:2009/Amd 3), permet de conserver une qualité satisfaisante à des débits très réduits, notamment pour la diffusion radio et télévision et les réseaux mobiles. Bien que son nom commercial soit "xHE-AAC" (Extended High Efficiency AAC) il s'agit d'un format d'encodage différent de l'AAC.
 
-La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (pour _Audio Lossless Coding_, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adopté et ne dispose donc pas d'un bon support logiciel. Autre format lié, le HD-AAC, fondé sur la sous-partie 12 de la norme MPEG-4 partie 3 (_Scalable Lossless Encoding_) permet d'embarquer un flux AAC standard (compressé avec pertes) et un flux non compressé, permettant une diffusion adaptée à la bande passante.
+La sous-partie 11 de la norme MPEG-4 partie 3 définit un format proche, ALS (pour _Audio Lossless Coding_, ou MPEG-4 ALS), qui permet une compression sans perte mais n'est pas largement adopté et ne dispose donc pas d'un bon support logiciel. Autre format lié, le HD-AAC, fondé sur la sous-partie 12 de la norme MPEG-4 partie 3 (_Scalable Lossless Encoding_) permet d'embarquer un flux AAC standard (compressé avec pertes) et un flux non compressé, afin d'assurer une diffusion adaptée à la bande passante.
 
 ## Versions
 
@@ -48,6 +48,9 @@ Normes ISO :
 * MPEG-4 partie 3 : [ISO/IEC 14496-3:2019](https://www.iso.org/fr/standard/76383.html) « Coding of audio-visual objects — Part 3: Audio ».
 
 ## Identifiants
+
+Plusieurs types MIME sont associés aux flux AAC selon le conteneur qui les embarque : audio/aac, audio/mp4 (AAC dans un conteneur MP4), audio/x-m4a (notamment pour les fichiers MP4 AAC LC issus d'iTunes), audio/x-hx-aac-adif (AAC dans un conteneur ADIF), audio/x-hx-aac-adts (AAC dans un conteneur ADTS), etc.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q337594](https://www.wikidata.org/wiki/Q337594)  |
