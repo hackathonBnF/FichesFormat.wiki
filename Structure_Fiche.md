@@ -8,7 +8,12 @@ Positionner l'un des statut d'avancement à côté du titre en recopiant le code
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
+Une présentation succincte 
+* De l’usage et des capacités du format ;
+* De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'**expresssivité (CPS-EXP)** du format ;
+* Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
+
+On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
 ## Qualité et caractéristiques du flux
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 ## Sociabilité
