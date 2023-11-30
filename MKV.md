@@ -11,7 +11,7 @@ En octobre 2014, Microsoft a confirmé que Windows 10 prendrait en charge le for
 
 ## Relations à d’autres formats
 
-Le format Matroska s'appuie sur le format [EBML](https://fr.wikipedia.org/wiki/Extensible_Binary_Meta_Language).
+Le format Matroska s'appuie sur le format [EBML](https://fr.wikipedia.org/wiki/Extensible_Binary_Meta_Language), un dérivé d'XML sous forme binaire.
 
 Le format vidéo WebM est basé sur un profil du format de conteneur Matroska, complété par un flux vidéo au format VP8 et un flux audio au format Vorbis.
 
