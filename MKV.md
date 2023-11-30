@@ -34,6 +34,8 @@ Matroska est un projet _open source_ réunissant de multiples contributeurs. L'o
 
 [Matroska v4 element specification](https://matroska.org/technical/elements.html)
 
+Matroska étant basé sur EBML, [la RFC 8794 décrivant ce dernier](https://datatracker.ietf.org/doc/rfc8794/) est applicable.
+
 ## Identifiants
 Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des sous-titres ou de l'audio), .mk3d pour la vidéo stéréoscopique, .mka pour les fichiers audio uniquement (peuvent inclure des sous-titres), et .mks pour les sous-titres uniquement.
 
