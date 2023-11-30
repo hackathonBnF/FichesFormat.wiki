@@ -17,7 +17,7 @@ Le format vidéo WebM est basé sur un profil du format de conteneur Matroska, c
 
 ## Versions
 
-La version actuelle de Matroska est la version 4. Les versions 1 à 3 ne sont plus maintenues.
+La version actuelle de Matroska est la version 4. Les versions 1 à 3 ne sont plus maintenues (leur documentation est toujours accessible mais aucune évolution ne sera proposée pour ces versions).
 
 ## Contenu
 _On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis._
@@ -57,7 +57,7 @@ Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, déf
 Le format gère notamment le chapitrage.
 ## Outils connus par la BnF
 
-La _Matroska Development Team_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format.
+La _Matroska Development Team_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format. Une [liste d'outils tiers](https://www.matroska.org/downloads/third_party.html) maintenue par les développeurs de Matroska est accessible sur leur site.
 
 L'outil [mkvtoolnix](https://www.matroska.org/downloads/mkvtoolnix.html) permet de créer des conteneurs MKV à partir de contenus audiovisuels (`mkvmerge`), d'analyser un fichier MKV et ses pistes (`mkvinfo`), d'en extraire des flux (`mkvextract`) et d'en éditer les métadonnées internes (`mkvpropedit`).
 
