@@ -28,7 +28,7 @@ Ange Albertini a réalisé [une description visuelle de la structure d'un fichie
 
 ## Organisme de maintenance et documentation de référence
 
-Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France (le développeur principal, Steve Lhomme, étant français). En outre, la communauté de la préservation numérique a lancé un processus de normalisation auprès de l'IETF porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea.
+Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France (le développeur principal, Steve Lhomme, étant français). En outre, la communauté de la préservation numérique a lancé [un processus de normalisation auprès de l'IETF](https://datatracker.ietf.org/doc/draft-ietf-cellar-matroska/) porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea.
 
 Les spécifications complètes du format sont également publiées sur le [site officiel de Matroska](https://www.matroska.org/index.html).
 
