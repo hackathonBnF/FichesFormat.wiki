@@ -2,7 +2,7 @@
 
 ## Description
 
-Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur audiovisuel _open source_ et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo et audio, d'images et de sous-titres, ainsi que des métadonnées et d'autres types de données tels que des données « complexes » (logos, des boutons et des commandes). _de quoi s'agit-il et comment les repère-t-on si présents ?_
+Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur audiovisuel _open source_ et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo et audio, d'images et de sous-titres, ainsi que des métadonnées et d'autres types de données tels que des menus (similaires à ceux des DVD) et des données « complexes » (logos, des boutons et des commandes). _de quoi s'agit-il et comment les repère-t-on si présents ?_
 
 ## Sociabilité
 La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo.
@@ -11,7 +11,7 @@ En octobre 2014, Microsoft a confirmé que Windows 10 prendrait en charge le for
 
 ## Relations à d’autres formats
 
-Le format Matroska s'appuie sur le format [EBML](https://fr.wikipedia.org/wiki/Extensible_Binary_Meta_Language), un dérivé d'XML sous forme binaire.
+Le format Matroska s'appuie sur le format [_Extensible Binary Meta Language_ (EBML)](https://fr.wikipedia.org/wiki/Extensible_Binary_Meta_Language), un dérivé d'XML sous forme binaire.
 
 Le format vidéo WebM est basé sur un profil du format de conteneur Matroska, complété par un flux vidéo au format VP8 et un flux audio au format Vorbis.
 
@@ -47,9 +47,14 @@ Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des s
 | Just Solve the File Format Problem  |   [MKV](http://fileformats.archiveteam.org/wiki/MKV)     |
 
 ## Caractéristiques techniques
+
+La **résilience (CPO-ROB)** est un des atouts du format Matroska, conçu notamment pour être utilisé par _streaming_.
+
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 Le format MKV définit une liste de _tags_ descriptifs de niveau conteneur, définis dans [cette page](https://www.matroska.org/technical/tagging.html).
+
+Le format gère notamment le chapitrage.
 ## Outils connus par la BnF
 
 La _Matroska Development Team_ propose des [bibliothèques logicielles _open source_](https://matroska.org/downloads/libraries.html) en C/C++ pour manipuler les fichiers Matroska. L'outil [ffmpeg](https://ffmpeg.org/) gère également le format.
