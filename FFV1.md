@@ -13,6 +13,8 @@ Créé en 2003 par le développeur Michael Niedermayer afin de disposer d'un for
 
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 
+Le flux vidéo d'un fichier FFV1 peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
+
 FFV1 gère les images en niveaux de gris, YUV et RVB, avec ou sans canal alpha (transparence), sans limitation en matière de profondeur d'échantillonnage (en pratique, on constate des valeurs de 8 à 16 bits par composante).
 
 ## Sociabilité
@@ -23,6 +25,10 @@ En résumé, le FFV1 est un codec vidéo sans perte très performant et fiable, 
 Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire (VLC, Windows Media Player) ou l'exploiter (VirtualDub, outil de montage simple).
 
 FFV1 est très largement utilisé par les institutions de conservation pour les images animées (New York Public Library, British Film Institute, la Cinémathèque française, etc.) et les prestataires de numérisation vidéo (par ex., [MWA Services](https://www.mwa-services.net/)).
+
+## Relations à d'autres formats
+
+Le flux audio accompagnant le flux vidéo FFV1 peut être un flux PCM non compressé ou être encodé en FLAC (Free Lossless Audio Codec).
 
 ## Versions
 
@@ -63,11 +69,6 @@ Contrairement à [AVC/H.264](H264) ou [ProRes](ProRes), le format FFV1 ne défin
 
 ## Conteneur
 
-Le flux vidéo d'un fichier FFV1 peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
-L’audio peut être encodé en FLAC (Free Lossless Audio Codec) et le codec audio FLAC permettant une compression sans perte.
-
-
-
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
 
 Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
@@ -104,12 +105,7 @@ Les différents découpages autorisés sont :
 
 A noter que plus le découpage est important et plus l’encodeur (et le décodeur) utilisera des ressources machine et le temps de codage / décodage sera important.
 
-CRC
-Le Cyclic Redundancy Check (CRC) est un algorithme de détection d'erreur utilisé pour vérifier l'intégrité des données lors de la transmission ou du stockage de données numériques. Il utilise un polynôme de division pour générer un code de vérification qui est ajouté aux données. Lorsque les données sont reçues, le calcul est effectué à nouveau et le résultat est comparé avec le code de vérification pour détecter toute erreur qui aurait pu survenir pendant la transmission ou le stockage.
-
-
-
-
+FFV1 permet d'associer à chaque pavé (_slice_) une empreinte CRC-32. Ce mécanisme d'empreinte numérique interne renforce sa **résilience (CPC-ROB)**. Lors de l'encodage avec l'outil ffmpeg, il est nécessaire de spécifier l'option [`-slicecrc 1`](https://trac.ffmpeg.org/wiki/Encode/FFV1#FFV1version3) pour activer ce mécanisme dans le fichier produit.
 
 L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à l'algorithme [JPEG 2000](JPEG2000) sans perte, donc plus rapide que lui et avec un ratio de compression légèrement supérieur (**CPO-COM**).
 
