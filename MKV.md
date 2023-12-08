@@ -5,7 +5,7 @@
 Le format Matroska, également nommé « MKV » pour _Matroska Video_ selon son extension, est un format conteneur audiovisuel _open source_ et basé sur la structure EBML (_Extensible Binary Meta Language_). Il est issu d’un projet démarré en 2002 visant à créer un format de conteneur « streamable » pouvant  embarquer dans un seul fichier un nombre illimité de flux vidéo et audio, d'images et de sous-titres, ainsi que des métadonnées et d'autres types de données tels que des menus (similaires à ceux des DVD) et des données « complexes » (logos, boutons et commandes).
 
 ## Sociabilité
-La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo. Depuis 2022, la Bibliothèque du Congrès le classe parmi ses formats préférés (il était jusque-là considéré comme "acceptable").
+La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo. Depuis 2023, la Bibliothèque du Congrès le classe parmi ses formats préférés (il était jusque-là considéré comme « acceptable »).
 
 En octobre 2014, Microsoft a confirmé que Windows 10 prendrait en charge le format Matroska.
 
