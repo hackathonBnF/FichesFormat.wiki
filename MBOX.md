@@ -17,7 +17,7 @@ Plusieurs variantes du format existent qui sont incompatibles entre elles. Les p
 
 ## Contenu
 
-Le format permet d'embarquer une succession de message individuel. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la RFC 2822.
+Le format permet d'embarquer une succession de message individuel. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
 Le principal problème reste le traitement des ambiguïtés provenant du contenu même des messages, qui peuvent interférer avec le décodage du format (en particulier, la présence du mot-clé `From`).
 
