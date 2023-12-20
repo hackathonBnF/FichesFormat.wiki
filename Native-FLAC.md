@@ -7,7 +7,7 @@ Il s’agit d’un format adapté à une diffusion en _streaming_, donc résilie
 ## Sociabilité
 Le format FLAC est très largement géré par les logiciels et matériels audiovisuels. Son adoption s’est développée à partir de 2017, date après laquelle les nouvelles versions de la plupart des navigateurs internet le gèrent.
 
-En outre, de nombreuses institutions de conservation l'ont choisi comme format préféré à partir de 2016 : les archives nationales d'Australie, _National Archives and Record Administration_ (USA), le _Digital Preservation Service_ (Finlande), etc. (voir l'[_International Comparison of Recommended File Formats](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/)).
+En outre, de nombreuses institutions de conservation l'ont choisi comme format préféré à partir de 2016 : les archives nationales d'Australie, _National Archives and Record Administration_ (USA), le _Digital Preservation Service_ (Finlande), etc. (voir l'[_International Comparison of Recommended File Formats_](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/)).
 ## Contenu
 Il intègre le plus souvent des données audio PCM avec une profondeur d’échantillonnage de 4 à 32 bits et un nombre de canaux audio de 1 à 8. Les canaux peuvent être groupés comme dans le cas de la stéréo et des canaux 5.1 _surround_ pour tirer parti de la corrélation intercanal pour augmenter la compression. Les profondeurs d’échantillonnage couramment utilisées sont 16 et 24 bits, à des fréquences d’échantillonnage de 44,1 kHz à 192 kHz et en stéréo.
 
