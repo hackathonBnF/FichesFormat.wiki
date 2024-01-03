@@ -43,8 +43,7 @@ Le chiffrement est bien pris en charge et a une longue histoire dans Notes depui
 
 ## Métadonnées internes
 Les messages électroniques produits sous Lotus Notes comportent un nombre infini de métadonnées, ces dernières étant paramétrables.
-
-Les plus importantes sont les suivantes :
+Parmi les attributs valeurs adaptés au contexte de production de la BnF, il y a, entre autres, les champs suivants :
 
 - `Body` : corps du message
 - `CopyTo` : destinataire(s) en copie
