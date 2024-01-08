@@ -18,11 +18,8 @@ Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolut
 
 Dans l'en-tête du fichier, on trouve deux éléments de métadonnées indiquant la version du logiciel qui a créé le fichier (_version made by_) et celle minimale pour en réaliser l'extraction (_version needed to extract_).
 
-## Contenu / Conteneur
-On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
-
-Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
-## Organisme de maintenance et documentation de référence
+## Contenu
+Le format ZIP peut empaqueter des fichiers de n'importe quel format.
 
 Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, est normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
 
@@ -40,7 +37,7 @@ Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode
 
 **Robustesse** (CPO-ROB) : le format ZIP embarque une empreinte numérique CRC-32 des fichiers contenus. Cette fonctionnalité permet d'identifier des altérations sur tout ou partie du contenu. Si une méthode de compression a été appliquée, l'empreinte correspond à la version non compressée. Il est donc nécessaire de décompresser les contenus pour contrôler l'intégrité, ce que font généralement les logiciels qui manipulent ZIP.
 
-**Mécanismes de protection** (CPO-PRO) : la spécification définit une simple protection par mot de passe (ZipCrypto), connue pour être aisément contournable, puis, à partir de sa version 5.2, elle ajoute la norme [AES](https://fr.wikipedia.org/wiki/Advanced_Encryption_Standard).
+**Mécanismes de protection** (CPO-PRO) : la spécification définit une simple protection par mot de passe (ZipCrypto), connue pour être aisément contournable, puis, à partir de sa version 5.2, elle ajoute la norme [AES](https://fr.wikipedia.org/wiki/Advanced_Encryption_Standard). La protection est réalisée unitairement sur chaque fichier embarqué, ce qui implique qu'un fichier ZIP peut contenir des fichiers protégés et d'autres qui ne le sont pas. En outre, si le contenu du fichier est protégé, le nom du fichier reste lisible.
 
 On notera pour mémoire le risque de sécurité introduit par des fichiers ZIP malveillants : des [bombes de décompression](https://fr.wikipedia.org/wiki/Bombe_de_d%C3%A9compression) dont la volumétrie est très réduite mais qui, une fois décompressées, occupent un espace considérable, ce qui peut geler les systèmes.
 
@@ -53,7 +50,9 @@ Enfin, un mécanisme d'extension (_extra field_) permet d'ajouter des informatio
 
 ## Outils connus par la BnF
 
-Bien que l'outil WinZip ait été longtemps hégémonique, il existe désormais de multiples outils qui gèrent le format ZIP, dont des outils libres comme PeaZIP ou 7-ZIP. Un ensemble d'utilitaires pour manipuler les fichiers ZIP, [Info-ZIP](http://infozip.sourceforge.net/) est également disponible sur les principaux systèmes d'exploitation. Enfin, la plupart des languages, notamment Java (java.util.zip) et Python ([zipfile](https://docs.python.org/3/library/zipfile.html)), disposent de bibliothèques de base dédiées pour le traitement de ce format.
+Bien que l'outil WinZip ait été longtemps hégémonique, il existe désormais de multiples outils qui gèrent le format ZIP, dont des outils libres comme PeaZIP ou 7-ZIP. Un ensemble d'utilitaires pour manipuler les fichiers ZIP, [Info-ZIP](http://infozip.sourceforge.net/) est également disponible sur les principaux systèmes d'exploitation. Enfin, la plupart des langages, notamment Java (java.util.zip) et Python ([zipfile](https://docs.python.org/3/library/zipfile.html)), disposent de bibliothèques de base dédiées pour le traitement de ce format.
+
+La commande Unix `zip` permet, à l'aide de l'option `-T`, de vérifier l'intégrité du contenu d'un fichier ZIP à l'aide des empreintes CRC-32 enregistrées pour chaque fichier.
 
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et le cas échéant signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
