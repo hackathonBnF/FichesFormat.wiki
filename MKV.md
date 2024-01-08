@@ -50,7 +50,7 @@ La **résilience (CPO-ROB)** est un des atouts du format Matroska, conçu notamm
 
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Le format MKV définit [une liste de _tags_ descriptifs](https://www.matroska.org/technical/tagging.html) applicables à différents niveaux (à des niveaux supérieurs au fichier - album, collection, etc. - et à des niveaux inférieurs - piste, chapitre, etc.).
+Le format MKV définit [une liste de _tags_ descriptifs](https://www.matroska.org/technical/tagging.html) applicables à différents niveaux (à des niveaux supérieurs au fichier - album, collection, etc. - et à des niveaux inférieurs - piste, chapitre, etc.). On consultera également [la page décrivant la structure des éléments](https://www.matroska.org/technical/elements.html) pour les métadonnées descriptives des pistes (langue, nature et usage des pistes audio et textuelles : sous-titres malentendants, audiodescription, etc.).
 
 Le format gère notamment le chapitrage.
 ## Outils connus par la BnF
