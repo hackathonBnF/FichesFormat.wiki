@@ -46,6 +46,8 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 ## Identifiants 
 
+Le type MIME officiel est `video/quicktime`.
+
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
 | Wikidata   |     [Q942350](https://www.wikidata.org/wiki/Q942350)    |
