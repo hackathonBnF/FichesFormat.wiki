@@ -28,6 +28,8 @@ On trouve une page sur Wikipedia : [Webarchive](https://en.wikipedia.org/wiki/W
 
 ## Identifiants
 
+Le type MIME, non officiel, est `application/x-webarchive`. On trouve également le type MIME tout aussi officieux `application/x-bplist`.
+
 |  Registre    |   Identifiant    |
 | :------------| :------------- |
 | Wikidata     | [Q7978630](https://www.wikidata.org/wiki/Q7978630)    |
