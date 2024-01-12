@@ -40,6 +40,8 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
 
+Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
