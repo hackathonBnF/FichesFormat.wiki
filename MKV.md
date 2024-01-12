@@ -37,6 +37,8 @@ Matroska étant basé sur EBML, [la RFC 8794 décrivant ce dernier](https://data
 ## Identifiants
 Les extensions de fichiers Matroska sont .mkv pour la vidéo (peut inclure des sous-titres ou de l'audio), .mk3d pour la vidéo stéréoscopique, .mka pour les fichiers audio uniquement (peuvent inclure des sous-titres), et .mks pour les sous-titres uniquement.
 
+Le type MIME, non officiel, est `video/x-matroska`. On notera qu'on trouve également `audio/x-matroska` lorsque seul un flux audio est présent dans le conteneur.
+
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
 | Wikidata   |     [Q223535](https://www.wikidata.org/wiki/Q223535)    |
