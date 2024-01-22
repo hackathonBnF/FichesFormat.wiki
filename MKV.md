@@ -22,7 +22,9 @@ La version actuelle de Matroska est la version 4. Les versions 1 à 3 ne sont pl
 ## Contenu
 Un fichier MKV peut contenir plusieurs « segments » contenant eux-mêmes des pistes. Les pistes peuvent avoir les types suivants : `video`, `audio`, `complex`, `logo`, `subtitles`, `buttons`, `control`, `metadata`.
 
-Un conteneur MKV peut également embarquer des fichiers attachés arbitraires,
+Un conteneur MKV peut également embarquer des fichiers attachés arbitraires (notamment : illustrations, polices pour afficher les sous-titres, etc.).
+
+Un des objectifs de Matroska était d'intégrer des menus similaires à ceux d'un DVD, mais [la spécification](https://matroska.org/technical/menu.html) reste, sur ce point et à la date de janvier 2024, à l'état de brouillon.
 
 Ange Albertini a réalisé [une description visuelle de la structure d'un fichier MKV](https://github.com/corkami/pics/blob/master/binary/mkv.png).
 
