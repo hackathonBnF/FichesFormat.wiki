@@ -1,7 +1,7 @@
 # Quicktime File Format (MOV) (conteneur) ![Statut](https://img.shields.io/badge/-validée-success)
 ## Description
 
-Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple (CPO-LIB), qui publie néanmoins ses spécifications (CPO-DOC).
+Le format MOV ou _QuickTime File Format_ est un format conteneur pour des contenus multimédia. Créé en 1989 par Apple dans une perspective commerciale et de télédiffusion, il accompagnait le logiciel QuickTime de création et surtout de diffusion de vidéo. Il s'agit d'un format propriétaire maintenu par Apple (CPO-LIB), qui publie néanmoins ses spécifications (CPO-DOC).
 
 Apple a utilisé l'intitulé « Quicktime Movie » pour désigner l'usage de ce conteneur pour embarquer des images animées, d'où l'extension majoritaire `.mov`, bien que l'on trouve également des fichiers qui portent l'extension `.qt`.
 
