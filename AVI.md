@@ -7,6 +7,8 @@ La structure du format AVI s'aparente au _Resource Interchange File Format_ (RIF
 
 Des extensions au format conteneur AVI ont été développées par le groupe Matrox OpenDML en février 1996. OpenDML permet notamment de dépasser la limite des 2 Go que le vieux format AVI imposait (32 To max), ou encore d'ajouter un tag spécifiant le ratio de l'image. Elles sont soutenues par Microsoft et la norme est appelée officieusement « AVI 2.0 ».
 
+AVI est jugé « ancien et limité » (Casey (Mike), Encoding and Wrapper Decisions and Implementation for Video Preservation Master Files, white paper, Indiana University, 2017, accessible sur https://mdpi.iu.edu/doc/MDPIwhitepaper.pdf).
+
 Le format conteneur AVI permet de réunir en un seul fichier une piste vidéo et 99 pistes audio au maximum, en utilisant différents codecs vidéo et audio. 
 
 Le conteneur AVI est largement adopté dans le monde de la production vidéo et film.
