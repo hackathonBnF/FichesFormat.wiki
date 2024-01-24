@@ -1,4 +1,4 @@
-# Matroska (MKV) (conteneur) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Matroska (MKV) (conteneur) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -26,7 +26,7 @@ Un fichier MKV peut contenir plusieurs « segments » (_à confirmer : le [sit
 
 Matroska peut embarquer des flux audio, vidéo et sous-titres dans un très grand nombre de formats. Pour plus de détails, on se reportera à [la page « Codec mappings » du site de référence](https://www.matroska.org/technical/codec_specs.html). Le format peut aussi théoriquement embarquer un contenu 3D, mais cette fonctionnalité est encore à ses débuts et donc très rarement utilisée.
 
-Un conteneur MKV peut également embarquer des fichiers attachés arbitraires (notamment : illustrations, polices pour afficher les sous-titres, voire yb codec audio ou vidéo afin de limiter une **dépendance (CPO-AUT)**).
+Un conteneur MKV peut également embarquer des fichiers attachés arbitraires (notamment : illustrations, polices pour afficher les sous-titres, voire le codec audio ou vidéo afin de limiter le risque de problèmes de dépendances **(CPO-AUT)**).
 
 Un des objectifs de Matroska était d'intégrer des menus similaires à ceux d'un DVD, mais [la spécification](https://matroska.org/technical/menu.html) reste, sur ce point et à la date de janvier 2024, à l'état de brouillon.
 
@@ -34,7 +34,7 @@ Ange Albertini a réalisé [une description visuelle de la structure d'un fichie
 
 ## Organisme de maintenance et documentation de référence
 
-Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de loi 1901 basée en France (le développeur principal, Steve Lhomme, étant français). En outre, la communauté de la préservation numérique a lancé [un processus de normalisation auprès de l'IETF](https://datatracker.ietf.org/doc/draft-ietf-cellar-matroska/) porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea. Au 1er janvier 2024, la spécification est encore à l'état de brouillon (_draft_).
+Matroska est un projet _open source_ réunissant de multiples contributeurs. L'organisation de maintenance, la _Matroska Development Team_, est une association de type loi 1901 basée en France (son créateur et développeur principal, Steve Lhomme, est français). En outre, la communauté de la préservation numérique a lancé [un processus de normalisation auprès de l'IETF](https://datatracker.ietf.org/doc/draft-ietf-cellar-matroska/) porté par le groupe _Codec Encoding for LossLess Archiving and Realtime transmission_ (CELLAR), avec le soutien de la société MediaArea. Au 1er janvier 2024, la spécification est encore à l'état de brouillon (_draft_).
 
 Les spécifications complètes du format sont également publiées sur le [site officiel de Matroska](https://www.matroska.org/index.html).
 
@@ -56,7 +56,7 @@ Le type MIME non officiel `video/x-matroska` a vocation à être remplacé par `
 
 La **résilience (CPO-ROB)** est un des atouts du format Matroska, conçu notamment pour être utilisé par _streaming_. En complément des empreintes numériques que les formats des flux audio ou vidéo embarqués peuvent prévoir, chaque « nœud » composant un fichier Matroska peut avoir une empreinte CRC interne, ce qui permet la détection et la localisation d'une éventuelle altération.
 
-La structure du format Matroska, fondée sur EBML, un format arborescent sur le modèle d'XML mais sous une forme binaire, le rend relativement **transparent (CPO-TRA)**. En outre, cette structure le rend extensible, donc flexible.
+La structure du format Matroska, fondée sur EBML, un format arborescent sur le modèle d'XML mais sous une forme binaire, le rend relativement **transparent (CPO-TRA)**, mais aussi aisément extensible, donc flexible.
 
 Matroska prévoit l'utilisation de **mécanismes de protection (CPO-PRO)**, en particulier le chiffrement de différentes composantes. Il est néanmoins exigé que le chiffrement ou la simple signature soit indiquée à l'aide d'un élément `ContentEncryption`.
 
@@ -72,14 +72,13 @@ La _Matroska Development Team_ propose des [bibliothèques logicielles _open sou
 
 L'étude de l'Université d'Indiana citée plus haut décrit dans sa section 7, page 10, l'outil de production fondé sur ffmpeg utilisé pour produire des fichiers MKV FFV1.
 
-L'outil [QCTools](https://mediaarea.net/QCTools) gère les formats MKV et [FFV1](FFV1) et permet de contrôler la qualité du signal vidéo à l'aide de mesures et de visualisations adaptées.
-
 L'outil [mkvtoolnix](https://www.matroska.org/downloads/mkvtoolnix.html) permet de créer des conteneurs MKV à partir de contenus audiovisuels (`mkvmerge`), d'analyser un fichier MKV et ses pistes (`mkvinfo`), d'en extraire des flux (`mkvextract`) et d'en éditer les métadonnées internes (`mkvpropedit`). 
 
 Matroska dispose d'un outil de validation officiel : [mkvalidator](https://matroska.org/downloads/mkvalidator.html). L'outil [`mkclean`](https://www.matroska.org/downloads/mkclean.html) permet de nettoyer et d'optimiser les fichiers Matroska.
 
 La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé deux outils prévus pour traiter des conteneurs MKV :
 * [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images en [TIFF](TIFF) ou [DPX](https://fr.wikipedia.org/wiki/Digital_Picture_Exchange)) vers un fichier MKV [FFV1](FFV1) [FLAC](FLAC). (Cette transformation est intégralement réversible.) ;
+* [QCTools](https://mediaarea.net/QCTools) qui permet de contrôler la qualité du signal vidéo à l'aide de mesures et de visualisations adaptées et qui gère les formats MKV et [FFV1](FFV1) ;
 * [MediaConch](https://mediaarea.net/MediaConch) (pour Media CONformance CHecker) qui permet de valider des fichiers vidéo MKV [FFV1](FFV1) [PCM](WAVE), de définir un profil d'application, c'est-à-dire des contrôles supplémentaires contraignant la valeur de métadonnées du rapport de MediaInfo.
 
 ## Usage ou présence dans les collections de la BnF
