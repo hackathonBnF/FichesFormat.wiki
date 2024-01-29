@@ -1,5 +1,7 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
+_De l'info intéressante à exploiter ici : https://www.dpconline.org/events/past-events/preserving-documents-forever-when-is-a-pdf-not-a-pdf_
+
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
