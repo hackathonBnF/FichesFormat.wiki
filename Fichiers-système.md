@@ -6,7 +6,7 @@ On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'
 
 ### **[dD]esktop.ini**
 
-Description : configuration file used on Microsoft Windows systems to change how folders are displayed
+Description : fichier texte de configuration d'un répertoire, permettant notamment de lui associer une icône ou une info-bulle.
 
 QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
 
