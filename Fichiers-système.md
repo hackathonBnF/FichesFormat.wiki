@@ -1,8 +1,26 @@
-# Énumération de fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Liste de fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-On énumère ici un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont notamment comme caractéristique d'avoir un nom fixé qui lui confère un statut ou une fonction particulière vis-à-vis du système. Ils doivent être compris comme des fichiers opaques, reconnaissables uniquement à leur nom, en ignorant totalement leur format et leur contenu. (En particulier les systèmes d'exploitation sont tout à fait légitimes à en changer la forme entre deux versions, sans en changer ni le nom ni la fonction.) Dans le contexte de la préservation numérique, on souhaitera en général ignorer ces fichiers. Dans un contexte plus « forensic » on s'y intéresserait probablement plus.
+On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont un statut ou une fonction particulière vis-à-vis du système. Ils s'agit de fichiers opaques, reconnaissables uniquement à leur nom, en ignorant totalement leur format et leur contenu. (En particulier les systèmes d'exploitation sont tout à fait légitimes à en changer la forme entre deux versions, sans en changer ni le nom ni la fonction.) Dans une perspective de préservation numérique, on souhaitera en général ignorer ces fichiers, à l'inverse de l'approche de l'informatique légale (_digital forensics_) qui y accordera de l'importance.
 
-## **.DS_Store** (Desktop Services Store)
+## Fichiers système Windows
+
+### **[dD]esktop.ini**
+
+Description : configuration file used on Microsoft Windows systems to change how folders are displayed
+
+QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
+
+### **Thumbs.db**
+
+Description : fichiers de base de données stockant les vignettes des images d'un répertoire, permettant ainsi à l'explorateur Windows d'afficher plus rapidement un aperçu des images dans le répertoire.
+
+QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
+
+PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
+
+## Fichiers système macOS
+
+### **.DS_Store** (Desktop Services Store)
 
 Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
 
@@ -10,25 +28,6 @@ QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
 PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)
 
-Généré par les systèmes d’exploitation macOS
-
-## **[dD]esktop.ini**
-
-Description : configuration file used on Microsoft Windows systems to change how folders are displayed
-
-QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
-
-Généré par les systèmes d’exploitation Windows
-
-## **Thumbs.db**
-
-Description : aspect of the Windows operating system
-
-QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
-
-PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
-
-Généré par les systèmes d’exploitation Windows
 
 ## **Bridge sort**
 
