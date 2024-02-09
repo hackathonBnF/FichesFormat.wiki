@@ -2,7 +2,7 @@ Lotus Notes Storage Facility (NSF) ![Statut](https://img.shields.io/badge/-en_co
 =============
 
 ## Description
-NSF ou « Notes Storage Facility » est un format de fichier propriétaire de base de données utilisé par le logiciel HCL Notes, ce dernier étant à l'origine nommé IBM Lotus Notes. Il est cependant rebaptisé en 2013 IBM Notes, puis HCL Notes à partir d'octobre 2018. Le format de fichier NSF est utilisé pour stocker différents types d'objets tels que les e-mails, les entrées d'agendas, les tâches, les contacts de messagerie et les messages instantanés.
+NSF ou « Notes Storage Facility » est un format de fichier propriétaire de base de données non relationnelle utilisé par le logiciel HCL Notes, ce dernier étant à l'origine nommé IBM Lotus Notes. Il est cependant rebaptisé en 2013 IBM Notes, puis HCL Notes à partir d'octobre 2018. Le format de fichier NSF est utilisé pour stocker différents types d'objets tels que les e-mails, les entrées d'agendas, les tâches, les contacts de messagerie et les messages instantanés.
 
 Les fichiers NSF sont des fichiers de base de données pris en charge à la fois par Lotus Notes (logiciel client) et Domino (logiciel serveur).
 
@@ -18,19 +18,21 @@ Le serveur Domino prend en charge les clients de messagerie POP3 et IMAP et, via
 Avec IBM iNotes (anciennement Domino Web Access), il est possible, via un client Web, d'accéder aux services de messagerie, de contacts, d'agenda, de planification et de collaboration IBM Domino. Il est donc possible d'utiliser des navigateurs Web pour envoyer et recevoir du courrier, utiliser les agendas et ses listes de contacts, créer des tâches en instance ou des éléments de bloc-notes, et travailler en mode déconnecté. Mais depuis le 30 juin 2019, IBM iNotes 9.0.0 n'est plus pris en charge.
 
 ## Contenu
-Les fichiers de courrier électronique NSF peuvent être exportés dans plusieurs formats. Dans la version 8.5 de Lotus Notes, il est ainsi possible d'exporter des documents vers des fichiers de texte structuré (texte ASCII). L'export permet de créer un fichier contenant le texte des documents, sans les attributs de texte riche, ainsi que toutes les données figurant dans les champs des documents. L'export des données d'une vue vers des fichiers de texte tabulé est également réalisable ainsi que vers des fichiers de type CSV.
+Les fichiers de courrier électronique NSF peuvent être exportés dans plusieurs formats. Dans la version 8.5 de Lotus Notes, il est ainsi possible d'exporter des documents vers des fichiers de texte structuré (texte ASCII) et des fichiers de courriel EML depuis la version 8.5.2. L'export permet de créer un fichier contenant le texte des documents, sans les attributs de texte riche, ainsi que toutes les données figurant dans les champs des documents. L'export des données d'une vue vers des fichiers de texte tabulé est également réalisable ainsi que vers des fichiers de type CSV.
 
 L'utilitaire d'exportation pour Lotus Notes version 6.x répertorié sur le site IBM Global Solutions exporte des documents Notes et affiche des données au format PDF, HTML, IBM Connections, MS-Word, MS-Excel, MS-Access, XML, CSV, largeur fixe et autres formats de fichiers délimités par des caractères. Cependant, ce produit est interrompu par le développeur de produits AGECOM depuis le 27 novembre 2020.
 
 ## Organisme de maintenance et documentation de référence
-La société HCL Domino reste l'organisation de maintenance du format et publie sa spécification.
+La société HCL Domino reste l'organisation de maintenance du format~~ et publie sa spécification~~. À l'initiative de J. Metz, [une documentation partielle du format](https://github.com/libyal/libnsfdb/blob/main/documentation/Notes%20Storage%20Facility%20(NSF)%20database%20file%20format.asciidoc) est publiée.
 
 ## Identifiants
 
 Extension : .nsf
+Type de média : application/vnd.lotus-notesapplication/x-lotus-notes
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
+| PRONOM   |     [x-fmt/336](http://www.nationalarchives.gov.uk/PRONOM/x-fmt/336) (version 2)<br/>[x-fmt/337](http://www.nationalarchives.gov.uk/PRONOM/x-fmt/337) (version 3)<br/>[x-fmt/338](http://www.nationalarchives.gov.uk/PRONOM/x-fmt/338) (version 4)<br/>    |
 | Wikidata   |     [Q29167431](https://www.wikidata.org/wiki/Q29167431)    |
 | Bibliothèque du Congrès   |    [fdd000433](https://www.loc.gov/preservation/digital/formats/fdd/fdd000433.shtml)   |
 | Just Solve the File Format Problem      |   [Notes_Storage_Facility](http://fileformats.archiveteam.org/wiki/Notes_Storage_Facility)     |
