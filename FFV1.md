@@ -41,19 +41,6 @@ Les versions de FFV1 sont les suivantes :
 
 3.0 : Version majeure de FFV1, publiée en 2013. Elle a ajouté de nouvelles fonctionnalités, telles que la prise en charge des images en niveaux de gris et des images avec des palettes de couleurs.
 
-4.0 : Version majeure de FFV1, publiée en 2016. Elle a apporté des améliorations supplémentaires, notamment une meilleure gestion des erreurs et un encodage plus efficace.
-
-4.1 : Version mineure de FFV1, publiée en 2017. Elle a corrigé des bugs et optimisé certaines fonctionnalités.
-
-4.2 : Version mineure de FFV1, publiée en 2018. Elle a apporté des améliorations mineures, principalement au niveau de la compression.
-
-4.3 : Version mineure de FFV1, publiée en 2019. Elle a ajouté de nouvelles options de compression et a introduit la possibilité d'inclure des métadonnées supplémentaires.
-
-4.4 : Version mineure de FFV1, publiée en 2020. Elle a amélioré la compression et a ajouté la prise en charge de la couleur 12 bits.
-
-4.5 : Version mineure de FFV1, publiée en 2021. Elle a ajouté des options de compression supplémentaires et a amélioré la prise en charge de la vidéo HDR (High Dynamic Range).
-Il convient de noter que ces informations peuvent être sujettes à des modifications ultérieures, car de nouvelles versions de FFV1 peuvent être publiées.
-
 Il convient de noter que FFV1 est développé et maintenu par la fondation FFmpeg, et ces versions représentent les points de référence principaux de l'évolution du codec, cependant les différentes versions sont incompatible entre elles.
 
 
@@ -114,10 +101,9 @@ Chaque image (_frame_) du flux FFV1 est découpé en pavés (_slices_) qui peuve
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 |               |                               | Résolution SD (720 x 576) | Résolution HD (1920 x 1080) |
 |---------------|-------------------------------|---------------------------|--------------------------------|
-|               | Cadence / Espace colorimétrique | Poids estimé pour 1 heure | Poids estimé pour 1 heure    |
-| V210          | 25   422 10 bits                | 98 Go                     | 486 Go                    
+|               | Cadence / Espace colorimétrique | Poids estimé pour 1 heure | Poids estimé pour 1 heure    |  
 |               |
-| FFV1          | 25   422 10 bits                | 42 Go                     | 140.6  Go                    |
+| FFV1          | 25i   422 10 bits                | 42 Go                     | 140.6  Go                    |
 
 ## Métadonnées internes
 
