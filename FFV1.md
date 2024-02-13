@@ -102,7 +102,6 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 |               |                               | Résolution SD (720 x 576) | Résolution HD (1920 x 1080) |
 |---------------|-------------------------------|---------------------------|--------------------------------|
 |               | Cadence / Espace colorimétrique | Poids estimé pour 1 heure | Poids estimé pour 1 heure    |  
-|               |
 | FFV1          | 25i   422 10 bits                | 42 Go                     | 140.6  Go                    |
 
 ## Métadonnées internes
