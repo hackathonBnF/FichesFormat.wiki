@@ -59,4 +59,4 @@ Parmi les attributs valeurs adaptés au contexte de production de la BnF, il y a
 Il n'existe pas, à ce jour, d'outil connu par la BnF qui permet la gestion de ce format. Les fichiers NSF sont destinés à être utilisés uniquement avec les logiciels Lotus Notes et Domino.
 
 ## Usage ou présence dans les collections de la BnF
-Il n'y a pas de fichiers NSF dans les collections de la BnF. En revanche, l'établissement utilisant depuis ???? le logiciel Lotus Notes comme outil de GED, toute sa production administrative est stockée dans ce format.
+Il n'y a pas de fichiers NSF dans les collections de la BnF. En revanche, l'établissement ayant choisi le logiciel Lotus Notes depuis 1998 comme outil de GED, la majeure partie de sa production administrative est stockée dans ce format.
