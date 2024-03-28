@@ -2,20 +2,17 @@
 
 ## Description
 
-FFV1 est un codec vidéo sans perte et open-source qui a été développé spécifiquement pour la conservation à long terme des archives audiovisuelles. Il utilise une compression sans perte, ce qui signifie qu'il permet de conserver toute la qualité d'une vidéo d'origine tout en réduisant considérablement la taille du fichier.
+FFV1 est un codec vidéo _open source_ sans perte qui a été développé spécifiquement pour la conservation à long terme des archives audiovisuelles. Il a été créé en 2003 par le développeur Michael Niedermayer afin de disposer d'un format de flux vidéo _open source_ pour le logiciel [`ffmpeg`](https://ffmpeg.org/). FFV1 s'appuie sur des technologies éprouvées et déjà anciennes pour éviter les risques liés aux brevets logiciels (**CPO-LIB**).
 
-L'avantage principal du FFV1 est sa fiabilité et sa réversibilité. En effet, il permet de stocker et de restituer les vidéos exactement comme elles étaient à l'origine, sans aucune perte de qualité ou altération, même après de nombreuses manipulations.
-FFV1 utilise une compression intra-cadre, ce qui signifie que chaque image est compressée séparément plutôt que d'utiliser des informations de référence entre les images successives. Cela permet d'éviter la propagation des erreurs de compression d'une image à une autre.
-
-Créé en 2003 par le développeur Michael Niedermayer afin de disposer d'un format de flux audio _open source_ pour le logiciel [`ffmpeg`](https://ffmpeg.org/), FFV1 définit un algorithme de compression sans perte intra-trame _(la compression est interne à chaque image, à l'inverse de la compression inter-trames, qui élimine la redondance sur une succession d'images)_. Cette compression permet d'atteindre un ratio de compression de 40 % par rapport au même flux non compressé. FFV1 s'appuie sur des technologies éprouvées et déjà anciennes pour éviter les risques liés aux brevets logiciels (**CPO-LIB**).
+Le format FFV1 est très adapté à la préservation à long terme : il est exempt de tout brevet, il dispose d'une compression sans perte donc réversible, et son lien avec ffmpeg, devenu outil de référence sur la vidéo, lui garantit une prise en charge dans tous les contexte où ffmpeg est utilisé.
 
 ## Qualité et caractéristiques du flux
 
-**Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
-
-Le flux vidéo d'un fichier FFV1 peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K.
+Le flux vidéo d'un fichier FFV1 peut présenter toutes les tailles, de la SD (720x480 ou 720x576) à la 8K, et ce quel que soit le ratio image. Il permet de gérer toutes les valeurs de sous-échantillonnage de la chrominance, de 4:1:1 à 4:4:4.
 
 FFV1 gère les images en niveaux de gris, YUV et RVB, avec ou sans canal alpha (transparence), sans limitation en matière de profondeur d'échantillonnage (en pratique, on constate des valeurs de 8 à 16 bits par composante).
+
+Il gère enfin les modes progressif et entrelacé.
 
 ## Sociabilité
 
@@ -32,25 +29,16 @@ Le flux audio accompagnant le flux vidéo FFV1 peut être un flux PCM non compre
 
 ## Versions
 
-Les versions de FFV1 sont les suivantes :
+La version actuelle est la version 3, la version 2 a été abandonnée avant d'être publiée. Les versions de FFV1 sont les suivantes :
 1.0 : Première version stable de FFV1, publiée en 2003.
 
 1.1 : Version améliorée de FFV1, publiée en 2006. Elle a apporté des modifications mineures au format.
 
-2.0 : Version majeure de FFV1, publiée en 2010. Elle a introduit plusieurs améliorations significatives, notamment la prise en charge de la compression intertrame et la possibilité d'inclure des métadonnées associées à la vidéo. Cette version n’est plus utilisée.
+2.0 : Version majeure de FFV1, publiée en 2010. Elle a introduit plusieurs améliorations significatives, notamment le découpage en pavés, la prise en charge de la compression intertrame et la possibilité d'inclure des métadonnées associées à la vidéo. Cette version n’est plus utilisée.
 
 3.0 : Version majeure de FFV1, publiée en 2013. Elle a ajouté de nouvelles fonctionnalités, telles que la prise en charge des images en niveaux de gris et des images avec des palettes de couleurs.
 
 Il convient de noter que FFV1 est développé et maintenu par la fondation FFmpeg, et ces versions représentent les points de référence principaux de l'évolution du codec, cependant les différentes versions sont incompatible entre elles.
-
-
-
-La version actuelle est la version 3.
-* La version 0 ne gérait que du 8 bits par composante ;
-* La version 1 a supprimé cette limitation, permettant ainsi de gérer théoriquement n'importe quelle profondeur d'échantillonnage ;
-* La version 3 ajoute la gestion de plusieurs « pavés » par image.
-
-(La version 2 a été abandonnée avant d'être publiée.)
 
 Contrairement à [AVC/H.264](H264) ou [ProRes](ProRes), le format FFV1 ne définit pas de profils de performance.
 
@@ -83,18 +71,18 @@ Extension(s) : on indique ici la ou les extensions officielles ou fréquemment u
 
 ## Caractéristiques techniques
 
+### Robustesse
 
-Le découpage de l’image (Slices)
+Depuis sa version 2, FFV1 permet d'associer à chaque pavé (_slice_) une empreinte CRC-32. Ce mécanisme d'empreinte numérique interne renforce sa **résilience (CPC-ROB)**. Lors de l'encodage avec l'outil ffmpeg, il est nécessaire de spécifier l'option [`-slicecrc 1`](https://trac.ffmpeg.org/wiki/Encode/FFV1#FFV1version3) pour activer ce mécanisme dans le fichier produit.
 
-Les différents découpages autorisés sont :
-
-4 6 9 12 15 16 20 24 25 28 30 35 36 40 42 45 48 49 54 56 60 63 64 66 70 72 77 80 81 84 88 90 91 96 99 100 104 108 110 112 117 120 121 126 130 132 135 140 143 144 150 153 154 156 160 165 168 169 170 176 180 182 187 190 192 195 196 198 204 208 209 210 216 220 221 224 225 228 231 234 238 240 247 252 255 256 260 264 266 270 272 273 276 280 285 286 288 289 294 299 300 304 306 308 312 315 320 322 323 324 325 330 336 340 342 345 350 352 357 360 361 364 368 374 375 378 380 384 390 391 396 399 400 405 408 414 416 418 420 425 432 435 437 440 441 442 448 450 456 459 460 462 464 468 475 476 480 483 484 486 493 494 496 500 504 506 510 513 520 522 525 527 528 529 532 540 544 546 550 551 552 558 560 561 567 570 572 575 576 580 588 589 594 598 600 608 609 612 616 620 621 624 625 627 630 638 640 644 646 648 650 651 660 665 667 672 675 676 680 682 684 690 693 696 700 702 703 704 713 714 720 725 726 728 729 735 736 740 744 748 750 754 756 759 760 768 770 775 777 780 782 783 784 792 798 800 805 806 810 812 814 816 819 825 828 832 836 837 840 841 850 851 858 861 864 868 870 874 875 880 884 888 891 896 897 899 900 902 910 912 918 920 924 925 928 930 936 943 945 946 950 952 957 960 961 962 966 972 975 980 984 986 988 989 990 992 999 1000 1008 1012 1014 1015 1020 1023
+Le nombre de pavés par image est paramétrable, et va de 4 à 1023 ([une liste des valeurs autorisées](https://avpres.net/FFmpeg/im_FFV1) est disponible sur le site reto.ch).
 
 A noter que plus le découpage est important et plus l’encodeur (et le décodeur) utilisera des ressources machine et le temps de codage / décodage sera important.
 
-FFV1 permet d'associer à chaque pavé (_slice_) une empreinte CRC-32. Ce mécanisme d'empreinte numérique interne renforce sa **résilience (CPC-ROB)**. Lors de l'encodage avec l'outil ffmpeg, il est nécessaire de spécifier l'option [`-slicecrc 1`](https://trac.ffmpeg.org/wiki/Encode/FFV1#FFV1version3) pour activer ce mécanisme dans le fichier produit.
+### Compacité
+La compression FFV1 permet d'atteindre un ratio de compression de 40 % par rapport au même flux non compressé.
 
-L'algorithme de compression FFV1 est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à l'algorithme [JPEG 2000](JPEG2000) sans perte, donc plus rapide que lui et avec un ratio de compression légèrement supérieur (**CPO-COM**). Le ratio de compression entre le format de flux vidéo [V210](V210) et FFV1 est approximativement de 65% (le débit de FFV1 étant variable, cette valeur peut varier selon le contenu des images).
+L'algorithme de compression FFV1 est **intra-trame**, ce qui signifie que chaque image est compressée séparément plutôt que d'utiliser des informations de référence entre les images successives. Cela rend le format adapté à la post-production. En outre, cela permet d'éviter la propagation des erreurs de compression d'une image à une autre. Il est [relativement simple](https://retokromer.ch/publications/JFP_96.html) **(CPO-SIM)**, comparé notamment à l'algorithme [JPEG 2000](JPEG2000) sans perte, donc plus rapide que lui et avec un ratio de compression légèrement supérieur (**CPO-COM**). Le ratio de compression entre le format de flux vidéo [V210](V210) et FFV1 est approximativement de 65% (le débit de FFV1 étant variable, cette valeur peut varier selon le contenu des images).
 
 Chaque image (_frame_) du flux FFV1 est découpé en pavés (_slices_) qui peuvent disposer chacune d'une empreinte CRC-32 (CPO-ROB). Ce découpage permet également le [_multi-threading_](https://fr.wikipedia.org/wiki/Multithreading), donc l'accélération des processus d'encodage et décodage si le matériel le permet.
 
