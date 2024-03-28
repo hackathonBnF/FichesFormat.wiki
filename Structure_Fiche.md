@@ -14,6 +14,8 @@ Une présentation succincte
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
 On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
+
+Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
 ## Qualité et caractéristiques du flux
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 ## Sociabilité
