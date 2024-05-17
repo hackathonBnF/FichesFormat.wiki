@@ -19,7 +19,7 @@ Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolut
 Dans l'en-tête du fichier, on trouve deux éléments de métadonnées indiquant la version du logiciel qui a créé le fichier (_version made by_) et celle minimale pour en réaliser l'extraction (_version needed to extract_).
 
 ## Contenu
-Le format ZIP peut empaqueter des fichiers de n'importe quel format.
+Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera que la commande Unix `unzip -l monfichier.zip` permet de lister tous les fichiers contenus dans un conteneur ZIP_).
 
 Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, est normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
 
