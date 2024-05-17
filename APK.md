@@ -52,11 +52,14 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
+
+Plusieurs outils sont disponibles pour manipuler les fichiers APK ; on citera parmi d'autres le logiciel [Androguard](https://androguard.readthedocs.io/en/latest/).
+
+_On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
 - et, le cas échéant, la production ou la migration.
 
-On mentionnera  si l'une des versions de l'outil est préférable à une autre.
+On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
