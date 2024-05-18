@@ -50,7 +50,17 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+
+Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
+* `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
+* `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
+* `//uses-feature/@android:name` : dépendances matérielles ou logicielles ;
+* `//uses-library` : bibliothèques partagées nécessaires à l'application.
+
+On notera que le fichier `AndroidManifest.xml` est souvent de l'XML sous forme binaire ; pour extraire le fichier et le décoder, il est possible d'utiliser l'outil Androguard avec la ligne de commande suivante :
+
+`androguard axml monFichier.apk -o manifesteDecode.xml`
+
 ## Outils connus par la BnF
 
 Plusieurs outils sont disponibles pour manipuler les fichiers APK ; on citera parmi d'autres le logiciel [Androguard](https://androguard.readthedocs.io/en/latest/).
