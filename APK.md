@@ -18,6 +18,8 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur [ZIP](ZIP).
 
+Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab).
+
 _Décrire ici la relation avec OBB et XAPK._
 ## Versions
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
@@ -45,7 +47,6 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 | :------------| :------------- |
 | Wikidata   |     [Q596391](https://www.wikidata.org/wiki/Q596391)    |
 |   Bibliothèque du Congrès  |    [fdd000592](https://www.loc.gov/preservation/digital/formats/fdd/fdd000592.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [APK](http://fileformats.archiveteam.org/wiki/APK)     |
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
