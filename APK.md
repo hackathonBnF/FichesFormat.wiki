@@ -44,7 +44,7 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
+|   Bibliothèque du Congrès  |    [fdd000592](https://www.loc.gov/preservation/digital/formats/fdd/fdd000592.shtml)   |
 | PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [APK](http://fileformats.archiveteam.org/wiki/APK)     |
 ## Caractéristiques techniques
