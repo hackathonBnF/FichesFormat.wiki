@@ -41,7 +41,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 Extension : apk.
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME non officiel : `application/vnd.android.package-archive`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
