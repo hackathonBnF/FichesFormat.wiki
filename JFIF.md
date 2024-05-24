@@ -2,6 +2,8 @@
 ## Description
 Cette fiche décrit le standard d’encodage et de compression d’images matricielles JPEG ainsi que son format conteneur le plus courant, JFIF.
 L’algorithme JPEG n’est applicable qu’aux images en couleur ou en niveaux de gris, non à celles binarisées. Il implique une compression forcément irréversible, appliquée à chaque enregistrement. Ce format est donc particulièrement adapté à un usage de diffusion.
+## Qualité et caractéristiques du flux
+L'algorithme de compression JPEG implique l'encodage des valeurs RVB dans un modèle couleur [YCbCr](https://fr.wikipedia.org/wiki/YCbCr). La compression JPEG se fonde sur le fait que l’œil humain est moins sensible aux variations de teinte qu'aux variations de luminosité et sous-échantillonne généralement les composantes de chrominance. Les (valeurs de sous-échantillonnage de la chrominance peuvent être 4:4:4 (pas de sous-échantillonnage), 4:2:2 ou 4:2:0.
 ## Sociabilité
 Le format JFIF est très largement utilisé pour la diffusion des images en ligne. À la date de rédaction de ce document (2021), il était néanmoins légèrement moins répandu que le format PNG (voir sur le [site de W3Techs, Usage of File Formats for websites](https://w3techs.com/technologies/overview/image_format/all)).
 ## Relations à d'autres formats
@@ -15,6 +17,11 @@ Les fichiers JFIF contiennent plusieurs segments, introduits par des marqueurs s
 Eric Hamilton, _JPEG File Interchange Format version 1.02_, 1er septembre 1992. Disponible sur https://www.w3.org/Graphics/JPEG/jfif3.pdf (consulté le 03/12/2020).
 La méthode de compression JPEG est décrite par les normes [ISO/IEC 10918](https://www.iso.org/fr/standard/18902.html) et [ISO/IEC 14495](https://www.iso.org/fr/standard/22397.html) (compression sans perte).
 ## Identifiants
+
+Extension : les extensions les plus courantes sont .jpeg et .jpg, mais on trouve également .jfif, .jpe et .jif.
+
+Type MIME : image/jpeg.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q26329975](https://www.wikidata.org/wiki/Q26329975)    |
