@@ -10,7 +10,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 ## Description
 Une présentation succincte 
 * De l’usage et des capacités du format ;
-* De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'**expresssivité (CPS-EXP)** du format ;
+* De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'**expressivité (CPS-EXP)** du format ;
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
 On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
