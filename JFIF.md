@@ -40,7 +40,7 @@ Les outils utilisés par la BnF sont les suivants :
 * pour la caractérisation et la validation : [module JPEG de JHOVE](http://jhove.openpreservation.org/modules/jpeg/) ;
 * pour la visualisation : [XnView](https://www.xnview.com/fr/).
 
-Quoique non testé par la BnF, le logiciel [_Bad Peggy_](https://www.coderslagoon.com/#/product/badpeggy) est utilisé par certaines institutions de conservation pour identifier des fichiers JFIF dont le flux JPEG a été altéré (voir à ce sujet [le post de blog d'Yvonne Tunnat](https://openpreservation.org/blogs/jpegvalidation/), « Error detection of JPEG files with JHOVE and Bad Peggy – so who’s the real Sherlock Holmes here? » sur le blog d'_Open Preservation Foundation_, 29 novembre 2016).
+Quoique non testé par la BnF, le logiciel [_Bad Peggy_](https://www.coderslagoon.com/#/product/badpeggy) est utilisé par certaines institutions de conservation pour identifier des fichiers JFIF dont le flux JPEG a été altéré (voir à ce sujet [le billet de blog d'Yvonne Tunnat](https://openpreservation.org/blogs/jpegvalidation/), « Error detection of JPEG files with JHOVE and Bad Peggy – so who’s the real Sherlock Holmes here? » sur le blog d'_Open Preservation Foundation_, 29 novembre 2016).
 
 ## Usage ou présence dans les collections de la BnF
 Le format JPEG a été utilisé pendant une dizaine d'années pour la numérisation de pages couleur, il a ensuite été remplacé par le TIFF non compressé, puis par le [JPEG 2000](JPEG2000). 
