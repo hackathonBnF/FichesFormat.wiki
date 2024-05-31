@@ -18,9 +18,10 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur Java Archive (JAR), lui-même une restriction du format conteneur [ZIP](ZIP).
 
-Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab).
-
 Les plateformes de distribution limitant souvent la taille des applications à télécharger à quelques centaines de mégaoctets, on trouve des fichiers APK distribués avec des données supplémentaires dépendantes au format OBB (_Opaque Binary Blob_), parfois diffusés par des plateformes tierces sous forme de paquet XAPK (_Extended APK_) (**CPO-AUT**). Les fichiers XAPK sont des fichiers conteneurs ZIP embarquant un fichier APK et ses données OBB liées.
+
+Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab). Ces paquets comprennent plusieurs APK adaptés chacun à un type d'appareil Android. [Selon le site FileInfo}(https://fileinfo.com/extension/apkm), le site APK Mirror, qui distribuait également les applications APK, ne pouvant pas faire de même avec les fichiers .aab, a créé son propre format de paquet d'application, chiffré, utilisable seulement avec son installeur. Ces paquets "Android App Bundle Mirror" portent l'extension .apkm.
+
 ## Versions
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
 ## Contenu
