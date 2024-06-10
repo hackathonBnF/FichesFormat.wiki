@@ -10,7 +10,7 @@ Le créateur du format, Steve Lhomme, en aurait conçu le projet en 2001 afin d'
 
 La sociabilité du format (**CPO-SOC**) est satisfaisante dans les différentes communautés (grand public, professionnelle et institutions de conservation).
 
-Les fichiers Matroska sont pris en charge par plusieurs lecteurs disponibles sur les principaux systèmes d'exploitation. En particulier, Windows 10 le gère par défaut. C'est également le cas de plusieurs navigateurs (Mozilla Firefox, Google Chrome, etc.).
+Les fichiers Matroska sont pris en charge par plusieurs lecteurs disponibles sur les principaux systèmes d'exploitation. En particulier, Windows 10 le gère par défaut. C'est également le cas de plusieurs navigateurs (Google Chrome, Microsoft Edge, etc.).
 
 La communauté de la préservation numérique s'oriente vers ce format conteneur (avec un flux vidéo au format [FFV1](FFV1) et un flux audio au format [FLAC](FLAC) ou [LPCM](WAVE) pour les images animées depuis plusieurs années, que ce soit pour les films ou la vidéo. Depuis 2023, la Bibliothèque du Congrès le classe parmi ses formats préférés (il était jusque-là considéré comme « acceptable »). Le _British Film Institute_, la _New York Public Library_ et [Meemoo (l'institut flamand pour les archives)](https://meemoo.be/en/news/migration-and-capacity-expansion-in-the-meemoo-archive-system) figurent parmi ses utilisateurs institutionnels.
 
