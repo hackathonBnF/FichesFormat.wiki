@@ -18,6 +18,8 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur Java Archive (JAR), lui-même une restriction du format conteneur [ZIP](ZIP).
 
+Les applications sont _[ont été ?]_ livrées aux plateformes de distribution sous forme d'APK dits « universels » : cest derniers embarquent dans le même conteneur des contenus adaptés à toutes les tailles d'écran. Ils ont de ce fait un poids conséquent. Les plateformes de distribution se chargent ensuite de délivrer à l'utilisateur final un APK spécifiquement adapté à son équipement.
+
 Les plateformes de distribution limitant souvent la taille des applications à télécharger à quelques centaines de mégaoctets, on trouve des fichiers APK distribués avec des données supplémentaires dépendantes au format OBB (_Opaque Binary Blob_), parfois diffusés par des plateformes tierces sous forme de paquet XAPK (_Extended APK_) (**CPO-AUT**). Les fichiers XAPK sont des fichiers conteneurs ZIP embarquant un fichier APK et ses données OBB liées.
 
 Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab). Ces paquets comprennent plusieurs APK adaptés chacun à un type d'appareil Android. [Selon le site FileInfo](https://fileinfo.com/extension/apkm), le site APK Mirror, qui distribuait également les applications APK, ne pouvant pas faire de même avec les fichiers .aab, a créé son propre format de paquet d'application, chiffré, utilisable seulement avec son installeur. Ces paquets "Android App Bundle Mirror" portent l'extension .apkm.
@@ -57,7 +59,12 @@ Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` si
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
 * `//uses-feature/@android:name` : dépendances matérielles ou logicielles ;
+* `//supports-screens` : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue ;
 * `//uses-library` : bibliothèques partagées nécessaires à l'application.
+
+On notera que lorsqu'il s'agit d'un APK universel (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), tous les attributs de l'élément `supports-screens` ont pour valeur `True` (toutes les tailles d'écran sont donc supportées) :
+
+`<supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true"/>`
 
 On notera que le fichier `AndroidManifest.xml` est souvent de l'XML sous forme binaire ; pour extraire le fichier et le décoder, il est possible d'utiliser l'outil Androguard avec la ligne de commande suivante :
 
