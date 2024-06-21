@@ -30,7 +30,7 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 |  Registre   |   Identifiant  |
 | :-----------| :------------- |
 | Wikidata    | [Q285972](https://www.wikidata.org/wiki/Q285972) |
-| Bibliothèque du Congrès | [fdd000383](http://www.loc.gov/preservation/digital/formats/fdd/fdd000383.shtml) |
+| Bibliothèque du Congrès | [fdd000383](http://www.loc.gov/preservation/digital/formats/fdd/fdd000383.shtml)<br/>[fdd000384](https://www.loc.gov/preservation/digital/formats/fdd/fdd000384.shtml) (MBOXO)<br/>[fdd000385](https://www.loc.gov/preservation/digital/formats/fdd/fdd000385.shtml) (MBOXRD)<br/>[fdd000386](https://www.loc.gov/preservation/digital/formats/fdd/fdd000386.shtml) (MBOXCL)<br/>[fdd000387](https://www.loc.gov/preservation/digital/formats/fdd/fdd000387.shtml) (MBOXCL2) |
 | PRONOM      | [fmt/720](https://www.nationalarchives.gov.uk/PRONOM/fmt/720)     |
 | Just Solve the File Format Problem | [Mbox](http://fileformats.archiveteam.org/wiki/Mbox) |
 
