@@ -17,7 +17,7 @@ Plusieurs variantes du format existent qui sont incompatibles entre elles. Les p
 
 ## Contenu
 
-Le format permet d'embarquer une succession de message individuel. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
+Le format permet d'embarquer une succession de messages individuels. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
 Le principal problème reste le traitement des ambiguïtés provenant du contenu même des messages, qui peuvent interférer avec le décodage du format (en particulier, la présence du mot-clé `From`).
 
@@ -48,7 +48,9 @@ Pour permettre d'exprimer d'autres besoins, il est possible d'ajouter des attrib
 
 ## Outils connus par la BnF
 
-L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format mbox en entrée et permet, en particulier, de réaliser une sélection des messages.
+MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
+
+L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format MBOX en entrée et permet, en particulier, de réaliser une sélection des messages.
 
 ## Format(s) de métadonnées de caractérisation
 
