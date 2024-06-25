@@ -30,6 +30,10 @@ Les exigences BnF sur les images TIFF livrées à la BnF dans le cadre de ses ma
 
 ## Identifiants
 
+Extensions : `.tif`et `.tiff`, également régulièrement trouvées en majuscules.
+
+Type MIME : image/tiff.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q215106](https://www.wikidata.org/wiki/Q215106)    |
