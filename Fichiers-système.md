@@ -14,6 +14,8 @@ QID : [Q4037242](https://www.wikidata.org/wiki/Q4037242)
 
 Description : fichiers de base de données stockant les vignettes des images d'un répertoire, permettant ainsi à l'explorateur Windows d'afficher plus rapidement un aperçu des images dans le répertoire.
 
+Il est souvent plus aisé de les supprimer en passant par le terminal plutôt que par l'interface graphique. On pourra utiliser la ligne de commande suivante pour ce faire : `del /A:H Thumbs.db`.
+
 QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
 
 PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
