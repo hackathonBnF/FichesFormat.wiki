@@ -60,7 +60,7 @@ Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` si
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
 * `//uses-feature/@android:name` : dépendances matérielles ou logicielles ;
 * `//supports-screens` : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue ;
-* `//uses-library` : bibliothèques partagées nécessaires à l'application.
+* `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application.
 
 On notera que lorsqu'il s'agit d'un APK universel (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), tous les attributs de l'élément `supports-screens` ont pour valeur `True` (toutes les tailles d'écran sont donc supportées) :
 
