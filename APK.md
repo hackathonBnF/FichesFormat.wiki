@@ -58,13 +58,11 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
-* `//uses-feature/@android:name` : dépendances matérielles ou logicielles ;
-* `//supports-screens` : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue ;
-* `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application.
+* Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xLargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
+* `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
+* `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
-On notera que lorsqu'il s'agit d'un APK universel (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), tous les attributs de l'élément `supports-screens` ont pour valeur `True` (toutes les tailles d'écran sont donc supportées) :
-
-`<supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true"/>`
+On notera que lorsqu'il s'agit d'un APK universel (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), tous les attributs de l'élément `supports-screens` cités plus haut ont pour valeur `True` (toutes les tailles d'écran sont donc supportées).
 
 On notera que le fichier `AndroidManifest.xml` est souvent de l'XML sous forme binaire ; pour extraire le fichier et le décoder, il est possible d'utiliser l'outil Androguard avec la ligne de commande suivante :
 
