@@ -12,12 +12,12 @@ _Une présentation succincte
 
 Du fait de sa structure standardisée, de son adoption très large, d'une documentation satisfaisante et de l'utilisation majoritaire de formats ouverts, ce format semble acceptable à la BnF dans une perspective de préservation à long terme. La Bibliothèque du Congrès le considère comme [un de ses formats préférés pour les logiciels](https://www.loc.gov/preservation/resources/rfs/software-videogames.html).
 
-## Qualité et caractéristiques du flux
-**Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 ## Sociabilité
 Le format APK est géré par le système d'exploitation Android, lui-même utilisé par la quasi-totalité des smartphones actuels, mis à part les iPhones.
 
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+Un fichier APK peut être téléchargé depuis des sites miroirs distribuant des fichiers APK ou depuis des entrepôts alternatifs à Google Play tels que F-Droid. La plupart des équipements fonctionnant sous Android peuvent alors les installer à condition d'autoriser manuellement l'installation d'applications depuis des sources inconnues.
+
+En juin 2021, Microsoft annonce que Windows 11 disposera de _Windows Subsystem for Android (WSA)_, permettant de faire fonctionner des applications Android sur un ordinateur de bureau équipé de Windows.
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur Java Archive (JAR), lui-même une restriction du format conteneur [ZIP](ZIP).
 
