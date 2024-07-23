@@ -58,7 +58,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
-* Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xLargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
+* Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xlargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
 * `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
 * `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
