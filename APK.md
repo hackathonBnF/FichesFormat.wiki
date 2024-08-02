@@ -38,8 +38,6 @@ Le format n'a pas de version à proprement parler ; il est cependant dépendant
 Les fichiers APK contiennent notamment les fichiers suivants :
 * `META-INF/MANIFEST.MF` : liste des fichiers contenus dans le paquet et empreinte numérique ;
 * `AndroidManifest.xml` : métadonnées du paquet dans un format XML binaire.
-
-_**Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux._
 ## Organisme de maintenance et documentation de référence
 Le format APK est maintenu par l'[Android Open Source Project](https://source.android.com/?hl=fr), mais l'influence de son utilisateur principal, Google, est prépondérante. De fait, les spécifications complètes du format ne sont pas publiées.
 
