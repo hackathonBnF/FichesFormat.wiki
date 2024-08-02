@@ -44,8 +44,6 @@ Le format APK est maintenu par l'[Android Open Source Project](https://source.an
 Néanmoins, le site officiel d'Android, dans ses Guides du développeur, fournit des informations conséquentes sur la structure du format :
 * Concepts de base des applications, Android, mis à jour le 2 avril 2024, [URL actuelle](https://developer.android.com/guide/components/fundamentals), [version archivée](https://web.archive.org/web/20240611105008/https://developer.android.com/guide/components/fundamentals).
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
-
 Extension : apk.
 
 Type(s) MIME non officiel : `application/vnd.android.package-archive`.
