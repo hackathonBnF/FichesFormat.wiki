@@ -58,7 +58,7 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
-L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste.
+L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement. _comment ces dépendances sont-elles déclarées ? dans le manifeste ?_
 ## Métadonnées internes
 
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
