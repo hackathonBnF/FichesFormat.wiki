@@ -58,13 +58,14 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
-L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement. _comment ces dépendances sont-elles déclarées ? dans le manifeste ?_
+L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement. _comment ces dépendances sont-elles déclarées ? dans le manifeste ?_
 ## Métadonnées internes
 
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
 * Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xlargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
+* `//meta-data[@android:name='usesExpansionFile' and @android:value='true']` : dépendance envers un fichier OBB à télécharger à l'installation ;
 * `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
 * `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
