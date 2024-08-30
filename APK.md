@@ -1,14 +1,9 @@
 # Android Package (APK) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
-
 ## Description
 Le format APK est un format conteneur permettant d'embarquer dans un fichier unique, fondé sur ZIP, les ressources nécessaires à l'installation d'une application sur un système Android. Il s'agit d'un format de diffusion à un utilisateur final, contrairement à sa variante APK universel et au format lié Android App Bundle.
 
 Le format APK est maintenu par l'Android Open Source Project, mais l'influence sur ce format de Google via sa plateforme de distribution Google Play est de fait prépondérante. Il ne semble pas y avoir de brevets portant sur les composantes du format.
-
-_Une présentation succincte 
-* De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'**expresssivité (CPS-EXP)** du format.
 
 Du fait de sa structure standardisée, de son adoption très large, d'une documentation satisfaisante et de l'utilisation majoritaire de formats ouverts, ce format semble acceptable à la BnF dans une perspective de préservation à long terme. La Bibliothèque du Congrès le considère comme [un de ses formats préférés pour les logiciels](https://www.loc.gov/preservation/resources/rfs/software-videogames.html).
 
@@ -52,11 +47,11 @@ Type(s) MIME non officiel : `application/vnd.android.package-archive`.
 |   Bibliothèque du Congrès  |    [fdd000592](https://www.loc.gov/preservation/digital/formats/fdd/fdd000592.shtml)   |
 | Just Solve the File Format Problem      |   [APK](http://fileformats.archiveteam.org/wiki/APK)     |
 ## Caractéristiques techniques
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et .
+_**mécanismes de protection** (CPO-PRO) : mentionner les signatures qui sécurisent, et donc empêchent l'utilisation ?_
 
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
-L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement. _comment ces dépendances sont-elles déclarées ? dans le manifeste ?_
+L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement.
 ## Métadonnées internes
 
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
@@ -84,11 +79,5 @@ Plusieurs outils sont disponibles pour manipuler les fichiers APK ; on citera pa
 
 L'outil [bundletool](https://developer.android.com/tools/bundletool?hl=fr) permet notamment de produire des fichiers APK soit spécifiques à un type d'équipement, soit « universels ».
 
-_On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
-
-On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 ## Usage ou présence dans les collections de la BnF
 La BnF a déjà collecté un certain nombre d'applications au format APK et envisage le dépôt légal des applications pour mobile sous la variante du format nommée plus haut « APK universel ».
