@@ -25,8 +25,6 @@ Les plateformes de distribution limitant souvent la taille des applications à t
 
 Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab). Ces paquets comprennent plusieurs APK adaptés chacun à un type d'appareil Android. Le format AAB est un format de projet finalisé, comportant toutes les ressources nécessaires à la distribution sur une plateforme telle que Google Play, mais ne peut être installé sur un système Android.
 
-Il est également possible de produire des paquets d'APK dont chaque fichier contenu est adapté à un type d'équipement spécifique. Ces fichiers sont produits par l'outil [bundletool](https://developer.android.com/tools/bundletool?hl=fr) et sont reconnaissables à leur extension `.apks`.
-
 [Selon le site FileInfo](https://fileinfo.com/extension/apkm), le site APK Mirror, qui distribuait également les applications APK, ne pouvant pas faire de même avec les fichiers .aab, a créé son propre format de paquet d'application, chiffré, utilisable seulement avec son installeur. Ces paquets "Android App Bundle Mirror" portent l'extension .apkm.
 
 ## Versions
@@ -44,7 +42,7 @@ Le format APK est maintenu par l'[Android Open Source Project](https://source.an
 Néanmoins, le site officiel d'Android, dans ses Guides du développeur, fournit des informations conséquentes sur la structure du format :
 * Concepts de base des applications, Android, mis à jour le 2 avril 2024, [URL actuelle](https://developer.android.com/guide/components/fundamentals), [version archivée](https://web.archive.org/web/20240611105008/https://developer.android.com/guide/components/fundamentals).
 ## Identifiants
-Extension : apk.
+Extensions : `apk`, `apks` (identifie les APK dérivés pour un type d'équipement spécifique).
 
 Type(s) MIME non officiel : `application/vnd.android.package-archive`.
 
@@ -83,6 +81,8 @@ On notera que le fichier `AndroidManifest.xml` est souvent de l'XML sous forme b
 La production d'un fichier APK repose sur la compilation par [les outils Android SDK](https://developer.android.com/studio?hl=fr) du code (généralement en [Kotlin](https://fr.wikipedia.org/wiki/Kotlin_(langage)) ou en [C++](https://fr.wikipedia.org/wiki/C%2B%2B)) et des ressources additionnelles de l'application. [Une liste d'outils en ligne de commande embarqués dans Android SDK](https://developer.android.com/tools?hl=fr) est disponible dans le guide du développeur.
 
 Plusieurs outils sont disponibles pour manipuler les fichiers APK ; on citera parmi d'autres le logiciel [Androguard](https://androguard.readthedocs.io/en/latest/).
+
+L'outil [bundletool](https://developer.android.com/tools/bundletool?hl=fr) permet notamment de produire des fichiers APK soit spécifiques à un type d'équipement, soit « universels ».
 
 _On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
