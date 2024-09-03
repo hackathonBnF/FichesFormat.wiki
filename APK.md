@@ -16,7 +16,7 @@ En juin 2021, Microsoft annonce que Windows 11 disposera de _Windows Subsystem f
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur Java Archive (JAR), lui-même une restriction du format conteneur [ZIP](ZIP).
 
-Les plateformes de distribution limitant souvent la taille des applications à télécharger à quelques centaines de mégaoctets, on trouve des fichiers APK distribués avec des données supplémentaires dépendantes au format OBB (_Opaque Binary Blob_), parfois diffusés par des plateformes tierces sous forme de paquet XAPK (_Extended APK_) (**CPO-AUT**). Les fichiers XAPK sont des fichiers conteneurs ZIP embarquant un fichier APK et ses données OBB liées.
+Les plateformes de distribution limitant souvent la taille des applications à télécharger à quelques centaines de mégaoctets, on trouve des fichiers APK distribués avec des données supplémentaires dépendantes portant l'extension .obb. Il s'agit en réalité de fichiers de format arbitraire, considéré comme tel par Google, d'où le nom "OBB" signifiant _Opaque Binary Blob_. L'ensemble est parfois diffusé par des plateformes tierces sous forme de paquet XAPK (_Extended APK_) (**CPO-AUT**). Les fichiers XAPK sont des fichiers conteneurs ZIP embarquant un fichier APK et ses données OBB liées.
 
 Depuis 2021, les applications Android ne sont plus distribuées sur le magasin d'applications Google Play Store sous forme de fichiers APK mais sous forme de fichiers Android App Bundle (extension .aab). Ces paquets comprennent plusieurs APK adaptés chacun à un type d'appareil Android. Le format AAB est un format de projet finalisé, comportant toutes les ressources nécessaires à la distribution sur une plateforme telle que Google Play, mais ne peut être installé sur un système Android.
 
@@ -30,7 +30,14 @@ Le format n'a pas de version à proprement parler ; il est cependant dépendant
 ## Contenu
 Les fichiers APK contiennent notamment les fichiers suivants :
 * `META-INF/MANIFEST.MF` : liste des fichiers contenus dans le paquet et empreinte numérique ;
-* `AndroidManifest.xml` : métadonnées du paquet dans un format XML binaire.
+* `AndroidManifest.xml` : métadonnées du paquet dans un format XML binaire ;
+* `classes.dex` : classes Java compilées ;
+* `resources.arsc` : ressources compilées.
+En outre, ils comportent les répertoires suivants :
+* `META-INF` : outre le manifeste, le répertoire contient la signature du paquet ;
+* `lib` : répertoire contenant du code compilé spécifique à certaines plateformes ;
+* `res` : répertoire contenant des ressources non compilées (des images, par exemple) ;
+* `asset` : répertoire contenant les _assets_ de l'application.
 ## Organisme de maintenance et documentation de référence
 Le format APK est maintenu par l'[Android Open Source Project](https://source.android.com/?hl=fr), mais l'influence de son utilisateur principal, Google, est prépondérante. De fait, les spécifications complètes du format ne sont pas publiées.
 
