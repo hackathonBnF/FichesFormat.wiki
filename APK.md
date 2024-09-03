@@ -33,15 +33,14 @@ Les fichiers APK contiennent notamment les fichiers suivants :
 * `AndroidManifest.xml` : métadonnées du paquet dans un format XML binaire ;
 * `classes.dex` : classes Java compilées ;
 * `resources.arsc` : ressources compilées.
+
 En outre, ils comportent les répertoires suivants :
 * `META-INF` : outre le manifeste, le répertoire contient la signature du paquet ;
 * `lib` : répertoire contenant du code compilé spécifique à certaines plateformes ;
 * `res` : répertoire contenant des ressources non compilées (des images, par exemple) ;
 * `asset` : répertoire contenant les _assets_ de l'application.
 ## Organisme de maintenance et documentation de référence
-Le format APK est maintenu par l'[Android Open Source Project](https://source.android.com/?hl=fr), mais l'influence de son utilisateur principal, Google, est prépondérante. De fait, les spécifications complètes du format ne sont pas publiées.
-
-Néanmoins, le site officiel d'Android, dans ses Guides du développeur, fournit des informations conséquentes sur la structure du format :
+Le format APK est maintenu par l'[Android Open Source Project](https://source.android.com/?hl=fr), mais l'influence de son utilisateur principal, Google, est prépondérante. De fait, les spécifications complètes du format ne sont pas publiées. Néanmoins, le site officiel d'Android, dans ses Guides du développeur, fournit des informations conséquentes sur la structure du format :
 * Concepts de base des applications, Android, mis à jour le 2 avril 2024, [URL actuelle](https://developer.android.com/guide/components/fundamentals), [version archivée](https://web.archive.org/web/20240611105008/https://developer.android.com/guide/components/fundamentals).
 ## Identifiants
 Extensions : `apk`, `apks` (identifie les APK dérivés pour un type d'équipement spécifique).
@@ -69,7 +68,7 @@ Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` si
 * `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
 * `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
-On notera que lorsqu'il s'agit d'un APK universel (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), tous les attributs de l'élément `supports-screens` cités plus haut ont pour valeur `True` (toutes les tailles d'écran sont donc supportées).
+Lorsqu'il s'agit d'un APK dit « universel » (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), les attributs de l'élément `supports-screens` cités plus haut ont pour valeur `True` (toutes les tailles d'écran sont donc supportées). Cette situation n'est néanmoins pas systématique car certaines applications sont conçues pour fonctionner sur une taille d'écran précise.
 
 Les deux derniers éléments portent un attribut `android:required` valant `True` ou `False`, permettant ainsi d'identifier si le composant est optionnel ou obligatoire.
 
