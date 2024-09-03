@@ -64,7 +64,6 @@ Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` si
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
 * Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xlargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
-* `//meta-data[@android:name='usesExpansionFile' and @android:value='true']` : dépendance envers un fichier OBB à télécharger à l'installation ;
 * `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
 * `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
