@@ -32,6 +32,13 @@ Tous les visualiseurs n’étant pas à même de traiter correctement des fichie
 
 Si la BnF est amenée à convertir en JFIF des photographies numériques livrées dans d'autres formats, elle n'appliquera pas de compression en plus de celle directement issue de l'algorithme.
 
+Le taux de compression des images JPEG est défini par plusieurs paramètres dont les plus importants sont :
+* L'indice de qualité (de 0 à 100, une valeur de 80 étant souvent adoptée comme valeur par défaut des outils d'édition d'image). Il faut noter qu'en cas de ré-enregistrement, donc de ré-encodage JPEG, il est inutile d'appliquer un indice de qualité plus haut que celui choisi lors du premier enregistrement. Cela n'aurait pour effet que d'augmenter le poids de l'image sans gain de qualité.
+* Le sous-échantillonnage de la chrominance. Trois modes de sous-échantillonnage sont disponibles : 
+  * 4:4:4 (pas de sous-échantillonnage, qualité maximale donc), exprimé de la manière suivante : "1x1,1x1,1x1"
+  * 4:2:2, exprimé de la manière suivante "1x1,1x1,1x1 (4:2:2)
+  * 4:1:1 (sous-échantillonnage maximal), exprimé de la manière suivante : "2x2,1x1,1x1".
+
 L'algorithme de compression JPEG permet de choisir entre plusieurs modes, notamment « Baseline » et « Progressive ». Ce dernier mode optimise l'affichage pour le web en contenant un nombre paramétrable de niveaux (_scans_) de précision croissante, qui sont successivement chargés par le navigateur. Ce mode, quoique augmentant légèrement le poids de l'image, la rend plus résiliente car une altération sur un des _scans_ n'affecte pas les autres (**CPO-ROB**). Il est donc appréciable dans une perspective de préservation à long terme.
 ## Métadonnées internes
 Le format conteneur JFIF peut embarquer des flux complémentaires au flux image JPEG (informations sur la résolution et métadonnées aux formats EXIF, [IPTC](IPTC-Photo-Metadata-Standard) et XMP).
