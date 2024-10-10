@@ -2,8 +2,16 @@
 
 ## Fichiers spécifiques au logiciel Capture One
 
-Le logiciel d'édition de fichiers RAW [Capture One](https://fr.wikipedia.org/wiki/Capture_One) crée une arborescence pour stocker des fichiers nécessaires à son fonctionnement.
+Le logiciel d'édition de fichiers RAW [Capture One](https://fr.wikipedia.org/wiki/Capture_One) crée une arborescence dans le même dossier que les fichiers RAW pour stocker des fichiers nécessaires à son fonctionnement. L'arborescence est la suivante :
+* CaptureOne
+  * Cache
+  * settingsXXX
 
+Le dossier `Cache` contient des vignettes (fichiers `.cot`, où "t" signifie _thumbnail_) et des artefacts d'affichage (fichiers `.cof`, où "f" signifie _focus_ et `.cop`, où "p" signifie _preview_). Il peut être supprimé sans risque et sans perte d'information.
+
+Le dossier `settingsXXX` (où XXX est un nombre) contient des fichiers `.cos` qui enregistrent, pour chaque fichier RAW, les opérations réalisées avec le logiciel (aucune opération d'édition dans Capture One ne modifie directement le fichier RAW). Dans une perspective d'analyse _forensics_ du processus créatif du photographe, ou afin de dériver un fichier finalisé conforme à la volonté du photographe à partir de fichiers bruts, ces fichiers de paramétrage peuvent avoir un intérêt.
+
+(Source : https://support.captureone.com/hc/en-us/articles/360002862137-Session-Sidecar-files)
 
 ## **Bridge sort**
 
