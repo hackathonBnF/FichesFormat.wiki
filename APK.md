@@ -57,14 +57,16 @@ _**mécanismes de protection** (CPO-PRO) : mentionner les signatures qui sécuri
 
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
-L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. Les dépendances envers des composants matériels et logiciels sont en outre déclarés dans le manifeste. Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement.
+L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. On notera à ce sujet les points suivants :
+* Les bibliothèques logicielles nécessaires au fonctionnement de l'application (mentionnées dans le manifest dans l'élément `//uses-library/@android:name`) sont empaquetées dans le fichier APK ;
+* Les dépendances envers des composants matériels sont déclarées dans le manifeste ;
+* Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement.
 ## Métadonnées internes
 
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
 * `//uses-sdk/@android:targetSdkVersion` : version cible d'Android pour l'application ;
 * `//uses-sdk/@android:minSdkVersion` : version minimale d'Android pour l'application ;
 * Attributs de l'élément `//supports-screens` (`@anyDensity`, `@smallScreens`, `@normalScreens`, `@largeScreens`, `@xlargeScreens`) : taille(s) d'écran pour laquelle (lesquelles) l'application est prévue (cet élément figure dans les APK universels mais non dans les APK délivrés à l'utilisateur final) ;
-* `//uses-library/@android:name` : bibliothèques partagées nécessaires à l'application ;
 * `//uses-feature/@android:name` : autres dépendances matérielles ou logicielles.
 
 Lorsqu'il s'agit d'un APK dit « universel » (voir la section [Relations à d'autres formats](#relations-à-dautres-formats) plus haut), les attributs de l'élément `supports-screens` cités plus haut ont pour valeur `True` (toutes les tailles d'écran sont donc supportées). Cette situation n'est néanmoins pas systématique car certaines applications sont conçues pour fonctionner sur une taille d'écran précise.
