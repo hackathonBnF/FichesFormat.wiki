@@ -20,9 +20,12 @@ Enfin, on résume en quelques phrases l'adaptation du format à la préservation
 ## Sociabilité
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
-On précise ici
+
+Formats musicxml et MXL.
+
+_On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+- si le format a des ancêtres et/ou des successeurs officiels._
 ## Versions
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
