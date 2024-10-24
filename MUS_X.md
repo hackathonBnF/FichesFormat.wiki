@@ -12,16 +12,21 @@ _Une présentation succincte
 * De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'expressivité du format ;
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
+
+Le logiciel Finale a été créé en 1988. Il s'agit d'un des logiciels de composition assistée par ordinateur les plus couramment utilisé par les professionnels de la musique, compositeurs, arrangeurs et copistes. 
+
 L'application Finale recouvre des usages divers : 
 
-*Création  et composition originales réalisés par le compositeur, comme en témoignent l'existence de brouillons musicaux créés sous une forme numérique native : **capture** (esquisses musicales, dont la BnF conserve des témoins exportés au format PDF : BnF, ADNUM-419) 
+*Création  et composition originales réalisées par le compositeur, comme en témoignent des brouillons musicaux créés sous une forme numérique native : **capture** (esquisses musicales dont la BnF conserve des témoins exportés au format PDF : BnF, ADNUM-419) 
 
-*Mise au net et saisie d'une oeuvre préexistante -que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même ou par un copiste professionnel (travail de "gravure musicale") : **authoring** (témoin sous la forme de fichiers PDF, BnF ADNUM-2606) 
+*Mise au net et saisie d'une oeuvre préexistante - que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même, ou par un copiste professionnel dans le cadre d'un travail de "gravure musicale" : **authoring** (témoins exportés sous la forme de fichiers PDF : BnF, ADNUM-2606) 
 
-*Génération et exports de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : **export/finalisation**
+*Génération et export de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : **export/finalisation**
 
-Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux états préparatoires d'une oeuvre originellement composée dans un environnement informatique, soit à la mise au net définitive d'une oeuvre en amont de sa diffusion et de la génération d'éventuels dérivés.
-[note de Lou : à faire vérifier pour capture/authoring/export...]
+Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux états préparatoires d'une oeuvre originellement composée dans un environnement numérique, soit à la mise au net définitive d'une oeuvre en amont de sa diffusion et de la génération d'éventuels dérivés.
+[note de Lou : à faire vérifier pour les statuts capture/authoring/export...]
+
+Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la discontinuation du produit Finale : Make Music encourage alors alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format MusicXML, lesquels sont ensuite réinjectés par l'utilisateur dans Dorico. Suite à cette annonce, la communauté s'est mobilisée pour réaliser des tutoriels et déterminer les alternatives à Finale. 
 
 
 On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
@@ -34,6 +39,7 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 ## Relations à d’autres formats
 
 Formats musicxml et MXL.
+
 Format PDF (pour versions de diffusion largement utilisées par les compositeurs)
 
 _On précise ici
@@ -47,6 +53,8 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 **Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
+
+*Site officiel de MakeMusic : https://www.finalemusic.com/
 
 Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
 * Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
