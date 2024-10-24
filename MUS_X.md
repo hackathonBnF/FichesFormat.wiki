@@ -4,13 +4,21 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Finale est un logiciel de composition assistée par ordinateur, à l'instar des autres outils concurrents Sibellius et Dorico. 
+Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Finale est un logiciel de composition assistée par ordinateur, à l'instar des autres outils concurrents Sibelius et Dorico. 
 
 _Une présentation succincte 
 * De l'**expressivité (CPS-EXP)** du format, c'est-à-dire de son usage et de ses fonctionnalités ;
 * De sa position dans le cycle de production des contenus (capture, _authoring_, export/finalisation, distribution/diffusion finale) ;
 * De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'expressivité du format ;
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
+
+L'applicaton Finale recouvre des usages divers : 
+*Création  et composition originales réalisés par le compositeur, comme en témoignent l'existence de brouillons musicaux créés sous une forme numérique native : *capture* (témoins sous la forme de fichiers PDF, BnF, ADNUM-) 
+*Mise au net et saisie d'une oeuvre préexistante -que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même ou par un copiste professionnel (travail de "gravure musicale") : *authoring* (témoins sous la forme de fichiers PDF, BnF ADNUM-) 
+*Génération et exports de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : *export/finalisation*
+Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux états préparatoires d'une oeuvre originellement composée dans un environnement informatique, soit à la mise au net définitive d'une oeuvre en amont de sa diffusion et de la génération d'éventuels dérivés.
+[note de Lou : à faire vérifier pour capture/authoring/export...]
+
 
 On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
 
@@ -22,6 +30,7 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 ## Relations à d’autres formats
 
 Formats musicxml et MXL.
+Format PDF (pour versions de diffusion largement utilisées par les compositeurs)
 
 _On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
