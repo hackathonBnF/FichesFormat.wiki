@@ -81,7 +81,7 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
-- et, le cas échéant, la production ou la migration : Finale. En 2024, la BnF est propriétaire d'une license (abonnement ou acquisition ??) Finale v. 26.3 permettant des exports Music XML v.3.1. Il est à noter que les versions ultérieures de Finale (v.27) permettent des exports en Music XML v.4, dernière version du format MusicXML à la date de rédaction de ces lignes (2024-10-24)
+- et, le cas échéant, la production ou la migration : Finale. En 2024, la BnF est propriétaire d'une licence (abonnement ou acquisition ??) Finale v. 26.3 permettant des exports Music XML v.3.1. Il est à noter que les versions ultérieures de Finale (v.27) permettent des exports en Music XML v.4, dernière version du format MusicXML à la date de rédaction de ces lignes (2024-10-24)
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
