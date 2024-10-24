@@ -13,20 +13,20 @@ _Une présentation succincte
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
 
-Le logiciel Finale a été créé en 1988. Il s'agit d'un des logiciels de composition assistée par ordinateur les plus couramment utilisé par les professionnels de la musique, compositeurs, arrangeurs et copistes. 
+Le logiciel Finale a été créé en 1988. Il s'agit d'un des logiciels de composition assistée par ordinateur les plus couramment utilisés par les professionnels de la musique, compositeurs, arrangeurs et copistes. 
 
 L'application Finale recouvre des usages divers : 
 
 *Création  et composition originales réalisées par le compositeur, comme en témoignent des brouillons musicaux créés sous une forme numérique native : **capture** (esquisses musicales dont la BnF conserve des témoins exportés au format PDF : BnF, ADNUM-419) 
 
-*Mise au net et saisie d'une oeuvre préexistante - que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même, ou par un copiste professionnel dans le cadre d'un travail de "gravure musicale" : **authoring** (témoins exportés sous la forme de fichiers PDF : BnF, ADNUM-2606) 
+*Mise au net et saisie d'une oeuvre préexistante - que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même, ou par un copiste professionnel dans le cadre d'une prestation de "gravure musicale" : **authoring** (témoins exportés sous la forme de fichiers PDF : BnF, ADNUM-2606) 
 
-*Génération et export de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : **export/finalisation**
+*Génération et export de dérivés, par exemple de parties musicales séparées à partir d'une partition rassemblant l'ensemble des voix instrumentales, et de fichiers de diffusion, souvent au format PDF : **export/finalisation**
 
 Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux états préparatoires d'une oeuvre originellement composée dans un environnement numérique, soit à la mise au net définitive d'une oeuvre en amont de sa diffusion et de la génération d'éventuels dérivés.
 [note de Lou : à faire vérifier pour les statuts capture/authoring/export...]
 
-Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la discontinuation du produit Finale : Make Music encourage alors alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format MusicXML, lesquels sont ensuite réinjectés par l'utilisateur dans Dorico. Suite à cette annonce, la communauté s'est mobilisée pour réaliser des tutoriels et déterminer les alternatives à Finale. 
+Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la discontinuation du produit Finale : MakeMusic encourage alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format MusicXML, lesquels sont ensuite réinjectés par l'utilisateur dans Dorico. Suite à cette annonce, la communauté s'est mobilisée pour réaliser des tutoriels et déterminer les meilleures alternatives à Finale. 
 
 
 On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
@@ -40,7 +40,7 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 
 Formats musicxml et MXL.
 
-Format PDF (pour versions de diffusion largement utilisées par les compositeurs)
+Format PDF (pour les versions de diffusion largement utilisées par les compositeurs)
 
 _On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
@@ -87,4 +87,4 @@ On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
 
-Le département de la Musique de la BnF a reçu dans le cadre de plusieurs dons d'archives de compositeurs des fichiers .mus (ex. Fonds François Leclère ; fonds Michael Galasso). Ces saisies numériques sont identifiées par le département de la Musique comme des tapuscrits numériques originaux. Comme précisé plus haut, à côté (et parfois à la place) de ces fichiers .mus peuvent être donnés par les donateurs des exports .pdf de ces saisies, lesquels sont utilisés par les compositeurs en tant que versions de diffusion auprès de leurs clients et collaborateurs. Le département de la Musique a également pu encourager le versement par les donateurs de ces seuls exports .pdf, en lieu et place des fichiers .mus, le format PDF étant un format maitrisé de la politique de format de la BnF, à l'inverse du format MUS, et de fait, considéré par le département de la Musique comme un format "préféré". 
+Le département de la Musique de la BnF a reçu dans le cadre de plusieurs dons d'archives de compositeurs des fichiers .mus (ex. Fonds François Leclère ; fonds Michael Galasso). Ces saisies numériques sont identifiées par le département de la Musique comme des tapuscrits numériques originaux. Comme précisé plus haut, à côté (et parfois à la place) de ces fichiers .mus peuvent être donnés par les donateurs des exports .pdf de ces saisies, lesquels sont utilisés par les compositeurs en tant que versions de diffusion auprès de leurs clients et collaborateurs. Le département de la Musique a également pu encourager le versement par les donateurs de ces seuls exports .pdf, en lieu et place des fichiers .mus, le format PDF étant alors un format maitrisé de la Politique de formats de la BnF, à l'inverse du format MUS, et de fait, considéré par le département de la Musique comme un format "préféré". 
