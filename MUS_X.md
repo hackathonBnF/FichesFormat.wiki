@@ -4,7 +4,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic.
+Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Finale est un logiciel de composition assistée par ordinateur, à l'instar des autres outils concurrents Sibellius et Dorico. 
 
 _Une présentation succincte 
 * De l'**expressivité (CPS-EXP)** du format, c'est-à-dire de son usage et de ses fonctionnalités ;
@@ -60,8 +60,10 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
-- et, le cas échéant, la production ou la migration.
+- et, le cas échéant, la production ou la migration : Finale. En 2024, la BnF est propriétaire d'une license (abonnement ou acquisition ??) Finale v. 26.3 permettant des exports Music XML v.3.1. Il est à noter que les versions ultérieures de Finale (v.27) permettent des exports en Music XML v.4, dernière version du format MusicXML à la date de rédaction de ces lignes (2024-10-24)
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+
+Le département de la Musique de la BnF a reçu dans le cadre de plusieurs dons d'archives de compositeurs des fichiers .mus (ex. Fonds François Leclère ; fonds Michael Galasso). Ces saisies numériques sont identifiées par le département de la Musique comme des tapuscrits numériques originaux. Comme précisé plus haut, à côté (et parfois à la place) de ces fichiers .mus peuvent être donnés par les donateurs des exports .pdf de ces saisies, lesquels sont utilisés par les compositeurs en tant que versions de diffusion auprès de leurs clients et collaborateurs. Le département de la Musique a également pu encourager le versement par les donateurs de ces seuls exports .pdf, en lieu et place des fichiers .mus, le format PDF étant un format maitrisé de la politique de format de la BnF, à l'inverse du format MUS, et de fait, considéré par le département de la Musique comme un format "préféré". 
