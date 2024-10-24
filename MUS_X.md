@@ -4,7 +4,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Finale est un logiciel de composition assistée par ordinateur, à l'instar des autres outils concurrents Sibelius et Dorico. 
+Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Finale est un logiciel de composition et édition musicale assistées par ordinateur, à l'instar des autres outils concurrents Sibelius et Dorico. 
 
 _Une présentation succincte 
 * De l'**expressivité (CPS-EXP)** du format, c'est-à-dire de son usage et de ses fonctionnalités ;
