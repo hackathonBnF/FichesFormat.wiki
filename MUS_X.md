@@ -12,10 +12,14 @@ _Une présentation succincte
 * De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'expressivité du format ;
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
-L'applicaton Finale recouvre des usages divers : 
-*Création  et composition originales réalisés par le compositeur, comme en témoignent l'existence de brouillons musicaux créés sous une forme numérique native : *capture* (témoins sous la forme de fichiers PDF, BnF, ADNUM-) 
-*Mise au net et saisie d'une oeuvre préexistante -que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même ou par un copiste professionnel (travail de "gravure musicale") : *authoring* (témoins sous la forme de fichiers PDF, BnF ADNUM-) 
-*Génération et exports de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : *export/finalisation*
+L'application Finale recouvre des usages divers : 
+
+*Création  et composition originales réalisés par le compositeur, comme en témoignent l'existence de brouillons musicaux créés sous une forme numérique native : **capture** (esquisses musicales, dont la BnF conserve des témoins exportés au format PDF : BnF, ADNUM-419) 
+
+*Mise au net et saisie d'une oeuvre préexistante -que celle-ci ait été originellement composée sous une forme numérique ou sur un manuscrit papier - par le compositeur lui-même ou par un copiste professionnel (travail de "gravure musicale") : **authoring** (témoin sous la forme de fichiers PDF, BnF ADNUM-2606) 
+
+*Génération et exports de dérivés, par exemple de parties musicales séparées à partir d'une partitions rassemblant l'ensemble des voies instrumentales, et de fichiers de diffusion, souvent au format PDF : **export/finalisation**
+
 Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux états préparatoires d'une oeuvre originellement composée dans un environnement informatique, soit à la mise au net définitive d'une oeuvre en amont de sa diffusion et de la génération d'éventuels dérivés.
 [note de Lou : à faire vérifier pour capture/authoring/export...]
 
