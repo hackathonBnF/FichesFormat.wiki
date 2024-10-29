@@ -20,7 +20,7 @@ Le format n'a pas connu de révision majeure depuis cette date et est donc parti
 ## Contenu
 Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut donc accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
 ## Organisme de maintenance et documentation de référence
-La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [Internet Archive](https://web.archive.org/web/20210108174645/https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf)).
+La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [Internet Archive](https://web.archive.org/web/20210108174645/https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf).
 
 De très nombreuses ressources existent également, que la Bibliothèque du Congrès a listées sur [sa description du format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml#useful).
 
