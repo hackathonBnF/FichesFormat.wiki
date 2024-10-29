@@ -4,6 +4,8 @@
 Le format TIFF (_Tag(ged) Image File Format_) est un format conteneur ouvert et bien documenté (CPO-DOC) pour une image matricielle (ou plusieurs, dans sa version multi-pages, voir [la section « Caractéristiques techniques » ci-dessous](#Caractéristiques)) sous une forme compressée ou non.
 
 Développé par Aldus et Microsoft, il est désormais maintenu par Adobe. Bien qu'il ne s'agisse pas d'un organisme de normalisation, la liberté d'utilisation du format TIFF n'est plus limitée ; on le considère donc comme un format ouvert (CPO-LIB). Il s'agit d'un format adapté à la conservation mais non, du fait de son poids conséquent, à l'échange ni à la diffusion.
+## Qualité et caractéristiques du flux
+Outre les images binarisées et en niveaux de gris, le format TIFF gère de multiples modèles de couleur : RGB et Palette dans sa version _baseline_ et, via des extensions décrites dans la spécification, les modèles CMJN, YCbCr et CIE L*a*b*, entre autres. Il arrive, notamment pour les besoins spécifiques des métiers de l'impression, que l'on rencontre des flux images avec des canaux supplémentaires, par exemple images 32 bits avec trois canaux RGB associés à un canal de transparence alpha, ou images  avec quatre canaux CMJN associés à un ou plusieurs canaux en [tons directs](https://fr.wikipedia.org/wiki/Ton_direct).
 ## Sociabilité
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
@@ -17,8 +19,6 @@ La version actuelle de TIFF est la version 6.0, publiée en 1992, qui fait depui
 Le format n'a pas connu de révision majeure depuis cette date et est donc particulièrement stable (CPO-STA). Les évolutions depuis cette date ont plutôt développé des extensions du format pour des besoins particuliers, parmi lesquels on compte les variantes citées ci-dessus.
 ## Contenu
 Outre le flux image et d'éventuelles extensions intégrant des [métadonnées internes](#Métadonnées), le format TIFF est extensible et peut donc accueillir des données de toute nature. Bien que la spécification précise que les outils sont tenus d'ignorer les extensions non gérées, il arrive que des extensions propriétaires perturbent le traitement correct de fichiers TIFF.
-
-Outre les images binarisées et en niveaux de gris, le format TIFF gère de multiples modèles de couleur : RGB et Palette dans sa version _baseline_ et, via des extensions décrites dans la spécification, les modèles CMJN, YCbCr et CIE L*a*b*, entre autres. Il arrive, notamment pour les besoins spécifiques des métiers de l'impression, que l'on rencontre des flux images avec des canaux supplémentaires, par exemple images 32 bits avec trois canaux RGB associés à un canal de transparence alpha, ou images  avec quatre canaux CMJN associés à un ou plusieurs canaux en [tons directs](https://fr.wikipedia.org/wiki/Ton_direct).
 ## Organisme de maintenance et documentation de référence
 La spécification du format dans sa version 6.0 du 3 juin 1992 est disponible sur [le site d'Adobe](https://developer.adobe.com/content/dam/udp/en/open/standards/tiff/TIFF6.pdf) ([version archivée](https://web.archive.org/web/20210108174645/https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf)).
 
