@@ -19,7 +19,7 @@ Plusieurs variantes du format existent qui sont incompatibles entre elles. Les p
 
 Le format permet d'embarquer une succession de messages individuels. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
-Le principal problème reste le traitement des ambiguïtés provenant du contenu même des messages, qui peuvent interférer avec le décodage du format (en particulier, la présence du mot-clé `From`).
+Le format MBOX étant, schématiquement, la concaténation de messages individuels au format EML, le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX. 
 
 ## Organisme de maintenance et documentation de référence
 
