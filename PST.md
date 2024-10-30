@@ -22,6 +22,8 @@ La société Microsoft reste l'organisation de maintenance du format et publie s
 ## Identifiants
 Extension : `.pst`.
 
+Type MIME non officiel : `application/vnd.ms-outlook-pst`.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q29651120](https://www.wikidata.org/wiki/Q29651120) (famille de formats)<br/> [Q29651210](https://www.wikidata.org/wiki/Q29651210) (version 1997-2002) <br/>[Q29651228](https://www.wikidata.org/wiki/Q29651228) (version 2003-...)    |
