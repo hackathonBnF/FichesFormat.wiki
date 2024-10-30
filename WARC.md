@@ -73,7 +73,7 @@ L'outil utilisé par la BnF pour générer des WARC est le robot de collecte [He
 
 Les fichiers WARC sont lus à la BnF par la [Wayback machine](https://github.com/iipc/openwayback/wiki). Mais il existe également d'autres outils de consultation comme la [Python Wayback](https://pypi.org/project/pywb/), [WAIL](https://machawk1.github.io/wail/) et la [replayweb.page](https://replayweb.page/).
 
-La série d'outils [JWat tools](https://sbforge.org/display/JWAT/JWAT) permet de lire, écrire, analyser et valider les fichiers WARC et est intégrée par le module de caractérisation et validation WARC de l'outil [Jhove](https://jhove.openpreservation.org/).
+La série d'outils [JWat tools](https://sbforge.org/display/JWAT/JWAT) permet de lire, écrire, analyser et valider les fichiers WARC et est intégrée par le module de caractérisation et validation WARC de l'outil [Jhove](https://jhove.openpreservation.org/). La [bibliothèque warcio](https://github.com/webrecorder/warcio), écrite en python, lit et écrit des fichiers WARC. Enfin, l'outil [Apache Tika](https://tika.apache.org/) permet d'extraire tous les enregistrements d'un conteneur WARC à l'aide de l'option `-z`.
 
 Une [page wiki](https://www.archiveteam.org/index.php?title=The_WARC_Ecosystem) recense les outils autour du format WARC.
 
