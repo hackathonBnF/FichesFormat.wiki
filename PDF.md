@@ -1,5 +1,7 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
+Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation.
+
 _De l'info intéressante à exploiter ici : https://www.dpconline.org/events/past-events/preserving-documents-forever-when-is-a-pdf-not-a-pdf_
 
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
@@ -31,8 +33,14 @@ Les images embarquées dans un PDF peuvent être encodées selon différents alg
 
 Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` dont les valeurs seront respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
 
+### Signature
+
+Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**. _à détailler_
+
 ## Organisme de maintenance et documentation de référence
 _Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme._
+
+Le format PDF est maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante.
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
@@ -49,10 +57,13 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 ## Caractéristiques techniques
 _On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT)._
 
+### Taille de la page
+La taille des pages d'un PDF se trouve dans un _object_ de type _MediaBox_. Il est possible de spécifier en supplément une taille plus réduite dans un _object_ de type _CropBox_. C'est cette portion, plus réduite, qui sera affichée par un lecteur, les parties marginales restant invisibles. (Cette fonctionnalité permet notamment, pour les PDF à imprimer, de placer des chartes couleur CMJN qui ne seront donc pas visibles dans le produit final.)
+
 ### Modifications incrémentales
 Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). L'outil Apache Tika, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+Le format PDF peut embarquer des métadonnées internes au format XMP.
 ## Outils connus par la BnF
 _On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
