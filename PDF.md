@@ -1,6 +1,6 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation.
+Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Il s'agit d'un format omniprésent mais très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
 
 _De l'info intéressante à exploiter ici : https://www.dpconline.org/events/past-events/preserving-documents-forever-when-is-a-pdf-not-a-pdf_
 
@@ -25,7 +25,7 @@ PDF est un format textuel (sauf pour quelques parties binaires). Pour en savoir 
 
 ### Texte
 
-Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF
+Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF. Pour plus de détails, voir le billet de blog « What's so hard about PDF text extraction? », accessible sur https://web.archive.org/web/20230107081641/https://filingdb.com/b/pdf-text-extraction.
 
 ### Polices
 Le PDF peut embarquer en totalité ou partiellement les polices de caractères utilisées dans les éléments textuels. Afin de garantir une restitution fidèle, il est recommandé d'embarquer les polices : si la police choisie n'est pas embarquée et n'est pas disponible sur la machine du lecteur, elle sera remplacée par une police de substitution, ce qui pourra affecter sensiblement la mise en page.
@@ -53,6 +53,8 @@ Le PDF peut contenir un très grand nombre de contenus :
 * Vidéos ;
 * Commentaires ;
 * Boutons et éléments interactifs en Javascript.
+
+Certaines de ces fonctionnalités (les formulaires, par exemple) ne sont gérées correctement que par Adobe Reader.
 
 Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_stream_).
 
@@ -99,6 +101,8 @@ _On citera dans cette section les outils que la BnF considère comme particuliè
 On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 
 [Un billet du blog Bitsgalore](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools) précédemment cité réunit une liste très complète d'outils pour travailler avec le format PDF.
+
+Il existe de nombreux logiciels de lecture, dont celui d'Adobe, probablement le plus complet. Bien que tous tentent de restituer des documents mal formés, leur tolérance à l'erreur est variable. Un PDF peut donc être illisible avec un lecteur et s'afficher avec un autre.
 
 L'outil mupdf dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
 
