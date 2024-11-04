@@ -19,6 +19,11 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 ## Contenu / Conteneur
 
 PDF est un format textuel (sauf pour quelques parties binaires). Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
+
+### Texte
+
+Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF
+
 ### Polices
 Le PDF peut embarquer en totalité ou partiellement les polices de caractères utilisées dans les éléments textuels. Afin de garantir une restitution fidèle, il est recommandé d'embarquer les polices : si la police choisie n'est pas embarquée et n'est pas disponible sur la machine du lecteur, elle sera remplacée par une police de substitution, ce qui pourra affecter sensiblement la mise en page.
 
@@ -27,26 +32,40 @@ Dans le cas où la présence des polices dans le fichier fait craindre une récu
 ### Images
 Les images embarquées dans un PDF peuvent être encodées selon différents algorithmes de compression :
 * Réversibles, adaptés aux images binarisées : CCITT Groupe 4, JBIG2 ;
-* Réversibles, adaptés à tout type de données : Deflate, LZW, RLE ;
+* Réversibles, adaptés à tout type de données : Deflate (ZIP), LZW, RLE ;
 * Avec pertes : JPEG ;
 * Avec ou sans pertes : JPEG 2000.
 
-Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` dont les valeurs seront respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
+Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` qui indique le type de compression ; sa valeur est respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
 
 ### Signature
 
 Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**. _à détailler_
 
+### Autres contenus
+
+Le PDF peut contenir un très grand nombre de contenus :
+* Zones de formulaire ;
+* Hyperliens ;
+* Vidéos ;
+* Commentaires ;
+* Boutons et éléments interactifs en Javascript.
+
+Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_stream_).
+
 ## Organisme de maintenance et documentation de référence
 _Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme._
 
-Le format PDF est maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante.
+Le format PDF est maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante. Il est également normalisé à l'ISO sous l'identifiant [ISO 32000](https://www.iso.org/fr/search.html?q=32000).
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
 Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
+
+Extension(s) : `.pdf`.
+
+Type(s) MIME : `application/pdf`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -58,10 +77,14 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 _On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT)._
 
 ### Taille de la page
-La taille des pages d'un PDF se trouve dans un _object_ de type _MediaBox_. Il est possible de spécifier en supplément une taille plus réduite dans un _object_ de type _CropBox_. C'est cette portion, plus réduite, qui sera affichée par un lecteur, les parties marginales restant invisibles. (Cette fonctionnalité permet notamment, pour les PDF à imprimer, de placer des chartes couleur CMJN qui ne seront donc pas visibles dans le produit final.)
+La taille des pages d'un PDF se trouve dans un _object_ de type _MediaBox_, en nombre de pixels (ainsi, une page A4 dans une résolution de 72 ppp aura souvent pour valeurs 0 0 595 842). Il est possible de spécifier en supplément une taille plus réduite dans un _object_ de type _CropBox_. C'est cette portion, plus réduite, qui sera affichée par un lecteur, les parties marginales restant invisibles. (Cette fonctionnalité permet notamment, pour les PDF à imprimer, de placer des chartes couleur CMJN qui ne seront donc pas visibles dans le produit final.)
 
 ### Modifications incrémentales
-Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). L'outil Apache Tika, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect).
+Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). L'outil Apache Tika, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect). Manuellement, il est également possible d'identifier une modification incrémentale en ouvrant le PDF avec un éditeur de texte et en comptant le nombre de marqueurs de fin de fichier (`%%EOF`). Supprimer ce qui suit dans un éditeur hexadécimal permet de restaurer la précédente version du PDF.
+
+### Protections par mot de passe
+La lecture et les autres fonctionnalités d'un PDF peuvent être protégées par mot de passe. _à développer_
+
 ## Métadonnées internes
 Le format PDF peut embarquer des métadonnées internes au format XMP.
 ## Outils connus par la BnF
@@ -74,6 +97,8 @@ On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 
 [Un billet du blog Bitsgalore](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools) précédemment cité réunit une liste très complète d'outils pour travailler avec le format PDF.
 
-L'outil mupdf dispose d'utilitaires bien utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
+L'outil mupdf dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
+
+**Attention à ne pas enregistrer un PDF ouvert dans un éditeur de texte : cela modifie généralement les espaces et corrompt la table des offset de chaque `object`.**
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
