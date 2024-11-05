@@ -48,7 +48,7 @@ Le format FFV1 peut être embarqué dans différents formats conteneurs :
 
 ## Organisme de maintenance et documentation de référence
 
-Depuis 2021, FFV1 fait l'objet d'une RFC (norme d'Internet maintenue par l'IETF) : [RFC 9043](https://www.rfc-editor.org/rfc/rfc9043), de statut _informational_.
+Depuis 2021, FFV1 dispose de spécifications sous forme d'une [RFC](https://fr.wikipedia.org/wiki/Request_for_comments) : la [RFC 9043](https://www.rfc-editor.org/rfc/rfc9043), de statut _informational_, grâce à un processus de normalisation porté par le groupe [CELLAR](https://datatracker.ietf.org/wg/cellar/about/).
 
 ## Identifiants
 
