@@ -31,7 +31,7 @@ Fiches format
   * [Audio Video Interleave (conteneur)](AVI)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [Matroska (MKV) (conteneur)](MKV)  ![Statut](https://img.shields.io/badge/-validée-success)
   * [V210 (codec)](V210)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [FFMPEG video codec version 1 (FFV1) (codec)](FFV1)  ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [FFMPEG video codec version 1 (FFV1) (codec)](FFV1)  ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [ProRes (codec)](ProRes)  ![Statut](https://img.shields.io/badge/-validée-success)
   * [DNxHD (codec)](DNxHD) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [H.264 (codec)](H264) ![Statut](https://img.shields.io/badge/-validée-success)
