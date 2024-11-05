@@ -44,9 +44,11 @@ Contrairement à [AVC/H.264](H264) ou [ProRes](ProRes), le format FFV1 ne défin
 
 ## Conteneur
 
-On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis.
+Le format FFV1 peut être embarqué dans différents formats conteneurs :
+* [Matroska (MKV)](MKV) est généralement utilisé par la communauté de la préservation numérique car libre également, et normalisé à l'IETF dans un processus parallèle ;
+* [AVI](AVI) ;
+* MXF.
 
-Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
 
 Depuis 2021, FFV1 fait l'objet d'une RFC (norme d'Internet maintenue par l'IETF) : [RFC 8493](https://www.rfc-editor.org/rfc/rfc9043), de statut _informational_.
@@ -58,15 +60,11 @@ Chaque ressource web doit avoir été collectée par Internet Archive ; la réf�
 
 Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
-
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
 
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
 | Wikidata   |     [Q579857](https://www.wikidata.org/wiki/Q579857)    |
 | Bibliothèque du Congrès  |   [fdd000341](https://www.loc.gov/preservation/digital/formats/fdd/fdd000341.shtml)  |
-| PRONOM        |     |
 | Just Solve the File Format Problem  |   [FFV1](http://fileformats.archiveteam.org/wiki/FFV1)     |
 
 ## Caractéristiques techniques
