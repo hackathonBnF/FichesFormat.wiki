@@ -1,4 +1,4 @@
-# FFMPEG video codec version 1 (FFV1) (codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# FFMPEG video codec version 1 (FFV1) (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -16,10 +16,9 @@ Il gère enfin les modes progressif et entrelacé.
 
 ## Sociabilité
 
-FFV1 est compatible avec de nombreux logiciels et systèmes d'exploitation, ce qui facilite son utilisation et son intégration dans les workflows de conservation et de diffusion des archives audiovisuelles.
-En résumé, le FFV1 est un codec vidéo sans perte très performant et fiable, qui garantit la conservation à long terme des vidéos tout en permettant une réduction significative de la taille des fichiers. C'est une solution idéale pour les projets d'archivage et de préservation du patrimoine audiovisuel.
+FFV1 est compatible avec de nombreux logiciels et systèmes d'exploitation, ce qui facilite son utilisation et son intégration dans les _workflows_ de conservation et de diffusion des archives audiovisuelles.
 
-Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire (VLC, Windows Media Player) ou l'exploiter (VirtualDub, outil de montage simple).
+Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire ou de l'éditer (voir la section #Outils ci-dessous pour la liste de ces derniers).
 
 FFV1 est très largement utilisé par les institutions de conservation pour les images animées (New York Public Library, British Film Institute, la Cinémathèque française, etc.) et les prestataires de numérisation vidéo (par ex., [MWA Services](https://www.mwa-services.net/)).
 
@@ -86,21 +85,12 @@ Pour un usage de préservation à long terme, le [wiki ffmpeg](https://trac.ffmp
 
 ## Outils connus par la BnF
 
-L'outil FFPLAY est capable de lire divers types de fichiers audio et vidéo. Il prend en charge de nombreux codecs et formats de conteneurs, à fortiori les codecs de FFMPEG.
-
-Réaliser des opérations de post-production nécessite une transformation vers un codec adapté à l'édition (par exemple, [ProRes](ProRes)).
-
-FFMPEG permet aussi de convertir tout type de fichier pivot dans le codec FFV1 pour toutes les versions. En outre, un [décodeur en Go](https://github.com/dwbuiten/go-ffv1) a été développé.
-
-L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [MediaInfo](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
-
-L'outil [ffmpeg](https://www.ffmpeg.org/) permet le décodage et la conversion de ce format vers des formats de diffusion, comme par exemple le [MP4](https://github.com/hackathonBnF/FichesFormat/wiki/MP4) [H.264](https://github.com/hackathonBnF/FichesFormat/wiki/H264).
-
-Le logiciel MediaConch de MediaArea permet de valider les fichiers FFV1, ce logiciel est proposé en GUI et en CLI. MKV Validator permet de valider des fichiers MKV.
-
-La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images en [TIFF](TIFF) ou [DPX](https://fr.wikipedia.org/wiki/Digital_Picture_Exchange)) vers un fichier [MKV](MKV) FFV1 [FLAC](FLAC). (Cette transformation est intégralement réversible.)
+* **Lecture** : des logiciels de lecture libres et/ou gratuits grand public lisent FFV1, notamment VLC et Windows Media Player. L'outil [ffplay](https://www.ffmpeg.org/ffplay.html), associé à ffmpeg, est capable de lire de très nombreux types de fichiers audio et vidéo, parmi lesquels FFV1. Pour une implémentation au sein de systèmes informatiques, on peut également signaler un [décodeur en Go](https://github.com/dwbuiten/go-ffv1).
+* **Production** : ffmpeg est évidemment l'outil principal pour des transformations vers ou depuis FFV1. Le site [ffmprovisr](https://amiaopensource.github.io/ffmprovisr/#transcode) propose des lignes de commande types pour transcoder vers FFV1. La société MediaArea, sponsorisée par de nombreuses institutions de conservation internationales, a développé l'outil [RAWcooked](https://mediaarea.net/RAWcooked) qui permet de convertir un flux vidéo brut (une séquence d'images en [TIFF](TIFF) ou [DPX](https://fr.wikipedia.org/wiki/Digital_Picture_Exchange)) vers un fichier [MKV](MKV) FFV1 [FLAC](FLAC). (Cette transformation est intégralement réversible.)
+* **Édition / transformation** : ffmpeg est également l'outil à utiliser pour produire des dérivés destinés à différents usages, de consultation notamment. On notera que réaliser des opérations de post-production nécessite une transformation vers un codec adapté à l'édition (par exemple, [ProRes](ProRes)).
+* **Caractérisation** : l'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [MediaInfo](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7. L'outil [ffprobe](https://ffmpeg.org/ffprobe.html), associé à ffmpeg, est une alternative également utile.
+* **Vérification de conformité à un profil d'application** : le logiciel MediaConch de MediaArea permet de vérifier que les fichiers MKV FFV1 correspondent à un profil d'application défini par une institution. Ce logiciel dispose d'une interface en ligne de commande et d'une interface graphique.
 
 ## Usage ou présence dans les collections de la BnF
 
-Le Codec FFV1 sera utilisé pour la numérisation des bandes EIAJ et 1 Pouce B, C et IVC de la BnF.
-Ces bandes magnétiques datant des années 70 ne pourront être lues qu'une seule fois en raison de la difficulté de lecture de ces supports fragiles.
+Le FFV1 est utilisé pour la numérisation des bandes EIAJ et 1 Pouce B, C et IVC conservées à la BnF. En effet, leur fragilité et la rareté de leur matériel de lecture incitent la BnF à choisir un format et une qualité à même de durer dans le temps sans demander une renumérisation, y compris pour les besoins de post-production. Son paramétrage est décrit dans le [référentiel de format vidéo](https://www.bnf.fr/sites/default/files/2024-09/Referentiel_format_fichier_video.pdf).
