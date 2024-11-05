@@ -29,16 +29,12 @@ Le flux audio accompagnant le flux vidéo FFV1 peut être un flux PCM non compre
 
 ## Versions
 
-La version actuelle est la version 3, la version 2 a été abandonnée avant d'être publiée. Les versions de FFV1 sont les suivantes :
-1.0 : Première version stable de FFV1, publiée en 2003.
+La version actuelle est la version 3. Les versions de FFV1 sont les suivantes :
 
-1.1 : Version améliorée de FFV1, publiée en 2006. Elle a apporté des modifications mineures au format.
-
-2.0 : Version majeure de FFV1, publiée en 2010. Elle a introduit plusieurs améliorations significatives, notamment le découpage en pavés, la prise en charge de la compression intertrame et la possibilité d'inclure des métadonnées associées à la vidéo. Cette version n’est plus utilisée.
-
-3.0 : Version majeure de FFV1, publiée en 2013. Elle a ajouté de nouvelles fonctionnalités, telles que la prise en charge des images en niveaux de gris et des images avec des palettes de couleurs.
-
-Il convient de noter que FFV1 est développé et maintenu par la fondation FFmpeg, et ces versions représentent les points de référence principaux de l'évolution du codec, cependant les différentes versions sont incompatible entre elles.
+* Version 0 : Première version stable de FFV1, publiée en 2006 ;
+* Version 1 : publiée en 2009, elle ajoute essentiellement le support d'autres profondeurs d'échantillonnage ;
+* Version 2 : disponible seulement sous forme expérimentale, elle n'a jamais été publiée officiellement ;
+* Version 3 : publiée en 2013, elle ajoute notamment les empreintes numériques CRC par trame et des métadonnées internes.
 
 Contrairement à [AVC/H.264](H264) ou [ProRes](ProRes), le format FFV1 ne définit pas de profils de performance.
 
