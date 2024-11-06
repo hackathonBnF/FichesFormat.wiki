@@ -41,10 +41,10 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q853645](https://www.wikidata.org/wiki/Q853645)    |
+|   Bibliothèque du Congrès  |    [fdd000348](https://www.loc.gov/preservation/digital/formats/fdd/fdd000348.shtml)   |
+| PRONOM        |   [fmt/1738](https://www.nationalarchives.gov.uk/PRONOM/fmt/1738)     |
+| Just Solve the File Format Problem      |   [Universal_Disk_Format](http://fileformats.archiveteam.org/wiki/Universal_Disk_Format)<br> [ISO_image](http://fileformats.archiveteam.org/wiki/ISO_image)<br> [ISO_9660](http://fileformats.archiveteam.org/wiki/ISO_9660)     |
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
