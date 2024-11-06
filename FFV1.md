@@ -4,7 +4,7 @@
 
 FFV1 est un codec vidéo _open source_ intra-trame et sans perte qui a été développé spécifiquement pour la conservation à long terme des archives audiovisuelles. Il a été créé en 2003 par le développeur Michael Niedermayer afin de disposer d'un format de flux vidéo _open source_ pour le logiciel [`ffmpeg`](https://ffmpeg.org/). FFV1 s'appuie sur des technologies éprouvées et déjà anciennes pour éviter les risques liés aux brevets logiciels (**CPO-LIB**).
 
-Le format FFV1 est très adapté à la préservation à long terme : il est exempt de tout brevet, il dispose d'une compression sans perte donc réversible, et son lien avec ffmpeg, devenu outil de référence sur la vidéo, lui garantit une prise en charge dans tous les contexte où ffmpeg est utilisé.
+Le format FFV1 est très adapté à la préservation à long terme : il est exempt de tout brevet, il dispose d'une compression sans perte donc réversible, et son lien avec ffmpeg, devenu outil de référence sur la vidéo, lui garantit une prise en charge dans tous les contextes où ffmpeg est utilisé.
 
 ## Qualité et caractéristiques du flux
 
@@ -24,7 +24,7 @@ FFV1 est très largement utilisé par les institutions de conservation pour les 
 
 ## Relations à d'autres formats
 
-Le flux audio accompagnant le flux vidéo FFV1 peut être un flux PCM non compressé ou être encodé en [FLAC](FLAC).
+Le flux audio accompagnant le flux vidéo FFV1 peut être un flux PCM non compressé ou être encodé en [FLAC](Native-FLAC).
 
 ## Versions
 
