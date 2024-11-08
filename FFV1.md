@@ -1,4 +1,4 @@
-# FFMPEG video codec version 1 (FFV1) (codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# FFMPEG video codec version 1 (FFV1) (codec) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 
@@ -18,9 +18,9 @@ Il gère enfin les modes progressif et entrelacé.
 
 FFV1 est compatible avec de nombreux logiciels et systèmes d'exploitation, ce qui facilite son utilisation et son intégration dans les _workflows_ de conservation et de diffusion des archives audiovisuelles.
 
-Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire ou de l'éditer (voir la section #Outils ci-dessous pour la liste de ces derniers).
+Bien qu'il ne s'agisse pas d'un format de diffusion, plusieurs outils grand public sont capables de le lire ou de l'éditer (voir la section [Outils](#outils-connus-par-la-bnf) ci-dessous pour la liste de ces derniers).
 
-FFV1 est très largement utilisé par les institutions de conservation pour les images animées (New York Public Library, British Film Institute, la Cinémathèque française, etc.) et les prestataires de numérisation vidéo (par ex., [MWA Services](https://www.mwa-services.net/)).
+FFV1 est très largement utilisé par les institutions de conservation pour les images animées (New York Public Library, British Film Institute, la Cinémathèque française, etc.) et les prestataires de numérisation vidéo.
 
 ## Relations à d'autres formats
 
