@@ -8,16 +8,20 @@ UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) normali
 
 UDF a d'abord été conçu par l'OSTA pour remplacer les systèmes de fichiers ISO-9660 sur les supports optiques. Puis le [consortium DVD](https://en.wikipedia.org/wiki/DVD_Forum) l'adopte comme système de fichiers pour les DVD Vidéos et Audio. Le système de fichiers est également adapté aux autres types de stockage (disquettes, mémoires flash, disques durs, etc.).
 
-UDF est un système de fichiers supporté par tous les systèmes d'exploitation. 
-
 Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
-## Qualité et caractéristiques du flux
-**Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
+
 ## Sociabilité
 UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
 
+UDF est un système de fichiers supporté par tous les systèmes d'exploitation. (**Sources/Vérifier**)
+
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
+
+UDF partage une partie de sa structure avec le système de fichiers ISO-9660 (volume descriptor). Dans sa version 1.5, il définit le format UDF Bridge qui permet d'incorporer un système de fichiers ISO-9660 qui partage ses données avec le système de fichiers UDF présent sur le même support. Concrètement cela permet d'utiliser le support à la fois en tant que système UDF et en tant que système ISO-9660 pour les systèmes qui ne le supportent pas.
+
+**Préciser les profils d'UDF? En particulier vis-à-vis des DVD Vidéo.**
+
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
