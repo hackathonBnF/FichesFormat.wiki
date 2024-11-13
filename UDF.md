@@ -3,17 +3,19 @@
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
 ## Description
-Une présentation succincte 
-* De l’usage et des capacités du format ;
-* De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'**expresssivité (CPS-EXP)** du format ;
-* Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
-On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
+UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) normalisé par l'International Organization for Standardization (ISO) et l'European Computer Manufacturers Association (ECMA). Il a été développé par [l'Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association) (OSTA). Il a été normalisé (CPO-DOC) en 1995 par l'ISO ([ISO-13346-1](https://www.iso.org/fr/standard/26783.html)) et en 1992 par l'ECMA ([ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/)) pour sa première édition. UDF est a proprement parler un profil de ces spécifications, défini en 1995.
+
+UDF a d'abord été conçu par l'OSTA pour remplacer les systèmes de fichiers ISO-9660 sur les supports optiques. Puis le [consortium DVD](https://en.wikipedia.org/wiki/DVD_Forum) l'adopte comme système de fichiers pour les DVD Vidéos et Audio. Le système de fichiers est également adapté aux autres types de stockage (disquettes, mémoires flash, disques durs, etc.).
+
+UDF est un système de fichiers supporté par tous les systèmes d'exploitation. 
 
 Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
 ## Qualité et caractéristiques du flux
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 ## Sociabilité
+UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
+
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
 On précise ici
