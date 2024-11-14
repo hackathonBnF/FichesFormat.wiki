@@ -26,6 +26,17 @@ On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
+
+|  Révision   |    Date    |   Fonctionnalités majeures    |
+| :------------| :------------- | :------------- |
+| 1.02   | 08-1996  |   Première version. Pour les médias en lecture seulement et les disques durs   |
+| 1.50   | 02-1997  |   Les médias inscriptibles une seule fois semblent être des médias modifiables. Gestion des blocs défectueux.   |
+| 2.00   | 04-1998  |   Ajout des flux nommés.   |
+| 2.01   | 03-2000  |   Corrections d'erreurs mineures.   |
+| 2.50   | 04-2003  |   Ajout de la partition de métadonnées pour améliorer les performances.   |
+| 2.60   | 03-2005  |   Ajout d'une partition de pseudo-surcharge.   |
+
+
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
 **Pour un format conteneur**, on détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis. On précise les formats ou « codecs » embarqués des différents flux de données.
