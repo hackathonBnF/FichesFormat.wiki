@@ -31,17 +31,17 @@ On précise ici
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
 
-|  Révision   |    Date    |   Fonctionnalités majeures    |
-| :------------| :----------- | :------------- |
-| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995  |   Version originale   |   
-| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995  |   Ajout de l'annexe DVD et quelques modifications mineures   | 
-| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996  |   Pour les médias en lecture seulement et les disques durs. Ce format est utilisé par les disques DVD-Vidéo   |
-| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997  |   L'ajout de la prise en charge de la réinscriptibilité (virtuelle) sur les supports CD-R/DVD-R par l'introduction de la structure VAT. Ajout de tables de compensation (sparing tables) pour la gestion des erreurs sur les supports réinscriptibles tels que les CD-RW, DVD-RW et DVD+RW. Ajout d'un pont UDF « UDF Bridge ».   |
-| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998  |   Ajout de la prise en charge des fichiers de flux (stream files) et des fichiers en temps réel (pour l'enregistrement de DVD) et simplification de la gestion des répertoires. La prise en charge du VTA (Virtual Allocation Table).   |
-| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000  |   Principalement une version de correction de bogues de l'UDF 2.00.   |
-| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003  |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
-| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005  |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
-| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002  |      |
+|  Révision |    Date   |   Fonctionnalités majeures    |
+| :-----------| :------------- | :------------- |
+| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995 |   Version originale   |   
+| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995 |   Ajout de l'annexe DVD et quelques modifications mineures   | 
+| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996 |   Pour les médias en lecture seulement et les disques durs. Ce format est utilisé par les disques DVD-Vidéo   |
+| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997 |   L'ajout de la prise en charge de la réinscriptibilité (virtuelle) sur les supports CD-R/DVD-R par l'introduction de la structure VAT. Ajout de tables de compensation (sparing tables) pour la gestion des erreurs sur les supports réinscriptibles tels que les CD-RW, DVD-RW et DVD+RW. Ajout d'un pont UDF « UDF Bridge ».   |
+| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998 |   Ajout de la prise en charge des fichiers de flux (stream files) et des fichiers en temps réel (pour l'enregistrement de DVD) et simplification de la gestion des répertoires. La prise en charge du VTA (Virtual Allocation Table).   |
+| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000 |   Principalement une version de correction de bogues de l'UDF 2.00.   |
+| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003 |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
+| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005 |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
+| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 |      |
 
 
 UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
