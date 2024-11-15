@@ -41,7 +41,7 @@ On précise ici
 | [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000 |   Principalement une version de correction de bogues de l'UDF 2.00.   |
 | [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003 |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
 | [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005 |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
-| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 |      |
+| [Secure UDF](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 | Permet de garantir que les informations sensibles sont dissimulées aux utilisateurs    |
 
 
 UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
@@ -95,6 +95,7 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 * Microsoft: [Formats de disque](https://learn.microsoft.com/fr-fr/windows/win32/imapi/disc-formats) (13-06-2023) ISO 9660 ; Joliet ; Format UDF
 
+Universal Disk Format (https://en.wikipedia.org/wiki/Universal_Disk_Format)
 
 **Texte de référence ?**
 
