@@ -41,12 +41,29 @@ On précise ici
 | [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000  |   Principalement une version de correction de bogues de l'UDF 2.00.   |
 | [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003  |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
 | [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005  |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
-| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 02-2002  |      |
+| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002  |      |
 
 
-UDF Bridge, parfois appelé UDF/ISO, est un format de [DVD-ROM](https://www.afterdawn.com/glossary/term.cfm/dvd-rom.cfm) utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers [UDF 1.02](https://www.afterdawn.com/glossary/term.cfm/udf_1_02.cfm) du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. [UDF](https://www.afterdawn.com/glossary/term.cfm/udf.cfm) Bridge ajoute un système de fichiers [ISO 9660](https://www.afterdawn.com/glossary/term.cfm/iso_9660.cfm) redondant, tel qu'il est utilisé pour les lecteurs de [CD-ROM](https://www.afterdawn.com/glossary/term.cfm/cd-rom.cfm), ce qui permet à Windows 95 de lire les supports DVD-ROM.
+UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
 
-Les DVD-Video et [DVD-Audio](https://www.afterdawn.com/glossary/term.cfm/dvd-audio.cfm) utilisent exclusivement UDF 2.0, sans système de fichiers [ISO](https://www.afterdawn.com/glossary/term.cfm/iso.cfm) 9660 redondant.
+Les DVD-Video et DVD-Audio utilisent exclusivement UDF 2.0, sans système de fichiers ISO 9660 redondant.
+
+
+La norme UDF définit trois variantes de systèmes de fichiers, appelées « builds » :
+
+* **Plain** (Random Read/Write Access) : format original pris en charge dans toutes les révisions de l'UDF. Introduit dans la première version de la norme, ce format peut être utilisé sur tout type de disque permettant un accès aléatoire en lecture ou en écriture, comme les DVD+RW, les disques durs et les supports DVD-RAM.
+
+* Table d'allocation virtuelle (Virtual Allocation Table) ou **VAT** : utilisé spécifiquement pour l’écriture sur un support non réinscriptible. La VAT est une structure supplémentaire sur le disque qui permet l’écriture par paquets ; c’est-à-dire remapper des blocs physiques lorsque des fichiers ou d’autres données sur le disque sont modifiés ou supprimés. Pour les supports à écriture unique, le disque entier est virtualisé, ce qui rend la nature à écriture unique transparente pour l’utilisateur ; le disque peut être traité de la même manière que l’on traiterait un disque réinscriptible.
+
+* **Spared** (Limited Random Write Access) : utilisé spécifiquement pour écrire sur un support réinscriptible. Il ajoute une table de réserve supplémentaire pour gérer les défauts qui se produiront éventuellement sur les parties du disque qui ont été réécrites plusieurs fois. Ce tableau enregistre la trace des secteurs usés et les remappe sur ceux qui fonctionnent. La gestion des défauts d’UDF ne s’applique pas aux systèmes qui implémentent déjà une autre forme de gestion des défauts, comme Mount Rainier (MRW) pour les disques optiques ou un contrôleur de disque pour un disque dur.
+
+
+
+
+-
+
+
+
 
 
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
@@ -55,6 +72,38 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 **Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
+
+* [ECMA-167 - 3rd Edition](https://ecma-international.org/publications-and-standards/standards/ecma-167/) Volume and file structure for write-once and rewritable media using non-sequential recording for information interchange (Juin 1997)
+
+* [IEEE P1282](https://www.nextcomputers.org/NeXTfiles/Projects/CD-ROM/Rock_Ridge_Interchange_Protocol.pdf) version 1.12 Rock Ridge Interchange Protocol Draft Standard, version 1.12 (08 juillet 1994)
+
+* [Joliet Specification](http://www.buildorbuy.org/pdf/joliet.pdf) Joliet Specification, Extensions to the CD-ROM Recording Spec ISO 9660:1988 for Unicode, Version 1 (2 mai 1995)
+
+* **ISO** :
+
+[ISO/IEC 9660:2023](https://www.iso.org/standard/81979.html) Information processing — Volume and file structure of CD-ROM for information interchange (2023)
+
+[ISO/IEC 13346-1:1995](https://www.iso.org/standard/26783.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995)
+
+[ISO/IEC 13346-2:1999](https://www.iso.org/standard/29942.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 2: Volume and boot block recognition
+
+[ISO/IEC 13346-3:1999](https://www.iso.org/standard/29943.html) Information technology -- Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 3: Volume structure
+
+[ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure
+
+[ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure
+
+* Microsoft: [Formats de disque](https://learn.microsoft.com/fr-fr/windows/win32/imapi/disc-formats) (13-06-2023) ISO 9660 ; Joliet ; Format UDF
+
+
+**Texte de référence ?**
+
+FADGI : [Preserving Write-Once DVDs Producing Disc Images, Extracting Content, and Addressing Flaws and Errors](https://www.digitizationguidelines.gov/audio-visual/documents/Preserve_DVDs_BloodReport_20140901.pdf) (04-2014)
+
+Project LOC : [Determining Suitable Digital Video Formats for Medium-term Storage](https://www.digitizationguidelines.gov/audio-visual/documents/IntrmMastVidFormatRecs_20111001.pdf) (2011 - page 21 et 22)
+
+
+-
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
 
 Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
