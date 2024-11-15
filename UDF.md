@@ -33,15 +33,20 @@ On précise ici
 
 |  Révision   |    Date    |   Fonctionnalités majeures    |
 | :------------| :----------- | :------------- |
-| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995  |       |   
-| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995  |       | 
-| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996  |   Première version. Pour les médias en lecture seulement et les disques durs   |
-| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997  |   Les médias inscriptibles une seule fois semblent être des médias modifiables. Gestion des blocs défectueux.   |
-| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998  |   Ajout des flux nommés.   |
-| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000  |   Corrections d'erreurs mineures.   |
-| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003  |   Ajout de la partition de métadonnées pour améliorer les performances.   |
-| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005  |   Ajout d'une partition de pseudo-surcharge.   |
-| [Secure](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 02-2002  |      |
+| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995  |   Version originale   |   
+| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995  |   Ajout de l'annexe DVD et quelques modifications mineures   | 
+| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996  |   Pour les médias en lecture seulement et les disques durs. Ce format est utilisé par les disques DVD-Vidéo   |
+| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997  |   L'ajout de la prise en charge de la réinscriptibilité (virtuelle) sur les supports CD-R/DVD-R par l'introduction de la structure VAT. Ajout de tables de compensation (sparing tables) pour la gestion des erreurs sur les supports réinscriptibles tels que les CD-RW, DVD-RW et DVD+RW. Ajout d'un pont UDF « UDF Bridge ».   |
+| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998  |   Ajout de la prise en charge des fichiers de flux (stream files) et des fichiers en temps réel (pour l'enregistrement de DVD) et simplification de la gestion des répertoires. La prise en charge du VTA (Virtual Allocation Table).   |
+| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000  |   Principalement une version de correction de bogues de l'UDF 2.00.   |
+| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003  |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
+| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005  |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
+| [Secure Specification](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 02-2002  |      |
+
+
+UDF Bridge, parfois appelé UDF/ISO, est un format de [DVD-ROM](https://www.afterdawn.com/glossary/term.cfm/dvd-rom.cfm) utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers [UDF 1.02](https://www.afterdawn.com/glossary/term.cfm/udf_1_02.cfm) du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. [UDF](https://www.afterdawn.com/glossary/term.cfm/udf.cfm) Bridge ajoute un système de fichiers [ISO 9660](https://www.afterdawn.com/glossary/term.cfm/iso_9660.cfm) redondant, tel qu'il est utilisé pour les lecteurs de [CD-ROM](https://www.afterdawn.com/glossary/term.cfm/cd-rom.cfm), ce qui permet à Windows 95 de lire les supports DVD-ROM.
+
+Les DVD-Video et [DVD-Audio](https://www.afterdawn.com/glossary/term.cfm/dvd-audio.cfm) utilisent exclusivement UDF 2.0, sans système de fichiers [ISO](https://www.afterdawn.com/glossary/term.cfm/iso.cfm) 9660 redondant.
 
 
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
