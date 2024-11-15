@@ -13,10 +13,11 @@ Enfin, on résume en quelques phrases l'adaptation du format à la préservation
 ## Sociabilité
 UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
 
-UDF est un système de fichiers supporté par de nombreux systèmes d'exploitation : AIX, AmigaOS, BeOS/magnussoft/ZETA/Haiku, OS/2, FreeBSD, Linux kernel (2.6.0–2.6.25, 2.6.26 et suivant, Mac OS (8.1–8.5, 8.6, 9, X 10.0–10.3,10.5 et suivant), NetBSD, OpenBSD, Solaris, DOS, FreeDOS, [Windows](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/d4bc551b-7aaf-4b4f-ba0e-3a75e7c528f0?redirectedfrom=MSDN) (3.11, 95, 98, Me, 2000, XP, Server 2003, Vista, 7 et suivant). [Tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format)
-  (**Sources/Vérifier**)
+UDF est un système de fichiers supporté par de nombreux systèmes d'exploitation : AIX, AmigaOS, BeOS/magnussoft/ZETA/Haiku, OS/2, FreeBSD, Linux kernel (2.6.0-2.6.25, 2.6.26 et suivant, Mac OS (8.1-8.5, 8.6, 9, X 10.0-10.3,10.5 et suivant), NetBSD, OpenBSD, Solaris, DOS, FreeDOS, [Windows](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/d4bc551b-7aaf-4b4f-ba0e-3a75e7c528f0?redirectedfrom=MSDN) (3.11, 95, 98, Me, 2000, XP, Server 2003, Vista, 7 et suivant).
 
+[Tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format) (Wikipédia)
 
+(**Sources/Vérifier**)
 
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
@@ -32,12 +33,14 @@ On précise ici
 
 |  Révision   |    Date    |   Fonctionnalités majeures    |
 | :------------| :----------- | :------------- |
-| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 08-1996  |   Première version. Pour les médias en lecture seulement et les disques durs   |
-| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 02-1997  |   Les médias inscriptibles une seule fois semblent être des médias modifiables. Gestion des blocs défectueux.   |
-| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 04-1998  |   Ajout des flux nommés.   |
-| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 03-2000  |   Corrections d'erreurs mineures.   |
-| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 04-2003  |   Ajout de la partition de métadonnées pour améliorer les performances.   |
-| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 03-2005  |   Ajout d'une partition de pseudo-surcharge.   |
+| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995  |       |   
+| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995  |       | 
+| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996  |   Première version. Pour les médias en lecture seulement et les disques durs   |
+| [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997  |   Les médias inscriptibles une seule fois semblent être des médias modifiables. Gestion des blocs défectueux.   |
+| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998  |   Ajout des flux nommés.   |
+| [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000  |   Corrections d'erreurs mineures.   |
+| [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003  |   Ajout de la partition de métadonnées pour améliorer les performances.   |
+| [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005  |   Ajout d'une partition de pseudo-surcharge.   |
 | [Secure](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 02-2002  |      |
 
 
