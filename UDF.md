@@ -13,7 +13,10 @@ Enfin, on résume en quelques phrases l'adaptation du format à la préservation
 ## Sociabilité
 UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
 
-UDF est un système de fichiers supporté par tous les systèmes d'exploitation. (**Sources/Vérifier**)
+UDF est un système de fichiers supporté par de nombreux systèmes d'exploitation : AIX, AmigaOS, BeOS/magnussoft/ZETA/Haiku, OS/2, FreeBSD, Linux kernel (2.6.0–2.6.25, 2.6.26 et suivant, Mac OS (8.1–8.5, 8.6, 9, X 10.0–10.3,10.5 et suivant), NetBSD, OpenBSD, Solaris, DOS, FreeDOS, [Windows](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/d4bc551b-7aaf-4b4f-ba0e-3a75e7c528f0?redirectedfrom=MSDN) (3.11, 95, 98, Me, 2000, XP, Server 2003, Vista, 7 et suivant). [Tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format)
+  (**Sources/Vérifier**)
+
+
 
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
