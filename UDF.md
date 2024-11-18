@@ -33,15 +33,15 @@ On précise ici
 
 |  Révision |    Date   |   Fonctionnalités majeures    |
 | :-----------| :------------- | :------------- |
-| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995 |   Version originale   |   
-| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995 |   Ajout de l'annexe DVD et quelques modifications mineures   | 
-| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996 |   Pour les médias en lecture seulement et les disques durs. Ce format est utilisé par les disques DVD-Vidéo   |
+| [1.00](http://www.osta.org/specs/pdf/udf100.pdf)   | 24-10-1995 |   Version originale.   |   
+| [1.01](http://www.osta.org/specs/pdf/udf101.pdf)   | 03-11-1995 |   Ajout de l'annexe DVD et quelques modifications mineures.   | 
+| [1.02](http://www.osta.org/specs/pdf/udf102.pdf)   | 30-08-1996 |   Prend en compte les médias en lecture seulement et les disques durs. Ce format est utilisé par les disques DVD-Vidéo.   |
 | [1.50](http://www.osta.org/specs/pdf/udf150.pdf)   | 04-02-1997 |   L'ajout de la prise en charge de la réinscriptibilité (virtuelle) sur les supports CD-R/DVD-R par l'introduction de la structure VAT. Ajout de tables de compensation (sparing tables) pour la gestion des erreurs sur les supports réinscriptibles tels que les CD-RW, DVD-RW et DVD+RW. Ajout d'un pont UDF « UDF Bridge ».   |
-| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998 |   Ajout de la prise en charge des fichiers de flux (stream files) et des fichiers en temps réel (pour l'enregistrement de DVD) et simplification de la gestion des répertoires. La prise en charge du VTA (Virtual Allocation Table).   |
+| [2.00](http://www.osta.org/specs/pdf/udf200.pdf)   | 03-04-1998 |   Ajout de la prise en charge des fichiers de flux (stream files) et des fichiers en temps réel (pour l'enregistrement de DVD) et simplification de la gestion des répertoires. Prise en charge du VTA (Virtual Allocation Table).   |
 | [2.01](http://www.osta.org/specs/pdf/udf201.pdf)   | 15-03-2000 |   Principalement une version de correction de bogues de l'UDF 2.00.   |
 | [2.50](http://www.osta.org/specs/pdf/udf250.pdf)   | 30-04-2003 |   Ajout de la partition de métadonnées (Metadata Partition) facilitant la mise en cluster des métadonnées, la récupération en cas de panne et la duplication optionnelle des informations du système de fichiers. Ce format est utilisé par certaines versions de disques Blu-rays et par la plupart des disques HD-DVD.   |
 | [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005 |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
-| [Secure UDF](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 | Permet de garantir que les informations sensibles sont dissimulées aux utilisateurs    |
+| [Secure UDF](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 | Permet de garantir que les informations sensibles sont dissimulées aux utilisateurs.    |
 
 
 UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
@@ -79,19 +79,19 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 * [Joliet Specification](http://www.buildorbuy.org/pdf/joliet.pdf) Joliet Specification, Extensions to the CD-ROM Recording Spec ISO 9660:1988 for Unicode, Version 1 (2 mai 1995)
 
-* **ISO** :
+* **ISO** : [Introduction to ISO 9660](https://ia600709.us.archive.org/12/items/IntroductionToISO9660/Introduction%20to%20ISO%209660.pdf) Disc Manufacturing Inc. (1993)
 
-[ISO/IEC 9660:2023](https://www.iso.org/standard/81979.html) Information processing — Volume and file structure of CD-ROM for information interchange (2023)
+[ISO/IEC 9660:2023](https://www.iso.org/standard/81979.html) Information processing - Volume and file structure of CD-ROM for information interchange (2023)
 
-[ISO/IEC 13346-1:1995](https://www.iso.org/standard/26783.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995)
+[ISO/IEC 13346-1:1995](https://www.iso.org/standard/26783.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995)
 
-[ISO/IEC 13346-2:1999](https://www.iso.org/standard/29942.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 2: Volume and boot block recognition
+[ISO/IEC 13346-2:1999](https://www.iso.org/standard/29942.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 2: Volume and boot block recognition
 
-[ISO/IEC 13346-3:1999](https://www.iso.org/standard/29943.html) Information technology -- Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 3: Volume structure
+[ISO/IEC 13346-3:1999](https://www.iso.org/standard/29943.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 3: Volume structure
 
-[ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure
+[ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure
 
-[ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) Information technology — Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure
+[ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure
 
 * Microsoft: [Formats de disque](https://learn.microsoft.com/fr-fr/windows/win32/imapi/disc-formats) (13-06-2023) ISO 9660 ; Joliet ; Format UDF
 
