@@ -26,6 +26,9 @@ UDF partage une partie de sa structure avec le système de fichiers ISO-9660 (vo
 
 **Préciser les profils d'UDF? En particulier vis-à-vis des DVD Vidéo.**
 
+Presque tous les disques DVD-Vidéo utilisent le format **UDF Bridge**, qui est une combinaison des systèmes de fichiers DVD **MicroUDF** (un sous-ensemble d'UDF 1.02) et ISO 9660. Le format UDF Bridge offre une compatibilité descendante pour les systèmes d'exploitation qui ne prennent en charge que la norme ISO 9660. La plupart des lecteurs DVD lisent le système de fichiers UDF d'un disque DVD-Vidéo et ignorent le système de fichiers ISO 9660.
+(source Wiki DVD-Video : https://en.wikipedia.org/wiki/DVD-Video)
+
 On précise ici
 - si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
 - si le format a des ancêtres et/ou des successeurs officiels.
@@ -47,6 +50,11 @@ On précise ici
 UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
 
 Les DVD-Video et DVD-Audio utilisent exclusivement UDF 2.0, sans système de fichiers ISO 9660 redondant.
+
+
+
+
+
 
 
 La norme UDF définit trois variantes de systèmes de fichiers, appelées « builds » :
@@ -129,6 +137,11 @@ On décrira ici les caractéristiques techniques ayant un impact sur la durabili
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
+
+Dans le cas de DVD-Vidéo déjà dématérialisés par la commande xcopy complétée par une suppression de la protection du DVD par le logiciel [AnyDVD](https://www.redfox.bz/fr/anydvdhd.html), la commande mkisofs, de la suite [cdrtools](https://archive.framalibre.org/article1453.html) est préférée pour réaliser l’opération.
+
+
+
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
@@ -136,4 +149,7 @@ On citera dans cette section les outils que la BnF considère comme particulièr
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
+
+Le format ISO-UDF est utilisé par la BnF comme format de copie de conservation et de diffusion pour certains de documents multimédias sur supports ainsi que pour les DVD-Vidéo.
+
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
