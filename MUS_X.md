@@ -61,18 +61,16 @@ Chaque ressource web doit avoir été collectée par Internet Archive ; la réf�
 
 Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
+Extension(s) : `.mus` et `.musx`.
 
 Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation`. _Est-ce applicable à .mus et .musx ?_
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q105863379](https://www.wikidata.org/wiki/Q105863379) (.mus)<br/>[Q125947385](https://www.wikidata.org/wiki/Q125947385)    |
+| PRONOM        |   [fmt/397](https://www.nationalarchives.gov.uk/PRONOM/fmt/397)     |
+| Just Solve the File Format Problem      |   [Finale](http://fileformats.archiveteam.org/wiki/Finale)     |
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
