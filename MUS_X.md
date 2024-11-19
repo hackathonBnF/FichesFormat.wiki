@@ -65,7 +65,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation`. _Est-ce applicable à .mus et .musx ?_
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
