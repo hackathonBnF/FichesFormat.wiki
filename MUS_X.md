@@ -68,7 +68,7 @@ Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q105863379](https://www.wikidata.org/wiki/Q105863379) (.mus)<br/>[Q125947385](https://www.wikidata.org/wiki/Q125947385)    |
+| Wikidata   |     [Q105863379](https://www.wikidata.org/wiki/Q105863379) (.mus)<br/>[Q125947385](https://www.wikidata.org/wiki/Q125947385) (.musx)    |
 | PRONOM        |   [fmt/397](https://www.nationalarchives.gov.uk/PRONOM/fmt/397)     |
 | Just Solve the File Format Problem      |   [Finale](http://fileformats.archiveteam.org/wiki/Finale)     |
 ## Caractéristiques techniques
