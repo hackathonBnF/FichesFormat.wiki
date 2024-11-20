@@ -4,7 +4,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale, développée par l'entreprise MakeMusic. Créé en 1988, Finale est, avec son concurrent Sibelius, un des logiciels de composition et édition musicale assistées par ordinateur les plus couramment utilisés par les professionnels de la musique, compositeurs, arrangeurs et copistes. MakeMusic annonce que le support logiciel de Finale cesse à partir d'août 2024 et incite dès lors ses utilisateur·ice·s à migrer vers sa solution successeure, Dorico.
+Les formats MUS (versions de Finale antérieures à 2014) et MUSX (versions postérieures à 2014) sont les formats natifs de l'application de composition musicale numérique Finale. Créé en 1987, Finale est à l'origine un logiciel développé par la société Coda Music pour Macintosh. Depuis, le logiciel a été repris par l'entreprise MakeMusic et était, jusqu'à 2024, avec son concurrent Sibelius, un des logiciels de composition et édition musicale assistées par ordinateur les plus couramment utilisés par les professionnels de la musique, compositeurs, arrangeurs et copistes. MakeMusic annonce que le support logiciel de Finale cesse à partir d'août 2024 et incite dès lors ses utilisateur·ice·s à migrer vers sa solution successeure, Dorico.
 
 L'application Finale recouvre des usages divers : 
 * Création  et composition originales réalisées par le compositeur, comme en témoignent des brouillons musicaux créés sous une forme numérique native : **capture** (esquisses musicales dont la BnF conserve des témoins exportés au format PDF : BnF, ADNUM-419) 
@@ -32,18 +32,22 @@ Enfin, on résume en quelques phrases l'adaptation du format à la préservation
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
 
-Format MIDI (voir https://moddingwiki.shikadi.net/wiki/MUS_Format).
+Format MIDI (voir https://moddingwiki.shikadi.net/wiki/MUS_Format) pour le format `.mus`.
 
-Formats musicxml et MXL (compressé).
+Format ZIP pour le format `.musx`.
 
-Format ETF (Enigma Transportable File) - pour le partage entre les OS Windows et Mac.
+Formats musicxml et MXL (compressé) - dans un conteneur ZIP.
+
+Format ETF (Enigma Transportable File) - pour le partage entre les OS Windows et Mac - qui au lieu d'être binaire était un format textuel.
+
+Format Finale Performance Assessment (`.fpa`), déprécié en 2007.
 
 Format PDF (pour les versions de diffusion largement utilisées par les compositeurs)
 
 ## Versions
 Versions 1, 2 et 3.
 
-La(les) dernière(s) version(s) de Finale ne peuvent convertir vers MusicXML que les fichiers .mus à partir de la version 3.5.
+La(les) dernière(s) version(s) de Finale ne peuvent convertir vers MusicXML que les fichiers .mus (à partir de la version 3.5) et non les fichiers produits par les premières versions de Finale pour Macintosh.
 
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
 **Pour un format conteneur**, on détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis. On précise les formats ou « codecs » embarqués des différents flux de données.
@@ -60,7 +64,7 @@ Chaque ressource web doit avoir été collectée par Internet Archive ; la réf�
 Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
 ## Identifiants
 
-Extension(s) : `.mus` et `.musx`.
+Extension(s) : `.mus` et `.musx`. Avant la version 3.5, première version de Finale pour Windows, les fichiers produits par le logiciel sur Macintosh n'avaient pas d'extension.
 
 Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation`. _Est-ce applicable à .mus et .musx ?_
 
