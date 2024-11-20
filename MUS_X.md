@@ -22,9 +22,7 @@ Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux �
 
 Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la discontinuation du produit Finale : MakeMusic encourage alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format MusicXML, lesquels sont ensuite réinjectés par l'utilisateur dans Dorico. Suite à cette annonce, la communauté s'est mobilisée pour réaliser des tutoriels et déterminer les meilleures alternatives à Finale. 
 
-Le niveau d'information disponible sur ces formats est jugé très insuffisant [par la Bibliothèque du Congrès](https://www.loc.gov/preservation/digital/formats/fdd/fdd000632.shtml) (**CPO-DOC**).
-
-On notera que le registre PRONOM nomme ces fichiers « Enigma Binary File » en raison de leur signature numérique, acronyme qui signifie _Environment for Notation Intuitive Graphic Music Algorithms_.
+En raison de leur nature propriétaire, l'absence de logiciels autres que Finale pour restituer leur contenu, la fin de la maintenance de ce dernier logiciel et leur manque de transparence (jusqu'à 2014), la BnF recommande la migration urgente de ces fichiers vers le format MusicXML à l'aide de la dernière version du logiciel Finale.
 
 ## Qualité et caractéristiques du flux
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
@@ -54,10 +52,11 @@ La(les) dernière(s) version(s) de Finale ne peuvent convertir vers MusicXML que
 
 **Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
-Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
+Les formats MUS(X) sont propriétaires et leurs spécifications ne sont pas publiées. De ce fait, le niveau d'information disponible sur ces formats est jugé très insuffisant [par la Bibliothèque du Congrès](https://www.loc.gov/preservation/digital/formats/fdd/fdd000632.shtml) (**CPO-DOC**).
 
 * Site officiel de MakeMusic : https://www.finalemusic.com/
 
+On trouve quelques informations sur la structure du format sur [un wiki dédié aux jeux DOS](https://moddingwiki.shikadi.net/wiki/MUS_Format).
 Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
 * Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
 
@@ -74,15 +73,16 @@ Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation
 |   Bibliothèque du Congrès  |    [fdd000632](https://www.loc.gov/preservation/digital/formats/fdd/fdd000632.shtml) (`.mus`)<br/>[fdd000631](https://www.loc.gov/preservation/digital/formats/fdd/fdd000631.shtml) (`.musx`)   |
 | PRONOM        |   [fmt/1971](https://www.nationalarchives.gov.uk/PRONOM/fmt/1971) (`.mus`, v. 1)<br/>[fmt/1972](https://www.nationalarchives.gov.uk/PRONOM/fmt/1972) (`.mus`, v. 2)<br/>[fmt/397](https://www.nationalarchives.gov.uk/PRONOM/fmt/397) (`.mus`, v. 3 et supérieures)<br/>[fmt/1974](https://www.nationalarchives.gov.uk/PRONOM/fmt/1974) (`.musx`)    |
 | Just Solve the File Format Problem      |   [Finale](http://fileformats.archiveteam.org/wiki/Finale)     |
+
+On notera que le registre PRONOM nomme ces fichiers « Enigma Binary File » en raison de leur signature numérique, acronyme qui signifie _Environment for Notation Intuitive Graphic Music Algorithms_.
+
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration : Finale. En 2024, la BnF est propriétaire d'une licence (abonnement ou acquisition ??) Finale v. 26.3 permettant des exports Music XML v.3.1. Il est à noter que les versions ultérieures de Finale (v.27) permettent des exports en Music XML v.4, dernière version du format MusicXML à la date de rédaction de ces lignes (2024-10-24)
+
+Seul l'outil Finale permet de lire, d'éditer et de convertir les fichiers MUS(X). En 2024, la BnF est propriétaire d'une licence (abonnement ou acquisition ??) Finale v. 26.3 permettant des exports MusicXML v.3.1. Il est à noter que les versions ultérieures de Finale (v.27) permettent des exports en Music XML v.4, dernière version du format MusicXML à la date de rédaction de ces lignes (2024-10-24), et qu'il est donc préférable d'utiliser cette dernière version afin de migrer les fichiers MUS(X) vers MusicXML.
 
 On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
