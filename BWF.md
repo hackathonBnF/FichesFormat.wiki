@@ -9,16 +9,17 @@ Le format **BWF** (_Broadcast Wave Format_) a été mis au point par [l'EBU](htt
 Le BWF est un format de fichier pour les données audio, compatible avec le modèle ISO-OSI pour l'échange d'informations.
 Le format Broadcast Wave Format est basé sur le format de fichier audio **WAVE** et spécifié dans le [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format) de Microsoft.
 
-Les fichiers RIFF sont constitués de blocs de base appelés "chunks". Un chunk est un bloc de données, contenant généralement un ou plusieurs types d'informations spécifiques. Chaque fichier BWF est composé d’un en-tête de fichier suivi d'un certain nombre de chunks dont certains sont obligatoires comme le chunk spécial d'extension <bext>  et d'autres sont facultatifs.
+Les fichiers RIFF sont constitués de blocs de base appelés "chunks". Un chunk est un bloc de données, contenant généralement un ou plusieurs types d'informations spécifiques. Chaque fichier BWF est composé d’un en-tête de fichier suivi d'un certain nombre de _chunks_ dont certains sont obligatoires comme le chunk spécial d'extension <bext>  et d'autres sont facultatifs.
 
 Pour le moment, seuls les fichiers PCM linéaires et les fichiers de code MPEG sont pris en charge par BWF.
 
-Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Gio). L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby, les métadonnées ADM (_Audio Definition Model_) ou toute donnée XML.
+Les spécifications détaillées de l'extension du BWF à d'autres types de données audio et des autres blocs de données ratifiés par l'UER sont publiées dans des suppléments (1 à 7). Le MBWF (_Multi-channel Broadcast Wave Format_) spécifie la prise en charge de fichiers multicanaux et du **WAVE RF64**, qui rend possible l'utilisation de fichiers audio plus volumineux (plus de 4 Gio) - cette variante de BWF est également nommée « BW64 ». L'UER a dernièrement défini d'autres extensions pour transporter ou pointer vers des données spécifiques à certaines applications, par exemple l'audio multicanal, les métadonnées Dolby, les métadonnées ADM (_Audio Definition Model_) ou toute donnée XML.
 
 ## Relations à d’autres formats
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+BWF est une restriction du format [WAVE] ; il se distingue de ce dernier par l'ajout d'un _chunk_ `bext` contenant des métadonnées décrites ci-dessous. Néanmoins, les suppléments à la norme EBU Tech 3285 définissant le BWF intègrent des considérations qui touchent à d'autres _chunks_ et qui seraient donc à considérer comme des spécialisations de la norme WAVE.
+
+Le standard ADM (_Audio Definition Model_) définit un autre ensemble de métadonnées décrivant le positionnement et l'usage des pistes/canaux, qui peut également être embarqué dans un fichier WAVE comportant des métadonnées BWF. Ce standard est décrit dans la norme [EBU Tech 3364 / ITU R-BS.2076](https://www.itu.int/rec/R-REC-BS.2076-2-201910-I/en) et son empaquetage dans un fichier WAVE est décrit dans la norme ITU-R BS.2088-1 (section 8) et dans le supplément 7 à la norme EBU Tech 3285 (voir [la section « Organisme de maintenance et documentation de référence » ci-dessous](#organisme-de-maintenance-et-documentation-de-reference).
+
 ## Versions
 S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
 ## Contenu / Conteneur
@@ -26,17 +27,22 @@ On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et
 
 Dans le cas d'un format conteneur, on précisera les formats ou les codecs embarqués des différents flux de données. Dans le cas d’un codec, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
-La documentation du format BWF est accessible via les documents suivants :
+Le format BWF a été originellement développé par la _European Broadcast Union (EBU)_ sous l'identifiant EBU Tech 3285, qui comprend en plus du document initial sept suppléments :
 * [_EBU Tech 3285, Specification of the Broadcast Wave Format (BWF) Version 2_](https://tech.ebu.ch/docs/tech/tech3285.pdf) ;
 * [_EBU Tech 3285s1-1997 BWF, Supplement 1 : MPEG audio_](https://tech.ebu.ch/docs/tech/tech3285s1.pdf) ;
 * [_EBU Tech 3285s2-2001 BWF, Supplement 2 : Capturing Report_](https://tech.ebu.ch/docs/tech/tech3285s2.pdf) ;
 * [_EBU Tech 3285s3-2001 BWF, Supplement 3 : Peak Envelope Chunk_](https://tech.ebu.ch/docs/tech/tech3285s3.pdf) ;
-* [_EBU Tech 3285s4-2003 BWF, Supplement 4 : For audio data in excess 4 Go - link Chunk_](https://tech.ebu.ch/docs/tech/tech3285s4.pdf) ;
+* [_EBU Tech 3285s4-2003 BWF, Supplement 4 : <link> chunk_](https://tech.ebu.ch/docs/tech/tech3285s4.pdf) ;
 * [_EBU Tech 3285s5-2018 BWF, Supplement 5 : Storing and transferring metadata as XML - axml Chunk_](https://tech.ebu.ch/docs/tech/tech3285s5.pdf) ;
 * [_EBU Tech 3285s6-2009 BWF, Supplement 6 : Dolby Metadata, - dbmd chunk_](https://tech.ebu.ch/docs/tech/tech3285s6.pdf) ;
-* [_EBU Tech 3285s7-2009 BWF, Supplement 7 : ID references from each track in a BWF ADM - chna Chunk_](https://tech.ebu.ch/docs/tech/tech3285s7.pdf) ;
+* [_EBU Tech 3285s7-2009 BWF, Supplement 7 : ID references from each track in a BWF ADM - chna Chunk_](https://tech.ebu.ch/docs/tech/tech3285s7.pdf).
+
+L'ITU, équivalent international de l'EBU, a adopté cette norme sous l'identifiant ITU-R BS.1352. La [version 4 de cette norme](https://www.itu.int/rec/recommendation.asp?lang=en&parent=R-REC-BS.1352-4-202305-I) comprend la norme EBU Tech 3285 mentionnée ci-dessous et plusieurs de ses suppléments.
+
+En 2007, l'EBU publie une version 64-bits de BWF, sous l'identifiant EBU Tech 3306, reprise par l'ITU sous l'identifiant ITU-R BS.2088 et dont la dernière version publiée est la [ITU-R BS.2088-1](https://www.itu.int/rec/R-REC-BS.2088-1-201910-I/en) (2019).
+
+Les 
 * [_EBU Tech 3352 : THE CARRIAGE OF IDENTIFIERS IN THE BROADCAST WAVE FORMAT (BWF)_](https://tech.ebu.ch/docs/tech/tech3352.pdf) ;
-* [_EBU Tech 3306 RF64 : An extended file format for audio data_](https://tech.ebu.ch/docs/tech/tech3306.pdf) ;
 * [_EBU Tech 3364 : Audio Definition Model (ADM) metadata specification_](https://tech.ebu.ch/docs/tech/tech3364v2_0.pdf) ;
 
 Recommendations de l'EBU : 
