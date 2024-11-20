@@ -22,10 +22,10 @@ Par opposition aux exports PDF, les fichiers .mus correspondent donc, soit aux �
 
 Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la discontinuation du produit Finale : MakeMusic encourage alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format MusicXML, lesquels sont ensuite réinjectés par l'utilisateur dans Dorico. Suite à cette annonce, la communauté s'est mobilisée pour réaliser des tutoriels et déterminer les meilleures alternatives à Finale. 
 
+Le niveau d'information disponible sur ces formats est jugé très insuffisant [par la Bibliothèque du Congrès](https://www.loc.gov/preservation/digital/formats/fdd/fdd000632.shtml) (**CPO-DOC**).
 
-On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
+On notera que le registre PRONOM nomme ces fichiers « Enigma Binary File » en raison de leur signature numérique, acronyme qui signifie _Environment for Notation Intuitive Graphic Music Algorithms_.
 
-Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3))._
 ## Qualité et caractéristiques du flux
 **Dans le cas d'un format de flux ou « codec »**, mentionner ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
 ## Sociabilité
@@ -70,8 +70,9 @@ Type(s) MIME : le type MIME non officiel est `application/vnd.makemusic.notation
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q105863379](https://www.wikidata.org/wiki/Q105863379) (.mus)<br/>[Q125947385](https://www.wikidata.org/wiki/Q125947385) (.musx)    |
-| PRONOM        |   [fmt/397](https://www.nationalarchives.gov.uk/PRONOM/fmt/397)     |
+| Wikidata   |     [Q105863379](https://www.wikidata.org/wiki/Q105863379) (`.mus`)<br/>[Q125947385](https://www.wikidata.org/wiki/Q125947385) (`.musx`)    |
+|   Bibliothèque du Congrès  |    [fdd000632](https://www.loc.gov/preservation/digital/formats/fdd/fdd000632.shtml) (`.mus`)<br/>[fdd000631](https://www.loc.gov/preservation/digital/formats/fdd/fdd000631.shtml) (`.musx`)   |
+| PRONOM        |   [fmt/1971](https://www.nationalarchives.gov.uk/PRONOM/fmt/1971) (`.mus`, v. 1)<br/>[fmt/1972](https://www.nationalarchives.gov.uk/PRONOM/fmt/1972) (`.mus`, v. 2)<br/>[fmt/397](https://www.nationalarchives.gov.uk/PRONOM/fmt/397) (`.mus`, v. 3 et supérieures)<br/>[fmt/1974](https://www.nationalarchives.gov.uk/PRONOM/fmt/1974) (`.musx`)    |
 | Just Solve the File Format Problem      |   [Finale](http://fileformats.archiveteam.org/wiki/Finale)     |
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
