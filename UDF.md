@@ -4,7 +4,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-**Tentative de reprise de la description&nbsp;:** UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) utilisé pour porter les fichiers sur des supports optiques (CD, DVD, Bluray, etc.), qu'ils soient inscriptibles (CD-R par exemple), réinscriptibles, ou non (disques pressés). Il peut également être utilisé sur d'autres type de supports tels que les mémoires flash (clé USB) ou même disques durs.
+UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) utilisé pour porter les fichiers sur des supports optiques (CD, DVD, Bluray, etc.), qu'ils soient inscriptibles (CD-R par exemple), réinscriptibles, ou non (disques pressés). Il peut également être utilisé sur d'autres type de supports tels que les mémoires flash (clé USB) ou même disques durs.
 
 Il est conçu un système interopérable et est de fait très bien supporté par la quasi totalité des systèmes d'exploitation.
 
