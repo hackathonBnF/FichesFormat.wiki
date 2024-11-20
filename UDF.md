@@ -4,9 +4,11 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 
 ## Description
 
-UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) normalisé par l'International Organization for Standardization (ISO) et l'European Computer Manufacturers Association (ECMA). Il a été développé par [l'Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association) (OSTA). Il a été normalisé (CPO-DOC) en 1995 par l'ISO ([ISO-13346-1](https://www.iso.org/fr/standard/26783.html)) et en 1992 par l'ECMA ([ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/)) pour sa première édition. UDF est a proprement parler un profil de ces spécifications, défini en 1995.
+**Tentative de reprise de la description&nbsp;:** UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) utilisé pour porter les fichiers sur des supports optiques (CD, DVD, Bluray, etc.), qu'ils soient inscriptibles (CD-R par exemple), réinscriptibles, ou non (disques pressés). Il peut également être utilisé sur d'autres type de supports tels que les mémoires flash (clé USB) ou même disques durs.
 
-UDF a d'abord été conçu par l'OSTA pour remplacer les systèmes de fichiers ISO-9660 sur les supports optiques. Puis le [consortium DVD](https://en.wikipedia.org/wiki/DVD_Forum) l'adopte comme système de fichiers pour les DVD Vidéos et Audio. Le système de fichiers est également adapté aux autres types de stockage (disquettes, mémoires flash, disques durs, etc.).
+Il est conçu un système interopérable et est de fait très bien supporté par la quasi totalité des systèmes d'exploitation.
+
+UDF est un sous-ensemble de la norme [ISO/IEC&nbsp;13346](https://www.iso.org/fr/standard/26783.html) (International Organization for Standardization), elle-même étant la forme internationale de la norme [ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/) (European Computer Manufacturers Association). UDF a été développé par l'OSTA ([Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association) dans le but de minimiser les coûts et la complexité d'implémenter ISO/IEC&nbsp;13346, et de faciliter l'échange de données. Depuis 2022, la propriété de la spécification UDF a été transférée de l'OSTA à l'ECMA.
 
 Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
 
@@ -80,6 +82,10 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 **Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
 ## Organisme de maintenance et documentation de référence
+
+**Citer en priorité ECMA TR/112 qui est l'actuelle. Aussi ECMA-167 et ISO 13346 auxquelles elle fait référence.**
+
+**Reprendre l'historique, citer ECMA TR/112-1, page iii**
 
 * [ECMA-167 - 3rd Edition](https://ecma-international.org/publications-and-standards/standards/ecma-167/) Volume and file structure for write-once and rewritable media using non-sequential recording for information interchange (Juin 1997)
 
