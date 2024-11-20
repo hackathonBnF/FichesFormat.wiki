@@ -8,7 +8,7 @@ UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) utilis�
 
 Il est conçu un système interopérable et est de fait très bien supporté par la quasi totalité des systèmes d'exploitation.
 
-UDF est un sous-ensemble de la norme [ISO/IEC&nbsp;13346](https://www.iso.org/fr/standard/26783.html) (International Organization for Standardization), elle-même étant la forme internationale de la norme [ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/) (European Computer Manufacturers Association). UDF a été développé par l'OSTA ([Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association) dans le but de minimiser les coûts et la complexité d'implémenter ISO/IEC&nbsp;13346, et de faciliter l'échange de données. Depuis 2022, la propriété de la spécification UDF a été transférée de l'OSTA à l'ECMA.
+UDF est un sous-ensemble de la norme [ISO/IEC&nbsp;13346](https://www.iso.org/fr/standard/26783.html) (International Organization for Standardization), elle-même étant la forme internationale de la norme [ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/) (European Computer Manufacturers Association). UDF a été développé par l'OSTA ([Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association)) dans le but de minimiser les coûts et la complexité d'implémenter ISO/IEC&nbsp;13346, et de faciliter l'échange de données. Depuis 2022, la propriété de la spécification UDF a été transférée de l'[OSTA](http://www.osta.org/specs/) à l'[ECMA](https://ecma-international.org/).
 
 Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
 
@@ -85,7 +85,26 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 **Citer en priorité ECMA TR/112 qui est l'actuelle. Aussi ECMA-167 et ISO 13346 auxquelles elle fait référence.**
 
+* **ECMA** : [ECMA TR/112](https://ecma-international.org/publications-and-standards/technical-reports/ecma-tr-112/) - Universal Disk Format (UDF) specification - 1st edition, December 2023
+
+|  Partie |   Spécification    |
+| :-----------| :------------- |
+| [Part 1](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-1_1st_edition_december_2023.pdf) | General |
+| [Part 2](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-2_1st_edition_december_2023.pdf) | UDF specification revision 2.60 |
+| [Part 3](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-3_1st_edition_december_2023.pdf) | UDF specification revision 2.50 |
+| [Part 4](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-4_1st_edition_december_2023.pdf) | UDF specification revision 2.01 |
+| [Part 5](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-5_1st_edition_december_2023.pdf) | UDF specification revision 2.00 |
+| [Part 6](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-6_1st_edition_december_2023.pdf) | UDF specification revision 1.50 |
+| [Part 7](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-7_1st_edition_december_2023.pdf) | UDF specification revision 1.02 |
+| [Part 8](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-8_1st_edition_december_2023.pdf) | Secure UDF specification revision 1.00 |
+
 **Reprendre l'historique, citer ECMA TR/112-1, page iii**
+
+En 1992, l'Ecma a normalisé l'ECMA-167, qui spécifie les volumes et les structures de fichiers pour l'échange de fichiers, en considérant que les futures normes de volumes et de structures de fichiers se conformeraient à ce cadre, plutôt que de créer un autre format incompatible.
+L'Ecma a proposé l'ECMA-167 à l'ISO/IEC JTC 1 en vue d'une normalisation internationale selon la procédure accélérée.
+Au cours de cette normalisation internationale, l'ECMA-167 a fait l'objet d'une deuxième édition en 1994, et l'ISO/CEI 13346, équivalente à la deuxième édition, a été publiée en 1995.
+De 1992 à 2006, l'Optical Storage Technology Association (OSTA) a développé la spécification Universal Disk Format (UDF), qui est un sous-ensemble pratique de l'ECMA-167, afin de maximiser l'échange de données et de minimiser le coût et la complexité de la mise en œuvre de l'ECMA-167. En 1997, une troisième édition de l'ECMA-167 a été publiée en même temps que la révision de la spécification UDF.
+En 2022, l'OSTA a transféré les droits d'auteur à l'Ecma pour que la spécification UDF soit utilisable en permanence avec l'ECMA-167.
 
 * [ECMA-167 - 3rd Edition](https://ecma-international.org/publications-and-standards/standards/ecma-167/) Volume and file structure for write-once and rewritable media using non-sequential recording for information interchange (Juin 1997)
 
