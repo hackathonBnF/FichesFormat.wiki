@@ -89,14 +89,14 @@ S’il a différentes versions successives ayant un impact significatif sur la d
 
 |  Partie |   Spécification    |
 | :-----------| :------------- |
-| [Part 1](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-1_1st_edition_december_2023.pdf) | General |
-| [Part 2](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-2_1st_edition_december_2023.pdf) | UDF specification revision 2.60 |
-| [Part 3](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-3_1st_edition_december_2023.pdf) | UDF specification revision 2.50 |
-| [Part 4](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-4_1st_edition_december_2023.pdf) | UDF specification revision 2.01 |
-| [Part 5](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-5_1st_edition_december_2023.pdf) | UDF specification revision 2.00 |
-| [Part 6](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-6_1st_edition_december_2023.pdf) | UDF specification revision 1.50 |
-| [Part 7](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-7_1st_edition_december_2023.pdf) | UDF specification revision 1.02 |
-| [Part 8](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-8_1st_edition_december_2023.pdf) | Secure UDF specification revision 1.00 |
+| ECMATR-112 [Part 1](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-1_1st_edition_december_2023.pdf) | General |
+| ECMATR-112 [Part 2](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-2_1st_edition_december_2023.pdf) | UDF specification revision 2.60 |
+| ECMATR-112 [Part 3](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-3_1st_edition_december_2023.pdf) | UDF specification revision 2.50 |
+| ECMATR-112 [Part 4](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-4_1st_edition_december_2023.pdf) | UDF specification revision 2.01 |
+| ECMATR-112 [Part 5](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-5_1st_edition_december_2023.pdf) | UDF specification revision 2.00 |
+| ECMATR-112 [Part 6](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-6_1st_edition_december_2023.pdf) | UDF specification revision 1.50 |
+| ECMATR-112 [Part 7](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-7_1st_edition_december_2023.pdf) | UDF specification revision 1.02 |
+| ECMATR-112 [Part 8](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-8_1st_edition_december_2023.pdf) | Secure UDF specification revision 1.00 |
 
 **Reprendre l'historique, citer ECMA TR/112-1, page iii**
 
@@ -116,15 +116,13 @@ En 2022, l'OSTA a transféré les droits d'auteur à l'Ecma pour que la spécifi
 
 [ISO/IEC 9660:2023](https://www.iso.org/standard/81979.html) Information processing - Volume and file structure of CD-ROM for information interchange (2023)
 
-[ISO/IEC 13346-1:1995](https://www.iso.org/standard/26783.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995)
-
-[ISO/IEC 13346-2:1999](https://www.iso.org/standard/29942.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 2: Volume and boot block recognition
-
-[ISO/IEC 13346-3:1999](https://www.iso.org/standard/29943.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 3: Volume structure
-
-[ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure
-
-[ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) Information technology - Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure
+|  Partie    |   Spécification    |
+| :------------- | :------------- |
+| [ISO/IEC 13346-1:1995](https://www.iso.org/standard/26783.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995) |
+| [ISO/IEC 13346-2:1999](https://www.iso.org/standard/29942.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 2: Volume and boot block recognition |
+| [ISO/IEC 13346-3:1999](https://www.iso.org/standard/29943.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 3: Volume structure |
+| [ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure |
+| [ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure |
 
 * Microsoft: [Formats de disque](https://learn.microsoft.com/fr-fr/windows/win32/imapi/disc-formats) (13-06-2023) ISO 9660 ; Joliet ; Format UDF
 
