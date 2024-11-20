@@ -41,13 +41,10 @@ L'ITU, équivalent international de l'EBU, a adopté cette norme sous l'identifi
 
 En 2007, l'EBU publie une version 64-bits de BWF, sous l'identifiant EBU Tech 3306, reprise par l'ITU sous l'identifiant ITU-R BS.2088 et dont la dernière version publiée est la [ITU-R BS.2088-1](https://www.itu.int/rec/R-REC-BS.2088-1-201910-I/en) (2019).
 
-Les 
-* [_EBU Tech 3352 : THE CARRIAGE OF IDENTIFIERS IN THE BROADCAST WAVE FORMAT (BWF)_](https://tech.ebu.ch/docs/tech/tech3352.pdf) ;
-* [_EBU Tech 3364 : Audio Definition Model (ADM) metadata specification_](https://tech.ebu.ch/docs/tech/tech3364v2_0.pdf) ;
-
-Recommendations de l'EBU : 
+D'autres documents de l'EBU, principalement des recommandations, concernent le BWF : 
+* [_EBU Tech 3352 : THE CARRIAGE OF IDENTIFIERS IN THE BROADCAST WAVE FORMAT (BWF)_](https://tech.ebu.ch/docs/tech/tech3352.pdf)
 * [_R97-1999 : Exchange of sound programmes as BWF files on CD and DVD_](https://tech.ebu.ch/docs/r/r097.pdf) ;
-* [_R98-1999 : Format for the CodingHistory filed in BWF files_](https://tech.ebu.ch/docs/r/r098.pdf) ;
+* [_R98-1999 : Format for the CodingHistory filed in BWF files_](https://tech.ebu.ch/docs/r/r098.pdf) - reprise dans l'annexe 1 de l'ITU-R BS.1352 ;
 * [_R085-2004 : Use of the Broadcast Wave Format for exchange of audio data_](https://tech.ebu.ch/docs/r/r085.pdf) ;
 * [_R111-2007 : Multichannel use of the BWF audio file format (MBWF)_](https://tech.ebu.ch/docs/r/r111.pdf) ;
 * [_R099-2011 : Unique Source Identifier (USID) for use in the field of the Broadcast Wave Format_](https://tech.ebu.ch/docs/r/r099.pdf) ;
