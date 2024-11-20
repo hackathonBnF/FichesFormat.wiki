@@ -49,7 +49,8 @@ D'autres documents de l'EBU, principalement des recommandations, concernent le B
 * [_R111-2007 : Multichannel use of the BWF audio file format (MBWF)_](https://tech.ebu.ch/docs/r/r111.pdf) ;
 * [_R099-2011 : Unique Source Identifier (USID) for use in the field of the Broadcast Wave Format_](https://tech.ebu.ch/docs/r/r099.pdf) ;
 
-La _British Library_ a réalisé [une évaluation de ce format](https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf) pour la préservation à long terme.
+L'[évaluation de la _British Library_ sur le format WAVE](https://wiki.dpconline.org/images/4/46/WAV_Assessment_v1.0.pdf) traite également de BWF.
+
 ## Identifiants
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
