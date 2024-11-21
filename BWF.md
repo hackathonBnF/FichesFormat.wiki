@@ -40,7 +40,7 @@ Le format BWF a été originellement développé par l'EBU sous l'identifiant EB
 
 L'ITU, équivalent international de l'EBU, a adopté cette norme sous l'identifiant ITU-R BS.1352. La [version 4 de cette norme](https://www.itu.int/rec/recommendation.asp?lang=en&parent=R-REC-BS.1352-4-202305-I) comprend la norme EBU Tech 3285 mentionnée ci-dessous et plusieurs de ses suppléments.
 
-En 2015, l'ITU reprend la norme RF64 de l'EBU (EBU Tech 3306) et l'intègre sous l'identifiant ITU-R BS.2088 et dont la dernière version publiée est la [ITU-R BS.2088-1](https://www.itu.int/rec/R-REC-BS.2088-1-201910-I/en) (2019). Pour des précisions supplémentaires sur l'histoire complexe et parfois concurrentielle entre EBU et ITU et les normes que les deux organisations de normalisation portent, on pourra consulter la référence suivante :
+En 2015, l'ITU reprend la norme RF64 de l'EBU (EBU Tech 3306) et l'intègre sous l'identifiant ITU-R BS.2088 (dernière version publiée : [ITU-R BS.2088-1](https://www.itu.int/rec/R-REC-BS.2088-1-201910-I/en) en 2019). Pour des précisions supplémentaires sur l'histoire complexe et parfois concurrentielle entre EBU et ITU et les normes que les deux organisations de normalisation portent, on pourra consulter la référence suivante :
 
 Guyton (David), « History of the RIFF/WAVE File Family », datahacker, 18 mars 2020. URL : https://datahacker.blog/home-theater/media-servers/riff-wave-file-family-history.. Consulté le 21 novembre 2024.
 
