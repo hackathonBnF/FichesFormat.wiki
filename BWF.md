@@ -4,7 +4,7 @@
 
 Le format **BWF** (_Broadcast Wave Format_) a été mis au point par la [_European Broadcast Union_ (EBU)](https://www.ebu.ch/home) _Project Group P/DAPA (Digital Audio Production and Archiving_), en étroite collaboration avec l'industrie audio. Il vise à fournir un moyen d'échanger des contenus audio entre différents environnements de radiodiffusion, et entre des équipements basés sur différentes plates-formes et systèmes d'exploitation.
 
-Le format Broadcast Wave Format est une spécialisation du format de fichier audio **[WAVE](WAVE)**, lui-même fondé sur la structure de fichier [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format). À moins que des éléments de cette fiche les contredisent explicitement, les informations de cette fiche s'appliquent également au format BWF.
+Le format Broadcast Wave Format est une spécialisation du format de fichier audio **[WAVE](WAVE)**, lui-même fondé sur la structure de fichier [_Resource Interchange File Format_](https://fr.wikipedia.org/wiki/Resource_Interchange_File_Format). À moins que des éléments de cette fiche les contredisent explicitement, les informations de la fiche WAVE s'appliquent également au format BWF.
 
 À partir de 2006, une évolution de BWF, le MBWF (_Multi-channel Broadcast Wave Format_), est normalisée. Elle correspond à une spécialisation du WAVE RF64 avec des métadonnées BWF pour gérer les fichiers audio plus volumineux (plus de 4 Gio) à la suite de la généralisation des programmes multicanaux - cette variante de BWF est également nommée « BW64 ».
 
