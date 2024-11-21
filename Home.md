@@ -15,6 +15,7 @@ Fiches format
       * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-validée-success)
   * Documents
     * Étape de publication
+      * [PDF](PDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
       * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-validée-success)
       * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
       * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
