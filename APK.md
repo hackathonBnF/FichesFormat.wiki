@@ -8,11 +8,10 @@ Le format APK est maintenu par l'Android Open Source Project, mais l'influence s
 Du fait de sa structure standardisée, de son adoption très large, d'une documentation satisfaisante et de l'utilisation majoritaire de formats ouverts, ce format semble acceptable à la BnF dans une perspective de préservation à long terme. La Bibliothèque du Congrès le considère comme [un de ses formats préférés pour les logiciels](https://www.loc.gov/preservation/resources/rfs/software-videogames.html).
 
 ## Sociabilité
-Le format APK est géré par le système d'exploitation Android, lui-même utilisé par la quasi-totalité des smartphones actuels, mis à part les iPhones.
+Le format APK est géré par le système d'exploitation Android, lui-même utilisé par la quasi-totalité des smartphones actuels, mis à part les iPhones. Ces applications sont largement diffusées par le magasin d'applications Google Play, mais également par d'autres dépôts, légaux (F-Droid, par exemple) ou non.
 
-Un fichier APK peut être téléchargé depuis des sites miroirs distribuant des fichiers APK ou depuis des entrepôts alternatifs à Google Play tels que F-Droid. La plupart des équipements fonctionnant sous Android peuvent alors les installer à condition d'autoriser manuellement l'installation d'applications depuis des sources inconnues.
+En juin 2021, Microsoft a annoncé que Windows 11 disposerait de _Windows Subsystem for Android (WSA)_, permettant de faire fonctionner des applications Android disponibles sur l'Amazon Appstore sur un ordinateur de bureau équipé de Windows. Néanmoins, Microsoft a par la suite annoncé que cette solution serait abandonnée dès 2025 pour des raisons de rentabilité.
 
-En juin 2021, Microsoft annonce que Windows 11 disposera de _Windows Subsystem for Android (WSA)_, permettant de faire fonctionner des applications Android sur un ordinateur de bureau équipé de Windows.
 ## Relations à d’autres formats
 Les fichiers APK sont une restriction du format conteneur Java Archive (JAR), lui-même une restriction du format conteneur [ZIP](ZIP).
 
@@ -27,6 +26,8 @@ Depuis 2021, les applications Android ne sont plus versées au magasin d'applica
 Les applications sont _[ont été ?]_ livrées aux plateformes de distribution sous forme d'APK dits « universels » : ces derniers embarquent dans le même conteneur des contenus adaptés à toutes les tailles d'écran. Ils ont de ce fait un poids conséquent. Les plateformes de distribution se chargent ensuite de délivrer à l'utilisateur final un APK spécifiquement adapté à son équipement.
 
 Le format n'a pas de version à proprement parler ; il est cependant dépendant des évolutions du système d'exploitation Android qui a connu [de très nombreuses versions majeures](https://fr.wikipedia.org/wiki/Historique_des_versions_d%27Android#Versions_officielles) depuis son introduction en 2008. Il s'agit donc d'un format en évolution rapide (**stabilité** (CPO-STA)). Des problèmes de rétrocompatibilité sont donc à anticiper.
+
+On trouve des fichiers APK avec une extension `.apks` ; il s'agit d'un APK fractionné (« split ») adapté à un type d'équipement spécifique.
 ## Contenu
 Les fichiers APK contiennent notamment les fichiers suivants :
 * `META-INF/MANIFEST.MF` : liste des fichiers contenus dans le paquet et empreinte numérique ;
@@ -43,7 +44,7 @@ En outre, ils comportent les répertoires suivants :
 Le format APK est maintenu par l'[Android Open Source Project](https://source.android.com/?hl=fr), mais l'influence de son utilisateur principal, Google, est prépondérante. De fait, les spécifications complètes du format ne sont pas publiées. Néanmoins, le site officiel d'Android, dans ses Guides du développeur, fournit des informations conséquentes sur la structure du format :
 * Concepts de base des applications, Android, mis à jour le 2 avril 2024, [URL actuelle](https://developer.android.com/guide/components/fundamentals), [version archivée](https://web.archive.org/web/20240611105008/https://developer.android.com/guide/components/fundamentals).
 ## Identifiants
-Extensions : `apk`, `apks` (identifie les APK dérivés pour un type d'équipement spécifique).
+Extensions : `apk`, `apks`.
 
 Type(s) MIME non officiel : `application/vnd.android.package-archive`.
 
@@ -58,9 +59,10 @@ _**mécanismes de protection** (CPO-PRO) : mentionner les signatures qui sécuri
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
 L'**indépendance / autonomie** (CPO-AUT) du format est également satisfaisante : l'ensemble des ressources nécessaires à l'installation et au fonctionnement de l'application est empaqueté dans un unique fichier conteneur. On notera à ce sujet les points suivants :
-* Les bibliothèques logicielles nécessaires au fonctionnement de l'application (mentionnées dans le manifest dans l'élément `//uses-library/@android:name`) sont empaquetées dans le fichier APK ;
+* Les bibliothèques logicielles nécessaires au fonctionnement de l'application (mentionnées dans le manifeste dans l'élément `//uses-library/@android:name`), qui peuvent soit être empaquetées dans le fichier APK ou, à défaut, chargées depuis le système d'exploitation ;
 * Les dépendances envers des composants matériels sont déclarées dans le manifeste ;
-* Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatique à l'installation de l'application et stockés séparément dans l'équipement.
+* Une attention cependant doit être apportée aux fichiers OBB associés (appelés _expansion files_) qui sont nécessaires à l'utilisation de l'application. Ces fichiers sont téléchargés automatiquement à l'installation de l'application et stockés séparément dans l'équipement.
+
 ## Métadonnées internes
 
 Des métadonnées internes sont portées par le fichier `AndroidManifest.xml` situé à la racine du conteneur. Il s'agit notamment de :
@@ -75,7 +77,7 @@ Les deux derniers éléments portent un attribut `android:required` valant `True
 
 Pour plus d'informations sur les informations figurant dans le manifeste, on se reportera à [la présentation du manifeste de l'application](https://developer.android.com/guide/topics/manifest/manifest-intro?hl=fr) dans le guide du développeur.
 
-On notera que le fichier `AndroidManifest.xml` est souvent de l'XML sous forme binaire ; pour extraire le fichier et le décoder, il est possible d'utiliser l'outil Androguard avec la ligne de commande suivante :
+On notera que le fichier `AndroidManifest.xml` est au format AXML (Android XML), une variante d'XML sous forme binaire ; pour extraire le fichier et le décoder, il est possible d'utiliser l'outil Androguard avec la ligne de commande suivante :
 
 `androguard axml monFichier.apk -o manifesteDecode.xml`
 
@@ -84,7 +86,9 @@ La production d'un fichier APK repose sur la compilation par [les outils Android
 
 Plusieurs outils sont disponibles pour manipuler les fichiers APK ; on citera parmi d'autres le logiciel [Androguard](https://androguard.readthedocs.io/en/latest/).
 
-L'outil [bundletool](https://developer.android.com/tools/bundletool?hl=fr) permet notamment de produire des fichiers APK soit spécifiques à un type d'équipement, soit « universels ».
+Concernant la récupération, on notera que des plateformes tierces et des sites miroirs peuvent diffuser des copies de fichiers APK, mais que [leur authenticité et leur sécurité ne sont pas garanties](https://www.bitsgalore.org/2021/02/24/towards-a-preservation-workflow-for-mobile-apps). La récupération des applications par les institutions de conservation par ce biais est donc déconseillée.
+
+L'outil [bundletool](https://developer.android.com/tools/bundletool?hl=fr) permet de produire des fichiers APK soit spécifiques à un type d'équipement, soit « universels », à partir d'un fichier AAB.
 
 ## Usage ou présence dans les collections de la BnF
-La BnF a déjà collecté un certain nombre d'applications au format APK et envisage le dépôt légal des applications pour mobile sous la variante du format nommée plus haut « APK universel ».
+La BnF a déjà collecté un certain nombre d'applications au format APK et envisage le dépôt légal des applications pour mobile préférentiellement sous la variante du format nommée plus haut « APK universel ».
