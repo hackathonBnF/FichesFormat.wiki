@@ -25,7 +25,7 @@ Trois versions successives ont été publiées :
 
 Le format conteneur BWF était, dans sa version 0, prévu pour embarquer un flux PCM, mais autorisait implicitement d'autres formats de flux audio. Le supplément 1 à la norme la précise et décrit l'embarquement de flux aux formats MPEG-1/2 layer I et II.
 
-Comme les fichiers WAVE, les fichiers RIFF sont constitués de blocs de base appelés _chunks_, qui correspondent à des blocs de données contenant un ou plusieurs types d'informations spécifiques. Chaque fichier BWF est composé d’un en-tête de fichier suivi d'un certain nombre de _chunks_ dont certains sont obligatoires comme le _chunk_ spécial d'extension <bext>, tandis que d'autres sont facultatifs.
+Comme les fichiers WAVE, les fichiers RIFF sont constitués de blocs de base appelés _chunks_, qui correspondent à des blocs de données contenant un ou plusieurs types d'informations spécifiques. Chaque fichier BWF est composé d’un en-tête de fichier suivi d'un certain nombre de _chunks_ dont certains sont obligatoires comme le _chunk_ spécial d'extension « bext », tandis que d'autres sont facultatifs.
 
 ## Organisme de maintenance et documentation de référence
 Le format BWF a été originellement développé par l'EBU sous l'identifiant EBU Tech 3285, qui comprend en plus du document initial sept suppléments :
@@ -69,7 +69,7 @@ Type MIME : `audio/x-wav`, mais les variantes citées dans [la fiche WAVE](WAVE#
 
 ## Métadonnées internes
 
-Dans la Vesion 2 du BWF, le chunk spécial d'extension « bext » peut contenir les champs suivants :
+Dans la Version 2 du BWF, le chunk spécial d'extension « bext » peut contenir les champs suivants :
 * `Version` : version de BWF utilisée ;
 * `CodingHistory` : liste des processus d'encodage appliqués aux données audio ;
 * `Description` : champ de description générale du contenu ;
@@ -77,7 +77,7 @@ Dans la Vesion 2 du BWF, le chunk spécial d'extension « bext » peut contenir 
 * `OriginatorReference` : identifiant préférentiel attribué par le producteur ;
 * `OriginationDate` et `OriginationTime` : date et heure de création du contenu ;
 * `TimeReference` : [_timecode_](https://fr.wikipedia.org/wiki/Timecode_(indicateur)) en nombre d'échantillons depuis minuit ;
-* `SMPTE UMID` : identiant _Unique Material Identifier_ ;
+* `SMPTE UMID` : identifiant _Unique Material Identifier_ ;
 * `LoudnessValue`, `LoudnessRange`, `MaxTruePeakLevel`, `MaxMomentaryLoudness` et `MaxShortTermLoudness` afin de décrire l'intensité sonore.
 
 En outre, les normes BWF spécifient l'utilisation d'autres _chunks_ pour des besoins complémentaires :
