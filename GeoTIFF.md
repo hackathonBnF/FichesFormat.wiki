@@ -7,8 +7,10 @@ Développé au début des années 1990, sa version stabilisée date de 1995 (CPO
 
 ## Sociabilité
 Le format GeoTIFF est utilisé pour partager des données cartographiques dans de nombreuses communautés liées aux études géospatiales et aux sciences de la Terre (CPO-OUT).
+
 ## Relations à d’autres formats
-Le format est une restriction du format [TIFF](TIFF) 6.0.
+Le format est une spécialisation du format [TIFF](TIFF) 6.0.
+
 ## Versions
 
 Sa version 1.0, publiée en 2000, est toujours celle en vigueur.
