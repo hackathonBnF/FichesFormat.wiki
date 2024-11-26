@@ -62,8 +62,10 @@ La  ligne "From " initiant chaque message mentionne l'expéditeur et la date à 
 
 ## Outils connus par la BnF
 
+MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
+
 * **Identification** : du fait de l'existence de ses multiples variantes, l'identification du format n'est pas évidente. Ainsi, à la date du 26 novembre 2024, [le registre PRONOM l'identifie par sa seule extension](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1519&strPageToDisplay=signatures).
-* **Édition** : MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
+* **Production** : La BnF teste un outil développé par l'un de ses agents, [Donatemail](https://github.com/tledoux/donatemail) afin de récupérer au format MBOX un dossier de messagerie via le protocole IMAP.
 * **Transformation** :
   * L'outil [Emailchemy](https://weirdkid.com/emailchemy/), payant, permet de convertir de nombreux formats de messagerie vers MBOX. Son association en entrée de l'outil [ePADD](https://www.epaddproject.org/) est prévue par ce dernier.
   * La bibliothèque [libpst](https://www.five-ten-sg.com/libpst/) permet de convertir des messageries [PST](PST) vers MBOX et réciproquement.
