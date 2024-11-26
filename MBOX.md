@@ -56,13 +56,12 @@ Pour permettre d'exprimer d'autres besoins, il est possible d'ajouter des attrib
 
 ## Outils connus par la BnF
 
-Du fait de l'existence de ses multiples variantes, l'identification du format n'est pas évidente. Ainsi, à la date du 26 novembre 2024, [le registre PRONOM l'identifie par sa seule extension](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1519&strPageToDisplay=signatures).
-
-MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
-
-La bibliothèque [libpst](https://www.five-ten-sg.com/libpst/) permet de convertir des messageries [PST](PST) vers MBOX et réciproquement.
-
-L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format MBOX en entrée et permet, en particulier, de réaliser une sélection des messages.
+* **Identification** : du fait de l'existence de ses multiples variantes, l'identification du format n'est pas évidente. Ainsi, à la date du 26 novembre 2024, [le registre PRONOM l'identifie par sa seule extension](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1519&strPageToDisplay=signatures).
+* **Édition** : MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
+* **Transformation** :
+  * L'outil [Emailchemy](https://weirdkid.com/emailchemy/), payant, permet de convertir de nombreux formats de messagerie vers MBOX. Son association en entrée de l'outil [ePADD](https://www.epaddproject.org/) est prévue par ce dernier.
+  * La bibliothèque [libpst](https://www.five-ten-sg.com/libpst/) permet de convertir des messageries [PST](PST) vers MBOX et réciproquement.
+* **Tri, recherche et accès** : l'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format MBOX en entrée et permet, en particulier, de réaliser une sélection des messages, de les indexer avec des vocabulaires contrôlés, de les diffuser et de permettre une recherche plein texte.
 
 ## Usage ou présence dans les collections de la BnF
 
