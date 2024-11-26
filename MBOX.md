@@ -73,4 +73,4 @@ MBOC étant un format textuel, il peut être manipulé par une très grande vari
 
 ## Usage ou présence dans les collections de la BnF
 
-Il n'y a pas encore de fichiers mbox dans les collections de la BnF, mais ce format est pressenti pour la réception et la conservation de messageries numériques obtenues par don.
+Il n'y a pas encore de fichiers MBOX dans les collections de la BnF, mais ce format est pressenti pour la réception et la conservation de messageries numériques obtenues par don.
