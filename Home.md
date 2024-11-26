@@ -43,7 +43,7 @@ Fiches format
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WEBARCHIVE](WEBARCHIVE) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Correspondance
-  * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [PST](PST) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [NSF](NSF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Logiciels et jeux vidéo
