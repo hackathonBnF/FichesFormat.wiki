@@ -1,4 +1,4 @@
-# MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MBOX ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Il est parfois nommé « Berkeley format ». Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
