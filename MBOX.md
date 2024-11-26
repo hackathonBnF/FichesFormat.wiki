@@ -1,7 +1,7 @@
 # MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Il est parfois nommé « Berkeley format ». Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
+MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Il est parfois nommé « Berkeley format ». Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
 
 ## Sociabilité
 Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird, KMail, RoundCube, ...) mais aussi comme format de sauvegarde ou d'export (par exemple, GMail propose une fonction de récupération des mails au format mbox).
@@ -13,7 +13,7 @@ Les courriels peuvent embarquer sous forme de pièces jointes tout type de fichi
 
 ## Versions
 
-Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format. Pour plus de détail, on consultera [cette page de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
+Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format. Pour plus de détail, on consultera [cette page de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
 
 ## Contenu
 
@@ -21,7 +21,9 @@ MBOX permet d'embarquer une succession de messages individuels réunis dans un d
 
 Chaque variante du format spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
-Le format MBOX étant, schématiquement, la concaténation de messages individuels au format EML, le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX.
+Le format MBOX étant, schématiquement, la concaténation de messages individuels au format [IMF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000393.shtml), le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX.
+
+Des pièces jointes de format arbitraire peuvent être insérées dans des messages, encodées en [base64](https://fr.wikipedia.org/wiki/Base64).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -54,16 +56,14 @@ Pour permettre d'exprimer d'autres besoins, il est possible d'ajouter des attrib
 
 ## Outils connus par la BnF
 
+Du fait de l'existence de ses multiples variantes, l'identification du format n'est pas évidente. Ainsi, à la date du 26 novembre 2024, [le registre PRONOM l'identifie par sa seule extension](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1519&strPageToDisplay=signatures).
+
 MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
 
 La bibliothèque [libpst](https://www.five-ten-sg.com/libpst/) permet de convertir des messageries [PST](PST) vers MBOX et réciproquement.
 
 L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format MBOX en entrée et permet, en particulier, de réaliser une sélection des messages.
 
-## Format(s) de métadonnées de caractérisation
-
-Format envisagé : [containerMD](http://bibnum.bnf.fr/containerMD/)
-
 ## Usage ou présence dans les collections de la BnF
 
-Il n'y a pas encore de fichiers mbox dans les collections de la BnF, mais elle est amené à recevoir de tels fichiers dans le cadre de dons.
+Il n'y a pas encore de fichiers mbox dans les collections de la BnF, mais ce format est pressenti pour la réception et la conservation de messageries numériques obtenues par don.
