@@ -9,7 +9,7 @@ Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird,
 Les institutions de conservation l'ont majoritairement adopté, notamment du fait que l'outil de tri, empaquetage, recherche et accès aux messageries numériques [ePADD](https://www.epaddproject.org/) l'a adopté comme format d'entrée et de sortie.
 
 ## Relations aux autres formats
-Les courriels peuvent embarquer sous forme de pièces jointes tout type de fichiers.
+Les formats MBOX sont une concaténation de messages [Internet Message](https://datatracker.ietf.org/doc/html/rfc5322).
 
 ## Versions
 
