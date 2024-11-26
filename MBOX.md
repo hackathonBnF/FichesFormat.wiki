@@ -2,7 +2,7 @@ MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 =============
 
 ## Description
-MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
+MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Il est parfois nommé « Berkeley format ». Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
 
 ## Sociabilité
 Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird, KMail, RoundCube, ...) mais aussi comme format de sauvegarde ou d'export (par exemple, GMail propose une fonction de récupération des mails au format mbox).
@@ -17,7 +17,9 @@ Plusieurs variantes du format existent qui sont incompatibles entre elles. Les p
 
 ## Contenu
 
-Le format permet d'embarquer une succession de messages individuels. Il spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
+MBOX permet d'embarquer une succession de messages individuels réunis dans un dossier (et non une messagerie complète : le format ne dispose pas de l'expressivité nécessaire à la description d'une arborescence de dossiers contenue dans une messagerie).
+
+Chaque variante du format spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
 Le format MBOX étant, schématiquement, la concaténation de messages individuels au format EML, le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX. 
 
