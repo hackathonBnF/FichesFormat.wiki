@@ -1,5 +1,4 @@
-MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-=============
+# MBOX ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
 MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. Il est parfois nommé « Berkeley format ». Contrairement à d'autres formats de messagerie comme [Microsoft PST](PST), MBOX ne permet pas d'enregistrer des contenus complémentaires comme des contacts, des entrées d'agenda ou des tâches.
@@ -14,7 +13,7 @@ Les courriels peuvent embarquer sous forme de pièces jointes tout type de fichi
 
 ## Versions
 
-Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format.
+Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format. Pour plus de détail, on consultera [cette page de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
 
 ## Contenu
 
@@ -22,7 +21,7 @@ MBOX permet d'embarquer une succession de messages individuels réunis dans un d
 
 Chaque variante du format spécifie comment sont séparés chaque message et force l'usage de l'ASCII sur 7 bits dans un flux 8 bits en imposant la syntaxe définie par la [RFC 2822](https://datatracker.ietf.org/doc/html/rfc2822) ou sa successeure, la [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322).
 
-Le format MBOX étant, schématiquement, la concaténation de messages individuels au format EML, le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX. 
+Le format MBOX étant, schématiquement, la concaténation de messages individuels au format EML, le principal problème est d'identifier où commence chaque nouveau message. Le séparateur est une nouvelle ligne commençant par les lettres « From » suivies d'une espace. Néanmoins, cette série de caractères pouvant apparaître dans le corps des messages, les variantes du format ont défini plusieurs méthodes différentes pour marquer cette chaîne de caractères si elle se présentait dans le texte et n'était pas le marqueur d'un nouveau mail. Les comportements des différents logiciels vis-à-vis des différentes variantes de MBOX représentent le principal risque de restitution incorrecte d'un fichier MBOX.
 
 ## Organisme de maintenance et documentation de référence
 
@@ -40,6 +39,8 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 ## Caractéristiques techniques
 
 Le format MBOX étant un format textuel, constitué d'une concaténation de messages dont la structure est elle-même standardisée, il est simple (**CPO-SIM**) et facilement interprétable par des outils tels que de simples éditeurs de texte (**CPO-TRA**).
+
+Néanmoins, les variantes, relativement peu documentées, introduisent un risque lié au découpage en messages individuels. En outre, la valeur de l'attribut `Content-Length` de l'en-tête du message est recopiée telle quelle et peut donc être fautive.
 
 Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément (**CPO-ROB**). Afin de limiter ce risque, des mécanismes de verrouillage de l'édition ont été développés, mais la multiplicité de ces mécanismes produit est également source de risques. En outre, le format ne définissant pas de taille maximale, des fichiers MBOX très volumineux peuvent exister, et ces derniers sont davantage soumis au risque de corruption.
 
