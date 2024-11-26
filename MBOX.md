@@ -31,6 +31,10 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 
 ## Identifiants
 
+Extension : `.mbox` mais la RFC 4155 dit explicitement que cette extension n'est pas obligatoire.
+
+Type MIME : `application/mbox`.
+
 |  Registre   |   Identifiant  |
 | :-----------| :------------- |
 | Wikidata    | [Q285972](https://www.wikidata.org/wiki/Q285972) |
