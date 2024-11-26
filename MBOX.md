@@ -13,7 +13,9 @@ Les formats MBOX sont une concaténation de messages [Internet Message](https://
 
 ## Versions
 
-Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format. Pour plus de détail, on consultera [cette page de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
+Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Les fichiers MBOX étant des bases de données de messages, ils peuvent avoir été modifiés par différentes applications ayant chacune leurs pratiques, notamment pour le formatage des champs de la ligne « From » initiale.
+
+Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format. Pour plus de détail, on consultera [cette page de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
 
 ## Contenu
 
@@ -27,13 +29,13 @@ Des pièces jointes de format arbitraire peuvent être insérées dans des messa
 
 ## Organisme de maintenance et documentation de référence
 
-Le format est décrit par la [RFC 4155](https://tools.ietf.org/html/rfc4155), mémo de statut _informational_. En revanche, les différentes variantes de ce format sont peu documentées.
+Le format est décrit par la [RFC 4155](https://tools.ietf.org/html/rfc4155), mémo de statut _informational_. Ce document n'est néanmoins pas une norme ; il tente de décrire les caractéristiques communes des formats MBOX et fait état des variantes introduites par les différentes implémentations. Les variantes elles-mêmes sont peu documentées. On citera tout de même les ressources suivantes : [une page liée au manuel de l'outil Qmail](http://qmail.org./man/man5/mbox.html) et [la page déjà citée de Jonathan de Boyne Pollard](https://web.archive.org/web/20161023162432/jdebp.eu/FGA/mail-mbox-formats.html).
 
 ## Identifiants
 
-Extension : `.mbox` mais la RFC 4155 dit explicitement que cette extension n'est pas obligatoire.
+Extension : `.mbox`, parfois `.mbx`. La RFC 4155 dit explicitement que cette extension n'est pas obligatoire, du fait notamment que les anciens systèmes Unix n'en généraient aps.
 
-Type MIME : `application/mbox`.
+Type MIME : `application/mbox`. La RFC encourage l'utilisation d'un paramètre `format` pour préciser la variante de MBOX utilisée et indique que chaque valeur devrait faire l'objet d'une spécification distincte (ce qui n'a pas été fait à notre connaissance). L'absence de ce paramètre suggère que la variante est celle décrite dans l'appendice A de la RFC.
 
 |  Registre   |   Identifiant  |
 | :-----------| :------------- |
