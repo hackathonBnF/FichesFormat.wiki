@@ -56,7 +56,7 @@ MBOX ne définit pas de mécanisme de protection (**CPO-PRO**) ni de méthode de
 
 MBOX ne prévoit pas de métadonnées internes associées au dossier de messages. Néanmoins, il est possible d'ajouter des attributs personnalisés ; il est d'usage de les préfixer par `X-` . Par exemple, GMail ajoute l'attribut `X-Gmail-Labels` pour fournit l'ensemble des étiquettes associées au message.
 
-Les métadonnées de chaque message sont celles définies par le format [Internet Message](https://datatracker.ietf.org/doc/html/rfc5322) (par exemple, les attributs optionnels `Subject`, `Comments` ou `Keywords`).
+La  ligne "From " initiant chaque message mentionne l'expéditeur et la date à laquelle le message a été reçu par le système destinataire. Les autres métadonnées du message sont celles définies par le format [Internet Message](https://datatracker.ietf.org/doc/html/rfc5322) (par exemple, les attributs optionnels `Subject`, `Comments` ou `Keywords`).
 
 ## Outils connus par la BnF
 
