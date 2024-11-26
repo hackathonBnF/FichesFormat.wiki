@@ -27,7 +27,7 @@ Des pièces jointes de format arbitraire peuvent être insérées dans des messa
 
 ## Organisme de maintenance et documentation de référence
 
-Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/html/rfc4155).
+Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/html/rfc4155). En revanche, les différentes variantes de ce format sont peu documentées.
 
 ## Identifiants
 
