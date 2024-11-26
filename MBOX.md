@@ -55,6 +55,8 @@ Pour permettre d'exprimer d'autres besoins, il est possible d'ajouter des attrib
 
 MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
 
+La bibliothèque [libpst](https://www.five-ten-sg.com/libpst/) permet de convertir des messageries [PST](PST) vers MBOX et réciproquement.
+
 L'outil [EPADD](https://library.stanford.edu/projects/epadd) utilise le format MBOX en entrée et permet, en particulier, de réaliser une sélection des messages.
 
 ## Format(s) de métadonnées de caractérisation
