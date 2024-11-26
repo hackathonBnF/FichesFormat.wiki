@@ -7,13 +7,14 @@ MBOX est un ensemble de formats ouverts de stockage de dossiers de messagerie. I
 ## Sociabilité
 Il est largement utilisé dans des logiciels de messagerie (Eudora, Thunderbird, KMail, RoundCube, ...) mais aussi comme format de sauvegarde ou d'export (par exemple, GMail propose une fonction de récupération des mails au format mbox).
 
+Les institutions de conservation l'ont majoritairement adopté, notamment du fait que l'outil de tri, empaquetage, recherche et accès aux messageries numériques [ePADD](https://www.epaddproject.org/) l'a adopté comme format d'entrée et de sortie.
 
 ## Relations aux autres formats
-Les courriels peuvent embarqués sous forme de pièces jointes tout type d'autres fichiers.
+Les courriels peuvent embarquer sous forme de pièces jointes tout type de fichiers.
 
 ## Versions
 
-Plusieurs variantes du format existent qui sont incompatibles entre elles. Les plus populaires sont : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`. Cette complexité entraîne des difficultés d'identification du format.
+Quatre variantes du format existent : `mboxo`, `mboxrd`, `mboxcl` et `mboxcl2`, qui se différencient essentiellement par la structure de la ligne initiale « From » et la manière d'échapper les éventuelles chaînes de caractères « From » dans le corps du message qui pourraient perturber la segmentation en messages individuels. Cette complexité rend les variantes potentiellement incompatibles les unes avec les autres et entraîne des difficultés d'identification du format.
 
 ## Contenu
 
@@ -37,6 +38,8 @@ Le format est standardisé par l'IETF via la [RFC 4155](https://tools.ietf.org/h
 | Just Solve the File Format Problem | [Mbox](http://fileformats.archiveteam.org/wiki/Mbox) |
 
 ## Caractéristiques techniques
+
+Le format MBOX étant un format textuel, constitué d'une concaténation de messages dont la structure est elle-même standardisée, il est simple (**CPO-SIM**) et facilement interprétable par des outils tels que de simples éditeurs de texte (**CPO-TRA**).
 
 Il existe un risque avéré d'altération des fichiers MBOX si plusieurs applications tentent de le modifier simultanément (**CPO-ROB**). Afin de limiter ce risque, des mécanismes de verrouillage de l'édition ont été développés, mais la multiplicité de ces mécanismes produit est également source de risques. En outre, le format ne définissant pas de taille maximale, des fichiers MBOX très volumineux peuvent exister, et ces derniers sont davantage soumis au risque de corruption.
 
