@@ -33,7 +33,7 @@ Le format est décrit par la [RFC 4155](https://tools.ietf.org/html/rfc4155), m�
 
 ## Identifiants
 
-Extension : `.mbox`, parfois `.mbx`. La RFC 4155 dit explicitement que cette extension n'est pas obligatoire, du fait notamment que les anciens systèmes Unix n'en généraient aps.
+Extension : `.mbox`, parfois `.mbx`. La RFC 4155 dit explicitement que cette extension n'est pas obligatoire, du fait notamment que les anciens systèmes Unix n'en généraient pas.
 
 Type MIME : `application/mbox`. La RFC encourage l'utilisation d'un paramètre `format` pour préciser la variante de MBOX utilisée et indique que chaque valeur devrait faire l'objet d'une spécification distincte (ce qui n'a pas été fait à notre connaissance). L'absence de ce paramètre suggère que la variante est celle décrite dans l'appendice A de la RFC.
 
