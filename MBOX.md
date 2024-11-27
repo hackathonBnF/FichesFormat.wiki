@@ -62,7 +62,7 @@ La  ligne "From " initiant chaque message mentionne l'expéditeur et la date à 
 
 ## Outils connus par la BnF
 
-MBOC étant un format textuel, il peut être manipulé par une très grande variété d'outils.
+MBOX étant un format textuel, il peut être manipulé par une très grande variété d'outils.
 
 * **Identification** : du fait de l'existence de ses multiples variantes, l'identification du format n'est pas évidente. Ainsi, à la date du 26 novembre 2024, [le registre PRONOM l'identifie par sa seule extension](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1519&strPageToDisplay=signatures).
 * **Production** : La BnF teste un outil développé par l'un de ses agents, [Donatemail](https://github.com/tledoux/donatemail) afin de récupérer au format MBOX un dossier de messagerie via le protocole IMAP.
