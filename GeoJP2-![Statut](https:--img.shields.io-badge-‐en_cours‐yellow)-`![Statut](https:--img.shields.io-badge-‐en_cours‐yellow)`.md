@@ -1,0 +1,60 @@
+## Description
+GeoJP2 ou GeoTIFF in JPEG200 est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a été développé comme format fermé par Mapping Science en 2003 et racheté par LizardTech en 2004 qui en a publié une version ouverte. [LizardTech a fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée . Le format consiste à utiliser les tags du GeoTIFF pour procéder au géoréférencement. L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
+
+GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https://www.ogc.org/fr/publications/standard/gmljp2/), le mécanisme de géoréférencement interne concurrent pour JPEG2000, standardisé par l’Open Geospatial Consortium . Par parallélisme, [GeoJP2 est parfois désigné sous l’appellation explicite de « GeoTIFF in JPEG2000 »](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/jpeg2000/jpeg2000.htm).
+ 
+Par ailleurs, les rédacteurs de la spécification de 2004 par LizardTech déconseillent l’usage de du terme GeoJP2, qui est une marque déposée, pour faciliter la diffusion du format. La longue alternative proposée en titre de la spécification, « The "GeoTIFF Box" Specification for JPEG 2000 Metadata », est du même type que la solution « GeoTIFF in JPEG2000 » dont l’usage se trouve par là conforté.  
+
+Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000. Cependant, le seul nom officiel du format est GeoJP2 et l’usage de GeoJPEG2000 présente le risque d’évoquer tout fichier JPEG2000 géoréférencé, quelle que soit la méthode.  
+
+## Sociabilité
+
+Le format GeoJP2 est couramment proposé pour la diffusion des images de télédétection, notamment par l’IGN français, l’IGN espagnol ou le BKG allemand. JPEG2000, avec plusieurs méthodes de géoréférencement, est le format d’archivage de l’imagerie à l’IGN. GeoJP2 est en revanche peu utilisé pour les cartes statiques dans le cas desquelles l’avantage d’une compression avec perte est moindre que pour les images de télédétection.    
+
+Le format dispose donc d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. (CPO-SOC)
+
+Enfin le GeoJP2 est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. [La bibliothèque GDAL permet de le lire](https://gdal.org/en/stable/drivers/raster/jp2openjpeg.html). (CPO-OUT)
+
+## Relations à d’autres formats
+
+Le format est une spécialisation du format JEPG2000 s’appuyant sur le format GeoTIFF et le format World File d’ESRI. 
+
+## Versions
+
+La version 0.0 (appel à commentaires) des spécifications de LizardTech de 2004, la seule disponible pour les producteurs, est de fait en vigueur .  
+
+## Contenu 
+
+GeoJP2 consiste à inclure obligatoirement un fichier GeoTIFF dégénéré dans une boîte de type "UUID" autorisé par le format JP2. Comme GeoTIFF il utilise uniquement six tags TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml).
+
+Un World File Esri peut théoriquement être placé dans une autre boîte mais son expressivité est inférieure au GeoTIFF, rendant son usage peu attractif.
+
+## Organisme de maintenance et documentation de référence
+
+GeoJP2 ne dispose plus d’un site officiel depuis que LizardTech a été intégré dans Extensis, société qui ne propose aucune ressource sur le format. [La spécification 0.0 qui sert de référence aux producteurs est archivée sur Internet Archive](https://web.archive.org/web/20130112181319/http:/www.lizardtech.com/download/geo/geotiff_box.txt) 
+
+[Les spécifications ne sont plus maintenues par un organisme actif]( https://github.com/opengeospatial/geotiff/issues/97) mais celles du GeoTIFF, sur lesquelles repose la mise en forme de l’information géographique dans le format, relèvent d’un standard de l’OGC . [Le World file d’Esri est lui un format très simple et ouvert .](https://fr.wikipedia.org/wiki/World_file)  Par ailleurs, des producteurs de référence documentent leur usage du format, [comme l’IGN français](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf )(CPO-STA)
+
+## Identifiants
+
+|  Registre   |   Identifiant    |
+| :------------| :------------- |
+| Wikidata   |     [-](https://www.wikidata.org/wiki/Q)    |
+|   Bibliothèque du Congrès  |    [-](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
+| PRONOM        |   [-](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
+| Just Solve the File Format Problem      |   [GeoJP2](http://fileformats.archiveteam.org/wiki/GeoJP2)     |
+
+## Caractéristiques techniques
+On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+
+## Métadonnées internes
+Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées.
+## Outils connus par la BnF
+
+•	Caractérisation : GDAL avec la commande « gdalinfo » donne un rapport détaillé sur les métadonnées de géoréférencement.  
+•	Validation : 
+•	Édition : l'édition et la production de fichiers GeoJP2 est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GeoJP2.
+
+## Usage ou présence dans les collections de la BnF
+
+La BnF reçoit par dépôt légal la collection d’orthophotographies RVB et infrarouge couleur de l’Institut national de l’Information géographique et forestière (IGN) au format GeoJP2 avec un taux de compression nominal 20 (éditions postérieures à 2015).
