@@ -96,6 +96,26 @@ Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](h
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
+**recherches Luc**
+
+- Filename extension:	**.iso**
+
+- Internet Media Type:	application/x-iso9660-image
+
+- Filename extensions:	**.iso** ; **.udf**
+
+- Internet media type:	application/vnd.efi.iso
+
+Siyuan, Fu (24 January 2017). "application/vnd.efi.iso". IANA. Retrieved 18 July 2023.
+https://www.iana.org/assignments/media-types/application/vnd.efi.iso
+
+
+https://www.digipres.org/formats/extensions/#*.udf
+
+https://www.digipres.org/formats/extensions/#*.iso
+
+--
+
 Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
 
 Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
