@@ -10,8 +10,6 @@ Il est conçu un système interopérable et est de fait très bien supporté par
 
 UDF est un sous-ensemble de la norme [ISO/IEC&nbsp;13346](https://www.iso.org/fr/standard/26783.html) (International Organization for Standardization), elle-même étant la forme internationale de la norme [ECMA-167](https://ecma-international.org/publications-and-standards/standards/ecma-167/) (European Computer Manufacturers Association). UDF a été développé par l'OSTA ([Optical Storage Technology Association](https://en.wikipedia.org/wiki/Optical_Storage_Technology_Association)) dans le but de minimiser les coûts et la complexité d'implémenter ISO/IEC&nbsp;13346, et de faciliter l'échange de données. Depuis 2022, la propriété de la spécification UDF a été transférée de l'[OSTA](http://www.osta.org/specs/) à l'[ECMA](https://ecma-international.org/).
 
-Enfin, on résume en quelques phrases l'adaptation du format à la préservation à long terme (ex. [pour le format MP3](MP3)).
-
 ## Sociabilité
 UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
 
@@ -19,6 +17,7 @@ UDF est un système de fichiers supporté par de nombreux systèmes d'exploitati
 
 [Tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format) (Wikipédia)
 
+Concernant le support matériel, tous les lecteurs de DVD Vidéo savent utiliser UDF.
 (**Sources/Vérifier**)
 
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
@@ -26,14 +25,8 @@ Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communa
 
 UDF partage une partie de sa structure avec le système de fichiers ISO-9660 (volume descriptor). Dans sa version 1.5, il définit le format UDF Bridge qui permet d'incorporer un système de fichiers ISO-9660 qui partage ses données avec le système de fichiers UDF présent sur le même support. Concrètement cela permet d'utiliser le support à la fois en tant que système UDF et en tant que système ISO-9660 pour les systèmes qui ne le supportent pas.
 
-**Préciser les profils d'UDF? En particulier vis-à-vis des DVD Vidéo.**
+Presque tous les disques DVD-Vidéo utilisent le format **UDF Bridge**, qui est une combinaison des systèmes de fichiers DVD **MicroUDF** (un sous-ensemble d'UDF 1.02) et ISO 9660. Le format UDF Bridge offre une compatibilité descendante pour les systèmes d'exploitation qui ne prennent en charge que la norme ISO 9660. Tous les lecteurs DVD lisent le système de fichiers UDF d'un disque DVD-Vidéo et ignorent le système de fichiers ISO 9660. Les DVD-Vidéos doivent respecter la version 1.02 de la spécification (qui n'est pas remise en cause par UDF Bridge).
 
-Presque tous les disques DVD-Vidéo utilisent le format **UDF Bridge**, qui est une combinaison des systèmes de fichiers DVD **MicroUDF** (un sous-ensemble d'UDF 1.02) et ISO 9660. Le format UDF Bridge offre une compatibilité descendante pour les systèmes d'exploitation qui ne prennent en charge que la norme ISO 9660. La plupart des lecteurs DVD lisent le système de fichiers UDF d'un disque DVD-Vidéo et ignorent le système de fichiers ISO 9660.
-(source Wiki DVD-Video : https://en.wikipedia.org/wiki/DVD-Video)
-
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
 
 |  Révision |    Date   |   Fonctionnalités majeures    |
@@ -48,73 +41,41 @@ On précise ici
 | [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005 |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
 | [Secure UDF](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 | Permet de garantir que les informations sensibles sont dissimulées aux utilisateurs.    |
 
+Le format est stable (CPO-STA), n'ayant pas évolué depuis 2005.
 
-UDF Bridge, parfois appelé UDF/ISO, est un format de DVD-ROM utilisé pour rendre les supports DVD-ROM compatibles avec les ordinateurs Windows 95. Jusqu'à la sortie de Windows 98, le système de fichiers UDF 1.02 du DVD n'était pas pris en charge au niveau du système d'exploitation de Windows. UDF Bridge ajoute un système de fichiers ISO 9660 redondant, tel qu'il est utilisé pour les lecteurs de CD-ROM, ce qui permet à Windows 95 de lire les supports DVD-ROM.
-
-Les DVD-Video et DVD-Audio utilisent exclusivement UDF 2.0, sans système de fichiers ISO 9660 redondant.
-
-
-
-
-
-
-
-La norme UDF définit trois variantes de systèmes de fichiers, appelées « builds » :
-
-* **Plain** (Random Read/Write Access) : format original pris en charge dans toutes les révisions de l'UDF. Introduit dans la première version de la norme, ce format peut être utilisé sur tout type de disque permettant un accès aléatoire en lecture ou en écriture, comme les DVD+RW, les disques durs et les supports DVD-RAM.
-
-* Table d'allocation virtuelle (Virtual Allocation Table) ou **VAT** : utilisé spécifiquement pour l’écriture sur un support non réinscriptible. La VAT est une structure supplémentaire sur le disque qui permet l’écriture par paquets ; c’est-à-dire remapper des blocs physiques lorsque des fichiers ou d’autres données sur le disque sont modifiés ou supprimés. Pour les supports à écriture unique, le disque entier est virtualisé, ce qui rend la nature à écriture unique transparente pour l’utilisateur ; le disque peut être traité de la même manière que l’on traiterait un disque réinscriptible.
-
-* **Spared** (Limited Random Write Access) : utilisé spécifiquement pour écrire sur un support réinscriptible. Il ajoute une table de réserve supplémentaire pour gérer les défauts qui se produiront éventuellement sur les parties du disque qui ont été réécrites plusieurs fois. Ce tableau enregistre la trace des secteurs usés et les remappe sur ceux qui fonctionnent. La gestion des défauts d’UDF ne s’applique pas aux systèmes qui implémentent déjà une autre forme de gestion des défauts, comme Mount Rainier (MRW) pour les disques optiques ou un contrôleur de disque pour un disque dur.
-
-
-
-
--
-
-
-
-
-
-S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici.
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
-**Pour un format conteneur**, on détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis. On précise les formats ou « codecs » embarqués des différents flux de données.
 
-**Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
+En tant que système de fichiers, UDF ne restreint pas la nature du contenu. Pour un usage de type DVD-Vidéo, la spécification liste en revanche des répertoires et fichiers obligatoires (répertoire VIDEO_TS et fichier VIDEO_TS.IFO). Il reste possible d'y ajouter toute sorte de fichiers (CPO-ADD).
+
+La spécification UDF décrit le paramétrage du système de fichier et son organisation vis-à-vis des supports physiques, mais ne s'attarde pas sur le contenu lui-même, qui peut faire l'objet de sa propre spécification comme pour les DVD-Vidéo et Audio.
+
 ## Organisme de maintenance et documentation de référence
 
-**Citer en priorité ECMA TR/112 qui est l'actuelle. Aussi ECMA-167 et ISO 13346 auxquelles elle fait référence.**
+Depuis 2022, la spécification est devenue propriété de l'ECMA, qui en a republié les différentes versions en 2023 sous le nom de ECMA TR/112.
 
 * **ECMA** : [ECMA TR/112](https://ecma-international.org/publications-and-standards/technical-reports/ecma-tr-112/) - Universal Disk Format (UDF) specification - 1st edition, December 2023
 
 |  Partie |   Spécification    |
 | :-----------| :------------- |
-| ECMATR-112 [Part 1](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-1_1st_edition_december_2023.pdf) | General |
-| ECMATR-112 [Part 2](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-2_1st_edition_december_2023.pdf) | UDF specification revision 2.60 |
-| ECMATR-112 [Part 3](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-3_1st_edition_december_2023.pdf) | UDF specification revision 2.50 |
-| ECMATR-112 [Part 4](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-4_1st_edition_december_2023.pdf) | UDF specification revision 2.01 |
-| ECMATR-112 [Part 5](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-5_1st_edition_december_2023.pdf) | UDF specification revision 2.00 |
-| ECMATR-112 [Part 6](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-6_1st_edition_december_2023.pdf) | UDF specification revision 1.50 |
-| ECMATR-112 [Part 7](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-7_1st_edition_december_2023.pdf) | UDF specification revision 1.02 |
-| ECMATR-112 [Part 8](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-8_1st_edition_december_2023.pdf) | Secure UDF specification revision 1.00 |
+| ECMA TR/112 [Part 1](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-1_1st_edition_december_2023.pdf) | General |
+| ECMA TR/112 [Part 2](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-2_1st_edition_december_2023.pdf) | UDF specification revision 2.60 |
+| ECMA TR/112 [Part 3](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-3_1st_edition_december_2023.pdf) | UDF specification revision 2.50 |
+| ECMA TR/112 [Part 4](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-4_1st_edition_december_2023.pdf) | UDF specification revision 2.01 |
+| ECMA TR/112 [Part 5](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-5_1st_edition_december_2023.pdf) | UDF specification revision 2.00 |
+| ECMA TR/112 [Part 6](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-6_1st_edition_december_2023.pdf) | UDF specification revision 1.50 |
+| ECMA TR/112 [Part 7](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-7_1st_edition_december_2023.pdf) | UDF specification revision 1.02 |
+| ECMA TR/112 [Part 8](https://ecma-international.org/wp-content/uploads/ECMA_TR-112-8_1st_edition_december_2023.pdf) | Secure UDF specification revision 1.00 |
 
-**Reprendre l'historique, citer ECMA TR/112-1, page iii**
-
-En 1992, l'Ecma a normalisé l'ECMA-167, qui spécifie les volumes et les structures de fichiers pour l'échange de fichiers, en considérant que les futures normes de volumes et de structures de fichiers se conformeraient à ce cadre, plutôt que de créer un autre format incompatible.
+Voici une traduction de l'introduction d'ECMA TR/112 qui retrace l'historique d'UDF&nbsp;:
+> En 1992, l'Ecma a normalisé l'ECMA-167, qui spécifie les volumes et les structures de fichiers pour l'échange de fichiers, en considérant que les futures normes de volumes et de structures de fichiers se conformeraient à ce cadre, plutôt que de créer un autre format incompatible.
 L'Ecma a proposé l'ECMA-167 à l'ISO/IEC JTC 1 en vue d'une normalisation internationale selon la procédure accélérée.
 Au cours de cette normalisation internationale, l'ECMA-167 a fait l'objet d'une deuxième édition en 1994, et l'ISO/CEI 13346, équivalente à la deuxième édition, a été publiée en 1995.
-De 1992 à 2006, l'Optical Storage Technology Association (OSTA) a développé la spécification Universal Disk Format (UDF), qui est un sous-ensemble pratique de l'ECMA-167, afin de maximiser l'échange de données et de minimiser le coût et la complexité de la mise en œuvre de l'ECMA-167. En 1997, une troisième édition de l'ECMA-167 a été publiée en même temps que la révision de la spécification UDF.
+> De 1992 à 2006, l'Optical Storage Technology Association (OSTA) a développé la spécification Universal Disk Format (UDF), qui est un sous-ensemble pratique de l'ECMA-167, afin de maximiser l'échange de données et de minimiser le coût et la complexité de la mise en œuvre de l'ECMA-167. En 1997, une troisième édition de l'ECMA-167 a été publiée en même temps que la révision de la spécification UDF.
 En 2022, l'OSTA a transféré les droits d'auteur à l'Ecma pour que la spécification UDF soit utilisable en permanence avec l'ECMA-167.
 
 * [ECMA-167 - 3rd Edition](https://ecma-international.org/publications-and-standards/standards/ecma-167/) Volume and file structure for write-once and rewritable media using non-sequential recording for information interchange (Juin 1997)
 
-* [IEEE P1282](https://www.nextcomputers.org/NeXTfiles/Projects/CD-ROM/Rock_Ridge_Interchange_Protocol.pdf) version 1.12 Rock Ridge Interchange Protocol Draft Standard, version 1.12 (08 juillet 1994)
-
-* [Joliet Specification](http://www.buildorbuy.org/pdf/joliet.pdf) Joliet Specification, Extensions to the CD-ROM Recording Spec ISO 9660:1988 for Unicode, Version 1 (2 mai 1995)
-
-* **ISO** : [Introduction to ISO 9660](https://ia600709.us.archive.org/12/items/IntroductionToISO9660/Introduction%20to%20ISO%209660.pdf) Disc Manufacturing Inc. (1993)
-
-[ISO/IEC 9660:2023](https://www.iso.org/standard/81979.html) Information processing - Volume and file structure of CD-ROM for information interchange (2023)
+* [ISO/IEC&nbsp;13346](https://www.iso.org/fr/standard/26783.html) Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange (1995)
 
 |  Partie    |   Spécification    |
 | :------------- | :------------- |
@@ -124,24 +85,14 @@ En 2022, l'OSTA a transféré les droits d'auteur à l'Ecma pour que la spécifi
 | [ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure |
 | [ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure |
 
-* Microsoft: [Formats de disque](https://learn.microsoft.com/fr-fr/windows/win32/imapi/disc-formats) (13-06-2023) ISO 9660 ; Joliet ; Format UDF
-
-Universal Disk Format (https://en.wikipedia.org/wiki/Universal_Disk_Format)
-
-**Texte de référence ?**
-
-FADGI : [Preserving Write-Once DVDs Producing Disc Images, Extracting Content, and Addressing Flaws and Errors](https://www.digitizationguidelines.gov/audio-visual/documents/Preserve_DVDs_BloodReport_20140901.pdf) (04-2014)
-
-Project LOC : [Determining Suitable Digital Video Formats for Medium-term Storage](https://www.digitizationguidelines.gov/audio-visual/documents/IntrmMastVidFormatRecs_20111001.pdf) (2011 - page 21 et 22)
-
-
--
+---
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
 
 Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
 * Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
 
 Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
+
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
@@ -154,7 +105,8 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 | Wikidata   |     [Q853645](https://www.wikidata.org/wiki/Q853645)    |
 |   Bibliothèque du Congrès  |    [fdd000348](https://www.loc.gov/preservation/digital/formats/fdd/fdd000348.shtml)   |
 | PRONOM        |   [fmt/1738](https://www.nationalarchives.gov.uk/PRONOM/fmt/1738)     |
-| Just Solve the File Format Problem      |   [Universal_Disk_Format](http://fileformats.archiveteam.org/wiki/Universal_Disk_Format)<br> [ISO_image](http://fileformats.archiveteam.org/wiki/ISO_image)<br> [ISO_9660](http://fileformats.archiveteam.org/wiki/ISO_9660)     |
+| Just Solve the File Format Problem      |   [Universal_Disk_Format](http://fileformats.archiveteam.org/wiki/Universal_Disk_Format)<br> [ISO_image](http://fileformats.archiveteam.org/wiki/ISO_image)|
+
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
