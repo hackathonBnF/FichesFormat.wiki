@@ -1,11 +1,12 @@
 # Microsoft PST ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
-Microsoft PST, ou « Personal folders file », est un format propriétaire (**CPO-LIB**) mais documenté (**CPO-DOC**) permettant d'enregistrer des messageries électroniques, leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi contacts, entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
+Microsoft PST, ou « Personal folders file », est un format de messagerie électronique, enregistrant leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi contacts, entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
 
 L'usage principal du format est de disposer d'une sauvegarde locale, éventuellement accessible hors ligne, de messageries.
 
-Bien que le format soit propriétaire, Microsoft le diffuse sous une licence relativement permissive : [Open Specification Promise](https://docs.microsoft.com/en-us/openspecs/dev_center/ms-devcentlp/1c24c7c8-28b0-4ce1-a47d-95fe1ff504bc).
+Le format est documenté (**CPO-DOC**) mais propriétaire (**CPO-LIB**). Néanmoins, Microsoft le diffuse sous une licence relativement permissive : [Open Specification Promise](https://docs.microsoft.com/en-us/openspecs/dev_center/ms-devcentlp/1c24c7c8-28b0-4ce1-a47d-95fe1ff504bc). Sa faible transparence et sa dépendance à des outils propriétaires amènent la BnF à lui préférer [MBOX](MBOX) comme format de préservation, bien que ce dernier ait également des défauts.
+
 ## Sociabilité
 Le format est très largement adopté par les particuliers et les administrations (**CPO-SOC**) du fait du caractère longtemps hégémonique du client de messagerie Outlook Express et du logiciel de serveur de messagerie Microsoft Exchange Server, qui restent aujourd'hui encore parmi les logiciels de leur type les plus utilisés (**CPO-OUT**).
 ## Versions
@@ -49,7 +50,7 @@ Chaque item contenu dans un PST comprend également un en-tête comprenant de no
 ## Outils connus par la BnF
 [Emailchemy](http://www.weirdkid.com/products/emailchemy/) est un outil de conversion largement utilisé et reconnu par la communauté de la préservation numérique. Il convertit les fichiers PST vers des formats de messagerie ouverts. Propriétaire également, l'outil [Aid4Mail](https://www.aid4mail.com/) présente des fonctionnalités similaires. La conversion vers [MBOX](MBOX) est aussi assurée par la bibliothèque [libpst](https://www.five-ten-sg.com/libpst/).
 
-Des bibliothèques logicielles ont été développées pour manipuler des fichiers PST, notamment en [Java](https://github.com/rjohnsondev/java-libpst) et en C ([libpff](https://github.com/libyal/libpff)). En outre, Microsoft avait développé en 2010 deux outils utiles pour la visualisation ([PST View Tool]()) et la manipulation du format ([PST File Format SDK](https://github.com/enrondata/microsoft-pst-sdk), en C#). Leur maintenance semble être interrompue.
+Des bibliothèques logicielles ont été développées pour manipuler des fichiers PST, notamment en Java ([java-libpst](https://github.com/rjohnsondev/java-libpst)) et en C ([libpff](https://github.com/libyal/libpff)). En outre, Microsoft avait développé en 2010 deux outils utiles pour la visualisation ([PST View Tool]()) et la manipulation du format ([PST File Format SDK](https://github.com/enrondata/microsoft-pst-sdk), en C#). Leur maintenance semble être interrompue.
 
 Des initiatives lancées par la communauté de la préservation numérique prennent en charge le traitement de ce format :
 * [RATOM, pour _Review, Appraisal, Triage of Mails_](https://ratom.web.unc.edu/) combine des outils d'évaluation et de tri de messages électroniques PST et [MBOX](MBOX).
