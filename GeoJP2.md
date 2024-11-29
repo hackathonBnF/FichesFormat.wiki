@@ -17,7 +17,7 @@ Enfin le GeoJP2 est pris en charge par les systèmes d’information géographiq
 
 ## Relations à d’autres formats
 
-Le format est une spécialisation du format JEPG2000 s’appuyant sur le format GeoTIFF et le format World File d’ESRI. 
+Le format est une spécialisation du format JEPG2000 s’appuyant sur le format GeoTIFF 1.0 et le format World File d’ESRI. 
 
 ## Versions
 
