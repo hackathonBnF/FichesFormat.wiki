@@ -1,5 +1,5 @@
 ## Description
-GeoJP2 ou GeoTIFF in JPEG200 est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a été développé comme format fermé par Mapping Science en 2003 et racheté par LizardTech en 2004 qui en a publié une version ouverte. [LizardTech a fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée . Le format consiste à utiliser les tags du GeoTIFF pour procéder au géoréférencement. L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
+GeoJP2 ou GeoTIFF in JPEG200 est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a été développé comme format fermé par Mapping Science en 2003 et racheté par LizardTech en 2004 qui en a publié une version ouverte (CPO-DOC). [LizardTech a fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée . Le format consiste à utiliser les tags du GeoTIFF pour procéder au géoréférencement. Il bénéficie sur ce plan de l'expressivité du GeoTIFF qui peut représenter tous les systèmes de référence du répertoire EPSG (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
 
 GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https://www.ogc.org/fr/publications/standard/gmljp2/), le mécanisme de géoréférencement interne concurrent pour JPEG2000, standardisé par l’Open Geospatial Consortium . Par parallélisme, [GeoJP2 est parfois désigné sous l’appellation explicite de « GeoTIFF in JPEG2000 »](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/jpeg2000/jpeg2000.htm).
  
@@ -9,9 +9,9 @@ Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000
 
 ## Sociabilité
 
-Le format GeoJP2 est couramment proposé pour la diffusion des images de télédétection, notamment par l’IGN français, l’IGN espagnol ou le BKG allemand. JPEG2000, avec plusieurs méthodes de géoréférencement, est le format d’archivage de l’imagerie à l’IGN. GeoJP2 est en revanche peu utilisé pour les cartes statiques dans le cas desquelles l’avantage d’une compression avec perte est moindre que pour les images de télédétection.    
+Le format GeoJP2 est parfois proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN.   
 
-Le format dispose donc d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. (CPO-SOC)
+Le format dispose d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. Il bénéficie en Europe de l'absence de spécification de mise en oeuvre INSPIRE pour GMLJP2 2.0. (CPO-SOC)
 
 Enfin le GeoJP2 est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. [La bibliothèque GDAL permet de le lire](https://gdal.org/en/stable/drivers/raster/jp2openjpeg.html). (CPO-OUT)
 
@@ -46,6 +46,8 @@ GeoJP2 ne dispose plus d’un site officiel depuis que LizardTech a été intég
 
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+
+Le format est simple à mettre œuvre en utilisant la structure du GeoTIFF qui est le format d'images géoréférencé le plus répandu (CPO-SIM). Il bénéficie des capacités de compression de JPEG2000 et de sa robustesse (voir cette fiche) (CPO-COM) et (CPO-ROB).   
 
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées.
