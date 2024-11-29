@@ -56,7 +56,7 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 ## Outils connus par la BnF
 
 •	Caractérisation : GDAL avec la commande « gdalinfo » donne un rapport détaillé sur les métadonnées de géoréférencement.  
-•	Validation : 
+•	Validation : une conversion dans GDAL du fichier peut indiquer des erreurs dans sa formation. FME est une solution payante de validation des formats géographiques. 
 •	Édition : l'édition et la production de fichiers GeoJP2 est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GeoJP2.
 
 ## Usage ou présence dans les collections de la BnF
