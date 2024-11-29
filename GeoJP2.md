@@ -9,7 +9,7 @@ Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000
 
 ## Sociabilité
 
-Le format GeoJP2 est parfois proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN.   
+Le format GeoJP2 est parfois proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN. Il est un des deux formats de [diffusion des cartes statiques à l'IGN](https://geoservices.ign.fr/sites/default/files/2022-01/DL_raster_SCAN.pdf).   
 
 Le format dispose d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. Il bénéficie en Europe de l'absence de spécification de mise en oeuvre INSPIRE pour GMLJP2 2.0. (CPO-SOC)
 
