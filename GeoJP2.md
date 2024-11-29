@@ -1,3 +1,5 @@
+# GeoTIFF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+
 ## Description
 GeoJP2 ou GeoTIFF in JPEG200 est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a été développé comme format fermé par Mapping Science en 2003 et racheté par LizardTech en 2004 qui en a publié une version ouverte (CPO-DOC). [LizardTech a fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée . Le format consiste à utiliser les tags du GeoTIFF pour procéder au géoréférencement. Il bénéficie sur ce plan de l'expressivité du GeoTIFF qui peut représenter tous les systèmes de référence du répertoire EPSG (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
 
