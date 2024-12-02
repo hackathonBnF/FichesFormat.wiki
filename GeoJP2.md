@@ -1,13 +1,13 @@
 # GeoJP2 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-GeoJP2 ou GeoTIFF in JPEG2000 est un format cartographique ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a d'abord été développé comme format fermé par Mapping Science en 2003. Mapping Science a été racheté par LizardTech qui a publié une version ouverte du format en 2004 (CPO-DOC). [LizardTech a ensuite fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée . Le format consiste à utiliser les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
+GeoJP2 ou GeoTIFF in JPEG2000 est un format cartographique ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a d'abord été développé comme format fermé par Mapping Science en 2003. Mapping Science a été racheté par LizardTech qui a publié une version ouverte du format en 2004 (CPO-DOC). [LizardTech a ensuite fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée (CPO-LIB). Le format consiste à utiliser les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
 
 GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https://www.ogc.org/fr/publications/standard/gmljp2/), le mécanisme de géoréférencement interne concurrent pour JPEG2000, standardisé par l’Open Geospatial Consortium . Par parallélisme, [GeoJP2 est parfois désigné sous l’appellation explicite de « GeoTIFF in JPEG2000 »](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/jpeg2000/jpeg2000.htm).
  
 Par ailleurs, les rédacteurs de la spécification de 2004 par LizardTech déconseillent l’usage de du terme GeoJP2, qui est une marque déposée, pour faciliter la diffusion du format. La longue alternative proposée en titre de la spécification, « The "GeoTIFF Box" Specification for JPEG 2000 Metadata », est du même type que la solution « GeoTIFF in JPEG2000 » dont l’usage se trouve par là conforté.  
 
-Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000. Cependant, le seul nom officiel du format est GeoJP2 et l’usage de GeoJPEG2000 présente le risque d’évoquer tout fichier JPEG2000 géoréférencé, quelle que soit la méthode [(par exemple un world file)](https://docs.google.com/spreadsheets/d/1XjEjFBCGF3N1spNZc1y0DG8_Uyw18uG2j8V2bsQdYjk/edit?gid=1902803010#gid=1902803010).  
+Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, [GeoJPEG2000](http://giswiki.org/wiki/GeoJPEG2000). Cependant, le seul nom officiel du format est GeoJP2 et l’usage de GeoJPEG2000 présente le risque d’évoquer tout fichier JPEG2000 géoréférencé, quelle que soit la méthode [(par exemple un World file dans le sondage OPF sur les formats de préservation)](https://docs.google.com/spreadsheets/d/1XjEjFBCGF3N1spNZc1y0DG8_Uyw18uG2j8V2bsQdYjk/edit?gid=1902803010#gid=1902803010).  
 
 ## Sociabilité
 
@@ -41,7 +41,7 @@ GeoJP2 ne dispose plus d’un site officiel depuis que LizardTech a été intég
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [-](https://www.wikidata.org/wiki/Q)    |
+| Wikidata   |     [Q28757848](https://www.wikidata.org/wiki/Q28757848)    |
 |   Bibliothèque du Congrès  |    [-](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
 | PRONOM        |   [-](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
 | Just Solve the File Format Problem      |   [GeoJP2](http://fileformats.archiveteam.org/wiki/GeoJP2)     |
