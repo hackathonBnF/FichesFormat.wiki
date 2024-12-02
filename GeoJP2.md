@@ -7,13 +7,13 @@ GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https
  
 Par ailleurs, les rédacteurs de la spécification de 2004 par LizardTech déconseillent l’usage de du terme GeoJP2, qui est une marque déposée, pour faciliter la diffusion du format. La longue alternative proposée en titre de la spécification, « The "GeoTIFF Box" Specification for JPEG 2000 Metadata », est du même type que la solution « GeoTIFF in JPEG2000 » dont l’usage se trouve par là conforté.  
 
-Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000. Cependant, le seul nom officiel du format est GeoJP2 et l’usage de GeoJPEG2000 présente le risque d’évoquer tout fichier JPEG2000 géoréférencé, quelle que soit la méthode.  
+Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, GeoJPEG2000. Cependant, le seul nom officiel du format est GeoJP2 et l’usage de GeoJPEG2000 présente le risque d’évoquer tout fichier JPEG2000 géoréférencé, quelle que soit la méthode [(par exemple un world file)](https://docs.google.com/spreadsheets/d/1XjEjFBCGF3N1spNZc1y0DG8_Uyw18uG2j8V2bsQdYjk/edit?gid=1902803010#gid=1902803010).  
 
 ## Sociabilité
 
 Le format GeoJP2 est parfois proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN. Il est un des deux formats de [diffusion des cartes statiques à l'IGN](https://geoservices.ign.fr/sites/default/files/2022-01/DL_raster_SCAN.pdf).   
 
-Le format dispose d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. Il bénéficie en Europe de l'absence de spécification de mise en oeuvre INSPIRE pour GMLJP2 2.0. (CPO-SOC)
+Le format dispose d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. Il bénéficie en Europe de l'absence de spécification de mise en œuvre INSPIRE pour GMLJP2 2.0. (CPO-SOC)
 
 Enfin le GeoJP2 est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. [La bibliothèque GDAL permet de le lire](https://gdal.org/en/stable/drivers/raster/jp2openjpeg.html). (CPO-OUT)
 
