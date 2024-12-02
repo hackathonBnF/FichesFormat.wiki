@@ -1,7 +1,9 @@
 # GeoJP2 ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-GeoJP2 ou GeoTIFF in JPEG2000 est un format cartographique ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a d'abord été développé comme format fermé par Mapping Science en 2003. Mapping Science a été racheté par LizardTech qui a publié une version ouverte du format en 2004 (CPO-DOC). [LizardTech a ensuite fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée (CPO-LIB). Le format consiste à utiliser les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
+GeoJP2 ou GeoTIFF in JPEG2000 est un format cartographique ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a d'abord été développé comme format fermé par Mapping Science en 2003. Mapping Science a été racheté par LizardTech qui a publié une version ouverte du format en 2004 (CPO-DOC). [LizardTech a ensuite fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée (CPO-LIB). 
+
+Le format consiste à utiliser les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
 
 GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https://www.ogc.org/fr/publications/standard/gmljp2/), le mécanisme de géoréférencement interne concurrent pour JPEG2000, standardisé par l’Open Geospatial Consortium . Par parallélisme, [GeoJP2 est parfois désigné sous l’appellation explicite de « GeoTIFF in JPEG2000 »](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/jpeg2000/jpeg2000.htm).
  
@@ -20,6 +22,8 @@ Enfin le GeoJP2 est pris en charge par les systèmes d’information géographiq
 ## Relations à d’autres formats
 
 Le format est une spécialisation du format JEPG2000 s’appuyant sur le format GeoTIFF 1.0 et le format World File d’ESRI. 
+
+Pour le géoréférencement interne du JPEG2000, le format a pour concurrent GMLJP2, qui utilise le GML et non la GeoTIFF à cette fin.   
 
 ## Versions
 
