@@ -1,4 +1,4 @@
-ASCII Grid* ![Statut](https://img.shields.io/badge/-en_cours-yellow) 
+ASCII Grid![Statut](https://img.shields.io/badge/-en_cours-yellow) 
 
 ## Description
 ASCII Grid ou Esri ArcInfo ASCII Grid est la variante ASCII du format matriciel Esri grid développé en 1991 pour [la version 6.0 du Système d'information géographique ArcInfo d'Esri](https://en.wikipedia.org/wiki/ArcInfo#GRID). Les spécifications sont stables et ouvertes par Esri (CPO-LIB) (CPO-DOC) (CPO-STAB). 
