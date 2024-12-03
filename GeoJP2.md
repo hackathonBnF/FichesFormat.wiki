@@ -39,7 +39,7 @@ Un World File Esri peut théoriquement être placé dans une autre boîte mais s
 
 GeoJP2 ne dispose plus de site officiel depuis que LizardTech a été intégré dans Extensis, société qui ne propose aucune ressource sur le format. [La spécification 0.0 qui sert de référence aux producteurs est archivée sur Internet Archive](https://web.archive.org/web/20130112181319/http:/www.lizardtech.com/download/geo/geotiff_box.txt) 
 
-[Les spécifications ne sont plus maintenues par un organisme actif]( https://github.com/opengeospatial/geotiff/issues/97) mais celles du GeoTIFF relèvent d’un standard de l’OGC et le JPEG2000 de l'ISO. [Le World file d’Esri est lui un format très simple et ouvert.](https://fr.wikipedia.org/wiki/World_file)  Par ailleurs, des producteurs de référence documentent leur usage du format, [comme l’IGN français](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf )(CPO-STA) (CPO-DOC)
+[Les spécifications ne sont plus maintenues par un organisme actif]( https://github.com/opengeospatial/geotiff/issues/97) mais celles du GeoTIFF relèvent d’un standard de l’OGC et celles du JPEG2000 de l'ISO. [Le World file d’Esri est lui un format très simple et ouvert.](https://fr.wikipedia.org/wiki/World_file)  Par ailleurs, des producteurs de référence documentent leur usage du format, [comme l’IGN français](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf )(CPO-STA) (CPO-DOC)
 
 ## Identifiants
 
