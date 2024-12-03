@@ -3,7 +3,7 @@
 ## Description
 GeoJP2 ou GeoTIFF in JPEG2000 est un format cartographique ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier JPEG2000.  Il a d'abord été développé comme format fermé par Mapping Science en 2003. Mapping Science a été racheté par LizardTech qui a publié une version ouverte du format en 2004 (CPO-DOC). [LizardTech a ensuite fusionné avec Extensis en 2018](https://www.linkedin.com/company/lizardtech) . GeoJP2 en est la propriété et une marque déposée (CPO-LIB). 
 
-Le format consiste à utiliser les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
+Le format utilise les tags du GeoTIFF pour établir un géoréférencement interne à l'image JP2. Il hérite de l'efficacité du GeoTIFF pour le géoréférencment simple (tous les systèmes de référence du répertoire EPSG) mais n'est comme lui pas adapté pour représenter des relations spatiales complexes comme les cubes 3D, les mosaïques d'images ou les séries temporelles (CPO-EXP). L’intégration additionnelle, d’un World File d’Esri est optionnelle. 
 
 GeoJP2 ne doit pas être confondu avec [GMLJP2 (ou « GML in JPEG2000 »)](https://www.ogc.org/fr/publications/standard/gmljp2/), le mécanisme de géoréférencement interne concurrent pour JPEG2000, standardisé par l’Open Geospatial Consortium . Par parallélisme, [GeoJP2 est parfois désigné sous l’appellation explicite de « GeoTIFF in JPEG2000 »](https://docs.safe.com/fme/html/FME-Form-Documentation/FME-ReadersWriters/jpeg2000/jpeg2000.htm).
  
@@ -13,7 +13,7 @@ Enfin, GeoJP2 est aussi parfois nommé, par développement du sigle, [GeoJPEG200
 
 ## Sociabilité
 
-Le format GeoJP2 est parfois proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN. Il est un des deux formats de [diffusion des cartes statiques à l'IGN](https://geoservices.ign.fr/sites/default/files/2022-01/DL_raster_SCAN.pdf).   
+Le format GeoJP2 est proposé pour la diffusion des images de télédétection, notamment par l’IGN français et le BKG allemand. GeoJP2 est le format d’archivage de l’imagerie à l’IGN. Il est un des deux formats de [diffusion des cartes statiques à l'IGN](https://geoservices.ign.fr/sites/default/files/2022-01/DL_raster_SCAN.pdf).   
 
 Le format dispose d’une communauté d’utilisateurs de référence dans le domaine cartographique, quand bien même il n’existe pas d’organisme actif de maintenance. Il bénéficie en Europe de l'absence de spécification de mise en œuvre INSPIRE pour GMLJP2 2.0. (CPO-SOC)
 
@@ -37,9 +37,9 @@ Un World File Esri peut théoriquement être placé dans une autre boîte mais s
 
 ## Organisme de maintenance et documentation de référence
 
-GeoJP2 ne dispose plus d’un site officiel depuis que LizardTech a été intégré dans Extensis, société qui ne propose aucune ressource sur le format. [La spécification 0.0 qui sert de référence aux producteurs est archivée sur Internet Archive](https://web.archive.org/web/20130112181319/http:/www.lizardtech.com/download/geo/geotiff_box.txt) 
+GeoJP2 ne dispose plus de site officiel depuis que LizardTech a été intégré dans Extensis, société qui ne propose aucune ressource sur le format. [La spécification 0.0 qui sert de référence aux producteurs est archivée sur Internet Archive](https://web.archive.org/web/20130112181319/http:/www.lizardtech.com/download/geo/geotiff_box.txt) 
 
-[Les spécifications ne sont plus maintenues par un organisme actif]( https://github.com/opengeospatial/geotiff/issues/97) mais celles du GeoTIFF, sur lesquelles repose la mise en forme de l’information géographique dans le format, relèvent d’un standard de l’OGC . [Le World file d’Esri est lui un format très simple et ouvert .](https://fr.wikipedia.org/wiki/World_file)  Par ailleurs, des producteurs de référence documentent leur usage du format, [comme l’IGN français](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf )(CPO-STA)
+[Les spécifications ne sont plus maintenues par un organisme actif]( https://github.com/opengeospatial/geotiff/issues/97) mais celles du GeoTIFF relèvent d’un standard de l’OGC et le JPEG2000 de l'ISO. [Le World file d’Esri est lui un format très simple et ouvert.](https://fr.wikipedia.org/wiki/World_file)  Par ailleurs, des producteurs de référence documentent leur usage du format, [comme l’IGN français](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf )(CPO-STA) (CPO-DOC)
 
 ## Identifiants
 
@@ -53,10 +53,11 @@ GeoJP2 ne dispose plus d’un site officiel depuis que LizardTech a été intég
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 
-Le format est simple à mettre œuvre en utilisant la structure du GeoTIFF qui est le format d'images géoréférencé le plus répandu (CPO-SIM). Il bénéficie des capacités de compression de JPEG2000 et de sa robustesse (voir cette fiche) (CPO-COM) et (CPO-ROB).   
+Le format est simple à mettre œuvre en utilisant la structure du GeoTIFF qui est un des formats d'images géoréférencé le plus répandu (CPO-SIM). Il bénéficie des capacités de compression de JPEG2000 et de sa robustesse (voir cette fiche) (CPO-COM) et (CPO-ROB).   
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées.
+Les métadonnées géographiques fournies par le GeoTIFF sont très expressives pour un géoréférencement simple. Cependant le format n'est pas adapté pour décrire des relations spatiales plus complexes (mosaïques, 3D au delà de l'altitude). 
+
 ## Outils connus par la BnF
 
 •	Caractérisation : GDAL avec la commande « gdalinfo » donne un rapport détaillé sur les métadonnées de géoréférencement.  
