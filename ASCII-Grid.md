@@ -3,12 +3,12 @@ ASCII Grid* ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
 ASCII Grid ou Esri ArcInfo ASCII Grid est la variante ASCII du format matriciel Esri grid développé en 1991 pour [la version 6.0 du Système d'information géographique ArcInfo d'Esri](https://en.wikipedia.org/wiki/ArcInfo#GRID). Les spécifications sont stables et ouvertes par Esri (CPO-LIB) (CPO-DOC) (CPO-STAB). 
 
-Le format vise le transfert de données grâce à l'encodage ASCII. Simple et stable, il décrit une matrice sous forme textuelle. ASCII Grid nécessite néanmoins l'usage de fichiers externes complémentaires pour compenser les limites des métadonnées internes. Il permet de constituer des bases de données géographiques matricielles mais ne peut décrire qu'une seule couche de données (bande) interdisant des valeurs sémantiques multiples pour les cellules. (CPO-EXP)
+Le format vise le transfert de données grâce à l'encodage ASCII. Simple et stable, il décrit une matrice sous forme textuelle. ASCII Grid nécessite néanmoins l'usage de fichiers externes complémentaires pour compenser les limites des métadonnées internes. Il permet de constituer des bases de données géographiques matricielles mais ne peut décrire qu'une seule couche de données (bande), interdisant des valeurs sémantiques multiples pour les cellules. (CPO-EXP)
 
 Pour la préservation ses handicaps sont la compacité et la robustesse. Ses avantages sont la simplicité, la stabilité et la transparence.     
 
 ## Sociabilité
-Le format ASCII Grid est utilisé pour la diffusion des modèles numériques de terrain, par exemple ceux  de l'IGN française, du Service Hydrographique et Océanographique de la Marine (bathymétrie), d'Ordnance Survey ou, par le passé, de l'USGS (Etats-Unis). Il est néanmoins de plus en plus éclipsé par l'usage d'autres formats, notamment le GeoTIFF. 
+Le format ASCII Grid est utilisé pour la diffusion des modèles numériques de terrain, par exemple ceux  de l'IGN française, du Service Hydrographique et Océanographique de la Marine (bathymétrie), d'Ordnance Survey (Royaume-Uni) ou, par le passé, de l'USGS (Etats-Unis). Il est néanmoins de plus en plus éclipsé par l'usage d'autres formats, notamment le GeoTIFF. 
 
 En préservation numérique, le format n'est pas cité dans la recension de l'OPF ni dans les formats recommandés par la LoC [(qui le documente)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000421.shtml). Le format d'archivage de l'IGN française pour son MNT est le BIL (Band Interleaved by Line) 32 bits flottant, ASCII Grid étant beaucoup plus volumineux. (CPO-SOC)  
 
