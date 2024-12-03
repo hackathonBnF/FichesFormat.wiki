@@ -75,13 +75,13 @@ Type MIME: image/tiff
 ## Caractéristiques techniques
 Le GeoTIFF permet la compression sans perte notamment par l’algorithme Lempel-Ziv-Welch (LZW) qui est souvent utilisé par les agences nationales de cartographie. Avec compression il atteint des volumes proches du JPEG2000 standard qui peut lui même être encore optimisé, [voir pages 5-9 du document de l'IGN sur le JPEG2000](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf).(CPO-COMP)
 
-Le GeoTIFF est simple. Il s'appuie sur la structure de TIFF et le géoréférencement s'appuie sur des tags peu nombreux.(CPO-SIMP)
+Le GeoTIFF est simple. Il s'appuie sur la structure de TIFF et le géoréférencement s'appuie sur des tags peu nombreux. Cependant l'usage d'une compression peut affecter cette simplicité (CPO-SIMP)
 
 Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs locales. Les données sont préservées par les compressions sans perte.(CPO-ROB)
 
 Le format GeoTIFF n'intègre pas de mécanismes de protection.(CPO-PRO). 
 
-Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure simple. (CPO-TRA). 
+Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. (CPO-TRA). 
 
 La bibliothèque logicielle GDAL citée plus bas publie [un corpus d'exemples de fichiers GeoTIFF](https://download.osgeo.org/geotiff/samples/).
 
