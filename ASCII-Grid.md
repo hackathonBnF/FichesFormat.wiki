@@ -3,7 +3,9 @@ ASCII Grid* ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 ## Description
 ASCII Grid ou Esri ArcInfo ASCII Grid est la variante ASCII du format matriciel Esri grid développé en 1991 pour [la version 6.0 du Système d'information géographique ArcInfo d'Esri](https://en.wikipedia.org/wiki/ArcInfo#GRID). Les spécifications sont stables et ouvertes par Esri (CPO-LIB) (CPO-DOC) (CPO-STAB). 
 
-Le format vise le transfert de données grâce à l'encodage ASCII. Très simple et stable, il décrit une matrice sous forme textuelle. ASCII Grid nécessite néanmoins l'usage de fichiers externes complémentaires pour compenser les limites des métadonnées internes (notamment pour stocker le systèmes de référence). Il permet de constituer des bases de données géographiques matricielles, associant des valeurs sémantiques aux cellules. (CPO-EXP)   
+Le format vise le transfert de données grâce à l'encodage ASCII. Simple et stable, il décrit une matrice sous forme textuelle. ASCII Grid nécessite néanmoins l'usage de fichiers externes complémentaires pour compenser les limites des métadonnées internes. Il permet de constituer des bases de données géographiques matricielles mais ne peut décrire qu'une seule couche de données (bande) interdisant des valeurs sémantiques multiples pour les cellules. (CPO-EXP)
+
+Pour la préservation ses handicaps sont la compacité et la robustesse. Ses avantages sont la simplicité, la stabilité et la transparence.     
 
 ## Sociabilité
 Le format ASCII Grid est utilisé pour la diffusion des modèles numériques de terrain, par exemple ceux  de l'IGN française, du Service Hydrographique et Océanographique de la Marine (bathymétrie), d'Ordnance Survey ou, par le passé, de l'USGS (Etats-Unis). Il est néanmoins de plus en plus éclipsé par l'usage d'autres formats, notamment le GeoTIFF. 
@@ -69,8 +71,6 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 | PRONOM        |   [fmt/](-)     |
 | Just Solve the File Format Problem      |   [XXX](-)     |
 ## Caractéristiques techniques
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
-
 ASCII Grid n'est pas un format compact, l'encodage textuel le rend plus volumineux que ses concurrents binaires comme GeoTIFF ou NetCDF. De plus il n'existe pas de mécanisme de compression intégré (CPO-COM).
 
 ASCII Grid est un format simple dans sa structure et sans compression (CPO-SIM). Il est lisible par les humains dans un éditeur de texte (CPO-TRA). 
@@ -84,15 +84,16 @@ La structure des métadonnées internes est décrite dans la section contenu.
 
 Les métadonnées internes renseignent sur la structuration de la matrice décrite dans un espace géométrique. Elle ne peuvent pas décrire de système de référence ou d'unités associées. 
 
-Ces métadonnées sont en général apportées par un fichier textuel .prj qui utilise le format WKT (Well-Known Text) pour décrire le système de référence (comme le .prj d'un Shapefile). A défaut, le système de référence doit être indiqué manuellement au SIG à partir d'autres métadonnées. 
+Ces métadonnées peuvent être apportées au SIG par un fichier textuel .prj qui utilise le format WKT (Well-Known Text) pour décrire le système de référence (comme le .prj d'un Shapefile) uo un World file. A défaut, le système de référence doit être indiqué manuellement au SIG à partir d'autres métadonnées. 
 
 
 ## Outils connus par la BnF
-On cite dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
 
-On précise si l'une des versions de l'outil est préférable à une autre.
+• Caractérisation : GDAL avec la commande « gdalinfo » sort l'en-tête, qui est également accessible avec un simple éditeur de texte. 
+
+• Validation : 
+
+• Édition : l'édition et la production de fichiers ASCII Grid est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont ASCII Grid.
+
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+La BnF reçoit par dépôt légal le modèle numérique de terrain de l'IGN au format ASCII Grid (éditions à partir de 2018). 
