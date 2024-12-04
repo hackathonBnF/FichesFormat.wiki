@@ -1,60 +1,68 @@
 # Shapefile (SHP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le Shapefile, Esri Shapefile ou SHP (d'après l'extension d'un de ses fichiers) est un format cartographique vectoriel développé par Esri en 1988. Esri en publie une spécification stable, ouverte et libre d'utilisation.(CPO-DOC) (CPO-LIB) (CPO-STAB). 
+Le Shapefile, Esri Shapefile ou SHP (d'après l'extension d'un de ses fichiers) est un format cartographique vectoriel et binaire développé par Esri pour son Système d'information géographique [ArcView GIS](https://en.wikipedia.org/wiki/ArcView_3.x) version 2.x [en 1994](https://gisuser.com/2007/06/esri-arcinfo-arcgis-arcview-25-years-in-the-making-a-time-line/). Esri en publie une spécification stable, ouverte et libre d'utilisation.(CPO-DOC) (CPO-LIB) (CPO-STAB). 
 
-Le format est largement adopté à tous les stades du cycle de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets, certaines géométries complexes et connaît des limitations de volume (4 Go), pour les noms (10 caractères) et nombre d'attributs (25) ainsi que de taille des textes (250 caractères). Il ne permet pas d'embarquer certaines métadonnées (extension spatiale ou généalogie du jeu de données). (CPO-EXP)  
+Le format est largement adopté à tous les stades du cycle de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets, certaines géométries complexes et connaît des limitations de volume (4 Go), pour les noms (10 caractères) et nombre d'attributs (25) ainsi que de taille des textes (250 caractères). (CPO-EXP)  
 
 Pour la préservation ses handicaps sont l'expressivité . Ses avantages sont la simplicité, la stabilité et la transparence.     
 
 ## Sociabilité
-Le Shapefile, malgré l'apparition régulière de concurrents, demeure massivement utilisé à travers le monde pour constituer des bases de données géographiques de toutes thématiques. Les agences nationales de cartographie, même si elles proposent souvent des formats alternatifs, continuent à diffuser leurs produits en Shapefile, par exemple les bases topographiques de l'IGN française, du BKG allemand ou de l'OFTS suisse. Il est également utilisé pour constituer des métadonnées géographiques d'autres documents (images, bases matricielles). 
+Le Shapefile, malgré l'apparition régulière de concurrents, demeure massivement utilisé à travers le monde pour constituer des bases de données géographiques de toutes thématiques. Les agences nationales de cartographie, même si elles proposent souvent des formats alternatifs, continuent à diffuser leurs produits en Shapefile, par exemple les bases topographiques de l'IGN française, du BKG allemand ou de l'OFTS suisse. Le format est également utilisé pour constituer des métadonnées géographiques d'autres types de documents (images, bases matricielles). 
 
-En préservation numérique, le SHP est largement cité dans la recension de l'OPF des formats recommandés par les institutions participantes. [à revoir quand le site ne sera plus down] Il est l'un des quatre formats cartographique vectoriels préféré par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN française qui dispose de son propre format. (CPO-SOC)  
+En préservation numérique, le SHP est largement cité dans la recension de l'OPF des formats recommandés par les institutions participantes. [à revoir quand le site ne sera plus down] Il est l'un des quatre formats cartographiques vectoriels préféré par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN française qui dispose de son propre format. (CPO-SOC)  
 
 Le format est pris en charge par les principaux Systèmes d'information géographique, notamment QGIS et ARCGIS. Il est lu par [la bibliothèque GDAL](https://gdal.org/en/latest/drivers/vector/shapefile.html) (CPO-OUT)
 
 ## Relations à d’autres formats
-Le format Shapefile consiste en l'association de plusieurs fichiers dont un fichier .shp qui n'est pas autonome. Cette fiche décrit cet ensemble et non le seul composant .shp (géométries des objets). 
+Le format Shapefile consiste en l'association de plusieurs fichiers dont un fichier "principal" .shp qui n'est pas autonome. Cette fiche décrit cet ensemble et non le seul composant .shp (géométries des objets). 
+
+Le fichier .dbf est fondé sur le format [dBASE](https://www.loc.gov/preservation/digital/formats/fdd/fdd000325.shtml) créé dans les années 1980.  
 
 ## Versions
-Esri publie [une spécification](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf) datée de 1998. 
-
-https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf
+Esri publie [une spécification](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf) datée de 1998. Il n'est pas fait mention d'une version précédente mais la création de nouveaux composants optionnels (extensions) a été progressive). Le SHP n'est pas un standard OGC. 
 
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
-**L'en-tête** décrit les caractéristiques de base de la grille  :
+Dans un Shapefile tous les fichiers possèdent le même nom et une extension différente. 
 
-Paramètre | Description | Conditions requises
--- | -- | --
-NCOLS | Nombre de colonnes de cellules | Nombre entier supérieur à 0.
-NROWS | Nombre de lignes de cellules | Nombre entier supérieur à 0.
-XLLCENTER ou XLLCORNER | Coordonnées X de l'origine (centre ou coin inférieur gauche de la cellule) | Correspond au type de coordonnée y.
-YLLCENTER ou YLLCORNER | Coordonnées Y de l'origine (centre ou coin inférieur gauche de la cellule) | Correspond au type de coordonnée x.
-CELLSIZE | Taille de cellule | Supérieur à 0.
-NODATA_VALUE | Valeurs en entrée destinées à être des valeurs NoData dans le raster en sortie | Facultatif. La valeur par défaut est -9999.
+Trois fichiers sont obligatoires pour constituer un Shapefile : 
 
-**Les données** de la grille suivent l'ordre des informations données dans l'en-tête.
+- Le fichier "principal" ("main file") .shp qui contient les géométries des objets. 
 
-Exemple : 
+- Le fichier dBASE .dbf, une table qui stocke les informations attributaires dans le même ordre que les géométries, ordre qui assure la correspondance entre attributs et géométries (la sémantique des objets). 
 
-ncols 480
+- Le fichier d'index des géométries .shx qui contient les positions exactes de chaque géométrie dans le .shp et permet d'y accéder rapidement. 
 
-nrows 450
+D'autres fichiers sont facultatifs : 
 
-xllcorner 378923
+Métadonnées : 
 
-yllcorner 4072345
+- .prj : stocke le système de coordonnées de référence dans le format [Well-known text (WKT)](https://en.wikipedia.org/wiki/Well-known_text_representation_of_coordinate_reference_systems)
 
-cellsize 30
+- shp.xml : métadonnées XML sur le Shapefile (nom, thématique du SHP, projection, structure des données, source des données...). 
 
-nodata_value -32768
+- .cpg : encodage des caractères  
 
-43 2 45 7 3 56 2 5 23 65 34 6 32 54 57 34 2 2 54 6 
+Index spatiaux : 
 
-35 45 65 34 2 6 78 4 2 6 89 3 2 7 45 23 5 8 4 1 62 ...
+- .sbn et .sbx : les parties 1 et 2 d'un index spatial qui permet, par exemple, de trouver rapidement des objets dans une zone donnée. 
 
-Interprétation : la grille contient 480 colonnes, 450 lignes, le coin inférieur gauche a pour coordonnées (378923, 4072345), les cellules mesurent 30 unités et la valeur -32768 dans une cellule représente une absence de valeur.  
+- .fbn et .fbx : index spatiaux en lecture seule. 
+
+- ixs et .mxs : index de géocodage et optimisation de recherches spatiales. 
+
+- .qix : un index spatial basé sur un quadtree pour diviser les géométries en fonction de leur position géographique. Généré notamment par GDAL. 
+
+Index attributaires 
+
+- .atx : un index attributaire pour optimiser les recherches dans le fichier .dbf 
+
+- .ain et .aih : index attributaires liés à un champ actif particulier dans le .dbf. 
+
+
+
+
+et LYR ??? personne en parle, pas dans le format ? => utilisé par arcgis mais polyvalent
 
 ## Organisme de maintenance et documentation de référence
 La spécification est publiée par Esri sur son site et [archivée](https://web.archive.org/web/20241001021119/https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf). Il n'y a pas d'évolution. Le Shapefile n'est pas un standard OGC. 
