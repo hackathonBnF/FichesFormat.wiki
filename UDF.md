@@ -85,40 +85,13 @@ En 2022, l'OSTA a transféré les droits d'auteur à l'Ecma pour que la spécifi
 | [ISO/IEC 13346-4:1999](https://www.iso.org/standard/29944.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 4: File structure |
 | [ISO/IEC 13346-5:1995](https://www.iso.org/standard/26787.html) | Volume and file structure of write-once and rewritable media using non-sequential recording for information interchange - Part 5: Record structure |
 
----
-Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
-
-Chaque ressource web doit avoir été collectée par Internet Archive ; la référence doit mentionner à la fois la ressource dans cet entrepôt et l'URL actuelle de la ressource. Ex. : 
-* Spécification du DSF : _DSF File Format Specification_, Sony, v. 1.01 [URL actuelle](https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf), [version archivée](https://web.archive.org/web/20220623042026/https://dsd-guide.com/sites/default/files/white-papers/DSFFileFormatSpec_E.pdf).
-
-Dans le cas où l'URL n'a pas été collectée par IA, se rendre sur [le site](https://web.archive.org/) et demander la collecte en entrant l'URL dans la fenêtre de texte en bas à droite, intitulée "Save page now".
-
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
-**recherches Luc**
+Les images disques UDF (hybride ou non) portent généralement l'extension `.iso` (comme les images au format ISO9660). On trouve aussi parfois mention de l'extension `.udf` pour distinguer les 2 formats.
 
-- Filename extension:	**.iso**
+Nous n'avons pas trouvé de type MIME spécifique aux images UDF, mais l'outil d'identification `file` renvoie `application/x-iso9660-image` dans le cas d'une image hybride.
 
-- Internet Media Type:	application/x-iso9660-image
-
-- Filename extensions:	**.iso** ; **.udf**
-
-- Internet media type:	application/vnd.efi.iso
-
-Siyuan, Fu (24 January 2017). "application/vnd.efi.iso". IANA. Retrieved 18 July 2023.
-https://www.iana.org/assignments/media-types/application/vnd.efi.iso
-
-
-https://www.digipres.org/formats/extensions/#*.udf
-
-https://www.digipres.org/formats/extensions/#*.iso
-
---
-
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
-
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+*Note&nbsp;:* On trouve une mention du type MIME `application/vnd.efi.iso` (https://www.iana.org/assignments/media-types/application/vnd.efi.iso) qui s'applique aux images ISO9660 préparées pour être supports de démarrage de systèmes [EFI](https://fr.wikipedia.org/wiki/UEFI). Nous ne savons pas si cela s'applique ou non aux images UDF hybrides.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
