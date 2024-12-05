@@ -101,7 +101,19 @@ Nous n'avons pas trouvé de type MIME spécifique aux images UDF, mais l'outil d
 | Just Solve the File Format Problem      |   [Universal_Disk_Format](http://fileformats.archiveteam.org/wiki/Universal_Disk_Format)<br> [ISO_image](http://fileformats.archiveteam.org/wiki/ISO_image)|
 
 ## Caractéristiques techniques
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+
+Le système de fichiers UDF n'apporte aucune sorte de compression (**compacité**, CPO-COM).
+
+Ce n'est pas non plus un format **simple** (CPO-SIM), de nombreuses spécifications étant nécessaires pour le décrire.
+
+Il n'apporte aucune **mesure de protection particulière** (CPO-PRO), cette problématique étant déléguée à la couche *support* pour les CD ou DVD (tel que le système [CSS](https://fr.wikipedia.org/wiki/Content_Scrambling_System) par exemple).
+
+Concernant les critères de **robustesse** (CPO-ROB) le format UDF impose le calcul d'un certain nombre de sommes de contrôle (CRC), mais nous ne savons pas si cela concerne l'intégralité des données ou non. Là encore, la couche *support* apporte de la robustesse en implémentant des algorithmes pour ajouter de la redondance (tel que le [code de Reed-Solomon](https://fr.wikipedia.org/wiki/Code_de_Reed-Solomon)).
+
+En tant que système de fichiers, le format n'est pas du tout **transparent** (CPO-TRA).
+
+Enfin on ne peut pas dire que le format est **indépendant ou autonome** (CPO-AUT) tant il est difficile de parler d'UDF sans également parler d'ISO9660. De plus il nécessite d'autres spécifications pour en préciser l'usage, notamment dans le contexte des DVD ou CD-ROM.
+
 ## Métadonnées internes
 Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
 ## Outils connus par la BnF
