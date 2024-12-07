@@ -120,7 +120,7 @@ Lorsque le format peut embarquer des métadonnées internes, qu'elles soient des
 
 Dans le cas de DVD-Vidéo déjà dématérialisés par la commande xcopy complétée par une suppression de la protection du DVD par le logiciel [AnyDVD](https://www.redfox.bz/fr/anydvdhd.html), la commande mkisofs, de la suite [cdrtools](https://archive.framalibre.org/article1453.html) est préférée pour réaliser l’opération.
 
-
+L'outil [isolyzer](https://github.com/KBNLresearch/isolyzer) est capable de vérifier l'intégrité d'images disques ISO ou UDF et d'extraire des métadonnées techniques de ces dernières.
 
 On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
