@@ -16,7 +16,7 @@ Il est important de noter que l'encodage "habituel" est donc l'ISO 6937/2-1983/A
 
 ## Sociabilité
 
-Le format EBU-STL est répandu dans le milieu du cinéma comme format d'échanges.
+Le format EBU-STL est couramment utilisé dans l'industrie broadcast. Il est également utilisé dans la production cinématographique, en particulier en raison de sa compatibilité avec les équipements de diffusion.
 
 ## Relations à d’autres formats
 
