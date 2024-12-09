@@ -115,21 +115,17 @@ En tant que système de fichiers, le format n'est pas du tout **transparent** (C
 Enfin on ne peut pas dire que le format est **indépendant ou autonome** (CPO-AUT) tant il est difficile de parler d'UDF sans également parler d'ISO9660. De plus il nécessite d'autres spécifications pour en préciser l'usage, notamment dans le contexte des DVD ou CD-ROM.
 
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signalera dans cette section le type d’information et le formalisme de ces métadonnées.
+
+En tant que système de fichiers, les seules métadonnées descriptives sont éventuellement un libellé pour le volume (le nom du DVD typiquement) ainsi que les chemins de fichiers (si on les considère comme métadonnées descriptives).
+
 ## Outils connus par la BnF
 
-Dans le cas de DVD-Vidéo déjà dématérialisés par la commande xcopy complétée par une suppression de la protection du DVD par le logiciel [AnyDVD](https://www.redfox.bz/fr/anydvdhd.html), la commande mkisofs, de la suite [cdrtools](https://archive.framalibre.org/article1453.html) est préférée pour réaliser l’opération.
+La commande mkisofs, de la suite [schilytools](https://codeberg.org/schilytools/schilytools) (anciennement connu sous le nom cdrtools) est préférée pour produire une image au format UDF par rapport à l'outil genisoimage car il dispose d'options spécifiques pour les DVD Vidéos.
 
 L'outil [isolyzer](https://github.com/KBNLresearch/isolyzer) est capable de vérifier l'intégrité d'images disques ISO ou UDF et d'extraire des métadonnées techniques de ces dernières.
 
-On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
+L'outil [7zip](https://www.7-zip.org/) peut-être utilisé pour naviguer dans les images UDF.
 
-On mentionnera  si l'une des versions de l'outil est préférable à une autre.
 ## Usage ou présence dans les collections de la BnF
 
 Le format ISO-UDF est utilisé par la BnF comme format de copie de conservation et de diffusion pour certains de documents multimédias sur supports ainsi que pour les DVD-Vidéo.
-
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
