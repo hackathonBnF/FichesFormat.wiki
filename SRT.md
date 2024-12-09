@@ -2,8 +2,11 @@
 
 ## Description
 Le format SRT (_SubRip Text_) est un format textuel qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo.
+
 Ce format est un standard de fait, associé à l'origine au logiciel SubRip qui permettait l'extraction des vidéos des DVD.
+
 Il est extrêmement simple, lisible et éditable par un humain et a connu plusieurs variantes pour ajouter de l'expressivité (en particulier, les balises de formattage et le positionnement spatial).
+
 Ce format est très répandu pour son usage et tous les outils de manipulation de sous-titres savent le lire.
 
 Son histoire, hors des circuits formels, explique l'absence de spécification formelle et une utilisation libertaire.
@@ -51,14 +54,14 @@ La page wikipedia de l'outil SubRip en [français](https://fr.wikipedia.org/wiki
 
 Extension : srt
 
-Type MIME : text/plain, text/x-subrip ou application/x-subrip (variantes non officielles)
+Type MIME : text/plain, application/x-subrip (variante non officielle)
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q9332294](https://www.wikidata.org/wiki/Q9332294) <br/>[Q105852434](https://www.wikidata.org/wiki/Q105852434) variante en UTF-16   |
-|   Bibliothèque du Congrès  |    [fdd000569](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml)   |
-| PRONOM        |   [fmt/1218](https://www.nationalarchives.gov.uk/PRONOM/fmt/1218)     |
-| Just Solve the File Format Problem      |   [SubRip_text_file_format](http://fileformats.archiveteam.org/wiki/SubRip_text_file_format)     |
+| Bibliothèque du Congrès  |    [fdd000569](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml)   |
+| PRONOM     |   [fmt/1218](https://www.nationalarchives.gov.uk/PRONOM/fmt/1218)     |
+| Just Solve the File Format Problem |   [SubRip_text_file_format](http://fileformats.archiveteam.org/wiki/SubRip_text_file_format)     |
 
 ## Caractéristiques techniques
 
