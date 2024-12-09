@@ -21,6 +21,9 @@ Fiches format
       * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
     * Étape de production
       * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-validée-success)
+  * Texte synchronisé à une ressource temporelle (audio ou vidéo)
+    * [SRT](SRT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [EBU-STL](EBU-STL) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
   * [MPEG-1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MPEG-2/4 Audio (AAC) (codec)](AAC) ![Statut](https://img.shields.io/badge/-validée-success)
