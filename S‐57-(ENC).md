@@ -13,23 +13,21 @@ Pour la préservation ses handicaps sont...... Ses avantages sont.......
 Le niveau d’adoption du format est mondial avec un champ d’exclusivité dans une activité économique majeure mais la communauté d’experts producteurs est restreinte (CPO-SOC). 
 
 Différentes communautés d’utilisateurs peuvent être distinguées : 
-- Les producteurs d’ENC, hydrographes : communauté d’experts du format limitée aux cartographes du cercle des pays éditeurs (le UKHO assure la cartographie pour plus de 70 pays et le SHOM pour 14 pays. ) 
-- Les professionnels de la navigation maritime : communauté large d’experts de l’utilisation des ENC à travers les ECDIS. 
+- Les producteurs d’ENC, hydrographes : communauté d’experts du format limitée aux cartographes du cercle des pays éditeurs (le UKHO assure la cartographie pour plus de 70 pays et le SHOM pour 14 pays).  
 - Les usagers de systèmes d’information géographiques : ils peuvent être amenés à récupérer l’information géographique de référence des ENC pour la réutiliser dans un format générique, ce qui implique une connaissance du format. 
+- Les professionnels de la navigation maritime : communauté large d’experts de l’utilisation des ENC comme document à travers les ECDIS mais non nécessairement du format S-57. 
 
 En préservation, le S-57 est le format préféré par les Archives nationales des États-Unis pour les cartes vectorielles de navigation dans leur [plan de préservation des cartes marines numériques](https://github.com/usnationalarchives/digital-preservation/blob/master/Digital_Preservation_Record_Categories/NARA_PreservationActionPlan_NavigationalCharts.md). Il est jugé acceptable par les [Bibliothèques et archives du Canada](https://library-archives.canada.ca/eng/services/government-canada/information-disposition/managing-government-records/guidelines-information-management/Pages/guidelines-file-formats-enduring-value.aspx#t).
 
-Le niveau de support logiciel et matériel (CPO-OUT) du format est bon même si les SIG génériques ne permettent pas tous sa prise en charge.    
-
 A bord des bateaux où les ENC sont obligatoires leur lecture doit se faire sur une console ECDIS (Electronic Chart Display and Information System) [conforme aux normes de l’Organisation maritime internationale (OMI)](https://iho.int/fr/normes-en-vigueur). [Elles permettent d’afficher de manière interactive les informations de l’ENC](https://en.wikipedia.org/wiki/Electronic_navigational_chart#ECDIS), celles relatives à la position, au cap et à la vitesse du navire et, éventuellement, d'autres capteurs de navigation (radar, sonar, NAVTEX pour la météo et AIS pour l’échange avec d’autres navires). La combinaison de l’ENC et de l’ECDIS particulier d’un navire forme le System Electronic Navigational Chart (SNEC). 
 
-Le S-57 peut être lu par des ECS, non conformes à la norme ECDIS, destinés à la plaisance [(chartplotter ou traceur)](https://fr.wikipedia.org/wiki/Chartplotter). Il existe également des logiciels libres permettant d’afficher les ENC conformément à la norme S-52 sur des ordinateurs de bureau ([SeeMyENC](https://www.sevencs.com/products/software-downloads/ ) et [OpenCPN](https://opencpn.org/OpenCPN/info/downloadopencpn.html)). Teledyne diffuse gratuitement [un visualiseur propriétaire S-57 et S-100](https://www.teledynecaris.com/en/products/easy-view/). En SIG, [une extension d’ArcMap affiche le S-57](https://www.esri.com/fr-fr/arcgis/products/s57-viewer?srsltid=AfmBOoq84U1aLl2AH_TvkrXyWb316yi9N1E8QbV3B_eHY4vMSBbA-8D2 ) mais il n’existe [pas d’équivalent pour QGIS](https://www.sigterritoires.fr/index.php/affichage-des-cartes-marines-s57-dans-qgis-3-x/). 
+Le S-57 peut être lu par des ECS, non conformes à la norme ECDIS, destinés à la plaisance [(chartplotter ou traceur)](https://fr.wikipedia.org/wiki/Chartplotter). Il existe également des logiciels libres permettant d’afficher les ENC conformément à la norme S-52 sur des ordinateurs de bureau ([SeeMyENC](https://www.sevencs.com/products/software-downloads/ ) et [OpenCPN](https://opencpn.org/OpenCPN/info/downloadopencpn.html)). Teledyne diffuse gratuitement [un visualiseur propriétaire S-57 et S-100](https://www.teledynecaris.com/en/products/easy-view/). En SIG, [une extension d’ArcMap affiche le S-57](https://www.esri.com/fr-fr/arcgis/products/s57-viewer?srsltid=AfmBOoq84U1aLl2AH_TvkrXyWb316yi9N1E8QbV3B_eHY4vMSBbA-8D2 ) mais il n’existe [pas d’équivalent pour QGIS](https://www.sigterritoires.fr/index.php/affichage-des-cartes-marines-s57-dans-qgis-3-x/). (CPO-OUT)
 
 ## Relations à d’autres formats
 L’OHI a adopté en 2022 [la norme S-100](https://iho.int/iho_pubs/standard/S-100_Index.htm) destinée à remplacer la S-57 et les normes associées . Elle est conforme aux normes ISO 19000 sur l’information géographique et permettra l’interopérabilité avec les SIG. La norme S-101 pour les cartes électroniques, tout en conservant les principes du S-57, [comprend des modèles géométriques plus riches, une meilleure représentation des attributs complexes, facilite la mise à jour du catalogue des objets et intègre des règles de représentation qui remplacent la norme S-52](https://www.francis-fustier.fr/Glossaire/IHO_S-100.pdf ). Elle fera partie d’un ensemble intégrée de normes concernant par exemple également la surface bathymétrique (S-102) ou les courants de surface (S-111).
 
 ## Versions
-1. Versions des spécifications
+**1. Versions des spécifications**
 
 La version 1.0 date de 1992. La version 2.0 est antérieure à 94. 
 
@@ -37,19 +35,19 @@ La version 3.0 date de 1996. Par rapport à la version 2.0 elle comporte une imp
 
 La version 3.1 de 2000, en vigueur, n’incorpore que de nouvelles valeurs d’attributs qui n’étaient pas présentes dans la 3.0. Aucun changement jusqu’à présent, les travaux concernent la S-100. 
 
-2. Types d’ENC
+**2. Types d’ENC**
 
-2.1. ENC destinés à la navigation civile en mer, suivant la norme S-57 commune. 
+_**2.1. ENC destinés à la navigation civile en mer, suivant la norme S-57 commune.**_
 
 - ENC dépourvus de mesures cryptage, au format S-57. Le Shom [vend les cartes qu’il produit au format S-57](https://diffusion.shom.fr/searchproduct/product/configure/id/207).
 
 - [ENC cryptés](https://iho.int/fr/protection-des-donnees) selon la norme S-63 pour la diffusion des ENC par les centres de diffusion agréés par les autorités hydrographiques et l’OHI : Primar, ECC (Electronic Chart Centre) et le UKHO. La norme a été adoptée en 2002. 
 
-2.3. Inland Electronic Navigational Chart (IENC) ou [« cartes électroniques de navigation au standard ECDIS Intérieur »](https://www.vnf.fr/vnf/services/cartes-electroniques-de-navigation-ecdis/) . 
+_**2.3. Inland Electronic Navigational Chart (IENC)**_ ou [« cartes électroniques de navigation au standard ECDIS Intérieur »](https://www.vnf.fr/vnf/services/cartes-electroniques-de-navigation-ecdis/) . 
 
 Cartes nautiques au format S-57 destinées à la navigation dans les eaux intérieures (fleuves, rivières, canaux, lacs). La spécification actuelle de produit est la 2.4 . Elle sera remplacée par la norme [S-401](https://editions.openecdis.org/s-401) de la série de normes S-100 . Le logiciel SeeMyENC est recommandé par VNF pour lire sur PC les IENC. 
 
-2.4. Additional Military Layer (AML)
+_**2.4. Additional Military Layer (AML)**_
 
 [Cartes nautiques militaires au format S-57](https://www.admiralty.co.uk/defence/additional-military-layers) comportant des couches adaptées aux besoins des membres de l’OTAN. Le document « AML Implementation and Guidance Document » donne un tableau comparatif des couches ENC et AML. Différents états des spécifications AML sont appliqués suivant les pays (1.0, 2.0 ou 3.0). [Il existe depuis 2018 une spécification d’affichage des AML](https://assets.admiralty.co.uk/public/2022-06/20220322_NATO%20AML%20Handbook%20Edition%205.pdf?VersionId=in9okGHLWSu0hqMdO0ihTlNgWggo86hq), fondée sur la S-52, à destination des Warship ECDIS (WECDIS) mais elle n’est pas obligatoire. Le logiciel libre SeeMyENC lit les AML. Dans le cadre du développement des normes S-100, les AML seront comprises dans les normes S-500. 
 
