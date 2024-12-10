@@ -5,7 +5,7 @@ Le format SRT (_SubRip Text_) est un format textuel qui fournit le contenu des s
 
 Ce format est un standard de fait, associé à l'origine au logiciel SubRip qui permettait l'extraction des vidéos des DVD.
 
-Il est extrêmement simple, lisible et éditable par un humain et a connu plusieurs variantes pour ajouter de l'expressivité (en particulier, les balises de formattage et le positionnement spatial).
+Il est extrêmement simple, lisible et éditable par un humain et a connu plusieurs variantes pour ajouter de l'expressivité (en particulier, les balises de formatage et le positionnement spatial).
 
 Ce format est très répandu pour son usage et tous les outils de manipulation de sous-titres savent le lire.
 
@@ -15,7 +15,7 @@ Malgré son extrême simplicité qui permet une vérification visuelle et une co
 
 ## Qualité et caractéristiques du flux
 
-Un fichier SRT est un simple concaténation de blocs identiques :
+Un fichier SRT est une simple concaténation de blocs identiques :
 
 ```numéro séquentiel du sous-titre
 Temps de départ --> temps de fin
@@ -23,23 +23,23 @@ Texte du sous-titre (jusqu'à deux lignes)
 [ligne vide]
 ```
 
-Les temps de départ et de fin sont exprimés en respectant le format HH:MM:SS,sss (on notera l'utilisation de la virgule pour la séparation décimale, marque de l'origine française du format :wink: )
+Les temps de départ et de fin sont exprimés en respectant le format `HH:MM:SS,sss` (on notera l'utilisation de la virgule pour la séparation décimale, marque de l'origine française du format :wink: )
 
-Le texte des sous-titres est en Unicode soit le plus souvent en UTF-8 soit en UTF-16.
+Le texte des sous-titres est en Unicode soit, le plus souvent, en UTF-8 soit en UTF-16.
 
 Une extension courante permet l'usage des balises `<b>, <i>, <s>, <u>` pour formatter le texte, ainsi que `<font color="">` pour le coloriser.
 
 ## Sociabilité
 
-Le format SRT est largement répandu comme format d'échange de sous-titres sur Internet. Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouter à la plupart des logiciels de visualisation de vidéos, notamment VLC.
+Le format SRT est largement répandu comme format d'échange de sous-titres sur Internet. Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouté à la plupart des logiciels de visualisation de vidéos, notamment VLC.
 
 ## Relations à d’autres formats
 
-Ce format est à la base du format WebVTT, promu par le W3C.
+Ce format est à la base du format [[WebVTT]], promu par le W3C.
 
 ## Versions
 
-Depuis la version initiale, les seules évolutions ont concernées l'ajout de style sur le texte via des balises (par analogie avec le HTML), qui peuvent être ignorés par les lecteurs. Le format est donc paradoxalement très stable (CPO-STA).
+Depuis la version initiale, les seules évolutions ont concerné l'ajout de style sur le texte via des balises (par analogie avec le HTML), qui peuvent être ignorés par les lecteurs. Le format est donc paradoxalement très stable (CPO-STA).
 
 
 ## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
@@ -48,13 +48,14 @@ Depuis la version initiale, les seules évolutions ont concernées l'ajout de st
 ## Organisme de maintenance et documentation de référence
 
 Le format n'est pas maintenu par un organisme quelconque et il n'y a pas de documentation formelle.
+
 La page wikipedia de l'outil SubRip en [français](https://fr.wikipedia.org/wiki/SubRip) mais, de façon plus complète, en [anglais](https://en.wikipedia.org/wiki/SubRip) peuvent servir de base de référence.
 
 ## Identifiants
 
-Extension : srt
+Extension : `.srt`
 
-Type MIME : text/plain, application/x-subrip (variante non officielle)
+Type MIME : `text/plain` ou  `application/x-subrip` (variante non officielle)
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
