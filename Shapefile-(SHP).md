@@ -81,11 +81,11 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 ## Caractéristiques techniques
 Quand les jeux de données dépassent plusieurs Mo, le Shapefile est beaucoup [moins compact que ses concurrents Geopackage et GeoJSON](https://si.ecrins-parcnational.com/blog/2020-02-geojson-shapefile-geopackage.html). Il est plus performant sur les jeux de données de quelques Ko.(CPO-COM).
 
-Le Shapefile a une structure [simple](https://mastodon.social/@EvenRouault/113197863764227212) avec des spécifications courtes. La segmentation des Shapefile facilite l'identification des ses composants mais la pluralité des fichiers induit un risque dans le transfert de l'information. De plus le Shapefile est un format binaire dépendant de logiciels SIG pour son interprétation. (CPO-SIM)
+Le Shapefile a une structure [simple](https://mastodon.social/@EvenRouault/113197863764227212) avec des spécifications courtes. La segmentation des Shapefile facilite l'identification des ses composants mais la pluralité des fichiers induit un risque dans le transfert de l'information. De plus le Shapefile est un format binaire dépendant de logiciels SIG pour son interprétation. (CPO-SIM) (CPO-TRA)
 
 Les fichiers non-obligatoires du Shapefile sont très souvent utilisés pour fournir des informations cartographiques fondamentales comme la projection. (CPO-AUT)
 
-Le Shapefile ne dispose d'aucune fonctionnalité native pour protéger les données (CPO-PRO). Il ne comporte pas de fonction pour garantir l'intégrité des données, ignorer des sections corrompues pou parer la perte d'un fichier constitutif  (CPO-ROB)
+Le Shapefile ne dispose d'aucune fonctionnalité native pour protéger les données (CPO-PRO). Il ne comporte pas de fonction pour garantir l'intégrité des données, ignorer des sections corrompues pou parer la perte d'un fichier constitutif. (CPO-ROB)
 
 ## Métadonnées internes
 En-têtes du .shp et du .shx (identiques) : codé sur 100 octets, contient la taille du fichier, le type de géométries utilisées et les coordonnées minimales et maximales en X, Y et Z. . et , 
