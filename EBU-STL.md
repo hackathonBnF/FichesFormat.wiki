@@ -20,7 +20,7 @@ Le format EBU-STL est couramment utilisé dans l'industrie broadcast. Il est ég
 
 ## Relations à d’autres formats
 
-Ce format tend à être remplacé par le format [[EBU-TTML]]. Un document standard, le [TECH 3360](https://tech.ebu.ch/docs/tech/tech3360.pdf), explicite la conversion vers ce format.
+Ce format tend à être remplacé par le format [[EBU-TT]]. Un document standard, le [TECH 3360](https://tech.ebu.ch/docs/tech/tech3360.pdf), explicite la conversion vers ce format.
 
 ## Versions
 
