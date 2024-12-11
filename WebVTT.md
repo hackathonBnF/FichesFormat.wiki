@@ -88,6 +88,8 @@ Le format est identifié par les outils Droid ou file.
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
+L'outil [ffmpeg](https://ffmpeg.org/) peut le prendre comme flux en entrée ou en sortie.
+
 ## Usage ou présence dans les collections de la BnF
 
 La BnF ne collecte pas spécifiquement ce type de fichiers mais il en existe dans ces collections de collecte du Web.
