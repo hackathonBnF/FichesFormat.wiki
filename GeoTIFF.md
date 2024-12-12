@@ -23,7 +23,7 @@ Le format possède un sous-type, [Could Optimized GeoTIFF (COG),](https://www.og
 
 Le format est utilisé dans le format GeoJP2 pour géoréférencer un fichier JPEG2000.
 
-Une extension du format [GeoPackage](https://github.com/hackathonBnF/FichesFormat/wiki/GeoPackage-(GPKG)) permet de stocker une base de donnée matricielle à une bande dans une version de TIFF limitée. 
+Une extension du format [GeoPackage](https://github.com/hackathonBnF/FichesFormat/wiki/GeoPackage-(GPKG)) permet d'y intégrer des fichiers TIFF limités à une bande pour former des bases matricielles (notamment des MNT). 
 
 ## Versions
 Sa dernière version 1.1 a été publiée en 2019 par l’OGC. Cependant, elle n’apporte que des modifications mineure par rapport à la version 1.0 de 2000. [Il s’agit de permettre l'utilisation des systèmes de référence qui ont été inclus dans le registre EPSG](https://docs.ogc.org/is/19-008r4/19-008r4.html#_scope) qui datait de la mise en forme de la version 1.0 en 1995. La norme GeoTIFF de l'OGC est donc rétrocompatible avec la version 1.0.
