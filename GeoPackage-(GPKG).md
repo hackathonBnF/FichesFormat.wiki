@@ -3,7 +3,7 @@
 ## Description
 GeoPackage, OGC GeoPackage ou GPKG est un format cartographique de données vectorielles et maillées, fondé sur SQLite et créé en 2014. Il est maintenu et standardisé par l'Open geospatial consortium (OGC) qui publie ses spécifications. (CPO-LIB) (CPO-DOC) (CPO-STAB). 
 
-GeoPackage se prête à la constitution de plusieurs types de documents cartographiques numériques. Il permet l'encodage direct de bases de données géographiques vectorielles, de bases de statistiques géographiques et la conteneurisation de collections d'images matricielles ou de tuiles vectorielles. Parmi les données SIG courantes seules les bases de données géographiques matricielles ne peuvent être embarquées. La possibilité d'extensions approuvées dans le standard permet d'accroître les fonctionnalités du format dans le temps. GeoPackage a été conçu pour dépasser les limitations en polyvalence, expressivité, compacité ou robustesse des formats existants, notamment le Shapefile. (CPO-EXP) 
+GeoPackage se prête à la constitution de plusieurs types de documents cartographiques numériques. Il permet, avec ses extensions, l'encodage direct de bases de données géographiques vectorielles et matricielles, de bases de statistiques géographiques et la conteneurisation de collections d'images matricielles ou de tuiles vectorielles. GeoPackage a été conçu pour dépasser les limitations en polyvalence, expressivité, compacité ou robustesse des formats existants, notamment le Shapefile. (CPO-EXP) 
 
 Pour la préservation ses handicaps sont . Ses avantages sont 
 
@@ -20,7 +20,7 @@ GeoPackage est fondé sur [la version 3 de la base de donnée SQLite](https://ww
 Les fichiers [GeoPDF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000522.shtml) peuvent contenir des GPKG.  
 
 ## Versions
-La dernière version est la version 1.4 de 2024. Toutes les versions des spécifications sont disponibles sur le [site du GeoPackage](http://www.geopackage.org/) vers lequel pointe les liens du site de l'OGC.  
+La dernière version est la version 1.4 de 2024. Toutes les versions des spécifications sont disponibles sur le [site du GeoPackage](http://www.geopackage.org/) vers lequel renvoient les liens du site de l'OGC.  
 
 ## Contenu 
 1. Deux tables sont obligatoires dans un GeoPackage : 
@@ -33,14 +33,39 @@ La dernière version est la version 1.4 de 2024. Toutes les versions des spécif
 
 - Des données géographiques vectorielles : des tables attributaires stockent la sémantique et la géométrie des objets. Un index des géométries de ces tables figure dans une table obligatoire gpkg_geometry_columns. 
 
-- Des collections d'images : les deux formats acceptés sont le PNG et le JPEG. Les fichiers images élémentaires sont nommés "tuiles", ils forment des "matrices", éventuellement pyramidales, organisées par la table gpkg_tile_matrix_set. 
+- Des collections d'images : les deux types MIME acceptés sont le PNG et le JPEG. Les fichiers images élémentaires sont nommés "tuiles", ils forment des "matrices", éventuellement pyramidales, organisées par la table gpkg_tile_matrix_set. 
 
 - Des données attributaires, non-spatiales (bases de statistiques géographiques) : tables de données sans géométrie explicitement décrite mais revoyant à un système de référence indirect (adresses, codes etc). 
 
-3. Des "extensions" permettent d'exploiter des fonctions supplémentaires. Les [extensions approuvées par l'OGC figurent dans les spécifications](https://www.geopackage.org/spec140/index.html#registered_extensions). Les développeurs peuvent en créer d'autres mais elles ne portent pas l'extension .gpkg. Une table gpkg_extensions répertorie les extensions utilisées par un fichier GPKG. 
+3. Des "extensions" permettent d'exploiter des fonctions supplémentaires. Les [extensions approuvées par l'OGC figurent dans les spécifications](https://www.geopackage.org/spec140/index.html#registered_extensions). Les développeurs peuvent en créer d'autres mais elles ne portent pas l'extension .gpkg. Une table gpkg_extensions répertorie les extensions utilisées par un fichier GPKG. Les extensions OGC permettent : 
 
-Les extensions OGC portent sur : les géométries complexes 
+- l'utilisation de géométries complexes additionnelles, 
 
+- l'utilisation d'index spatiaux R-tree pour les tables comportant plusieurs milliers de colonnes, 
+
+- la création de niveaux de zooms à façon, 
+
+- l'utilisation de tuiles au [format WebP](https://fr.wikipedia.org/wiki/WebP), 
+
+- l'ajout d'une table de métadonnées riches (sémiologie graphique des couches vecteur, généalogie des données, modèle et schéma de données etc.), 
+
+- l'ajout d'un schéma détaillé des tables au delà des possibilités de SQLite,  
+
+- l'utilisation du standard OGC pour Well known text de 2019
+
+-  
+
+
+    F.3. R-tree Spatial Indexes
+    F.4. Geometry Type Triggers
+    F.5. Geometry SRS ID Triggers
+    F.6. Zoom Other Intervals
+    F.7. Tiles Encoding WebP
+    F.8. Metadata
+    F.9. Schema
+    F.10. WKT for Coordinate Reference Systems
+    F.11. Tiled Gridded Coverage Data
+    F.12. Related Tables
 
 ## Organisme de maintenance et documentation de référence
 La spécification est diffusée par Esri sur [son site](https://desktop.arcgis.com/fr/arcmap/latest/manage-data/raster-and-images/esri-ascii-raster-format.htm). présent dans IA en anglais mais pb d'affichage. 
