@@ -19,7 +19,7 @@ A bord des bateaux où les ENC sont obligatoires leur lecture doit se faire sur 
 Le S-57 peut être lu par des ECS, non conformes à la norme ECDIS, destinés à la plaisance [(chartplotter ou traceur)](https://fr.wikipedia.org/wiki/Chartplotter). Il existe également des logiciels libres permettant d’afficher les ENC conformément à la norme S-52 sur des ordinateurs de bureau ([SeeMyENC](https://www.sevencs.com/products/software-downloads/ ) et [OpenCPN](https://opencpn.org/OpenCPN/info/downloadopencpn.html)). Teledyne diffuse gratuitement [un visualiseur propriétaire S-57 et S-100](https://www.teledynecaris.com/en/products/easy-view/). En SIG, [une extension d’ArcMap affiche le S-57](https://www.esri.com/fr-fr/arcgis/products/s57-viewer?srsltid=AfmBOoq84U1aLl2AH_TvkrXyWb316yi9N1E8QbV3B_eHY4vMSBbA-8D2 ) mais il n’existe pas d’équivalent pour QGIS. (CPO-OUT)
 
 ## Relations à d’autres formats
-L’OHI a adopté en 2022 [la norme S-100](https://iho.int/iho_pubs/standard/S-100_Index.htm) destinée à remplacer la S-57 et les normes associées . Elle est conforme aux normes ISO 19000 sur l’information géographique et permettra l’interopérabilité avec les SIG. La norme S-101 pour les cartes électroniques, tout en conservant les principes du S-57, [comprend des modèles géométriques plus riches, une meilleure représentation des attributs complexes, facilite la mise à jour du catalogue des objets et intègre des règles de représentation qui remplacent la norme S-52](https://www.francis-fustier.fr/Glossaire/IHO_S-100.pdf ). Elle fera partie d’un ensemble intégrée de normes concernant par exemple également la surface bathymétrique (S-102) ou les courants de surface (S-111).
+L’OHI a adopté en 2022 [la norme S-100](https://iho.int/iho_pubs/standard/S-100_Index.htm) destinée à remplacer la S-57 et les normes associées . Elle est conforme aux normes ISO 19000 sur l’information géographique et permettra l’interopérabilité avec les SIG. La norme S-101 pour les cartes électroniques, tout en conservant les principes du S-57, [comprend des modèles géométriques plus riches, une meilleure représentation des attributs complexes, facilite la mise à jour du catalogue des objets et comporte des règles de représentation qui remplacent la norme S-52](https://www.francis-fustier.fr/Glossaire/IHO_S-100.pdf ). Elle fera partie d’un ensemble intégrée de normes concernant par exemple également la surface bathymétrique (S-102) ou les courants de surface (S-111).
 
 ## Versions
 **1. Versions des spécifications**
@@ -46,7 +46,7 @@ _**2.4. Additional Military Layer (AML)**_
 
 [Cartes nautiques militaires au format S-57](https://www.admiralty.co.uk/defence/additional-military-layers) comportant des couches adaptées aux besoins des membres de l’OTAN. Le document « AML Implementation and Guidance Document » donne un tableau comparatif des couches ENC et AML. Différents états des spécifications AML sont appliqués suivant les pays (1.0, 2.0 ou 3.0). [Il existe depuis 2018 une spécification d’affichage des AML](https://assets.admiralty.co.uk/public/2022-06/20220322_NATO%20AML%20Handbook%20Edition%205.pdf?VersionId=in9okGHLWSu0hqMdO0ihTlNgWggo86hq), fondée sur la S-52, à destination des Warship ECDIS (WECDIS) mais elle n’est pas obligatoire. Le logiciel libre SeeMyENC lit les AML. Dans le cadre du développement des normes S-100, les AML seront comprises dans les normes S-500. 
 
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+## Contenu 
 La norme S-57 présente le modèle conceptuel et logique utilisé pour décrire le monde réel dans les cartes marines numériques vectorielles ou ENC (Electronic Navigational Chart). Elle comporte deux appendices : le catalogue des objets et la spécification de produit ENC qui permet l’échange physique des données suivant la norme ISO/IEC 821. 
 
 **1. Les ENC se présentent obligatoirement sous forme d'un répertoire racine appelé ENC_ROOT dans lequel se trouve :**
@@ -79,9 +79,13 @@ _**- Un fichier lisez-moi README.TXT**_ en langage naturel.
 
 Le Shom place aussi dans ses livraisons un fichier de métadonnées XML au format ISOTC211 sur l’information géographique. 
 
-**2. L’ordre des données dans chaque ENC** (nouvelle édition ou mise à jour) est fixe et suit une progression logique en matière d’information géographique, métadonnées internes puis données géométriques et sémantiques : 
+**2. L’ordre des données dans chaque ENC** (nouvelle édition ou mise à jour) est fixe, métadonnées internes puis données géométriques et sémantiques : 
 
-Data set file > Data set general information record > Data set geographic reference record (for EN application profile) > Vector records > Isolated nodes (SG3D) > Isolated nodes (SG2D) > Connected nodes > Edges > Feature records > Meta features > Geo features (ordered from slave to master) > Collection features
+Data set file > Data set general information record > Data set geographic reference record (for EN application profile) >
+
+Vector records > Isolated nodes (SG3D) > Isolated nodes (SG2D) > Connected nodes > Edges >
+
+Feature records > Meta features > Geo features (ordered from slave to master) > Collection features
 
 Le seul système de référence des ENC est le WGS84 non projeté. Les latitudes et longitudes sont exprimées en degrés décimaux. Les profondeurs, hauteurs et la précision de positionnement en mètres. La distance en miles nautiques ou mètres. 
 
@@ -119,13 +123,13 @@ Le S-57 est très compact (CPO-COM). Un ENC pèse entre 500 et 3000 Ko. La Natio
 La structure du S-57 peut être parfois complexe (topologie), l'information relève d'un domaine spécialisé et l'accès de logiciels particuliers. (CPO-SIM)
 
 La norme de cryptage S-63 protège les ENC diffusés par les centres agréés. Les modalités pratiques en sont : 
-- Un cryptage par l'algorithme [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher), en hachant les données par la [fonction SHA-1](https://en.wikipedia.org/wiki/SHA-1) sur la base d'une clé aléatoire et en ajoutant une vérification CRC32. 
+- Un cryptage par l'algorithme [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher) , en hachant les données par la [fonction SHA-1](https://en.wikipedia.org/wiki/SHA-1) sur la base d'une clé aléatoire et en ajoutant une vérification CRC32. 
 - L’utilisation de signatures au format DSA pour authentifier l'expéditeur des données. 
-En pratique les signatures sont effectuées de manière centralisée par l'[IHO qui agit en tant qu'administrateur du système](https://en.wikipedia.org/wiki/S-63_(encryption_standard). (CPO-PRO)
+En pratique les signatures sont effectuées de manière centralisée par l'[IHO qui agit en tant qu'administrateur du système](https://en.wikipedia.org/wiki/S-63_(encryption_standard) . (CPO-PRO)
 
 Le S-57 est robuste : la norme impose une validation des données et suit les principes de l'ISO 8211 qui organise rigoureusement les données (CPO-ROB). 
 
-La spécification de produit des ENC exige que seul l'encodage binaire soit employé pour les cartes officielles. Il n’est donc pas possible d’avoir un accès direct à son contenu sous forme textuelle. De plus, une fois le contenu binaire décodé par des programmes adaptés (par exemple OGR), les libellés ne sont pas transparents et exigent un recourt aux spécifications ou l’application de la norme d’affichage par un autre programme pour accéder à l’information avec des connaissances hydrographiques générales (CPO-TRA). 
+La spécification de produit des ENC exige que seul l'encodage binaire soit employé pour les cartes officielles. Il n’est donc pas possible d’avoir un accès direct à son contenu sous forme textuelle. De plus, une fois le contenu binaire décodé par des programmes adaptés (par exemple OGR), les libellés ne sont pas transparents. (CPO-TRA). 
   
 L’utilisation comme carte interactive, à laquelle est destinée le format, implique de restituer la donnée selon la norme d’affichage pour une consultation interactive. Au plan logiciel elle requiert :  
 
@@ -140,7 +144,7 @@ Les trois premiers blocs d’un ENC standard comportent des métadonnées intern
 
 Le bloc de métadonnées interne se nomme : Data Set Identification field – DSID. Il comporte des dates, des informations sur les producteurs et des  identifiants. 
 
-Il se divise en deux sous-blocs (l’interrogation de DSID les fournit aussi) : 
+Il se divise en deux sous-blocs (l’interrogation de DSID avec OGR les fournit aussi) : 
 
 Data Set Structure Information field – DSSI : nombre d’enregistrements de divers types de la cellule.
 
