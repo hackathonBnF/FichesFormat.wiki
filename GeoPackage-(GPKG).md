@@ -51,9 +51,13 @@ La dernière version est la version 1.4 de 2024. Toutes les versions des spécif
 
 - l'ajout d'un schéma détaillé des tables au delà des possibilités de SQLite,  
 
-- l'utilisation du standard OGC pour Well known text de 2019
+- l'utilisation du standard OGC pour Well known text de 2019,
 
--  
+- la création de de bases de données géographiques matricielles à bande unique pour des données de types grille/coverage, en particulier les modèles d'élévation (relief), 
+
+- 
+
+  
 
 
     F.3. R-tree Spatial Indexes
