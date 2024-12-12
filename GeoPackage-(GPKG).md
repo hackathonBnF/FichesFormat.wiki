@@ -10,51 +10,25 @@ Pour la préservation ses handicaps sont . Ses avantages sont
 ## Sociabilité
 Le format GeoPackage est d'un usage croissant pour la diffusion des base de données géographiques vectorielles. Des agences nationales de cartographie comme l'[IGN française](https://geoservices.ign.fr/bdtopo), [Ordnance Survey](https://www.ordnancesurvey.co.uk/products/os-mastermap-topography-layer#technical) ou [l'OFTS (SwissTopo)](https://www.swisstopo.admin.ch/fr/modele-du-territoire-swisstlm3d) l'ont adopté parmi les formats de diffusion de leur base de donnée topographique de référence. L'USGS l'utilise pour [diverses bases topographiques](https://apps.nationalmap.gov/datasets/). Le site Geofabrik propose désormais ses [imports d'OpenStreetMap en Geopackage](https://www.geofabrik.de/data/vector-data.html). 
 
-En préservation numérique, le format est le seul qui soit préféré par la Bibliothèque du Congrès pour [toutes ses catégories de données](https://www.loc.gov/preservation/resources/rfs/geo-carto.html). Il figure également parmi les formats géographiques préférés par les Archives nationales des Etats-Unis. (CPO-SOC)  
+En préservation numérique, le [format](https://www.loc.gov/preservation/digital/formats/fdd/fdd000520.shtml) est le seul qui soit préféré par la Bibliothèque du Congrès pour [toutes ses catégories de données](https://www.loc.gov/preservation/resources/rfs/geo-carto.html). Il figure également parmi les [formats géographiques préférés par les Archives nationales des Etats-Unis](https://www.archives.gov/records-mgmt/policy/transfer-guidance-tables.html#geospatialformats). (CPO-SOC)  
 
 Le format est pris en charge par les principaux Systèmes d'information géographique, notamment QGIS et ARCGIS. Il est lu par [la bibliothèque GDAL](https://gdal.org/en/latest/index.html) (CPO-OUT)
 
 ## Relations à d’autres formats
-GeoPackage est fondé sur [la version 3 de la base de donnée SQLite](https://www.loc.gov/preservation/digital/formats/fdd/fdd000461.shtml) qiu porpose des fichiers de bases de données indépendants de leur environnement d'exploitation. 
+GeoPackage est fondé sur [la version 3 de la base de donnée SQLite](https://www.loc.gov/preservation/digital/formats/fdd/fdd000461.shtml) qui propose des fichiers de bases de données indépendants de leur environnement d'exploitation. 
 
 Les fichiers [GeoPDF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000522.shtml) peuvent contenir des GPKG.  
 
 ## Versions
 La dernière version est la version 1.4 de 2024. Toutes les versions des spécifications sont disponibles sur le [site du GeoPackage](http://www.geopackage.org/) et sur [le site de l'OGC](https://www.ogc.org/fr/publications/standard/geopackage/). 
 
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
-**L'en-tête** décrit les caractéristiques de base de la grille  :
+## Contenu 
+Deux tables sont obligatoires dans un GeoPackage : 
 
-Paramètre | Description | Conditions requises
--- | -- | --
-NCOLS | Nombre de colonnes de cellules | Nombre entier supérieur à 0.
-NROWS | Nombre de lignes de cellules | Nombre entier supérieur à 0.
-XLLCENTER ou XLLCORNER | Coordonnées X de l'origine (centre ou coin inférieur gauche de la cellule) | Correspond au type de coordonnée y.
-YLLCENTER ou YLLCORNER | Coordonnées Y de l'origine (centre ou coin inférieur gauche de la cellule) | Correspond au type de coordonnée x.
-CELLSIZE | Taille de cellule | Supérieur à 0.
-NODATA_VALUE | Valeurs en entrée destinées à être des valeurs NoData dans le raster en sortie | Facultatif. La valeur par défaut est -9999.
+- gpkg_spatial_ref_sys : renseigne sur les systèmes de référence (CRS) utilisés dans les données. Ils doivent être définis en WKT (Well-Known Text) et une entrée doit obligatoirement porter sur WGS-84, même si les données n'utilisent pas ce système.
 
-**Les données** de la grille suivent l'ordre des informations données dans l'en-tête.
+- gpkg_contents : index décrivant les tables de données du fichier GeoPackage. Il indique le nom des tables, leur type de données, les coordonnées de leur rectangle englobant, leur date de dernière modification et leur système de référence. Ainsi que des métadonnées optionnelles (identifiants, description).  
 
-Exemple : 
-
-ncols 480
-
-nrows 450
-
-xllcorner 378923
-
-yllcorner 4072345
-
-cellsize 30
-
-nodata_value -32768
-
-43 2 45 7 3 56 2 5 23 65 34 6 32 54 57 34 2 2 54 6 
-
-35 45 65 34 2 6 78 4 2 6 89 3 2 7 45 23 5 8 4 1 62 ...
-
-Interprétation : la grille contient 480 colonnes, 450 lignes, le coin inférieur gauche a pour coordonnées (378923, 4072345), les cellules mesurent 30 unités et la valeur -32768 dans une cellule représente une absence de valeur.  
 
 ## Organisme de maintenance et documentation de référence
 La spécification est diffusée par Esri sur [son site](https://desktop.arcgis.com/fr/arcmap/latest/manage-data/raster-and-images/esri-ascii-raster-format.htm). présent dans IA en anglais mais pb d'affichage. 
