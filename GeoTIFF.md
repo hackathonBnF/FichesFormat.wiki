@@ -5,16 +5,16 @@ GeoTIFF est un format cartographique standardisé et ouvert (CPO-LIB) de métado
 
 Développé au début des années 1990, sa version stabilisée date de 1995. Il est devenu un standard de l’Open Geospatial Consortium (OGC) en 2019 (CPO-STA) (CPO-DOC). Il tire parti du caractère ouvert et extensible du format TIFF sur lequel il est fondé.
 
-Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts dans des domaines variés. D'une part, des images, nées-numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs radiométriques (images) ou sémantiques (bases de données) sur plusieurs bandes. (CPO-EXP)
+Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts. D'une part, des images, nées-numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs radiométriques (images) ou sémantiques (bases de données) sur plusieurs bandes. (CPO-EXP)
 
-Pour la préservation GeoTIFF est très largement adopté. Il propose de bonnes performances sur tous les critères dégagés par la BnF. Néanmoins, suivant les catégories documentaires, des considérations de volumétries peuvent conduire à lui préférer d'autres formats comme JPEG2000 géoréférencé. 
+Pour la préservation GeoTIFF propose de bonnes performances sur tous les critères dégagés par la BnF. Néanmoins, suivant les catégories documentaires, des considérations de volumétries peuvent conduire à lui préférer d'autres formats comme JPEG2000 géoréférencé. 
 
 ## Sociabilité
 Le GeoTIFF est un format de publication très répandu parmi les agences nationales de cartographie (IGN et SHOM en France, BGK, USGS) pour les cartes statiques. Pour la diffusion des orthophotographies, l’IGN espagnole, Ordnance Survey et l’OFTS utilisent un sous type du GeoTIFF, le Cloud optimized GeoTIFF. L’IGN a annoncé en 2024 que GeoTIFF serait utilisé pour [diffuser ses modèles d’élévation issus du LIDAR. ](https://geoservices.ign.fr/actualites/202409-premiers-modeles-numeriques-lidar-hd). Il est déjà utilisé par le BKG et l'USGS à cette fin. GeoTIFF est également le support de nombreuses bases thématiques, comme celle de la [démographie européenne](https://www.eea.europa.eu/data-and-maps/data/population-density-disaggregated-with-corine-land-cover-2000-2/population-density-grid-geotiff-format), ou de l'occupation des sols [Corine Land Cover](https://land.copernicus.eu/en/products/corine-land-cover/clc2018).   
 
-GeoTIFF est le format choisi par l’IGN pour l’archivage de ses cartes statiques. Il est également le seul format matriciel cartographique à bénéficier d’un très large consensus dans la communauté de préservation comme le montre un [sondage international de l’OPF (2023).](https://openpreservation.org/resources/member-groups/international-comparison-of-recommended-file-formats/) Il est le seul format préféré par la LoC pour tous les documents matriciels géoréférencés. Cependant, compte tenu des nombreux usages documentaires du GeoTIFF, cette préférence pour le format n’indique pas les cas précis dans lesquels les institutions concernées le plébiscitent. (CPO-SOC)
+GeoTIFF est le format choisi par l’IGN pour l’archivage de ses cartes statiques. Il est également le seul format matriciel cartographique à bénéficier d’un large consensus dans la communauté de préservation comme le montre un [sondage international de l’OPF (2023).](https://openpreservation.org/resources/member-groups/international-comparison-of-recommended-file-formats/) Il est le seul format préféré par la LoC pour tous les documents matriciels géoréférencés. Cependant, compte tenu des nombreux usages documentaires du GeoTIFF, cette préférence pour le format n’indique pas les cas précis dans lesquels les institutions concernées le plébiscitent. (CPO-SOC)
 
-Enfin le GeoTIFF est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. La bibliothèque GDAL permet de le lire.(CPO-OUT).
+Enfin le GeoTIFF est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. La bibliothèque GDAL permet de le lire.(CPO-OUT)
 
 ## Relations à d’autres formats
 Le format est une spécialisation du format [TIFF](https://github.com/hackathonBnF/FichesFormat/wiki/TIFF) 6.0.
@@ -24,7 +24,7 @@ Le format possède un sous-type, [Could Optimized GeoTIFF (COG),](https://www.og
 Le format est utilisé dans le format GeoJP2 pour géoréférencer un fichier JPEG2000.
 
 ## Versions
-Sa dernière version 1.1 a été publiée en 2019 par l’OGC. Cependant elle n’apporte que des modifications mineure par rapport à la version 1.0 de 2000. [Il s’agit de permettre l'utilisation des systèmes de référence qui ont été inclus dans le registre EPSG](https://docs.ogc.org/is/19-008r4/19-008r4.html#_scope) qui datait de la mise en forme de la version 1.0 en 1995. La norme GeoTIFF de l'OGC est donc rétrocompatible avec la version 1.0.
+Sa dernière version 1.1 a été publiée en 2019 par l’OGC. Cependant, elle n’apporte que des modifications mineure par rapport à la version 1.0 de 2000. [Il s’agit de permettre l'utilisation des systèmes de référence qui ont été inclus dans le registre EPSG](https://docs.ogc.org/is/19-008r4/19-008r4.html#_scope) qui datait de la mise en forme de la version 1.0 en 1995. La norme GeoTIFF de l'OGC est donc rétrocompatible avec la version 1.0.
 
 ## Contenu 
 GeoTIFF utilise uniquement six tags TIFF pour enregistrer l'information géographique : [33550, 34264, 33922, 34735, 34736, et 34737](https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml). Le tag 3735, « GeoKeyDirectoryTag », contient des « Geokeys » qui permettent de décrire les informations de projection avec un niveau d’abstraction supplémentaire par rapport à un tag TIFF.
@@ -81,7 +81,7 @@ Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs
 
 Le format GeoTIFF n'intègre pas de mécanismes de protection.(CPO-PRO). 
 
-Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. (CPO-TRA). 
+Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. Tout lecteur d'image TIFF peut donner accès au seul contenu graphique (CPO-TRA). 
 
 La bibliothèque logicielle GDAL citée plus bas publie [un corpus d'exemples de fichiers GeoTIFF](https://download.osgeo.org/geotiff/samples/).
 
