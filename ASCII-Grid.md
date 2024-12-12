@@ -20,7 +20,7 @@ Esri Grid possède, à côté d'ASCII Grid, une variante binaire nommée [ESRI A
 ## Versions
 Esri publie [une spécification](https://desktop.arcgis.com/fr/arcmap/latest/manage-data/raster-and-images/esri-ascii-raster-format.htm) dans la documentation d'ArcMap 10.8 de 2020. 
 
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+## Contenu 
 **L'en-tête** décrit les caractéristiques de base de la grille  :
 
 Paramètre | Description | Conditions requises
