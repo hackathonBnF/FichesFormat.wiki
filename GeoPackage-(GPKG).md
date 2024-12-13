@@ -69,33 +69,31 @@ Les développeurs peuvent créer d'autres extensions pour GeoPackage qui ne port
 Les spécifications sont maintenues par l'OGC. Tous les états sont disponibles sur le [site du GeoPackage qui est archivé](http://web.archive.org/web/20241210092951/http://www.geopackage.org/) (les liens dans les spécifications vers des annexes hébergées sur le site de l'OGC renvoient aussi à des pages archivées). 
 
 ## Identifiants
-Extension(s) : .asc 
+Extension(s) : .gpkg
 
 Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q27349828](https://www.wikidata.org/wiki/Q27349828)    |
-|   Bibliothèque du Congrès  |    [fdd000421](https://www.loc.gov/preservation/digital/formats/fdd/fdd000421.shtml)   |
-| PRONOM        |   [fmt/](-)     |
-| Just Solve the File Format Problem      |   [XXX](-)     |
+| Wikidata   |     [Q22908624](https://www.wikidata.org/wiki/Q22908624)    |
+|   Bibliothèque du Congrès  |    [fdd000520](https://www.loc.gov/preservation/digital/formats/fdd/fdd000520.shtml)   |
+| PRONOM        |   [fmt/1700/](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=2536)     |
+| Just Solve the File Format Problem      |   [GeoPackage](http://fileformats.archiveteam.org/wiki/GeoPackage)     |
+
 ## Caractéristiques techniques
-ASCII Grid n'est pas un format compact, l'encodage textuel le rend plus volumineux que ses concurrents binaires comme GeoTIFF ou NetCDF. De plus il n'existe pas de mécanisme de compression intégré (CPO-COM).
+GeoPackage est un format [compact pour des jeux de données vectoriels dépassant plusieurs Mo](https://si.ecrins-parcnational.com/blog/2020-02-geojson-shapefile-geopackage.html). Dans ce rôle il surpasse largement le Shapefile. (CPO-COM).
 
-ASCII Grid est un format simple dans sa structure et sans compression (CPO-SIM). Il est lisible par les humains dans un éditeur de texte (CPO-TRA). 
+GeoPackage est un format binaire mais il se fonde sur SQLite pour lequel les outils sont répandus et est pris en charge par les SIG. (CPO-TRA) Sa structure en un fichier unique permet de manipuler ou transférer simplement des données souvent éclatée en une multitude de fichiers dans d'autres formats (SHP, collections de rasters). (CPO-SIM)
 
-L'utilisation cartographique du format nécessite le recourt à des fichiers additionnels pour spécifier la correspondance entre la grille et le système de référence (donc les unités de mesure employées). (CPO-AUT)
+GeoPackage est autonome grâce à ses possibilités d'autodocumentation et le mécanisme des extensions qui évite de recourir à des fichiers externes pour faire face à de nouveaux besoins de fonctionnalités. (CPO-AUT)
 
-ASCII Grid ne dispose d'aucune fonctionnalité native pour protéger les données (CPO-PRO). Le format texte est sensible à l'erreur humaine et ASCII grid ne prévoit pas de mécanismes pour ignorer les sections corrompues. (CPO-ROB)
+GeoPackage ne dispose pas de fonctionnalité native pour protéger les données (CPO-PRO). 
+
+GeoPackage est robuste. Le format a été conçu pour être utilisé dans des environnement où la connectivité est dégradée. Il impose deux tests d'intégrité qui ne sont qu'optionnels pour les bases SQLite. De plus le format applique la norme ISO Well-Known Binary en ajoutant une fonction d'encodage des ensembles de points vides qui évite leur mauvaise interprétation. (CPO-ROB)
+
 
 ## Métadonnées internes
-La structure des métadonnées internes est décrite dans la section contenu. 
-
-Les métadonnées internes renseignent sur la structuration de la matrice décrite dans un espace géométrique. Elle ne peuvent pas par exemple pas décrire de système de référence ou d'unités associées. 
-
-Les métadonnées géographiques peuvent être apportées au SIG par un fichier textuel .prj qui utilise le format WKT (Well-Known Text) pour décrire le système de référence ou un World file. A défaut, le système de référence doit être indiqué manuellement au SIG à partir d'autres métadonnées. 
-
-D'autres métadonnées se rapportant à chaque cellule de la grille, comme la source des données, peuvent se trouver dans des fichiers shapefile ou GeoTIFF formant des maillages superposables au fichier ASCII Grid en SIG. 
+Le format autorise une table gpkg_data_columns 
 
 
 ## Outils connus par la BnF
