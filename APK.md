@@ -1,4 +1,4 @@
-# Android Package (APK) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Android Package (APK) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Le format APK est un format conteneur permettant d'embarquer dans un fichier unique, fondé sur ZIP, les ressources nécessaires à l'installation d'une application sur un système Android. Il s'agit d'un format de diffusion à un utilisateur final, contrairement à sa variante APK universel et au format lié Android App Bundle.
