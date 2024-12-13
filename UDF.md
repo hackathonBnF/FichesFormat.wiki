@@ -128,4 +128,4 @@ L'outil [7zip](https://www.7-zip.org/) peut-être utilisé pour naviguer dans le
 
 ## Usage ou présence dans les collections de la BnF
 
-Le format ISO-UDF est utilisé par la BnF comme format de copie de conservation et de diffusion pour certains de documents multimédias sur supports ainsi que pour les DVD-Vidéo.
+Le format ISO-UDF est massivement utilisé par la BnF comme format de copie de conservation et de diffusion pour la plupart des documents multimédias sur supports optiques, notamment pour les DVD-Vidéo et DVD-Audio.
