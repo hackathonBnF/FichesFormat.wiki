@@ -123,9 +123,9 @@ Le S-57 est très compact (CPO-COM). Un ENC pèse entre 500 et 3000 Ko. La Natio
 La structure du S-57 peut être parfois complexe (topologie), l'information relève d'un domaine spécialisé et l'accès de logiciels particuliers. (CPO-SIM)
 
 La norme de cryptage S-63 protège les ENC diffusés par les centres agréés. Les modalités pratiques en sont : 
-- Un cryptage par l'algorithme [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher) , en hachant les données par la [fonction SHA-1](https://en.wikipedia.org/wiki/SHA-1) sur la base d'une clé aléatoire et en ajoutant une vérification CRC32. 
+- Un cryptage par l'algorithme [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher)), en hachant les données par la [fonction SHA-1](https://en.wikipedia.org/wiki/SHA-1) sur la base d'une clé aléatoire et en ajoutant une vérification CRC32. 
 - L’utilisation de signatures au format DSA pour authentifier l'expéditeur des données. 
-En pratique les signatures sont effectuées de manière centralisée par l'[IHO qui agit en tant qu'administrateur du système](https://en.wikipedia.org/wiki/S-63_(encryption_standard) . (CPO-PRO)
+En pratique les signatures sont effectuées de manière centralisée par l'[IHO qui agit en tant qu'administrateur du système](https://en.wikipedia.org/wiki/S-63_(encryption_standard)). (CPO-PRO)
 
 Le S-57 est robuste : la norme impose une validation des données et suit les principes de l'ISO 8211 qui organise rigoureusement les données (CPO-ROB). 
 
