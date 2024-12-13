@@ -1,4 +1,4 @@
-# MP4 (conteneur) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# MP4 (conteneur) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Le format **MP4**, ou **« MPEG-4 part 14 »**, est un format conteneur pour des contenus multimédia.
