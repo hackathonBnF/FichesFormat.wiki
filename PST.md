@@ -1,4 +1,4 @@
-# Microsoft PST ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# Microsoft PST ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 Microsoft PST, ou « Personal folders file », est un format de messagerie électronique, enregistrant leur organisation en dossiers et leurs contenus associés (pièces jointes, mais aussi contacts, entrées d'agenda, tâches, etc.). Il dépend étroitement de son logiciel de création, Microsoft Office Outlook.
