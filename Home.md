@@ -1,5 +1,4 @@
-Fiches format
-=============
+# Fiches format
 
 * [Structure des fiches](Structure_Fiche) ![Statut](https://img.shields.io/badge/-validée-success)
 * Images fixes
@@ -51,9 +50,9 @@ Fiches format
 * Correspondance
   * [MBOX](MBOX) ![Statut](https://img.shields.io/badge/-validée-success)
   * [PST](PST) ![Statut](https://img.shields.io/badge/-validée-success)
-  * [NSF](NSF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [NSF](NSF) ![Statut](https://img.shields.io/badge/-a_valider-blue)
 * Logiciels et jeux vidéo
-  * [Android Package (APK)](APK) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [Android Package (APK)](APK) ![Statut](https://img.shields.io/badge/-validée-success)
 * Formats conteneurs génériques
   * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [UDF](UDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
