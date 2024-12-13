@@ -1,4 +1,4 @@
-# MPEG-PS (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# MPEG-PS (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 
