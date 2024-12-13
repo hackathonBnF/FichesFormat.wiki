@@ -1,4 +1,4 @@
-# Broadcast Wave Format (BWF) / MBWF (Multi-channel BWF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# Broadcast Wave Format (BWF) / MBWF (Multi-channel BWF) ![Statut](https://img.shields.io/badge/-validée-success)
 
 ## Description
 
