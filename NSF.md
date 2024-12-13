@@ -1,5 +1,4 @@
-Lotus Notes Storage Facility (NSF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-=============
+Lotus Notes Storage Facility (NSF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 NSF ou « Notes Storage Facility » est un format de fichier propriétaire de base de données non relationnelle utilisé par le logiciel HCL Notes, ce dernier étant à l'origine nommé IBM Lotus Notes. Il est cependant rebaptisé en 2013 IBM Notes, puis HCL Notes à partir d'octobre 2018. Le format de fichier NSF est utilisé pour stocker différents types d'objets tels que les e-mails, les entrées d'agendas, les tâches, les contacts de messagerie et les messages instantanés.
