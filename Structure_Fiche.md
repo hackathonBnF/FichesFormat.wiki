@@ -27,7 +27,7 @@ On précise ici
 - si le format a des ancêtres et/ou des successeurs officiels.
 ## Versions
 La section détaille les différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, « High profile » pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les mentionnera ici.
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+## Contenu (pour un format de fichier) / Conteneur (pour un format de flux ou « codec »)
 On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis. On précise les formats ou « codecs » embarqués des différents flux de données.
 
 **Dans le cas d’un format de flux (ou « codec »)**, on précisera dans quels conteneurs il peut être embarqué, et s’il existe un rapport particulier avec l’un d’eux.
