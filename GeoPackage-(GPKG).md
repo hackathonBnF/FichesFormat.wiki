@@ -49,7 +49,7 @@ Les [extensions approuvées par l'OGC figurent dans les spécifications](https:/
 
 - l'utilisation d'_**index spatiaux R-tree**_ pour améliorer les recherches dans les tables comportant plusieurs milliers de lignes, 
 
-- la création de _**niveaux de zooms à façon**_, 
+- la création de _**niveaux de zooms non compris dans la norme principale**_, 
 
 - l'utilisation de _**tuiles au [format WebP](https://fr.wikipedia.org/wiki/WebP)**_, 
 
