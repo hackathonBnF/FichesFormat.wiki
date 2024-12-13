@@ -63,7 +63,7 @@ Fiches format
   * Formats de métadonnées internes
     * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * Formats de métadonnées techniques de caractérisation
-* Contenus cartographiques
+* Représentations cartographiques
   * [GeoTIFF](GeoTIFF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)  
   * [GeoJP2](GeoJP2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [ASCII Grid](ASCII Grid) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
