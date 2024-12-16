@@ -5,7 +5,7 @@ GeoPackage, OGC GeoPackage ou GPKG est un format cartographique de données vect
 
 GeoPackage se prête à la constitution de plusieurs types de documents cartographiques numériques. Il permet, avec ses extensions, l'encodage direct de bases de données géographiques vectorielles, de bases de statistiques géographiques et la conteneurisation de collections d'images et de grilles (à bande unique) matricielles. GeoPackage a été conçu pour dépasser les limitations en polyvalence, performances, expressivité, compacité ou robustesse des formats existants, notamment le Shapefile. (CPO-EXP) 
 
-Pour la préservation ses handicaps sont . Ses avantages sont 
+Pour la préservation GeoPackage présente de bonnes performances sur tous les critères définis par la BnF. Ses seuls handicaps sont une adoption par les producteurs qui reste à confirmer et une transparence moindre que les formats textuels. 
 
 ## Sociabilité
 Le format GeoPackage est d'un usage croissant pour la diffusion des bases de données géographiques vectorielles. Des agences nationales de cartographie comme l'[IGN française](https://geoservices.ign.fr/bdtopo), [Ordnance Survey](https://www.ordnancesurvey.co.uk/products/os-mastermap-topography-layer#technical) ou [l'OFTS (SwissTopo)](https://www.swisstopo.admin.ch/fr/modele-du-territoire-swisstlm3d) l'ont adopté parmi les formats de diffusion de leur base de donnée topographique de référence. L'USGS l'utilise pour [diverses bases topographiques](https://apps.nationalmap.gov/datasets/). Le site Geofabrik propose désormais ses [imports d'OpenStreetMap en Geopackage](https://www.geofabrik.de/data/vector-data.html). 
@@ -18,6 +18,8 @@ Le format est pris en charge par les principaux Systèmes d'information géograp
 GeoPackage est fondé sur [la version 3 de la base de donnée SQLite](https://www.loc.gov/preservation/digital/formats/fdd/fdd000461.shtml) qui propose des fichiers de bases de données indépendants de leur environnement d'exploitation. 
 
 GeoPackage peut contenir des tuiles images PNG, JPEG et WebP ainsi que des grilles dans une version restreinte de TIFF. 
+
+L'extension officielle _Related tables_ permet d'inclure dans les GPKG des fichiers multimédia dont le type MIME appartient au [répertoire IANA](https://www.iana.org/assignments/media-types/media-types.xhtml). Les spécifications visent principalement l'adjonction de photographies, sons, vidéos et PDF, par exemple l'image d'un bâtiment lié à l'objet cartographique correspondant dans la base de données.  
 
 Les fichiers [GeoPDF](https://www.loc.gov/preservation/digital/formats/fdd/fdd000522.shtml) peuvent contenir des GPKG.  
 
@@ -53,7 +55,7 @@ Les [extensions approuvées par l'OGC figurent dans les spécifications](https:/
 
 - l'utilisation de _**tuiles au [format WebP](https://fr.wikipedia.org/wiki/WebP)**_, 
 
-- l'ajout d'une _**table de métadonnées riches**_ (stockage des styles, généalogie des données, modèle et schéma de données etc.), 
+- l'ajout d'une _**table de métadonnées riches**_ (stockage des styles, généalogie des données, modèle et schéma de données), 
 
 - l'ajout d'un _**schéma détaillé des tables**_ allant au delà des possibilités permises par SQLite pour décrire sa structure,  
 
@@ -61,7 +63,7 @@ Les [extensions approuvées par l'OGC figurent dans les spécifications](https:/
 
 - la création de _**bases de données géographiques matricielles à bande unique**_, pour stocker des grilles régulières, en particulier les modèles d'élévation, dans les formats [TIFF (limité)](https://docs.ogc.org/is/17-066r1/17-066r1.html#_tiff_encoding) et PNG, 
 
-- l'utilisation de _**tables liant les informations géographiques du GPKG à des données additionnelles**_ comme des fichiers multimédia intégrées au GPKG. 
+- l'intégration au fichier GeoPackage (dans un BLOB, Binary Large Object) de _**fichiers multimédia additionnels**_ liés aux informations géographiques du GPKG. 
 
 Les développeurs peuvent créer d'autres extensions pour GeoPackage qui ne portent pas l'extension .gpkg. [Le site officiel du GeoPackage les répertorie](https://www.geopackage.org/extensions.html). Elles permettent notamment de stocker des tuiles vectorielles et de la symbologie. 
 
@@ -93,16 +95,21 @@ GeoPackage est robuste. Le format a été conçu pour être utilisé dans des en
 
 
 ## Métadonnées internes
-Le format autorise une table gpkg_data_columns 
+Trois tables optionnelles du GPKG permettent préciser ou documenter les données : 
 
+- La table gpkg_data_columns : permet de décrire des colonnes spécifiques dans une table GeoPackage (nom, description, contraintes).
 
+- [La table gpkg_metadata](https://www.geopackage.org/spec140/index.html#metadata_table_table_definition) :  permet de stocker des métadonnées dans des formats compatibles avec des types MIME (text/xml par défaut) qui peuvent suivre n'importe quel schéma de métadonnées standardisé comme ISO 19115 et Dublin Core ou encore des schémas UML et GML. 
+
+Son utilisation requiert obligatoirement une table gpkg_metadata_reference qui associe les métadonnées stockées dans gpkg_metadata aux données géographiques du fichier. Les deux tables permettent de mettre en œuvre le modèle hiérarchique de métadonnées de la norme ISO 19115. 
+ 
 ## Outils connus par la BnF
 
-• Caractérisation : GDAL avec la commande « gdalinfo » donne l'en-tête du fichier, qui est également accessible avec un simple éditeur de texte. 
+• Caractérisation : OGR, les outils SQLite (comme DB Browser for SQLite), QGIS et le logiciel payant FME. 
 
-• Validation : GDAL avec la commande gdal_translate permet de tester la validité d'un fichier mais ne rapporte que la première erreur trouvée. 
+• Validation : le PDAOK (géoportail néerlandais) a développé un [GeoPackage validator](https://github.com/PDOK/geopackage-validator) qui [peut s'adapter aux exigences d'autres organisations](https://github.com/PDOK/geopackage-validator/issues/115#issuecomment-1529488733).   
 
-• Édition : l'édition et la production de fichiers ASCII Grid est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG). La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont ASCII Grid. Cependant, un éditeur de texte peut aussi en permettre l'édition. 
+• Édition : l'édition et la production de fichiers GeoPackage est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG) ou d'outils SQULite. La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GPKG. Cependant, un éditeur de texte peut aussi en permettre l'édition. 
 
 ## Usage ou présence dans les collections de la BnF
-La BnF reçoit par dépôt légal le modèle numérique de terrain de l'IGN au format ASCII Grid (éditions à partir de 2018). 
+La BnF envisage de recevoir les bases de données géographiques vectorielles issues du dépôt légal au format GeoPackage. 
