@@ -61,7 +61,7 @@ Les [extensions approuvées par l'OGC figurent dans les spécifications](https:/
 
 - la création de _**bases de données géographiques matricielles à bande unique**_, pour stocker des grilles régulières, en particulier les modèles d'élévation, dans les formats [TIFF (limité)](https://docs.ogc.org/is/17-066r1/17-066r1.html#_tiff_encoding) et PNG, 
 
-- l'utilisation de _**tables liant les informations géographiques du GPKG et des données externes**_ comme des fichiers multimédia. 
+- l'utilisation de _**tables liant les informations géographiques du GPKG à des données additionnelles**_ comme des fichiers multimédia intégrées au GPKG. 
 
 Les développeurs peuvent créer d'autres extensions pour GeoPackage qui ne portent pas l'extension .gpkg. [Le site officiel du GeoPackage les répertorie](https://www.geopackage.org/extensions.html). Elles permettent notamment de stocker des tuiles vectorielles et de la symbologie. 
 
