@@ -10,7 +10,7 @@ S-57 est le format unique pour les cartes marines électroniques officielles. El
 Pour la préservation ses handicaps sont la simplicité et la transparence. Ses avantages sont la compacité, la robustesse, la stabilité et l'expressivité. 
 
 ## Sociabilité
-La communauté d'experts producteurs du format, les cartographes des autorités hydrographiques, est restreinte. D'une part leurs équipes monopolisent la création d'ENC dans chaque pays, d'autre part certains pays assurent la cartographie pour plusieurs autres (le UKHO pour plus de 70 pays et le Shom pour 14 pays). Les professionnels de la navigation maritime, s'ils peuvent avoir une connaissance du format, sont avant tout experts des ENC comme documents utilisés dans les ECDIS. Enfin, les usagers de systèmes d’information géographiques peuvent être amenés à récupérer l’information géographique de référence des ENC en S-57 pour la réutiliser dans un format générique. 
+La communauté d'experts producteurs du format, les cartographes des autorités hydrographiques, est restreinte. D'une part leurs équipes monopolisent la création d'ENC dans chaque pays, d'autre part certains pays assurent la cartographie pour plusieurs autres (le United Kingdom Hydrographic Office, UKHO, pour plus de 70 pays et le Shom pour 14 pays). Les professionnels de la navigation maritime, s'ils peuvent avoir une connaissance du format, sont avant tout experts des ENC comme documents utilisés dans les ECDIS. Enfin, les usagers de systèmes d’information géographiques peuvent être amenés à récupérer l’information géographique de référence des ENC en S-57 pour la réutiliser dans un format générique. 
 
 En préservation, le S-57 est le format préféré par les Archives nationales des États-Unis pour les cartes vectorielles de navigation dans leur [plan de préservation des cartes marines numériques](https://github.com/usnationalarchives/digital-preservation/blob/master/Digital_Preservation_Record_Categories/NARA_PreservationActionPlan_NavigationalCharts.md). Il est jugé acceptable par les [Bibliothèques et archives du Canada](https://library-archives.canada.ca/eng/services/government-canada/information-disposition/managing-government-records/guidelines-information-management/Pages/guidelines-file-formats-enduring-value.aspx#t). (CPO-SOC)
 
@@ -34,9 +34,7 @@ La version 3.1 de 2000, en vigueur, n’incorpore que de nouvelles valeurs d’a
 
 _**2.1. ENC destinés à la navigation civile en mer, suivant la norme S-57 commune.**_
 
-- ENC dépourvus de mesures cryptage, au format S-57. Le Shom [vend les cartes qu’il produit au format S-57](https://diffusion.shom.fr/searchproduct/product/configure/id/207).
-
-- [ENC cryptés](https://iho.int/fr/protection-des-donnees) selon la norme S-63 pour la diffusion des ENC par les centres de diffusion agréés par les autorités hydrographiques et l’OHI : Primar, ECC (Electronic Chart Centre) et le UKHO. La norme a été adoptée en 2002. 
+[Ces ENC sont cryptés](https://iho.int/fr/protection-des-donnees) selon la norme S-63 pour la diffusion des ENC par les centres de diffusion agréés par les autorités hydrographiques et l’OHI : Primar ([utilisé par le Shom](https://diffusion.shom.fr/carte-s-63.html)), ECC (Electronic Chart Centre) et le UKHO. La norme a été adoptée en 2002. 
 
 _**2.3. Inland Electronic Navigational Chart (IENC)**_ ou [« cartes électroniques de navigation au standard ECDIS Intérieur »](https://www.vnf.fr/vnf/services/cartes-electroniques-de-navigation-ecdis/) . 
 
@@ -175,6 +173,8 @@ Cependant, à partir du moment où la donnée S-57 à préserver a été diffus�
 • Édition : pour la production et l'édition peuvent être utilisés CARIS et ARCGIS Maritime. QGIS permet d'ouvrir un S-57 sans affichage normé ce qui rend difficile la manipulation de la donnée ([une conversion en SHP peut y remédier](https://www.sigterritoires.fr/index.php/affichage-des-cartes-marines-s57-dans-qgis-3-x/)). 
 
 Pour  la migration de S-57 vers S-101 [le Shom a jugé en 2021 que les outils GEOMOD étaient les plus performants](https://iho.int/uploads/user/Inter-Regional%20Coordination/RHC/USCHC/USCHC44/USCHC44_2021_09_a_Implementation%20of%20S-100%20at%20SHOM_S-57%20to%20S-100%20Transition.pdf). Toutefois, l’OHI proposera des convertisseurs dans la phase de mise œuvre opérationnelle de la norme [sur ses pages](https://iho-ohi.github.io/S100Resources/). 
+
+Un corpus de test peut être alimenté par les cartes gratuites de la [NOAA](https://www.charts.noaa.gov/InteractiveCatalog/nrnc.shtml) et de [VNF](https://www.vnf.fr/vnf/app/uploads/ecdis/ecdis.html). 
 
 ## Usage ou présence dans les collections de la BnF
 La BnF conserve plus de 300 ENC du Shom au format S-57 reçus sur cédéroms par dépôt légal de 1999 à 2007. Ils ont été transférés dans le magasin numérique de la BnF. A partir de 2025 les dépôts vont reprendre sous forme dématérialisée pour préserver la production rétrospective et courante. 
