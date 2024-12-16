@@ -5,7 +5,7 @@ GeoPackage, OGC GeoPackage ou GPKG est un format cartographique de données vect
 
 GeoPackage se prête à la constitution de plusieurs types de documents cartographiques numériques. Il permet, avec ses extensions, l'encodage direct de bases de données géographiques vectorielles, de bases de statistiques géographiques et la conteneurisation de collections d'images et de grilles (à bande unique) matricielles. GeoPackage a été conçu pour dépasser les limitations en polyvalence, performances, expressivité, compacité ou robustesse des formats existants, notamment le Shapefile. (CPO-EXP) 
 
-Pour la préservation GeoPackage présente de bonnes performances sur tous les critères définis par la BnF. Ses seuls handicaps sont une adoption par les producteurs qui reste à confirmer et une transparence moindre que les formats textuels. 
+Pour la préservation GeoPackage présente de bonnes performances sur tous les critères définis par la BnF. Il a déjà été adopté par des institutions de référence (LoC, NARA). Ses seuls handicaps sont une adoption par les producteurs qui reste à confirmer et une transparence moindre que les formats textuels. 
 
 ## Sociabilité
 Le format GeoPackage est d'un usage croissant pour la diffusion des bases de données géographiques vectorielles. Des agences nationales de cartographie comme l'[IGN française](https://geoservices.ign.fr/bdtopo), [Ordnance Survey](https://www.ordnancesurvey.co.uk/products/os-mastermap-topography-layer#technical) ou [l'OFTS (SwissTopo)](https://www.swisstopo.admin.ch/fr/modele-du-territoire-swisstlm3d) l'ont adopté parmi les formats de diffusion de leur base de donnée topographique de référence. L'USGS l'utilise pour [diverses bases topographiques](https://apps.nationalmap.gov/datasets/). Le site Geofabrik propose désormais ses [imports d'OpenStreetMap en Geopackage](https://www.geofabrik.de/data/vector-data.html). 
@@ -85,11 +85,11 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 ## Caractéristiques techniques
 GeoPackage est un format [compact pour des jeux de données vectoriels dépassant plusieurs Mo](https://si.ecrins-parcnational.com/blog/2020-02-geojson-shapefile-geopackage.html). Dans ce rôle il surpasse largement le Shapefile. (CPO-COM).
 
-GeoPackage est un format binaire mais il se fonde sur SQLite pour lequel les outils sont répandus et est pris en charge par les SIG. (CPO-TRA) Sa structure en un fichier unique permet de manipuler ou transférer simplement des données souvent éclatée en une multitude de fichiers dans d'autres formats (SHP, collections de rasters). (CPO-SIM)
+GeoPackage est un format binaire mais il se fonde sur SQLite pour lequel les outils sont répandus et est pris en charge par les SIG. (CPO-TRA) Sa structure en un fichier unique permet de manipuler ou transférer simplement des données souvent éclatées en une multitude de fichiers dans d'autres formats (SHP, collections de rasters). (CPO-SIM)
 
-GeoPackage est autonome grâce à ses possibilités d'autodocumentation et le mécanisme des extensions qui évite de recourir à des fichiers externes pour faire face à de nouveaux besoins de fonctionnalités. (CPO-AUT)
+GeoPackage est autonome grâce à ses possibilités d'autodocumentation et le mécanisme des extensions qui évite de recourir à des fichiers externes pour faire face à de nouveaux besoins. (CPO-AUT)
 
-GeoPackage ne dispose pas de fonctionnalité native pour protéger les données (CPO-PRO). 
+GeoPackage ne dispose pas de fonctionnalité native pour protéger les données. (CPO-PRO) 
 
 GeoPackage est robuste. Le format a été conçu pour être utilisé dans des environnement où la connectivité est dégradée. Il impose deux tests d'intégrité qui ne sont qu'optionnels pour les bases SQLite. De plus le format applique la norme ISO Well-Known Binary en ajoutant une fonction d'encodage des ensembles de points vides qui évite leur mauvaise interprétation. (CPO-ROB)
 
@@ -109,7 +109,7 @@ Son utilisation requiert obligatoirement une table gpkg_metadata_reference qui a
 
 • Validation : le PDAOK (géoportail néerlandais) a développé un [GeoPackage validator](https://github.com/PDOK/geopackage-validator) qui [peut s'adapter aux exigences d'autres organisations](https://github.com/PDOK/geopackage-validator/issues/115#issuecomment-1529488733).   
 
-• Édition : l'édition et la production de fichiers GeoPackage est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG) ou d'outils SQULite. La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GPKG. Cependant, un éditeur de texte peut aussi en permettre l'édition. 
+• Édition : l'édition et la production de fichiers GeoPackage est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG) ou d'outils SQLite. La bibliothèque open source [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GPKG. Cependant, un éditeur de texte peut aussi en permettre l'édition. 
 
 ## Usage ou présence dans les collections de la BnF
 La BnF envisage de recevoir les bases de données géographiques vectorielles issues du dépôt légal au format GeoPackage. 
