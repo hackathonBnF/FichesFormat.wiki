@@ -46,6 +46,10 @@ La documentation de référence sur les formats utilisant DSD est maintenue par 
 
 ## Identifiants
 
+Extension : `.dsf` ou `.dff` selon la variante.
+
+Type MIME : `audio/x-dsf` ou `audio/x-dff` selon la variante.
+
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
 | Wikidata   |     [Q1227499](https://www.wikidata.org/wiki/Q1227499) pour DSD   |
