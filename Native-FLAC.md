@@ -18,9 +18,11 @@ Le conteneur FLAC intègre le plus souvent des données audio PCM compressées s
 
 Le format FLAC permet d'embarquer un flux image fixe pour intégrer un visuel.
 ## Organisme de maintenance et documentation de référence
-Le format FLAC est maintenu par la fondation à but non lucratif Xiph.org.
-Le site web officiel du format est https://xiph.org/flac/ (documentation accessible sur https://xiph.org/flac/format.html).
-En outre, le projet [CELLAR](https://datatracker.ietf.org/wg/cellar/charter/) vise à normaliser un format audiovisuel utilisant Matroska comme format conteneur, FFV1 comme codec vidéo et FLAC comme codec audio.
+Originellement, le format FLAC a été maintenu par la fondation à but non lucratif Xiph.org.
+Le site web du format est https://xiph.org/flac/ (documentation accessible sur https://xiph.org/flac/format.html).
+
+Dorénavant, le groupe [CELLAR](https://datatracker.ietf.org/wg/cellar/charter/) est l'organisme de standardisation de ce format.
+Le document officiel est référencé sous la RFC 9639 : van Beurden, M. and A. Weaver, _Free Lossless Audio Codec (FLAC)_, RFC 9639, DOI 10.17487/RFC9639, Décembre 2024, <https://www.rfc-editor.org/info/rfc9639>.
 
 La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/f/fe/FLAC_Assessment_v1.0.pdf.
 ## Identifiants
