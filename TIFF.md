@@ -52,7 +52,7 @@ La complexité (CPO-SIM) et la transparence (CPO-TRA) du format TIFF dépendent 
 
 ## Métadonnées internes
 
-Outre le flux image, le format TIFF définit des _tags_ TIFF décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). Le [site _Aware Systems_](https://www.awaresystems.be/imaging/tiff/tifftags.html) est la référence sur les _tags_ TIFF, y compris sur ceux propriétaires.
+Outre le flux image, le format TIFF définit des _tags_ TIFF décrivant à la fois la structure et les caractéristiques du flux image mais fournissant aussi quelques éléments de description du contenu (artiste, droits de propriété intellectuelle, date, etc.). Le [site _Aware Systems_](http://web.archive.org/web/20231107183054/https://www.awaresystems.be/imaging/tiff/tifftags.html) proposait jusqu'en 2024 une liste de référence des _tags_ TIFF, y compris sur ceux propriétaires. Il a désormais disparu et n'est accessible que via Internet Archive.
 
 La pratique BnF en matière d'intégration de métadonnées internes dans les images masters se limite aux _tags_ TIFF et est décrite à [l'annexe 1 du référentiel de numérisation des documents opaques](https://www.bnf.fr/sites/default/files/2018-11/ref_num_doc_opaques_v2.pdf#page=59).
 
