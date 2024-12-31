@@ -20,9 +20,9 @@ Le format Shapefile consiste en l'association de plusieurs fichiers dont un fich
 Le fichier .dbf est fondé sur le format [dBASE](https://www.loc.gov/preservation/digital/formats/fdd/fdd000325.shtml) créé dans les années 1980.  
 
 ## Versions
-Esri publie [une spécification](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf) datée de 1998. Il n'est pas fait mention d'une version précédente mais la création de nouveaux composants optionnels (extensions) a été progressive). Le SHP n'est pas un standard OGC. 
+Esri publie [une spécification](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf) datée de 1998. Il n'est pas fait mention d'une version précédente mais la création de nouveaux composants optionnels (extensions) a été progressive. Le SHP n'est pas un standard OGC. 
 
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+## Contenu 
 Dans un Shapefile tous les fichiers possèdent le même nom et une extension différente. 
 
 
