@@ -43,6 +43,8 @@ Chacune des _frames_ dispose d’une empreinte numérique de type [CRC](https://
 ## Outils connus par la BnF
 La fondation Xiph.org développe également l’outil en ligne de commande [`flac`](https://xiph.org/flac/documentation_tools_flac.html) qui permet d'encoder et de décoder des flux FLAC à partir de WAVE, WAVE 64, RF64 et AIFF et de valider la structure du flux FLAC. La BnF recommande l'utilisation de cet outil pour l'encodage et le décodage de fichiers FLAC, dans sa version 1.2.1 (version à partir de laquelle l'outil gère l'option `--keep-foreign-metadata` qui permet de conserver les métadonnées du fichier d'origine) ou postérieure.
 
+De nombreux outils de lecture et d'édition le prennent en charge ; [une liste](https://github.com/ietf-wg-cellar/flac-specification/wiki/Implementations) en est maintenue par le groupe de travail CELLAR déjà cité.
+
 L'outil d'analyse et d'extraction de métadonnées techniques est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo), qui dispose d'une sortie native dans le format de métadonnées de caractérisation préféré par la BnF, MPEG-7.
 
 ## Métadonnées internes
