@@ -24,6 +24,8 @@ PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
 ## Fichiers système macOS
 
+Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ils sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible).
+
 ### **.DS_Store** (Desktop Services Store)
 
 Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
