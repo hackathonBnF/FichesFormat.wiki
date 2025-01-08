@@ -22,7 +22,7 @@ QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
 
 PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
-## Fichiers système macOS
+## Fichiers système macOS / OS X
 
 Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ils sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible).
 
@@ -34,8 +34,15 @@ QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
 PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)
 
+### ._AppleDouble
+
+Ces fichiers sont utilisés pour stocker des informations sur les fichiers lors d'opérations de copie et de déplacement.
+
+Type MIME : `multipart/appledouble`
+
 ## **Liens vers des listes de fichiers ignorés par les outils de backup**
 
 * https://www.toptal.com/developers/gitignore/api/linux,macos,windows
 * https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
 * https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
+* https://web.archive.org/web/20160512030601/http://annoying-file-be-gone.snack.ws/faq.html
