@@ -24,7 +24,9 @@ PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
 ## Fichiers système macOS / OS X
 
-Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ils sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible).
+Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ils sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows.
+
+Par ailleurs, les systèmes Apple créent, notamment sur des systèmes de fichiers autres que [HFS](https://fr.wikipedia.org/wiki/Hierarchical_File_System), un fichier caché nommé avec le nom du fichier principal précédé d'un point et d'un _underscore_. Il s'agit de _resource forks_ (données complémentaires) ou d'[attributs étendus](https://fr.wikipedia.org/wiki/Attributs_%C3%A9tendus) (métadonnées sur le fichier) à partir d'OS X. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible).
 
 ### **.DS_Store** (Desktop Services Store)
 
