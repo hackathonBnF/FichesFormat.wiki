@@ -36,11 +36,15 @@ QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
 PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)
 
-### ._AppleDouble
+### AppleDouble
 
 Ces fichiers sont utilisés pour stocker des informations sur les fichiers lors d'opérations de copie et de déplacement.
 
 Type MIME : `multipart/appledouble`
+
+### .Spotlight-V100
+
+Ces fichiers sont créés afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder.
 
 ## **Liens vers des listes de fichiers ignorés par les outils de backup**
 
