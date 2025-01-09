@@ -44,7 +44,11 @@ Type MIME : `multipart/appledouble`
 
 ### .Spotlight-V100
 
-Ces fichiers sont créés afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder.
+Ces fichiers sont créés afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Leur suppression ne pose pas de problème et ils ne contiennent pas d'information significative.
+
+### .apDisk
+
+Ces fichiers contiennent des informations spécifiques aux dossiers partagés. Ils peuvent également être ignorés / supprimés.
 
 ## **Liens vers des listes de fichiers ignorés par les outils de backup**
 
