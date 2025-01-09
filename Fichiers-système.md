@@ -82,7 +82,7 @@ Ces fichiers temporaires sont créés par tous les systèmes fondés sur Unix (G
 
 Créés par le gestionnaire de fichier [Dolphin](https://en.wikipedia.org/wiki/Dolphin_(file_manager)), ces fichiers sont l'équivalent des fichiers `desktop.ini' pour Windows et `DS_Store` pour macOS : ils stockent les préférences utilisateurs d'affichage d'un dossier.
 
-## **Liens vers des listes de fichiers ignorés par les outils de backup**
+## **Sources : listes de fichiers ignorés par les outils de sauvegarde**
 
 * https://www.toptal.com/developers/gitignore/api/linux,macos,windows
 * https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
