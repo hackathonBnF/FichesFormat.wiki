@@ -66,6 +66,12 @@ Ce fichier contient des données temporaires créées au moment de la copie / du
 
 Ces dossiers contiennent des données supprimées du système de fichiers. 
 
+## GNU/Linux
+
+### *~
+
+Tous les noms de fichiers qui se terminent par un tilde indiquent qu'il s'agit d'une copie de sauvegarde d'un autre fichier. Ces fichiers peuvent être supprimés sans risque si leur équivalent a été identifié et traité.
+
 ## **Liens vers des listes de fichiers ignorés par les outils de backup**
 
 * https://www.toptal.com/developers/gitignore/api/linux,macos,windows
