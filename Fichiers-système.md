@@ -1,4 +1,4 @@
-# Liste de fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont un statut ou une fonction particulière vis-à-vis du système. Ils s'agit de fichiers opaques, reconnaissables uniquement à leur nom, en ignorant totalement leur format et leur contenu. (En particulier les systèmes d'exploitation sont tout à fait légitimes à en changer la forme entre deux versions, sans en changer ni le nom ni la fonction.) Dans une perspective de préservation numérique, on souhaitera en général ignorer ces fichiers, à l'inverse de l'approche de l'informatique légale (_digital forensics_) qui y accordera de l'importance.
 
