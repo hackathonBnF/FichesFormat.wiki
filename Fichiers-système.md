@@ -22,6 +22,14 @@ QID : [Q930281](https://www.wikidata.org/wiki/Q930281)
 
 PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
+### $Recycle.bin / RECYCLER
+
+Ces dossiers contiennent des données supprimées du système de fichiers.
+
+### System Volume Information
+
+Ce dossier contient des informations utiles à l'outil de restauration du système.
+
 ## Fichiers système macOS / OS X
 
 Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows.
@@ -49,6 +57,10 @@ Ces fichiers sont créés afin d'accélérer des recherches dans les dossiers av
 ### .apDisk
 
 Ces fichiers contiennent des informations spécifiques aux dossiers partagés. Ils peuvent également être ignorés / supprimés.
+
+### .TemporaryItems
+
+Ce fichier contient des données temporaires créées au moment de la copie / du déplacement de fichiers. Il peut être supprimé sans risque.
 
 ### .Trash / .Trashes
 
