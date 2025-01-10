@@ -58,6 +58,8 @@ Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix)
 
 ### _Resource forks_ (macOS)
 
+_Section en cours de réécriture - liens à terminer de lire : https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats, https://www.iana.org/assignments/media-types/multipart/appledouble_
+
 `.AppleDouble`
 
 ### Attributs étendus (macOS)
