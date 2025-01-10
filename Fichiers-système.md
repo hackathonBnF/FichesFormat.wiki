@@ -20,10 +20,6 @@ PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)
 
 On notera également que, sous la variante du système d'exploitation [Windows XP Édition Media Center](https://fr.wikipedia.org/wiki/Windows_XP_%C3%89dition_Media_Center), des fichiers `ehthumbs.db` sont créés pour stocker des vignettes de vidéos. Dans le même but, Windows Vista crée des fichiers `ehthumbs_vista.db`.
 
-## Flux de données alternatifs (_Alternate Data Streams_)
-
-Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de créer des [flux alternatifs](https://en.wikipedia.org/wiki/NTFS#Alternate_data_stream_(ADS)) à des fichiers. Cette fonctionnalité est équivalente à celle des _resource forks_ mise en place sur les systèmes macOS antérieurs à OS X. Les données sont associées à un fichier mais sont invisibles dans l'explorateur de fichiers. On peut néanmoins les afficher à l'aide de la commande `dir /R` dans l'invite de commande. Lors d'une copie vers un autre système de fichiers, ces données peuvent apparaître comme un fichier à part, nommé de la façon suivante : `[nom du fichier maître]:[attribut]`. De ce fait, il arrive que des fichiers `Thumbs.db:encryptable` apparaissent sur certains supports.
-
 ## Fichiers de configuration de l'affichage des répertoires
 
 Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa racine, permettant notamment de lui associer une icône ou une info-bulle, de configurer l'affichage des fichiers, etc. Ce fichier peut être ignoré/exclu.
@@ -56,13 +52,19 @@ Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par u
 
 Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows.
 
-## _Resource forks_ et attributs étendus (macOS)
+## Fichiers de stockage de métadonnées
+
+### _Resource forks_ (macOS)
+
+`.AppleDouble`
+
+### Attributs étendus (macOS)
 
 Par ailleurs, les systèmes Apple créent, notamment sur des systèmes de fichiers autres que [HFS](https://fr.wikipedia.org/wiki/Hierarchical_File_System), un fichier caché nommé avec le nom du fichier principal précédé d'un point et d'un _underscore_. Il s'agit de _resource forks_ (données complémentaires) ou d'[attributs étendus](https://fr.wikipedia.org/wiki/Attributs_%C3%A9tendus) (métadonnées sur le fichier) à partir d'OS X. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Les systèmes Apple suppriment ces fichiers lorsque leur fichier maître est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation. Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
 
-### `.AppleDouble`
+## Flux de données alternatifs (_Alternate Data Streams_) (Windows)
 
-Ces fichiers sont utilisés pour stocker des informations sur les fichiers lors d'opérations de copie et de déplacement.
+Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de créer des [flux alternatifs](https://en.wikipedia.org/wiki/NTFS#Alternate_data_stream_(ADS)) à des fichiers. L'usage attendu était le même que celui des _resource forks_ mise en place sur les systèmes macOS antérieurs à OS X, mais, du fait du caractère presque invisible des données dans l'explorateur de fichiers, ces flux alternatifs ont été utilisés pour produire des logiciels malveillants. On peut néanmoins les afficher à l'aide de la commande `dir /R` dans l'invite de commande. Lors d'une copie vers un autre système de fichiers, ces données peuvent apparaître comme un fichier à part, nommé de la façon suivante : `[nom du fichier maître]:[attribut]`. De ce fait, il arrive que des fichiers `Thumbs.db:encryptable` apparaissent sur certains supports.
 
 ### `System Volume Information`
 
