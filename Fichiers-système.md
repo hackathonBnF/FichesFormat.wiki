@@ -48,6 +48,8 @@ Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par u
 * `.fuse_hidden*` (GNU/Linux et macOS) ;
 * `.nfs[numéro en hexadécimal]`(système de fichiers [NFS](https://fr.wikipedia.org/wiki/Network_File_System)).
 
+_L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
+
 ## Fichiers cachés des systèmes Unix (macOS, GNU/Linux)
 
 Comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows.
