@@ -60,11 +60,11 @@ Type MIME : `multipart/appledouble`
 
 ### `.Spotlight-V100`
 
-Ces fichiers sont créés afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Leur suppression ne pose pas de problème et ils ne contiennent pas d'information significative.
+Ce fichier est créé afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Sa suppression ne pose pas de problème et il ne contient pas d'information significative.
 
 ### `.apDisk`
 
-Ces fichiers contiennent des informations spécifiques aux dossiers partagés. Ils peuvent également être ignorés / supprimés.
+Ce fichier contient des informations spécifiques aux dossiers partagés. Il peut également être ignoré / supprimé.
 
 ### `.TemporaryItems`
 
@@ -76,13 +76,13 @@ Ces dossiers contiennent des données supprimées du système de fichiers.
 
 ### `*.icloud`
 
-Si iCloud, le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_.
+Si [iCloud](https://fr.wikipedia.org/wiki/ICloud), le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_.
 
 ## GNU/Linux
 
 ### `*~`
 
-Tous les noms de fichiers qui se terminent par un tilde indiquent qu'il s'agit d'une copie de sauvegarde d'un autre fichier. Ces fichiers peuvent être supprimés sans risque si leur équivalent a été identifié et traité.
+Un nom de fichiers terminé par un tilde indique qu'il s'agit d'une copie de sauvegarde d'un autre fichier. Il peut être supprimé sans risque si son équivalent a été identifié et traité.
 
 ### `.fuse_hidden*`
 
@@ -90,15 +90,15 @@ Ce fichier temporaire est créé par tous les systèmes fondés sur Unix (GNU/Li
 
 ### `.directory`
 
-Créés par le gestionnaire de fichier [Dolphin](https://en.wikipedia.org/wiki/Dolphin_(file_manager)), ces fichiers sont l'équivalent des fichiers `desktop.ini' pour Windows et `DS_Store` pour macOS : ils stockent les préférences utilisateurs d'affichage d'un dossier.
+Créé par le gestionnaire de fichier [Dolphin](https://en.wikipedia.org/wiki/Dolphin_(file_manager)), ce fichier est l'équivalent du fichier `desktop.ini' pour Windows et `DS_Store` pour macOS : il stocke les préférences utilisateurs d'affichage d'un dossier.
 
 ### `.Trash-*`
 
-Lorsqu'un·e utilisateur·ice supprime des fichiers via l'interface graphique du gestionnaire de fichiers sur un support amovible, un dossier caché nommé `.Trash-_uid_` (où `uid` est l'identifiant de l'utilisateur·ice) est créé, où les fichiers supprimés sont stockés.
+Lorsqu'un·e utilisateur·ice supprime un fichiers via l'interface graphique du gestionnaire de fichiers sur un support amovible, un dossier caché nommé `.Trash-_uid_` (où `uid` est l'identifiant de l'utilisateur·ice) est créé, où les fichiers supprimés sont stockés.
 
 ### `.nfs*`
 
-Un fichier nommé `.nfs_numéro en hexadécimal_` est créé par le système de fichiers [NFS](https://fr.wikipedia.org/wiki/Network_File_System) lorsqu'un fichier est supprimé alors qu'un outil est encore en train de l'utiliser. Comme pour le fichier `.fuse_hidden*`, lorsque l'outil termine sa tâche, ce fichier temporaire `.nfs*` est normalement supprimé, mais il peut arriver qu'il subsiste.
+Un fichier nommé `.nfs[numéro en hexadécimal]` est créé par le système de fichiers [NFS](https://fr.wikipedia.org/wiki/Network_File_System) lorsqu'un fichier est supprimé alors qu'un outil est encore en train de l'utiliser. Comme pour le fichier `.fuse_hidden*`, lorsque l'outil termine sa tâche, ce fichier temporaire `.nfs*` est normalement supprimé, mais il peut arriver qu'il subsiste.
 
 ## Sources : listes de fichiers ignorés par les outils de sauvegarde
 
