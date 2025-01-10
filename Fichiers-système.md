@@ -46,7 +46,7 @@ Par ailleurs, les systèmes Apple créent, notamment sur des systèmes de fichie
 
 ### `.DS_Store` (Desktop Services Store)
 
-Description : permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
+Ce fichier permet de mémoriser des attributs personnalisés du répertoire comme la présentation d'affichage des fichiers ou l'image des dossiers. Il est l'équivalent du fichier Desktop.ini sur les systèmes Windows
 
 QID : [Q307271](https://www.wikidata.org/wiki/Q307271)
 
@@ -73,6 +73,10 @@ Ce fichier contient des données temporaires créées au moment de la copie / du
 ### `.Trash` / `.Trashes`
 
 Ces dossiers contiennent des données supprimées du système de fichiers. 
+
+### `*.icloud`
+
+Si iCloud, le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_.
 
 ## GNU/Linux
 
