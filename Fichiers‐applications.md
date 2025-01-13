@@ -1,6 +1,6 @@
 # Fichiers spécifiques à une application
 
-## Fichiers spécifiques au logiciel Capture One
+## Capture One
 
 Le logiciel d'édition de fichiers RAW [Capture One](https://fr.wikipedia.org/wiki/Capture_One) crée une arborescence dans le même dossier que les fichiers RAW pour stocker des fichiers nécessaires à son fonctionnement. L'arborescence est la suivante :
 * CaptureOne
@@ -23,5 +23,8 @@ Mixer les 2 descriptions ?
 
 Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  file-extension.org et https://www.fileviewpro.com/fr/file-extension-bridgesort/
 
-Pas de numéro d'identification
- 
+## Applications de sauvegarde _cloud_
+
+### iCloud
+
+Si [iCloud](https://fr.wikipedia.org/wiki/ICloud), le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_. 
