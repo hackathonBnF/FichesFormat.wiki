@@ -62,6 +62,8 @@ _Section en cours de réécriture - liens à terminer de lire : https://en.wikip
 
 `.AppleDouble`
 
+Type MIME : `multipart/appledouble`
+
 ### Attributs étendus (macOS)
 
 Par ailleurs, les systèmes Apple créent, notamment sur des systèmes de fichiers autres que [HFS](https://fr.wikipedia.org/wiki/Hierarchical_File_System), un fichier caché nommé avec le nom du fichier principal précédé d'un point et d'un _underscore_. Il s'agit de _resource forks_ (données complémentaires) ou d'[attributs étendus](https://fr.wikipedia.org/wiki/Attributs_%C3%A9tendus) (métadonnées sur le fichier) à partir d'OS X. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Les systèmes Apple suppriment ces fichiers lorsque leur fichier maître est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation. Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
@@ -74,8 +76,6 @@ Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de cr�
 
 Ce dossier contient des informations utiles à l'outil de restauration du système.
 
-Type MIME : `multipart/appledouble`
-
 ### `.Spotlight-V100`
 
 Ce fichier est créé afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Sa suppression ne pose pas de problème et il ne contient pas d'information significative.
@@ -87,10 +87,6 @@ Ce fichier contient des informations spécifiques aux dossiers partagés. Il peu
 ### `.TemporaryItems`
 
 Ce fichier contient des données temporaires créées au moment de la copie / du déplacement de fichiers. Il peut être supprimé sans risque.
-
-### `*.icloud`
-
-Si [iCloud](https://fr.wikipedia.org/wiki/ICloud), le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_.
 
 ## Sources : listes de fichiers ignorés par les outils de sauvegarde
 
