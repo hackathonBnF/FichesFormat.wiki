@@ -1,4 +1,4 @@
-# Traitement de texte Office Open XML (DOCX) `![Statut](https://img.shields.io/badge/-en_cours-yellow)`
+# Traitement de texte Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
