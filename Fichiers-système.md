@@ -32,13 +32,6 @@ Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa 
 * `.Trash` / `.Trashes` (macOS) ;
 * `.Trash-*` (GNU/Linux) - où la partie qui suit le tiret correspond à l'identifiant de l'utilisateur·ice qui a supprimé le(s) fichier(s).
 
-## Fichiers de sauvegarde temporaire de fichiers en cours d'édition
-
-Ces fichiers sont créés par le système d'exploitation ou les applications qui sont en cours de modification d'un fichier. Il est donc possible, à partir de ces fichiers, de restaurer une version complète du fichier. Néanmoins, la version de sauvegarde peut être antérieure à la dernière version du fichier. Il est donc nécessaire d'analyser la situation avant d'exclure ces fichiers.
-
-* `$~[nom_du_fichier_maitre]` (Windows) ;
-* `[nom_du_fichier_maitre]~` (GNU/Linux).
-
 ## Fichiers temporaires liés à un fichier en cours de suppression
 
 Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par une application. Lorsque l'outil termine sa tâche, ce fichier temporaire est normalement supprimé, mais il peut arriver qu'il subsiste.
