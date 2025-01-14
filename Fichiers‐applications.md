@@ -1,4 +1,4 @@
-# Fichiers spécifiques à une application
+# Fichiers d'applications à usage interne
 
 ## Capture One
 
