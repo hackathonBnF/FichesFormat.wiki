@@ -48,7 +48,7 @@ Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par u
 
 _L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
 
-## Fichiers de stockage de métadonnées
+## Attributs étendus des fichiers
 
 ### _Resource forks_ (macOS)
 
