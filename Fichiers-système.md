@@ -41,7 +41,13 @@ Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par u
 
 _L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
 
-## Attributs étendus des fichiers
+## Fichiers d'attributs étendus
+
+Certains systèmes d'exploitation utilisent, par défaut ou sous réserve d'activation, des attributs étendus de fichiers permettant de stocker des métadonnées supplémentaires des fichiers ne faisant pas partie du fichier lui-même (outil de création, somme de contrôle, etc.). Lorsque ces systèmes de fichiers copient des fichiers disposant d'attributs étendus sur un système de fichiers différent, il arrive qu'ils les stockent dans un fichier _sidecar_, généralement nommé selon le nom du fichier de données principal.
+
+Les systèmes d'exploitation natifs suppriment ces fichiers lorsque leur fichier maître est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation.
+
+Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
 
 ### _Resource forks_ (macOS)
 
@@ -49,11 +55,7 @@ Les systèmes macOS (jusqu'à Mac OS X exclu) stockaient les données dans deux 
 
 _Section en cours de réécriture - liens à terminer de lire : https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats, https://www.iana.org/assignments/media-types/multipart/appledouble_
 
-Dossier `.AppleDouble`
-
-### Attributs étendus (macOS)
-
-Les systèmes Apple créent, notamment sur des systèmes de fichiers autres que [HFS](https://fr.wikipedia.org/wiki/Hierarchical_File_System), un fichier caché nommé avec le nom du fichier principal précédé d'un point et d'un _underscore_. Il s'agit de _resource forks_ (données complémentaires) ou d'[attributs étendus](https://fr.wikipedia.org/wiki/Attributs_%C3%A9tendus) (métadonnées sur le fichier) à partir d'OS X. Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Les systèmes Apple suppriment ces fichiers lorsque leur fichier maître est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation. Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
+Dossier `.AppleDouble` _mais aussi dans le même dossier que les fichiers de données ?!_
 
 ### Flux de données alternatifs (_Alternate Data Streams_) (Windows)
 
