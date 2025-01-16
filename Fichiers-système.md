@@ -87,13 +87,13 @@ Ce fichier est créé afin d'accélérer des recherches dans les dossiers avec l
 
 Ce fichier est créé par le gestionnaire de fichiers Finder (macOS) pour conserver le chemin vers une application devant ouvrir par défaut le répertoire.
 
-### `.apDisk`
+### Fichiers générés par le protocole AFP
 
-Ce fichier contient des informations spécifiques aux dossiers partagés. Il peut également être ignoré / supprimé.
+Le [protocole AFP](https://fr.wikipedia.org/wiki/Apple_Filing_Protocol) est utilisé par les systèmes macOS pour partager des fichiers sur le réseau. Il peut générer les fichiers ou répertoires suivants :
 
-### `.TemporaryItems`
-
-Ce fichier contient des données temporaires créées au moment de la copie / du déplacement de fichiers. Il peut être supprimé sans risque.
+* Fichier `.apDisk` (informations liées aux répertoires partagés) ;
+* Répertoire `.TemporaryItems` / `Temporary Items` / `._Temporary Items` (données temporaires créées au moment de la copie / du déplacement de fichiers) ;
+* Répertoire `Network Trash Folder` (corbeille).
 
 ## Sources : listes de fichiers ignorés par les outils de sauvegarde
 
