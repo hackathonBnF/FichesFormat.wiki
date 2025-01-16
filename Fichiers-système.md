@@ -26,7 +26,7 @@ Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa 
 * `.DS_Store` (Desktop Services Store) (macOS) (QID : [Q307271](https://www.wikidata.org/wiki/Q307271), PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)) ;
 * `.directory` (KDE/Dolphin).
 
-En outre, on peut trouver, dans les données issues de systèmes macOS, un fichier caché à la racine du répertoire, nommé `Icon\r` (\r représentant le caractère _carriage return_) et contenant l'icône personnalisée d'un répertoire.
+En outre, on peut trouver, dans les données issues de systèmes macOS, un fichier caché à la racine du répertoire, nommé `Icon\r` (\r représentant le caractère _carriage return_) et contenant l'icône personnalisée d'un répertoire. Un fichier caché ayant la même fonction, mais pour les volumes (c.-à-d. les disques et partitions), porte le nom `.VolumeIcon.icns` à partir de Mac OS X.
 
 ## Dossiers de corbeille
 
