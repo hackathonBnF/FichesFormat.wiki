@@ -4,9 +4,9 @@ On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'
 
 Cette fiche décrit uniquement les fichiers produits par les systèmes d'exploitation ; on consultera [la fiche Fichiers spécifiques à une application](Fichiers‐applications) pour les fichiers techniques dits _sidecar_ produits par les applications pour leur bon fonctionnement.
 
-Les fichiers et dossiers sont identifiés par leur nom ; il arrive que le nom intègre des parties variables, qui sont marquées dans les noms ci-dessous par le caractère joker "*", qui vaut 0 à n occurrences de n'importe quels caractères.
+Les fichiers et répertoires sont identifiés par leur nom ; il arrive que le nom intègre des parties variables, qui sont marquées dans les noms ci-dessous par le caractère joker "*", qui vaut 0 à n occurrences de n'importe quels caractères.
 
-_Note : comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais apparaissent sur les systèmes de fichiers Windows à la suite d'une copie. Il s'agit souvent, mais pas toujours, de fichiers générés par le système ou les applications._
+_Note : comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un répertoire caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais apparaissent sur les systèmes de fichiers Windows à la suite d'une copie. Il s'agit souvent, mais pas toujours, de fichiers générés par le système ou les applications._
 
 ## Fichiers de bases de données de vignettes (_thumbnails_)
 
@@ -28,9 +28,9 @@ Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa 
 
 En outre, on peut trouver, dans les données issues de systèmes macOS, un fichier caché à la racine du répertoire, nommé `Icon\r` (\r représentant le caractère _carriage return_) et contenant l'icône personnalisée d'un répertoire. Un fichier caché ayant la même fonction, mais pour les volumes (c.-à-d. les disques et partitions), porte le nom `.VolumeIcon.icns` à partir de Mac OS X.
 
-## Dossiers de corbeille
+## Répertoires de corbeille
 
-Ces dossiers contiennent des fichiers supprimés par l'utilisateur·ice, qui n'a donc généralement pas conscience de les avoir transmis. Si leur conservation peut être utile aux chercheur·se·s, elle pose des questions éthiques qu'il n'est pas évident de résoudre.
+Ces répertoires contiennent des fichiers supprimés par l'utilisateur·ice, qui n'a donc généralement pas conscience de les avoir transmis. Si leur conservation peut être utile aux chercheur·se·s, elle pose des questions éthiques qu'il n'est pas évident de résoudre.
 
 * `$Recycle.bin` / `RECYCLER` (Windows) ;
 * `.Trash` / `.Trashes` (macOS) ;
@@ -74,23 +74,23 @@ Il s'agit de pointeurs vers un fichier ou un répertoire accessible à un autre 
 * Sous Windows ils sont appelés « raccourcis », ils sont repérables à leur extension `.lnk` (PUID : [x-fmt/428](http://www.nationalarchives.gov.uk/pronom/x-fmt/428), type MIME non officiel  `application/x-ms-shortcut`).
 * Leurs équivalents sous GNU/Linux sont les [liens symboliques](https://fr.wikipedia.org/wiki/Lien_symbolique) et les [liens physiques](https://fr.wikipedia.org/wiki/Lien_physique). Leur identification est actuellement complexe puisque leur nommage est totalement libre et qu'ils ne disposent pas actuellement (janvier 2025) d'entrée dans le registre PRONOM.
 
-## Autres fichiers système Windows
+## Autres fichiers et répertoires Windows
 
 ### `System Volume Information`
 
-Ce dossier contient des informations utiles à l'outil de restauration du système.
+Ce répertoire contient des informations utiles à l'outil de restauration du système.
 
-## Autres fichiers système Mac
+## Autres fichiers et répertoires Mac
 
 ### `.Spotlight-V100`
 
-Ce fichier est créé afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Sa suppression ne pose pas de problème et il ne contient pas d'information significative.
+Ce fichier est créé afin d'accélérer des recherches dans les répertoires avec le gestionnaire de fichiers Finder. Sa suppression ne pose pas de problème et il ne contient pas d'information significative.
 
 ### `.LSOverride`
 
 Ce fichier est créé par le gestionnaire de fichiers Finder (macOS) pour conserver le chemin vers une application devant ouvrir par défaut le répertoire.
 
-### Fichiers générés par le protocole AFP
+### Fichiers et répertoires générés par le protocole AFP
 
 Le [protocole AFP](https://fr.wikipedia.org/wiki/Apple_Filing_Protocol) est utilisé par les systèmes macOS pour partager des fichiers sur le réseau. Il peut générer les fichiers ou répertoires suivants :
 
@@ -98,11 +98,14 @@ Le [protocole AFP](https://fr.wikipedia.org/wiki/Apple_Filing_Protocol) est util
 * Répertoire `.TemporaryItems` / `Temporary Items` / `._Temporary Items` (données temporaires créées au moment de la copie / du déplacement de fichiers) ;
 * Répertoire `Network Trash Folder` (corbeille).
 
-## Sources : listes de fichiers ignorés par les outils de sauvegarde
+## Sources
 
-* https://www.toptal.com/developers/gitignore/api/linux,macos,windows
+### Listes de fichiers ignorés par les outils de sauvegarde
+
 * https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
 * https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
 * https://web.archive.org/web/20160512030601/http://annoying-file-be-gone.snack.ws/faq.html
 
-(Mais également les fichiers .gitignore dans les entrepôts Git !)
+### Fichiers `.gitignore` dans les entrepôts Git
+
+* https://www.toptal.com/developers/gitignore/api/linux,macos,windows
