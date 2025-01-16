@@ -1,6 +1,6 @@
 # Fichiers système ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont un statut ou une fonction particulière vis-à-vis du système. Ils doivent être identifiés par leur nom car les systèmes d'exploitation peuvent être amenés à en changer le format entre deux versions tout en en conservant le nom et la fonction. Dans une perspective de préservation numérique, on souhaitera en général ignorer ces fichiers, à l'inverse de l'approche de la criminalistique numérique (_digital forensics_) qui y accordera de l'importance.
+On décrit ici brièvement un ensemble de fichiers produits par les systèmes d'exploitation (par opposition aux utilisateurs) pour leur usage interne. Ces fichiers ont un statut ou une fonction particulière vis-à-vis du système. Ils doivent être identifiés par leur nom car les systèmes d'exploitation peuvent être amenés à en changer le format entre deux versions tout en en conservant le nom et la fonction. Dans une perspective de préservation numérique, on se contentera en général d'ignorer ces fichiers, bien qu'une analyse inspirée de la [criminalistique numérique (_digital forensics_)](https://fr.wikipedia.org/wiki/Analyse_forensique) puisse y trouver des indices utiles à la compréhension du contexte de création des données.
 
 Cette fiche décrit uniquement les fichiers produits par les systèmes d'exploitation ; on consultera [la fiche Fichiers spécifiques à une application](Fichiers‐applications) pour les fichiers techniques dits _sidecar_ produits par les applications pour leur bon fonctionnement.
 
@@ -14,7 +14,7 @@ _Note : comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wi
 
 Le plus courant de ces fichiers est nommé `Thumbs.db` (QID : [Q930281](https://www.wikidata.org/wiki/Q930281), PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)). Il s'agit d'un fichier de base de données stockant les vignettes des images d'un répertoire, permettant ainsi à l'explorateur Windows d'afficher plus rapidement un aperçu sous forme de mosaïque.
 
-Il est souvent plus aisé de les supprimer en passant par le terminal plutôt que par l'interface graphique. On pourra utiliser la ligne de commande suivante pour ce faire : `del /A:H Thumbs.db`.
+Il est souvent plus aisé de les supprimer en passant par l'invite de commande plutôt que par l'interface graphique. On pourra utiliser la ligne de commande DOS suivante pour ce faire : `del /A:H Thumbs.db`.
 
 On notera également que, sous la variante du système d'exploitation [Windows XP Édition Media Center](https://fr.wikipedia.org/wiki/Windows_XP_%C3%89dition_Media_Center), des fichiers `ehthumbs.db` sont créés pour stocker des vignettes de vidéos. Dans le même but, Windows Vista crée des fichiers `ehthumbs_vista.db`.
 
@@ -26,9 +26,11 @@ Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa 
 * `.DS_Store` (Desktop Services Store) (macOS) (QID : [Q307271](https://www.wikidata.org/wiki/Q307271), PUID : [fmt/394](https://www.nationalarchives.gov.uk/PRONOM/fmt/394)) ;
 * `.directory` (KDE/Dolphin).
 
+En outre, on peut trouver, dans les données issues de systèmes macOS, un fichier caché à la racine du répertoire, nommé `Icon\r` (\r représentant le caractère _carriage return_) et contenant l'icône personnalisée d'un répertoire.
+
 ## Dossiers de corbeille
 
-Ces fichiers ont été supprimés par l'utilisateur·ice, qui n'a donc généralement pas conscience de les avoir transmis. Si leur conservation peut être utile aux chercheur·se·s, elle pose des questions éthiques qu'il n'est pas évident de résoudre.
+Ces dossiers contiennent des fichiers supprimés par l'utilisateur·ice, qui n'a donc généralement pas conscience de les avoir transmis. Si leur conservation peut être utile aux chercheur·se·s, elle pose des questions éthiques qu'il n'est pas évident de résoudre.
 
 * `$Recycle.bin` / `RECYCLER` (Windows) ;
 * `.Trash` / `.Trashes` (macOS) ;
@@ -36,7 +38,7 @@ Ces fichiers ont été supprimés par l'utilisateur·ice, qui n'a donc général
 
 ## Fichiers temporaires liés à un fichier en cours de suppression
 
-Ce fichier est créé lorsqu'on supprime un fichier en cours d'utilisation par une application. Lorsque l'outil termine sa tâche, ce fichier temporaire est normalement supprimé, mais il peut arriver qu'il subsiste.
+Ces fichiers sont créés lorsqu'on supprime un fichier en cours d'utilisation par une application. Lorsque l'outil termine sa tâche, ce fichier temporaire est normalement supprimé, mais il peut arriver qu'il subsiste.
 
 * `.fuse_hidden*` (GNU/Linux et macOS) ;
 * `.nfs[numéro en hexadécimal]`(système de fichiers [NFS](https://fr.wikipedia.org/wiki/Network_File_System)).
@@ -45,11 +47,11 @@ _L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
 
 ## Fichiers d'attributs étendus
 
-Outre les attributs normaux (date de création, de dernière modification, etc.), certains systèmes d'exploitation utilisent, par défaut ou sous réserve d'activation, des attributs étendus permettant de stocker des métadonnées supplémentaires ne faisant pas partie du fichier lui-même (outil de création, somme de contrôle, etc.). Lorsque des fichiers disposant d'attributs étendus sont copiés sur un système de fichiers différent, il arrive que ces attributs soient inscrits dans un fichier _sidecar_, généralement nommé selon le nom du fichier de données.
+Outre les attributs normaux (poids du fichier, date de création, de dernière modification, etc.), certains systèmes d'exploitation utilisent, par défaut ou sous réserve d'activation, des [attributs étendus](https://fr.wikipedia.org/wiki/Attributs_%C3%A9tendus) permettant de stocker des métadonnées supplémentaires ne faisant pas partie du fichier lui-même (outil de création, somme de contrôle, etc.). Lorsque des fichiers disposant d'attributs étendus sont copiés sur un système de fichiers différent, il arrive que ces attributs soient inscrits dans un fichier _sidecar_, généralement nommé selon le nom du fichier de données.
 
 Les systèmes d'exploitation natifs suppriment ces fichiers lorsque leur fichier de données est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation.
 
-Le plus souvent, on peut les ignorer, mais une analyse forensique pourra y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
+Le plus souvent, on peut les ignorer, mais une analyse forensique pourra y trouver des informations intéressantes (par exemple, pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)). Ils sont consultables à l'aide de l'utilitaire Unix `xattr` ou, pour macOS, avec la commande `ls -l@`.
 
 ### _Resource forks_ (macOS)
 
@@ -65,13 +67,25 @@ En complément, le format [AppleDouble](https://en.wikipedia.org/wiki/AppleSingl
 
 Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de créer des [flux alternatifs](https://en.wikipedia.org/wiki/NTFS#Alternate_data_stream_(ADS)) à des fichiers. L'usage attendu était le même que celui des _resource forks_ mise en place sur les systèmes macOS antérieurs à OS X, mais, du fait du caractère presque invisible des données dans l'explorateur de fichiers, ces flux alternatifs ont été utilisés pour produire des logiciels malveillants. On peut néanmoins les afficher à l'aide de la commande `dir /R` dans l'invite de commande. Lors d'une copie vers un autre système de fichiers, ces données peuvent apparaître comme un fichier à part, nommé de la façon suivante : `[nom du fichier maître]:[attribut]`. De ce fait, il arrive que des fichiers `Thumbs.db:encryptable` apparaissent sur certains supports.
 
+## Autres fichiers système Windows
+
+### Raccourcis
+
+Les raccourcis sous Windows sont repérables à leur extension `.lnk`. Il est possible d'en lire le contenu pour extraire le chemin du fichier cible sur le système de fichiers d'origine.
+
 ### `System Volume Information`
 
 Ce dossier contient des informations utiles à l'outil de restauration du système.
 
+## Autres fichiers système Mac
+
 ### `.Spotlight-V100`
 
 Ce fichier est créé afin d'accélérer des recherches dans les dossiers avec le gestionnaire de fichiers Finder. Sa suppression ne pose pas de problème et il ne contient pas d'information significative.
+
+### `.LSOverride`
+
+Ce fichier est créé par le gestionnaire de fichiers Finder (macOS) pour conserver le chemin vers une application devant ouvrir par défaut le répertoire.
 
 ### `.apDisk`
 
@@ -87,3 +101,5 @@ Ce fichier contient des données temporaires créées au moment de la copie / du
 * https://bombich.com/kb/ccc5/some-files-and-folders-are-automatically-excluded-from-backup-task
 * https://support.crashplan.com/hc/en-us/articles/8864842960909-What-is-not-backing-up-CrashPlan-for-Small-Business-
 * https://web.archive.org/web/20160512030601/http://annoying-file-be-gone.snack.ws/faq.html
+
+(Mais également les fichiers .gitignore dans les entrepôts Git !)
