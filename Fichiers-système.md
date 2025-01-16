@@ -69,7 +69,7 @@ Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de cr�
 
 ## Raccourcis / liens
 
-Il s'agit de pointeurs vers un fichier ou un répertoire accessible à un autre emplacement (mais ils peuvent également contenir des paramètres à passer à l'application cible). Il est possible d'en lire le contenu pour extraire le chemin du fichier cible sur le système de fichiers d'origine, en particulier si ce fichier cible n'est plus accessible à la suite d'une copie. Leur nom et leur identification dépendent du système d'exploitation qui les a créés.
+Ces fichiers d'un type particulier ne sont pas à proprement parler des fichiers système - ils peuvent avoir été créés volontairement par l'utilisateur·ice. Il s'agit de pointeurs vers un fichier ou un répertoire accessible à un autre emplacement (mais ils peuvent également contenir des paramètres à passer à l'application cible). Il est possible d'en lire le contenu pour extraire le chemin du fichier cible sur le système de fichiers d'origine, en particulier si ce fichier cible n'est plus accessible à la suite d'une copie. Leur nom et leur identification dépendent du système d'exploitation qui les a créés.
 
 * Sous Windows ils sont appelés « raccourcis », ils sont repérables à leur extension `.lnk` (PUID : [x-fmt/428](http://www.nationalarchives.gov.uk/pronom/x-fmt/428), type MIME non officiel  `application/x-ms-shortcut`).
 * Leurs équivalents sous GNU/Linux sont les [liens symboliques](https://fr.wikipedia.org/wiki/Lien_symbolique) et les [liens physiques](https://fr.wikipedia.org/wiki/Lien_physique). Leur identification est actuellement complexe puisque leur nommage est totalement libre et qu'ils ne disposent pas actuellement (janvier 2025) d'entrée dans le registre PRONOM.
