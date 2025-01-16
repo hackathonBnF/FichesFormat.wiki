@@ -67,11 +67,14 @@ En complément, le format [AppleDouble](https://en.wikipedia.org/wiki/AppleSingl
 
 Le système de fichiers [NTFS](https://fr.wikipedia.org/wiki/NTFS) permet de créer des [flux alternatifs](https://en.wikipedia.org/wiki/NTFS#Alternate_data_stream_(ADS)) à des fichiers. L'usage attendu était le même que celui des _resource forks_ mise en place sur les systèmes macOS antérieurs à OS X, mais, du fait du caractère presque invisible des données dans l'explorateur de fichiers, ces flux alternatifs ont été utilisés pour produire des logiciels malveillants. On peut néanmoins les afficher à l'aide de la commande `dir /R` dans l'invite de commande. Lors d'une copie vers un autre système de fichiers, ces données peuvent apparaître comme un fichier à part, nommé de la façon suivante : `[nom du fichier maître]:[attribut]`. De ce fait, il arrive que des fichiers `Thumbs.db:encryptable` apparaissent sur certains supports.
 
+## Raccourcis / liens
+
+Il s'agit de pointeurs vers un fichier ou un répertoire accessible à un autre emplacement (mais ils peuvent également contenir des paramètres à passer à l'application cible). Il est possible d'en lire le contenu pour extraire le chemin du fichier cible sur le système de fichiers d'origine, en particulier si ce fichier cible n'est plus accessible à la suite d'une copie. Leur nom et leur identification dépendent du système d'exploitation qui les a créés.
+
+* Sous Windows ils sont appelés « raccourcis », ils sont repérables à leur extension `.lnk` (PUID : [x-fmt/428](http://www.nationalarchives.gov.uk/pronom/x-fmt/428), type MIME non officiel  `application/x-ms-shortcut`).
+* Leurs équivalents sous GNU/Linux sont les [liens symboliques](https://fr.wikipedia.org/wiki/Lien_symbolique) et les [liens physiques](https://fr.wikipedia.org/wiki/Lien_physique). Leur identification est actuellement complexe puisque leur nommage est totalement libre et qu'ils ne disposent pas actuellement (janvier 2025) d'entrée dans le registre PRONOM.
+
 ## Autres fichiers système Windows
-
-### Raccourcis
-
-Les raccourcis sous Windows sont repérables à leur extension `.lnk`. Il est possible d'en lire le contenu pour extraire le chemin du fichier cible sur le système de fichiers d'origine.
 
 ### `System Volume Information`
 
