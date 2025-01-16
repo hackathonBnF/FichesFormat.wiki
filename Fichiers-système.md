@@ -6,13 +6,13 @@ Cette fiche décrit uniquement les fichiers produits par les systèmes d'exploit
 
 Les fichiers et dossiers sont identifiés par leur nom ; il arrive que le nom intègre des parties variables, qui sont marquées dans les noms ci-dessous par le caractère joker "*", qui vaut 0 à n occurrences de n'importe quels caractères.
 
-_Note : comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais sont affichés par Windows. Il s'agit souvent, mais pas toujours, de fichiers générés par le système ou les applications._
+_Note : comme les autres systèmes basés sur [Unix](https://fr.wikipedia.org/wiki/Unix) (GNU/Linux, BSD, etc.), les systèmes macOS utilisent le caractère `.` en début de nom de fichier pour identifier un fichier ou un dossier caché. Ces derniers sont donc invisibles par défaut pour les utilisateurs de ces systèmes mais apparaissent sur les systèmes de fichiers Windows à la suite d'une copie. Il s'agit souvent, mais pas toujours, de fichiers générés par le système ou les applications._
 
 ## Fichiers de bases de données de vignettes (_thumbnails_)
 
 ### Windows
 
-Le plus courant de ces fichiers est nommé `Thumbs.db` (QID : [Q930281](https://www.wikidata.org/wiki/Q930281), PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)). Il s'agit d'un fichier de base de données stockant les vignettes des images d'un répertoire, permettant ainsi à l'explorateur Windows d'afficher plus rapidement un aperçu des images dans le répertoire.
+Le plus courant de ces fichiers est nommé `Thumbs.db` (QID : [Q930281](https://www.wikidata.org/wiki/Q930281), PUID : [fmt/682](https://www.nationalarchives.gov.uk/PRONOM/fmt/682)). Il s'agit d'un fichier de base de données stockant les vignettes des images d'un répertoire, permettant ainsi à l'explorateur Windows d'afficher plus rapidement un aperçu sous forme de mosaïque.
 
 Il est souvent plus aisé de les supprimer en passant par le terminal plutôt que par l'interface graphique. On pourra utiliser la ligne de commande suivante pour ce faire : `del /A:H Thumbs.db`.
 
@@ -27,6 +27,8 @@ Il s'agit d'un fichier texte de configuration d'un répertoire, localisé à sa 
 * `.directory` (KDE/Dolphin).
 
 ## Dossiers de corbeille
+
+Ces fichiers ont été supprimés par l'utilisateur·ice, qui n'a donc généralement pas conscience de les avoir transmis. Si leur conservation peut être utile aux chercheur·se·s, elle pose des questions éthiques qu'il n'est pas évident de résoudre.
 
 * `$Recycle.bin` / `RECYCLER` (Windows) ;
 * `.Trash` / `.Trashes` (macOS) ;
@@ -43,19 +45,19 @@ _L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
 
 ## Fichiers d'attributs étendus
 
-Certains systèmes d'exploitation utilisent, par défaut ou sous réserve d'activation, des attributs étendus de fichiers permettant de stocker des métadonnées supplémentaires des fichiers ne faisant pas partie du fichier lui-même (outil de création, somme de contrôle, etc.). Lorsque ces systèmes de fichiers copient des fichiers disposant d'attributs étendus sur un système de fichiers différent, il arrive qu'ils les stockent dans un fichier _sidecar_, généralement nommé selon le nom du fichier de données principal.
+Outre les attributs normaux (date de création, de dernière modification, etc.), certains systèmes d'exploitation utilisent, par défaut ou sous réserve d'activation, des attributs étendus permettant de stocker des métadonnées supplémentaires ne faisant pas partie du fichier lui-même (outil de création, somme de contrôle, etc.). Lorsque des fichiers disposant d'attributs étendus sont copiés sur un système de fichiers différent, il arrive que ces attributs soient inscrits dans un fichier _sidecar_, généralement nommé selon le nom du fichier de données.
 
-Les systèmes d'exploitation natifs suppriment ces fichiers lorsque leur fichier maître est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation.
+Les systèmes d'exploitation natifs suppriment ces fichiers lorsque leur fichier de données est supprimé, mais ils peuvent subsister sans ce dernier si sa suppression a été faite sous un autre système d'exploitation.
 
-Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient l'atome `moov` dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
+Le plus souvent, on peut les ignorer, mais il existe des cas où ils doivent être pris en compte (par exemple, [les anciens fichiers Quicktime stockaient [l'atome `moov`](MOV#contenu) dans un fichier distinct de type _resource fork_](https://preservation.tylerthorsted.com/2023/10/06/quicktime-moov/) et sans ce dernier, le fichier peut être illisible). Une analyse forensique pourra également y trouver des informations intéressantes (pour un fichier téléchargé depuis le web, URL, date et outil de téléchargement - voir à ce sujet [ce billet](http://www.swiftforensics.com/2018/11/the-dot-underscore-file-format.html)).
 
 ### _Resource forks_ (macOS)
 
-Les systèmes macOS (jusqu'à Mac OS X exclu) stockaient les données dans deux _forks_, l'une contenant les données du fichier proprement dites (_data fork_), l'autre (_resource fork_) stockant un certain nombre de ressources dont des métadonnées comme le format de fichier et l'outil de création (_type/creator codes_). Lorsque ces données devaient être transférées sur d'autres systèmes de fichiers, il était nécessaire de transmettre les deux _forks_ ensemble. Plusieurs formats ont existé pour cela : [MacBinary](https://en.wikipedia.org/wiki/MacBinary), [BinHex](https://en.wikipedia.org/wiki/BinHex), les plus utilisés, mais également [AppleSingle](https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats) (type MIME : `application/applefile`, PUID : [fmt/967](https://www.nationalarchives.gov.uk/PRONOM/fmt/967) et [fmt/968](https://www.nationalarchives.gov.uk/PRONOM/fmt/968)) et [AppleDouble](https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats) (type MIME : `multipart/appledouble`, PUID : [fmt/966](https://www.nationalarchives.gov.uk/PRONOM/fmt/966) et [fmt/503](https://www.nationalarchives.gov.uk/PRONOM/fmt/503)), moins utilisés.
+Les systèmes macOS stockent les données dans deux _forks_, l'une contenant les données du fichier proprement dites (_data fork_), l'autre (_resource fork_) embarquant un certain nombre de ressources dont des métadonnées comme le format de fichier et l'outil de création (_type/creator codes_) mais aussi, dans les systèmes macOS des années 1980-90, toutes sortes de contenus graphiques ou audiovisuels nécessaires à l'utilisation du contenu. Lorsque ces données devaient être transférées sur d'autres systèmes de fichiers, il était nécessaire de transmettre les deux _forks_ ensemble. Plusieurs formats ont existé pour cela : [MacBinary](https://en.wikipedia.org/wiki/MacBinary), [BinHex](https://en.wikipedia.org/wiki/BinHex) et [AppleSingle](https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats) (type MIME : `application/applefile`, PUID : [fmt/967](https://www.nationalarchives.gov.uk/PRONOM/fmt/967) et [fmt/968](https://www.nationalarchives.gov.uk/PRONOM/fmt/968)) qui réunissent en un seul fichier les deux _forks_.
 
-_Section en cours de réécriture - liens à terminer de lire : https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats, https://www.iana.org/assignments/media-types/multipart/appledouble_
+En complément, le format [AppleDouble](https://en.wikipedia.org/wiki/AppleSingle_and_AppleDouble_formats) (type MIME : [`multipart/appledouble`](https://www.iana.org/assignments/media-types/multipart/appledouble), PUID : [fmt/966](https://www.nationalarchives.gov.uk/PRONOM/fmt/966) et [fmt/503](https://www.nationalarchives.gov.uk/PRONOM/fmt/503)) enregistre la _resource fork_ dans un fichier distinct, caché, dont le nom commence par « ._ » suivi par le nom du fichier de données auquel ils sont associés. Ces fichiers sont parfois créés dans un répertoire caché, situé dans le répertoire contenant les fichiers de données, nommé `.AppleDouble` ou `__MACOSX`. L'utilitaire macOS `dot_clean` permet de fusionner les fichiers contenant la _data fork_ et la _resource fork_.
 
-Dossier `.AppleDouble` _mais aussi dans le même dossier que les fichiers de données ?!_
+À partir de Mac OS X, la pratique de stocker des ressources nécessaires au fonctionnement des contenus dans la _resource fork_ est déconseillée, cette dernière n'étant plus utilisée que pour stocker des attributs étendus.
 
 ### Flux de données alternatifs (_Alternate Data Streams_) (Windows)
 
