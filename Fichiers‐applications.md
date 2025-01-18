@@ -36,5 +36,6 @@ Ces fichiers sont créés par les applications qui sont en cours de modification
 Il est parfois possible, à partir de ces fichiers, de restaurer une version complète du fichier. Néanmoins, la version de sauvegarde peut être antérieure à la dernière version du fichier. Il est donc nécessaire d'analyser la situation avant d'exclure ces fichiers.
 
 * `$~*` (logiciel du pack Microsoft Office) ;
-* `[nom_du_fichier_maitre]~` (LibreOffice, etc.) ;
+* `[nom_du_fichier_maitre]~` (GNU/Linux text editors) ;
+* `.~lock.[nom_du_fichier_maitre]#` (LibreOfice) ;
 * `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
