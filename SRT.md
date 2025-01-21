@@ -17,7 +17,8 @@ Malgré son extrême simplicité qui permet une vérification visuelle et une co
 
 Un fichier SRT est une simple concaténation de blocs identiques :
 
-```numéro séquentiel du sous-titre
+```
+numéro séquentiel du sous-titre
 Temps de départ --> temps de fin
 Texte du sous-titre (jusqu'à deux lignes)
 [ligne vide]
