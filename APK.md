@@ -55,8 +55,10 @@ Type(s) MIME non officiel : `application/vnd.android.package-archive`.
 | Wikidata   |     [Q596391](https://www.wikidata.org/wiki/Q596391)    |
 |   Bibliothèque du Congrès  |    [fdd000592](https://www.loc.gov/preservation/digital/formats/fdd/fdd000592.shtml)   |
 | Just Solve the File Format Problem      |   [APK](http://fileformats.archiveteam.org/wiki/APK)     |
+
 ## Caractéristiques techniques
-_**mécanismes de protection** (CPO-PRO) : mentionner les signatures qui sécurisent, et donc empêchent l'utilisation ?_
+
+Un APK versé dans un magasin d'applications (en particulier Google Store) doit être [signé par le/la développeur·se](https://developer.android.com/studio/publish/app-signing) (**CPO-PRO**). Cette protection contre la falsification peut empêcher l'installation d'applications qui ne seraient pas distribuées via le magasin d'applications officiel.
 
 Du fait de sa nature de conteneur fondé sur ZIP et de formats ouverts tels qu'XML, le format APK est relativement **transparent (CPO-TRA)** : tous les outils manipulant le format ZIP ou le format JAR sont utilisables.
 
