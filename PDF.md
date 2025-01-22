@@ -90,6 +90,10 @@ Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état p
 ### Protections par mot de passe
 La lecture et les autres fonctionnalités d'un PDF peuvent être protégées par mot de passe. _à développer_
 
+### Linéarisation
+
+Les PDF peuvent être « linéarisés » (_linearized_) afin d'optimiser leur transfert par réseau. Un PDF linéarisé peut ainsi être affiché progressivement à l'utilisateur·ice sans attendre son téléchargement complet.
+
 ## Métadonnées internes
 Le format PDF peut embarquer des métadonnées internes au format XMP.
 ## Outils connus par la BnF
@@ -106,7 +110,7 @@ Il existe de nombreux logiciels de lecture, mais, bien que tous tentent de resti
 
 L'outil mupdf dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
 
-[Apache PDFBox]() dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle.
+[Apache PDFBox](https://pdfbox.apache.org/) dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle.
 
 **Attention à ne pas enregistrer un PDF ouvert dans un éditeur de texte : cela modifie généralement les espaces et corrompt la table des offset de chaque `object`.**
 ## Usage ou présence dans les collections de la BnF
