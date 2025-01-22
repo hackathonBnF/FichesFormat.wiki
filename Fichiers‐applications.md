@@ -2,9 +2,10 @@
 
 ## Fichiers partiellement téléchargés
 
-Les navigateurs téléchargeant des fichiers volumineux les stockent sous forme de fichiers partiels. Ces fichiers sont habituellement supprimés à la fin du téléchargement. Leur nommage dépend du navigateur.
+Les navigateurs téléchargeant des fichiers volumineux les stockent sous forme de fichiers partiels. Ces fichiers sont habituellement supprimés à la fin du téléchargement. Leur nommage dépend du navigateur. **Dans certains cas**, il est possible d'exploiter les données, même tronquées (ainsi, un fichier MP3 partiellement téléchargé pourra être écouté).
 
-* `*.part` (Chrome, Firefox) ;
+* `*.part` (Firefox, etc.) ;
+* `.crdownload` (Chrome) ;
 * `*.download` (Safari).
 
 ## Applications de sauvegarde _cloud_
