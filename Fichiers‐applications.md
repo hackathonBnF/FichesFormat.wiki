@@ -1,5 +1,29 @@
 # Fichiers d'applications à usage interne
 
+## Fichiers partiellement téléchargés
+
+Les navigateurs téléchargeant des fichiers volumineux les stockent sous forme de fichiers partiels. Ces fichiers sont habituellement supprimés à la fin du téléchargement. Leur nommage dépend du navigateur.
+
+* `*.part` (Chrome, Firefox) ;
+* `*.download` (Safari).
+
+## Applications de sauvegarde _cloud_
+
+### iCloud
+
+Si [iCloud](https://fr.wikipedia.org/wiki/ICloud), le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_. 
+
+## Sauvegarde temporaire de fichiers en cours d'édition
+
+Ces fichiers sont créés par les applications qui sont en cours de modification d'un fichier. Lorsque l'application est fermée normalement, les fichiers en question sont supprimés mais dans le cas contraire, ils peuvent subsister.
+
+Il est parfois possible, à partir de ces fichiers, de restaurer une version complète du fichier. Néanmoins, la version de sauvegarde peut être antérieure à la dernière version du fichier. Il est donc nécessaire d'analyser la situation avant d'exclure ces fichiers.
+
+* `$~*` (logiciel du pack Microsoft Office) ;
+* `[nom_du_fichier_maitre]~` (GNU/Linux text editors) ;
+* `.~lock.[nom_du_fichier_maitre]#` (LibreOfice) ;
+* `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
+
 ## Capture One
 
 Le logiciel d'édition de fichiers RAW [Capture One](https://fr.wikipedia.org/wiki/Capture_One) crée une arborescence dans le même dossier que les fichiers RAW pour stocker des fichiers nécessaires à son fonctionnement. L'arborescence est la suivante :
@@ -22,20 +46,3 @@ Et : "Adobe Systems Incorporated a créé le fichier Adobe Bridge Cabinet (BRIDG
 Mixer les 2 descriptions ?
 
 Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  file-extension.org et https://www.fileviewpro.com/fr/file-extension-bridgesort/
-
-## Applications de sauvegarde _cloud_
-
-### iCloud
-
-Si [iCloud](https://fr.wikipedia.org/wiki/ICloud), le service de sauvegarde _cloud_ d'Apple est activé, le système sauvegarde sur un _cloud_ un certain nombre de fichiers et les remplace par un fichier vide ayant le nom du fichier original avec une extension `.icloud`. Si l'utilisateur·ice tente d'accéder à un tel fichier sur son équipement Apple, le fichier est téléchargé depuis le _cloud_. Ces fichiers peuvent se retrouver sur des supports amovibles confiés aux institutions de conservation ; ils sont vides et donc inutiles mais signalent l'existence d'un fichier et son nom stocké sur le _cloud_. 
-
-## Sauvegarde temporaire de fichiers en cours d'édition
-
-Ces fichiers sont créés par les applications qui sont en cours de modification d'un fichier. Lorsque l'application est fermée normalement, les fichiers en question sont supprimés mais dans le cas contraire, ils peuvent subsister.
-
-Il est parfois possible, à partir de ces fichiers, de restaurer une version complète du fichier. Néanmoins, la version de sauvegarde peut être antérieure à la dernière version du fichier. Il est donc nécessaire d'analyser la situation avant d'exclure ces fichiers.
-
-* `$~*` (logiciel du pack Microsoft Office) ;
-* `[nom_du_fichier_maitre]~` (GNU/Linux text editors) ;
-* `.~lock.[nom_du_fichier_maitre]#` (LibreOfice) ;
-* `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
