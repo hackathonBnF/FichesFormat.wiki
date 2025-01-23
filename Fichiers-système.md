@@ -78,7 +78,7 @@ Ces fichiers d'un type particulier ne sont pas à proprement parler des fichiers
 
 ### `System Volume Information`
 
-Ce répertoire contient des informations utiles à l'outil de restauration du système.
+Ce répertoire contient des informations utiles à l'outil de restauration du système. Il n'y a pas, à notre connaissance, d'information utile à en tirer.
 
 ## Autres fichiers et répertoires Mac
 
