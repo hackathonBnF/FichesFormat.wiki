@@ -38,12 +38,12 @@ Ces répertoires contiennent des fichiers supprimés par l'utilisateur·ice, qui
 
 ## Fichiers temporaires liés à un fichier en cours de suppression
 
-Ces fichiers sont créés lorsqu'on supprime un fichier en cours d'utilisation par une application. Lorsque l'outil termine sa tâche, ce fichier temporaire est normalement supprimé, mais il peut arriver qu'il subsiste.
+Ces fichiers sont créés lorsqu'on supprime un fichier en cours d'utilisation par une application. Cela permet à l'application (ignorante du caractère distant du fichier) de le maintenir ouvert alors qu'il n'existe déjà plus à distance. Lorsque l'outil termine sa tâche, ce fichier temporaire est normalement supprimé, mais il peut arriver qu'il subsiste.
 
 * `.fuse_hidden*` (GNU/Linux et macOS) ;
 * `.nfs[numéro en hexadécimal]` (système de fichiers [NFS](https://fr.wikipedia.org/wiki/Network_File_System)).
 
-_L'utilité de ces fichiers m'échappe : peut-on en faire quelque chose ?_
+On peut a priori les supprimer.
 
 ## Fichiers d'attributs étendus
 
