@@ -19,9 +19,11 @@ Enfin, on résume en quelques phrases l'adaptation du format à la préservation
 ## Sociabilité
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+
+Le format est une spécialisation du format [ZIP](ZIP). Tous les outils permettant d'exploiter des fichiers ZIP fonctionnent donc sur DOCX - il est possible de vérifier l'intégrité des composants du DOCX avec la commande `zip -T`, d'afficher la structure interne du fichier avec la commande `unzip -l`, etc.
+
+Le format remplace, à partir de la version du pack Office 2007, le format binaire non documenté DOC.
+
 ## Versions
 La section détaille les différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, « High profile » pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les mentionnera ici.
 ## Contenu
@@ -30,6 +32,8 @@ _On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) e
 S'il est pertinent de détailler la structure interne du format (en-tête, « blocs » ou sections, élément final, etc.), il est recommandé de l'aborder dans cette section._
 
 L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php).
+
+Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans le répertoire `word/media`. Néanmoins, leur nom de fichier originel n'est pas préservé.
 
 ## Organisme de maintenance et documentation de référence
 Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme.
@@ -41,9 +45,9 @@ Dans le cas où l'URL n'a pas été collectée par IA, on se rend sur [le site](
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
-Extension(s) : on indique ici la ou les extensions officielles ou fréquemment utilisées.
+Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx` (fichier destiné à embarquer des styles).
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME : `application/vnd.openxmlformats-officedocument.wordprocessingml.document`
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -54,13 +58,19 @@ Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de fl
 ## Caractéristiques techniques
 On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
-Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées.
+_Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées._
+
+Les fichiers DOCX conservent, comme leur ancêtre DOC, des métadonnées telles que le temps d'édition et le nombre d'enregistrements successifs.
 ## Outils connus par la BnF
-On cite dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
+_On cite dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
 - la validation du format ;
 - et, le cas échéant, la production ou la migration.
 
-On précise si l'une des versions de l'outil est préférable à une autre.
+On précise si l'une des versions de l'outil est préférable à une autre._
+
+* Exploration : les gestionnaires d'archives tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
+* L'outil [Apache Tika](https://tika.apache.org/) est capable d'extraire les propriétés des fichiers DOCX avec l'option `-m`, le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
+
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
