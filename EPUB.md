@@ -47,6 +47,9 @@ Le W3C semble satisfait de la maturité du format dans sa version actuelle, et e
 Un format parallèle, [WEB PUBLICATION](https://www.w3.org/TR/wpub/), est cependant à l'étude, qui ferait le lien entre publication packagée offline et disponibilité sur le web. Le format est actuellement présenté comme « une collection de ressources, organisées ensemble par le biais d'un manifeste avec un ordre de lecture par défaut, [...] identifiable de façon unique et pouvant être présentée à l'aide des technologies _Open Web Platform_ ». 
 
 ## Contenu
+
+On trouvera une description de l'anatomie de l'EPUB 3 [à l'adresse suivante](https://www.edrlab.org/open-standards/anatomy-of-an-epub-3-file/).
+
 EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://www.w3.org/publishing/epub32/epub-spec.html#sec-core-media-types) :
 * images : GIF, [JPEG](JFIF), PNG, SVG ;
 * audio : [MPEG-1/2 layer III](MP3), MP4 AAC ;
