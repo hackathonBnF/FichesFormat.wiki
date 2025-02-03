@@ -1,4 +1,4 @@
-# EBU-STL ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# EBU-STL ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -10,14 +10,7 @@ Sa grande stabilité et sa standardisation en font un bon candidat pour la prés
 
 ## Qualité et caractéristiques du flux
 
-La principale information sur le flux textuel est son encodage qui, si l'on respecte la norme, doit être parmi les cinq suivants :
-* ISO 6937/2-1983/Add.1:1989 (écritures latines) ;
-* ISO 8859/5-1988 (cyrillique) ;
-* ISO 8859/6-1987 (arabe) ;
-* ISO 8859/7-1987 (grec) ;
-* ISO 8859/8-1988 (hébreu). 
-
-Il est important de noter que l'encodage « habituel » est donc l'ISO 6937/2-1983/Add.1:1989 qui est un encodage rarement supporté nativement par les langages de programmation et que les diacritiques sont représentés par combinaison de symboles (par exemple, le caractère « ê » est codé sur 2 octets, C3<sub>h</sub> et 65<sub>h</sub>). Par ailleurs, les valeurs de 80<sub>h</sub> à 9F<sub>h</sub> sont réservées aux styles (italiques, soulignés, encadrés) ou au remplissage (« _padding_ »).
+Le format EBU-STL permet d'encoder un seul flux de sous-titres dans une langue spécifiée. Ses fonctionnalités de sous-titrage (style, positionnement spatial) sont équivalentes à celles de [[SRT]], mais il définit en plus un formalisme de métadonnées internes.
 
 ## Sociabilité
 
@@ -29,7 +22,18 @@ Ce format tend à être remplacé par le format [[EBU-TT]]. Un document de l'EBU
 
 ## Versions
 
-Bien que défini très précisément par l'EBU, des extensions non standards existent en particulier pour accepter l'UTF-8 pour l'encodage des textes.
+Bien que défini très précisément par l'EBU, des usages non standards existent, en particulier pour accepter l'UTF-8 pour l'encodage des textes.
+
+## Contenu
+
+La principale information sur le flux textuel est son encodage qui, si l'on respecte la norme, doit être parmi les cinq suivants :
+* ISO 6937/2-1983/Add.1:1989 (écritures latines) ;
+* ISO 8859/5-1988 (cyrillique) ;
+* ISO 8859/6-1987 (arabe) ;
+* ISO 8859/7-1987 (grec) ;
+* ISO 8859/8-1988 (hébreu). 
+
+Il est important de noter que l'encodage « habituel » est donc l'ISO 6937/2-1983/Add.1:1989 qui est un encodage rarement supporté nativement par les langages de programmation et que les diacritiques sont représentés par combinaison de symboles (par exemple, le caractère « ê » est codé sur 2 octets, C3<sub>h</sub> et 65<sub>h</sub>). Par ailleurs, les valeurs de 80<sub>h</sub> à 9F<sub>h</sub> sont réservées aux styles (italiques, soulignés, encadrés) ou au remplissage (« _padding_ »).
 
 ## Organisme de maintenance et documentation de référence
 
