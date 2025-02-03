@@ -2,31 +2,34 @@
 
 ## Description
 
-Le format EBU-STL est un format binaire qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. Il est géré exclusivement par l'EBU (_European Broadcasting Union_), très précisément documenté 
+Le format EBU-STL est un format binaire qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. Il est maintenu par l'EBU (_European Broadcasting Union_) qui le documente très précisément.
 
 Il permet l'usage de nombreux alphabets par la définition de plusieurs types d'encodage, le positionnement précis des sous-titres ainsi que la subdivision des sous-titres en plusieurs fichiers (par exemple, pour suivre la subdivision en bobines).
 
-Sa grande stabilité et sa standardisation en font un bon candidat pour la préservation, malgré le faible nombre d'outils.
+Sa grande stabilité et sa standardisation en font un bon candidat pour la préservation, malgré le faible nombre d'outils qui peuvent le traiter.
 
 ## Qualité et caractéristiques du flux
 
-La principale information sur le flux textuel est son encodage qui, si l'on respecte la norme, ne peut être que sur 5 possibilités : ISO 6937/2-1983/Add.1:1989 (pour les écritures latines), ISO 8859/5-1988 (pour le cyrillique), ISO 8859/6-1987 (pour l'arabe), ISO 8859/7-1987 (pour le grec) ou ISO 8859/8-1988 (pour l'hébreu). 
+La principale information sur le flux textuel est son encodage qui, si l'on respecte la norme, doit être parmi les cinq suivants :
+* ISO 6937/2-1983/Add.1:1989 (écritures latines) ;
+* ISO 8859/5-1988 (cyrillique) ;
+* ISO 8859/6-1987 (arabe) ;
+* ISO 8859/7-1987 (grec) ;
+* ISO 8859/8-1988 (hébreu). 
 
-Il est important de noter que l'encodage "habituel" est donc l'ISO 6937/2-1983/Add.1:1989 qui est un encodage rarement supporté nativement par les langages de programmation et que les diacritiques sont représentés par combinaison de symboles (par exemple, le caractère ê est codé sur 2 octets C3h et 65h). Par ailleurs, les valeurs de 80h à 9Fh sont réservées pour les styles (italiques, soulignés, encadrés) ou le remplissage ("_padding_").
+Il est important de noter que l'encodage « habituel » est donc l'ISO 6937/2-1983/Add.1:1989 qui est un encodage rarement supporté nativement par les langages de programmation et que les diacritiques sont représentés par combinaison de symboles (par exemple, le caractère « ê » est codé sur 2 octets, C3<sub>h</sub> et 65<sub>h</sub>). Par ailleurs, les valeurs de 80<sub>h</sub> à 9F<sub>h</sub> sont réservées aux styles (italiques, soulignés, encadrés) ou au remplissage (« _padding_ »).
 
 ## Sociabilité
 
-Le format EBU-STL est couramment utilisé dans l'industrie broadcast. Il est également utilisé dans la production cinématographique, en particulier en raison de sa compatibilité avec les équipements de diffusion.
+Le format EBU-STL est couramment utilisé dans l'industrie _broadcast_. Il est également utilisé dans la production cinématographique, en particulier en raison de sa compatibilité avec les équipements de diffusion.
 
 ## Relations à d’autres formats
 
-Ce format tend à être remplacé par le format [[EBU-TT]]. Un document standard, le [TECH 3360](https://tech.ebu.ch/docs/tech/tech3360.pdf), explicite la conversion vers ce format.
+Ce format tend à être remplacé par le format [[EBU-TT]]. Un document de l'EBU, le [TECH 3360](https://tech.ebu.ch/docs/tech/tech3360.pdf), explicite la conversion vers ce format.
 
 ## Versions
 
 Bien que défini très précisément par l'EBU, des extensions non standards existent en particulier pour accepter l'UTF-8 pour l'encodage des textes.
-
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
 
 ## Organisme de maintenance et documentation de référence
 
@@ -38,7 +41,7 @@ Le standard est défini dans la [note technique 3264-E](https://tech.ebu.ch/docs
 
 Extension : `.stl`
 
-Type MIME : `application/x-ebu-stl` (variante non officielle)
+Type MIME non officiel : `application/x-ebu-stl`
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -56,13 +59,13 @@ Il n'inclut pas de mécanismes de protection (CPO-PRO).
 
 ## Métadonnées internes
 
-Le format inclus un en-tête général permettant de fournir de nombreuses informations de langue, de titres, d'auteurs, d'éditeurs et de traducteurs, le cas échéant.
+Le format inclut un en-tête général permettant de fournir de nombreuses informations de langue, de titre, d'auteur, d'éditeur et de traducteur, le cas échéant.
 
-De plus, il est possible de fournir des informations libres en ajoutant des "sous-titres" localisés temporellement avant la date de début de la séquence.
+De plus, il est possible de fournir des informations libres en ajoutant des « sous-titres » localisés temporellement avant la date de début de la séquence.
 
 ## Outils connus par la BnF
 
-Le format est identifié par les outils Droid ou file.
+Le format est identifié par les outils [DROID](https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/) et [Unix file](https://fr.wikipedia.org/wiki/File_(Unix)).
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
@@ -70,5 +73,5 @@ Il est facilement convertible en [[SRT]] avec des scripts.
 
 ## Usage ou présence dans les collections de la BnF
 
-Ce format est utilisé à la BnF comme l'un des formats possibles de fourniture des sous-titres pour le dépôt légal.
+Ce format est utilisé à la BnF comme l'un des formats possibles de fourniture des sous-titres pour le dépôt légal de l'image animée.
 
