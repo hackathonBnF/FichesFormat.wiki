@@ -1,4 +1,4 @@
-# SRT ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# SRT ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Le format SRT (_SubRip Text_) est un format textuel qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. C'est un standard de fait, produit à l'origine par le logiciel SubRip qui utilisait des techniques d'OCR pour reconnaître les sous-titres en mode image intégrés dans les vidéos et les DVD. Son histoire, hors des circuits officiels, explique l'absence de spécification formelle et une utilisation libertaire.
@@ -7,13 +7,17 @@ Il est extrêmement simple, lisible et éditable par un humain et a connu plusie
 
 Malgré son extrême simplicité qui permet une vérification visuelle et une compréhension immédiate pour un humain, son manque de spécification formelle qui autorise plusieurs extensions syntaxiques rend son usage pour une préservation à long terme incertain.
 
+## Qualité et caractéristiques du flux
+
+Le format permet d'encoder un seul flux de sous-titres dans une seule langue.
+
 ## Sociabilité
 
-Le format SRT est « le format de sous-titres le plus universel » selon [ce billet](https://web.archive.org/web/20210415043143/https://www.checksub.com/subtitle/subtitle-formats-which-ones-to-use/). Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouté à la plupart des logiciels de visualisation de vidéos, notamment VLC.
+Le format SRT est largement répandu comme format d'échange de sous-titres sur Internet. Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouté à la plupart des logiciels de visualisation de vidéos, notamment VLC.
 
 ## Relations à d’autres formats
 
-Ce format est à la base du format [[WebVTT]], promu par le W3C.
+Ce format est à l'origine du format [[WebVTT]], promu par le W3C.
 
 ## Versions
 
@@ -63,7 +67,7 @@ Comme il s'agit d'un format textuel, il n'est pas très compact (**CPO-COM**) ma
 
 Il n'inclut pas de mécanismes de protection (**CPO-PRO**).
 
-Comme tout format en clair, il est relativement robuste (**CPO-ROB**) puisqu'il est aisé d'ignorer les parties non conformes ou de les réparer à la main avec un simple éditeur de texte.
+Comme tout format en clair, il est relativement robuste (**CPO-ROB**) puisqu'il est aisé d'ignorer les parties non interprétables ou de les réparer à la main avec un simple éditeur de texte.
 
 ## Métadonnées internes
 
@@ -75,7 +79,7 @@ Le format est identifié par les outils [DROID](https://www.nationalarchives.gov
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
-Sa production est réalisable avec tous les outils de fabrication ou de manipulation de sous-titres. En particulier, [ffmpeg](https://ffmpeg.org/) peut le prendre comme flux en entrée ou en sortie.
+Sa production est réalisable avec tous les outils de fabrication ou de manipulation de sous-titres textuels. En particulier, [ffmpeg](https://ffmpeg.org/) peut le prendre comme flux en entrée ou en sortie.
 
 ## Usage ou présence dans les collections de la BnF
 
