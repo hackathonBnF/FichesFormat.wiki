@@ -2,11 +2,11 @@
 
 ## Description
 
-Le format EBU-TT est un format textuel basé sur XML qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. Il est géré exclusivement par l'EBU (_European Broadcasting Union_), mais il s'agit d'un profil du format TTML v1 du W3C.
+Le format EBU-TT est un format textuel basé sur XML qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. Il est maintenu par l'EBU (_European Broadcasting Union_).
 
 Basé sur XML, il prend totalement en charge l'encodage des caractères (généralement en UTF-8) et offre un large éventail d'éléments pour définir le style, le positionnement et la langue des sous-titres. Il peut même embarquer plusieurs langues dans le même fichier.
 
-Sa grande stabilité et sa standardisation en font un bon candidat pour la préservation.
+Sa grande stabilité, sa transparence et sa standardisation en font un bon candidat pour la préservation.
 
 ## Qualité et caractéristiques du flux
 
@@ -20,30 +20,28 @@ Le format EBU-TT est souvent utilisé dans des environnements web, des applicati
 
 ## Relations à d’autres formats
 
-Ce format hérite directement des travaux du W3C sur le format [TTML v1](https://www.w3.org/TR/ttml1/).
+Ce format est une spécialisation du format [TTML v1](https://www.w3.org/TR/ttml1/) développé par le W3C.
 
 Il est conçu pour remplacer le format binaire [[EBU-STL]].
 
 ## Versions
 
-NA
-
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+Le format EBU-TT ne dispose pas de versions particulières.
 
 ## Organisme de maintenance et documentation de référence
 
 Ce format est maintenu par l'EBU (_European Broadcasting Union_).
 
-Le standard est défini dans une série de notes sur le format EBU-TT.
+Le standard est défini dans une série de notes sur le format EBU-TT, en particulier :
 
-On retiendra principalement la partie 1 dans la note technique 3350 : [Part 1: _EBU-TT Subtitling format definition_](https://tech.ebu.ch/docs/tech/tech3350.pdf) de novembre 1991,
-ainsi que les spécificités pour la distribution dans la note technique 3380 : [EBU-TT-D: Subtitling Distribution Format](https://tech.ebu.ch/docs/tech/tech3380.pdf) de mai 2018.
+* La partie 1 de la note technique 3350 : [Part 1: _EBU-TT Subtitling format definition_](https://tech.ebu.ch/docs/tech/tech3350.pdf) de novembre 1991 ;
+* Les spécificités de distribution dans la note technique 3380 : [EBU-TT-D: Subtitling Distribution Format](https://tech.ebu.ch/docs/tech/tech3380.pdf) de mai 2018.
 
 ## Identifiants
 
 Extension : `.ttml`
 
-Type MIME : `application/ttml+xml` (variante non officielle)
+Type MIME non officiel : `application/ttml+xml`
 
 Espace de noms principal :  `http://www.w3.org/ns/ttml`
 
@@ -54,15 +52,15 @@ Espace de noms principal :  `http://www.w3.org/ns/ttml`
 
 ## Caractéristiques techniques
 
-Le format est assez complexe (CPO-SIM) puisqu'il est basé sur XML et utilise de nombreux espaces de nom mais il reste transparent (CPO-TRA).
+Le format est assez complexe puisqu'il est basé sur XML et utilise de nombreux espaces de nom (CPO-SIM) mais il reste transparent (CPO-TRA).
 
-S'agissant d'un format basé sur XML, le format est verbeux (CPO-COM), mais assez très robuste (CPO-ROB) du fait de la redondance d'information et du caractère textuel du flux qui permet de le contrôler et potentiellement de le corriger.
+S'agissant d'un format basé sur XML, le format est verbeux (CPO-COM), mais assez robuste (CPO-ROB) du fait de la redondance d'information et du caractère textuel du flux qui permet de le contrôler et potentiellement de le corriger.
 
 Il n'inclut pas de mécanismes de protection (CPO-PRO).
 
 ## Métadonnées internes
 
-Le format prévoit un espace de noms complet permettant de fournir de nombreuses informations de langue, de titres, d'auteurs, d'éditeurs et de traducteurs, le cas échéant. Une note technique 3390, [Part M: Metadata Definitions](https://tech.ebu.ch/docs/tech/tech3390.pdf) est dédié à cet aspect. 
+Le format prévoit un espace de nom complet permettant de fournir de nombreuses informations de langue, de titre, d'auteur, d'éditeur et de traducteur, le cas échéant. Une note technique 3390, [Part M: Metadata Definitions](https://tech.ebu.ch/docs/tech/tech3390.pdf) est dédiée à cet aspect. 
 
 ## Outils connus par la BnF
 
@@ -72,5 +70,5 @@ L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`
 
 ## Usage ou présence dans les collections de la BnF
 
-Ce format est utilisé à la BnF comme l'un des formats possibles de fourniture des sous-titres pour le dépôt légal.
+Ce format est utilisé à la BnF comme l'un des formats possibles de fourniture des sous-titres pour le dépôt légal de l'image animée.
 
