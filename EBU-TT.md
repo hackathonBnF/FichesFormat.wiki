@@ -8,12 +8,6 @@ Basé sur XML, il prend totalement en charge l'encodage des caractères (génér
 
 Sa grande stabilité, sa transparence et sa standardisation en font un bon candidat pour la préservation.
 
-## Qualité et caractéristiques du flux
-
-Un fichier EBU-TT utilise la syntaxe XML et comprend des balises pour décrire différentes composantes des sous-titres. La balise `<tt>` englobe tout le document, et les balises `<p>` définissent les paragraphes de texte avec des attributs de temps (`begin` et `end`) pour spécifier la synchronisation.
-
-Par ailleurs, des espaces de noms séparés permettent de prendre en charge les différents aspects : paramètres, styles, métadonnées
-
 ## Sociabilité
 
 Le format EBU-TT est souvent utilisé dans des environnements web, des applications multimédias et des services de streaming. Son formalisme XML lui permet d'intégrer des workflows de production.
@@ -27,6 +21,12 @@ Il est conçu pour remplacer le format binaire [[EBU-STL]].
 ## Versions
 
 Le format EBU-TT ne dispose pas de versions particulières.
+
+## Contenu
+
+Un fichier EBU-TT utilise la syntaxe XML et comprend des balises pour décrire différentes composantes des sous-titres. La balise `<tt>` englobe tout le document, et les balises `<p>` définissent les paragraphes de texte avec des attributs de temps (`begin` et `end`) pour spécifier la synchronisation.
+
+Par ailleurs, des espaces de noms séparés permettent de prendre en charge les différents aspects : paramètres, styles, métadonnées
 
 ## Organisme de maintenance et documentation de référence
 
