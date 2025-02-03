@@ -20,12 +20,6 @@
       * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
     * Étape de production
       * [Open Document Text](ODT) ![Statut](https://img.shields.io/badge/-validée-success)
-  * Texte synchronisé à une ressource temporelle (audio ou vidéo)
-    * [EBU-STL](EBU-STL) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * [EBU-TT](EBU-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * [SRT](SRT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * [WebVTT](WebVTT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-    * [MPEG4-TT (codec)](MPEG4-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Contenu sonore
   * [MPEG-1/2 Audio Layer III (MP3)](MP3) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MPEG-2/4 Audio (AAC) (codec)](AAC) ![Statut](https://img.shields.io/badge/-validée-success)
@@ -44,6 +38,13 @@
   * [Quicktime File Format (MOV) (conteneur)](MOV) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MPEG-PS (conteneur) H.262 (codec vidéo) MPEG-2 layer II (codec audio)](MPEG2) ![Statut](https://img.shields.io/badge/-validée-success)
   * [MP4 (conteneur)](MP4) ![Statut](https://img.shields.io/badge/-validée-success)
+  * Texte synchronisé à une ressource temporelle (audio ou vidéo)
+    * [EBU-STL](EBU-STL) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+    * [EBU-TT](EBU-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [SRT](SRT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+    * [WebVTT](WebVTT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+    * [MPEG4-TT (codec)](MPEG4-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
   * [WEBARCHIVE](WEBARCHIVE) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
