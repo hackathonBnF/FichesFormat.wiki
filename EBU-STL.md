@@ -51,9 +51,9 @@ Type MIME non officiel : `application/x-ebu-stl`
 
 ## Caractéristiques techniques
 
-Le format est relativement simple (CPO-SIM) puisqu'il tient complètement dans un document de 31 pages et transparent (CPO-TRA).
+Le format est relativement simple (CPO-SIM) puisqu'il tient complètement dans un document de 31 pages.
 
-Comme il s'agit d'un format binaire, il est plutôt compact (CPO-COM), mais pas très robuste (CPO-ROB) puisqu'il n'y a pas de point de reprise et pas de redondances.
+Comme il s'agit d'un format binaire, il est plutôt compact (CPO-COM), peu robuste (CPO-ROB) puisqu'il n'y a pas de point de reprise et pas de redondance et moins transparent que son successeur textuel, [[EBU-TT]].
 
 Il n'inclut pas de mécanismes de protection (CPO-PRO).
 
