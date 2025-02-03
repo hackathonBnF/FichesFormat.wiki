@@ -1,19 +1,25 @@
 # SRT ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format SRT (_SubRip Text_) est un format textuel qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo.
-
-Ce format est un standard de fait, associé à l'origine au logiciel SubRip qui permettait l'extraction des vidéos des DVD.
+Le format SRT (_SubRip Text_) est un format textuel qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. C'est un standard de fait, produit à l'origine par le logiciel SubRip qui utilisait des techniques d'OCR pour reconnaître les sous-titres en mode image intégrés dans les vidéos et les DVD. Son histoire, hors des circuits officiels, explique l'absence de spécification formelle et une utilisation libertaire.
 
 Il est extrêmement simple, lisible et éditable par un humain et a connu plusieurs variantes pour ajouter de l'expressivité (en particulier, les balises de formatage et le positionnement spatial).
 
-Ce format est très répandu pour son usage et tous les outils de manipulation de sous-titres savent le lire.
-
-Son histoire, hors des circuits formels, explique l'absence de spécification formelle et une utilisation libertaire.
-
 Malgré son extrême simplicité qui permet une vérification visuelle et une compréhension immédiate pour un humain, son manque de spécification formelle qui autorise plusieurs extensions syntaxiques rend son usage pour une préservation à long terme incertain.
 
-## Qualité et caractéristiques du flux
+## Sociabilité
+
+Le format SRT est « le format de sous-titres le plus universel » selon [ce billet](https://web.archive.org/web/20210415043143/https://www.checksub.com/subtitle/subtitle-formats-which-ones-to-use/). Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouté à la plupart des logiciels de visualisation de vidéos, notamment VLC.
+
+## Relations à d’autres formats
+
+Ce format est à la base du format [[WebVTT]], promu par le W3C.
+
+## Versions
+
+Depuis la version initiale, les seules évolutions ont concerné l'ajout de style sur le texte via des balises (par analogie avec le HTML), qui peuvent être ignorés par les lecteurs. Le format est donc paradoxalement très stable (CPO-STA).
+
+## Contenu
 
 Un fichier SRT est une simple concaténation de blocs identiques :
 
@@ -28,35 +34,19 @@ Les temps de départ et de fin sont exprimés en respectant le format `HH:MM:SS,
 
 Le texte des sous-titres est en Unicode soit, le plus souvent, en UTF-8 soit en UTF-16.
 
-Une extension courante permet l'usage des balises `<b>, <i>, <s>, <u>` pour formatter le texte, ainsi que `<font color="">` pour le coloriser.
-
-## Sociabilité
-
-Le format SRT est largement répandu comme format d'échange de sous-titres sur Internet. Il est accepté par toutes les plateformes de streaming, notamment YouTube. De plus, il peut être ajouté à la plupart des logiciels de visualisation de vidéos, notamment VLC.
-
-## Relations à d’autres formats
-
-Ce format est à la base du format [[WebVTT]], promu par le W3C.
-
-## Versions
-
-Depuis la version initiale, les seules évolutions ont concerné l'ajout de style sur le texte via des balises (par analogie avec le HTML), qui peuvent être ignorés par les lecteurs. Le format est donc paradoxalement très stable (CPO-STA).
-
-
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
-
+Une extension courante permet l'usage des balises `<b>, <i>, <s>, <u>` pour formater le texte, ainsi que `<font color="">` pour le coloriser.
 
 ## Organisme de maintenance et documentation de référence
 
 Le format n'est pas maintenu par un organisme quelconque et il n'y a pas de documentation formelle.
 
-La page wikipedia de l'outil SubRip en [français](https://fr.wikipedia.org/wiki/SubRip) mais, de façon plus complète, en [anglais](https://en.wikipedia.org/wiki/SubRip) peuvent servir de base de référence.
+La page Wikipédia de l'outil SubRip en [français](https://fr.wikipedia.org/wiki/SubRip) mais, de façon plus complète, en [anglais](https://en.wikipedia.org/wiki/SubRip) peuvent servir de base de référence.
 
 ## Identifiants
 
 Extension : `.srt`
 
-Type MIME : `text/plain` ou  `application/x-subrip` (variante non officielle)
+Type MIME : `text/plain` ou `application/x-subrip` (variante non officielle)
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -77,9 +67,11 @@ Comme tout format en clair, il est relativement robuste (**CPO-ROB**) puisqu'il 
 
 ## Métadonnées internes
 
+Le format ne définit pas de métadonnées internes.
+
 ## Outils connus par la BnF
 
-Le format est identifié par les outils Droid ou file.
+Le format est identifié par les outils [DROID](https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/) et [Unix file](https://fr.wikipedia.org/wiki/File_(Unix)).
 
 L'outil d'analyse et d'extraction de métadonnées techniques pour la BnF est [`MediaInfo`](https://mediaarea.net/fr/MediaInfo).
 
