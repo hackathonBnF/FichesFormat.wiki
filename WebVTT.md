@@ -1,4 +1,4 @@
-# WebVTT ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# WebVTT ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Le format WebVTT (_Web Video Text Tracks_) est un format textuel qui fournit le contenu des sous-titres et leur positionnement temporel vis-à-vis d'une vidéo. Il est très répandu sur Internet.
@@ -9,7 +9,7 @@ Directement inspiré du format [[SRT]], il est simple, lisible et éditable par 
 
 ## Qualité et caractéristiques du flux
 
-Un fichier WebVTT est un fichier texte encodé en UTF-8.
+Le format permet d'encoder un flux de sous-titres multi-voix et multilingues. Les sous-titres peuvent être associés à une langue et à une voix particulières, notamment pour leur définir un style particulier.
 
 ## Sociabilité
 
@@ -30,10 +30,13 @@ La seule version disponible ayant le statut de recommandation est la [version 1]
 
 ## Contenu
 
+Un fichier WebVTT est un fichier texte encodé en UTF-8.
+
 Il possède un en-tête obligatoire (`WEBVTT`) suivi d'une zone d'en-tête optionnelle (qui peut porter des styles ou des notes)
 et poursuivi par une concaténation de blocs identiques qui portent les sous-titres :
 
-```numéro séquentiel du sous-titre
+```
+numéro séquentiel du sous-titre
 Temps de départ --> temps de fin
 Texte du sous-titre (peut être sur plusieurs lignes)
 [ligne vide]
@@ -43,7 +46,7 @@ Les temps de départ et de fin sont exprimés en respectant le format `HH:MM:SS.
 
 Les textes peuvent être stylés avec des balises `<b>, <i>, <s>, <u>` pour formater le texte. Il est possible de définir un positionnement du texte en ajoutant des styles CSS de positionnement sur la ligne des temps.
 
-Pour les besoins d'accessibilité, une balise `<v>` permet de spécifier le locuteur.
+La balise `<v>` permet de spécifier la voix et la balise `<lang>` la langue, notamment pour les besoins d'accessibilité.
 
 ## Organisme de maintenance et documentation de référence
 
