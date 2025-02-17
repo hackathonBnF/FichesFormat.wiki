@@ -1,4 +1,4 @@
-# GeoTIFF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# GeoTIFF ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 GeoTIFF est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier [TIFF](https://github.com/hackathonBnF/FichesFormat/wiki/TIFF) 6.0 conforme. 
