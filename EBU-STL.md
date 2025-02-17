@@ -24,6 +24,10 @@ Ce format tend à être remplacé par le format [[EBU-TT]]. Un document de l'EBU
 
 Bien que défini très précisément par l'EBU, des usages non standards existent, en particulier pour accepter l'UTF-8 pour l'encodage des textes.
 
+## Conteneur
+
+Le format EBU STL se présente toujours dans un fichier dédié, séparé du contenu vidéo associé.
+
 ## Contenu
 
 La principale information sur le flux textuel est son encodage qui, si l'on respecte la norme, doit être parmi les cinq suivants :
