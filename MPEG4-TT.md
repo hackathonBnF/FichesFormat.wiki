@@ -1,8 +1,8 @@
-# MPEG-4 TT (Codec) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# MPEG-4 TT (Codec) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
-Le MPEG-4 Timed Text, appelé aussi MPEG-4 Partie 17, est un codec de sous-titres défini dans la MPEG-4 (partie 17). Ce codec est streamable, ce qui est le principal effet recherché.
+Le MPEG-4 Timed Text, appelé aussi MPEG-4 Partie 17, est un codec de sous-titres défini dans la norme MPEG-4 (partie 17). Ce codec est streamable, ce qui est le principal effet recherché. Comme pour des formats de sous-titres équivalents, il offre un large éventail de boîtes pour définir le style, le positionnement et la langue des sous-titres.
 
 Sa standardisation et sa grande intégration au sein d'un fichier MP4 en font un bon candidat pour la préservation dans un conteneur de ce format.
 
@@ -22,19 +22,21 @@ Le projet GPAC a défini un formalisme textuel (`.ttxt`) pour permettre à son o
 
 ## Versions
 
-Le format ne dispose pas de versions signifiantes.
+MPEG-4 TT ne dispose pas de version particulière.
 
-## Contenu / Conteneur
+## Conteneur
 
 Un flux de sous-titres au format MPEG-4 TT est conçu pour être embarqué dans un conteneur soit [[MP4]] soit [3GP](https://fr.wikipedia.org/wiki/3GP).
 
-Le contenu textuel des sous-titres est défini dans des atomes typés `tx3g`.
+## Contenu
+
+Le contenu textuel des sous-titres est défini dans des « boîtes » typées `tx3g`. D'autres boîtes sont disponibles, notamment `styl` pour de définir des styles.
 
 ## Organisme de maintenance et documentation de référence
 
 Le format est normalisé par le groupe [_Moving Picture Experts Group_](https://fr.wikipedia.org/wiki/Moving_Picture_Experts_Group) qui maintient la norme  ISO/IEC 14496-17 (MPEG-4 Partie 17).
 
-Le norme ISO est la MPEG-4 partie 17 : [ISO/IEC 14496-17:2006](https://www.iso.org/standard/39478.html) « Coding of audio-visual objects Part 17: Streaming text format ».
+La norme ISO est la MPEG-4 partie 17 : [ISO/IEC 14496-17:2006](https://www.iso.org/standard/39478.html) « Coding of audio-visual objects Part 17: Streaming text format ».
 
 Cette description est également diffusée par l'organisme de normalisation pour la téléphonie mobile ETSI (_European Telecommunications Standards Institute_) sous le code [3GPP TS 26.245](https://www.etsi.org/deliver/etsi_ts/126200_126299/126245/11.00.00_60/ts_126245v110000p.pdf)
 
@@ -55,7 +57,7 @@ Il n'inclut pas de mécanismes de protection (CPO-PRO).
 
 ## Métadonnées internes
 
-Les en-têtes de chaque _frame_ intègrent des métadonnées techniques.
+Les métadonnées descriptives sont embarquées au niveau de la piste (boîte `trak`) comme les autres métadonnées descriptives des conteneurs MP4.
 
 ## Outils connus par la BnF
 
