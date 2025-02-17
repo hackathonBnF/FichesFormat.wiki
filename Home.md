@@ -40,10 +40,10 @@
   * [MP4 (conteneur)](MP4) ![Statut](https://img.shields.io/badge/-validée-success)
   * Texte synchronisé à une ressource temporelle (audio ou vidéo)
     * [EBU-STL](EBU-STL) ![Statut](https://img.shields.io/badge/-à_valider-blue)
-    * [EBU-TT](EBU-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [EBU-TT](EBU-TT) ![Statut](https://img.shields.io/badge/-a_valider-blue)
     * [SRT](SRT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
     * [WebVTT](WebVTT) ![Statut](https://img.shields.io/badge/-à_valider-blue)
-    * [MPEG4-TT (codec)](MPEG4-TT) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+    * [MPEG4-TT (codec)](MPEG4-TT) ![Statut](https://img.shields.io/badge/-a_valider-blue)
 
 * Formats d'archivage du web
   * [WARC](WARC) ![Statut](https://img.shields.io/badge/-validée-success)
@@ -67,6 +67,6 @@
   * [GeoTIFF](GeoTIFF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)  
   * [GeoJP2](GeoJP2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
   * [ASCII Grid](ASCII-Grid) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [Shapefile (SHP)](Shapefile-(SHP)) ![Statut](https://img.shields.io/badge/-en_cours-yellow)  
+  * [Shapefile (SHP)](SHP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)  
   * [S-57 (ENC)](S57) ![Statut](https://img.shields.io/badge/-en_cours-yellow) 
-  * [GeoPackage (GPKG)](GeoPackage-(GPKG)) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [GeoPackage (GPKG)](GPKG) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
