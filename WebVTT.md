@@ -30,7 +30,7 @@ La seule version disponible ayant le statut de recommandation est la [version 1]
 
 ## Conteneur
 
-Le format WebVTT se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, par exemple [MKV](MKV) (voir https://www.matroska.org/technical/subtitles.html).
+Le format WebVTT se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, notamment [MKV](MKV) (voir cet [_Internet draft_](https://datatracker.ietf.org/doc/draft-ietf-cellar-codec/00/)).
 
 ## Contenu
 
