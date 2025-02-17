@@ -23,6 +23,10 @@ Ce format est à l'origine du format [[WebVTT]], promu par le W3C.
 
 Depuis la version initiale, les seules évolutions ont concerné l'ajout de style sur le texte via des balises (par analogie avec le HTML), qui peuvent être ignorés par les lecteurs. Le format est donc paradoxalement très stable (CPO-STA).
 
+## Conteneur
+
+Le format EBU STL se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, par exemple [MKV](MKV) (voir https://www.matroska.org/technical/subtitles.html).
+
 ## Contenu
 
 Un fichier SRT est une simple concaténation de blocs identiques :
