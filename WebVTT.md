@@ -28,6 +28,10 @@ Ce format est directement inspiré du [[SRT]].
 
 La seule version disponible ayant le statut de recommandation est la [version 1](https://www.w3.org/TR/webvtt1/).
 
+## Conteneur
+
+Le format WebVTT se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, par exemple [MKV](MKV) (voir https://www.matroska.org/technical/subtitles.html).
+
 ## Contenu
 
 Un fichier WebVTT est un fichier texte encodé en UTF-8.
