@@ -25,7 +25,7 @@ Depuis la version initiale, les seules évolutions ont concerné l'ajout de styl
 
 ## Conteneur
 
-Le format WebVTT se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, notamment [MKV](MKV) (voir cet [_Internet draft_](https://datatracker.ietf.org/doc/draft-ietf-cellar-codec/00/)).
+Le format SRT se présente soit dans un fichier dédié, séparé du contenu vidéo associé, soit embarqué dans un fichier conteneur, notamment [MKV](MKV) (voir cet [_Internet draft_](https://datatracker.ietf.org/doc/draft-ietf-cellar-codec/00/)).
 
 
 ## Contenu
