@@ -1,4 +1,4 @@
-# EBU-TT ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# EBU-TT ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -10,7 +10,7 @@ Sa grande stabilité, sa transparence et sa standardisation en font un bon candi
 
 ## Sociabilité
 
-Le format EBU-TT est souvent utilisé dans des environnements web, des applications multimédias et des services de streaming. Son formalisme XML lui permet d'intégrer des workflows de production.
+Le format EBU-TT est largement utilisé dans des environnements web, des applications multimédias et des services de _streaming_. Son formalisme XML lui permet d'intégrer des _workflows_ de production (validation, contrôle qualité, caractérisation, etc.).
 
 ## Relations à d’autres formats
 
@@ -20,13 +20,17 @@ Il est conçu pour remplacer le format binaire [[EBU-STL]].
 
 ## Versions
 
-Le format EBU-TT ne dispose pas de versions particulières.
+Le format EBU-TT ne dispose pas de version particulière.
+
+## Conteneur
+
+Le format EBU TT se présente toujours dans un fichier dédié, séparé du contenu vidéo associé.
 
 ## Contenu
 
 Un fichier EBU-TT utilise la syntaxe XML et comprend des balises pour décrire différentes composantes des sous-titres. La balise `<tt>` englobe tout le document, et les balises `<p>` définissent les paragraphes de texte avec des attributs de temps (`begin` et `end`) pour spécifier la synchronisation.
 
-Par ailleurs, des espaces de noms séparés permettent de prendre en charge les différents aspects : paramètres, styles, métadonnées
+Par ailleurs, des espaces de noms séparés permettent de prendre en charge les différents aspects : paramètres, styles, métadonnées (langue, par exemple).
 
 ## Organisme de maintenance et documentation de référence
 
@@ -34,14 +38,14 @@ Ce format est maintenu par l'EBU (_European Broadcasting Union_).
 
 Le standard est défini dans une série de notes sur le format EBU-TT, en particulier :
 
-* La partie 1 de la note technique 3350 : [Part 1: _EBU-TT Subtitling format definition_](https://tech.ebu.ch/docs/tech/tech3350.pdf) de novembre 1991 ;
-* Les spécificités de distribution dans la note technique 3380 : [EBU-TT-D: Subtitling Distribution Format](https://tech.ebu.ch/docs/tech/tech3380.pdf) de mai 2018.
+* La partie 1 de la note technique 3350 : [Part 1: _EBU-TT Subtitling format definition_](https://tech.ebu.ch/docs/tech/tech3350.pdf) de mai 2017 ;
+* Les spécificités de distribution dans la note technique 3380 : [EBU-TT-D: _Subtitling Distribution Format_](https://tech.ebu.ch/docs/tech/tech3380.pdf) de mai 2018.
 
 ## Identifiants
 
 Extension : `.ttml`
 
-Type MIME non officiel : `application/ttml+xml`
+Type MIME : `application/ttml+xml`
 
 Espace de noms principal :  `http://www.w3.org/ns/ttml`
 
@@ -60,9 +64,11 @@ Il n'inclut pas de mécanismes de protection (CPO-PRO).
 
 ## Métadonnées internes
 
-Le format prévoit un espace de nom complet permettant de fournir de nombreuses informations de langue, de titre, d'auteur, d'éditeur et de traducteur, le cas échéant. Une note technique 3390, [Part M: Metadata Definitions](https://tech.ebu.ch/docs/tech/tech3390.pdf) est dédiée à cet aspect. 
+Le format prévoit un espace de nom complet permettant de fournir de nombreuses informations de langue, de titre, d'auteur, d'éditeur et de traducteur, le cas échéant. Une note technique 3390, _[Part M: Metadata Definitions](https://tech.ebu.ch/docs/tech/tech3390.pdf)_ est dédiée à cet aspect. 
 
 ## Outils connus par la BnF
+
+Le format est identifié par les outils [DROID](https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/) et [Unix file](https://fr.wikipedia.org/wiki/File_(Unix)) comme du format [TTML v1](https://www.w3.org/TR/ttml1/).
 
 Tous les outils permettant de contrôler ou manipuler le XML sont utilisables directement.
 
