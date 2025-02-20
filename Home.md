@@ -72,5 +72,5 @@
   * [GeoPackage (GPKG)](GPKG) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 * Fichiers susceptibles d'être ignorés
-  * [Fichiers système](Fichiers-système) ![Statut](https://img.shields.io/badge/-validée-success)
+  * [Fichiers système](Fichiers-systeme) ![Statut](https://img.shields.io/badge/-validée-success)
   * [Fichiers d'applications](Fichiers‐applications) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
