@@ -10,7 +10,7 @@ _Note : les termes en **gras** sont ceux des critères de préservation mentionn
 ## Description
 Une présentation succincte 
 * De l'**expressivité (CPS-EXP)** du format, c'est-à-dire de son usage et de ses fonctionnalités ;
-* De sa position dans le cycle de production des contenus (capture, _authoring_, export/finalisation, distribution/diffusion finale) ;
+* De sa position dans le cycle de production des contenus (capture, création, finalisation, diffusion) ;
 * De son histoire et de son contexte de création (permettant notamment à l'institution de déterminer l'adéquation du format entre ses besoins et l'expressivité du format ;
 * Ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire.
 
