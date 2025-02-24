@@ -46,7 +46,9 @@ Ce format est propriétaire, mais Apple a publié ses spécifications sur son si
 
 ## Identifiants 
 
-Le type MIME officiel est `video/quicktime`.
+Extension : `.mov`
+
+Type MIME : `video/quicktime`.
 
 |  Registre    |   Identifiant  |
 | :------------| :------------- |
