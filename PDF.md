@@ -9,10 +9,16 @@ Une présentation succincte de l'histoire et de l’usage du format, ainsi que d
 ## Sociabilité
 Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
-On précise ici
-- si le format est une extension, une restriction ou s’inspire simplement d’un autre format ;
-- si le format a des ancêtres et/ou des successeurs officiels.
+
+Lien avec langage Postscript ?
+
 ## Versions
+
+* [PDF/A](PDFA)
+* PDF/E
+* PDF/X
+* PDF/VT
+* PDF/UA
 
 Les variantes / restrictions du format PDF pour des usages spécifiques sont très nombreuses. On en trouvera une description concise sur [cette page](https://pdfa.org/pdf-standards-explained-with-a-focus-on-the-newest/).
 
