@@ -14,7 +14,7 @@ Lien avec langage Postscript ?
 
 ## Versions
 
-* [PDF/A](PDFA)
+* [PDF/A](PDF A)
 * PDF/E
 * PDF/X
 * PDF/VT
