@@ -52,7 +52,7 @@ Enfin, un mécanisme d'extension (_extra field_) permet d'ajouter des informatio
 
 Bien que l'outil WinZip ait été longtemps hégémonique, il existe désormais de multiples outils qui gèrent le format ZIP, dont des outils libres comme PeaZIP ou 7-ZIP. Un ensemble d'utilitaires pour manipuler les fichiers ZIP, [Info-ZIP](http://infozip.sourceforge.net/) est également disponible sur les principaux systèmes d'exploitation. Enfin, la plupart des langages, notamment Java (java.util.zip) et Python ([zipfile](https://docs.python.org/3/library/zipfile.html)), disposent de bibliothèques de base dédiées pour le traitement de ce format.
 
-La commande Unix [`zip`](https://linux.die.net/man/3/zip) permet de créer, d'extraire, d'éditer, de tester et de corriger des fichiers ZIP.
+La commande Unix [`zip`](https://linux.die.net/man/3/zip) permet de créer, d'extraire, d'éditer, de tester (option `-T`) et de corriger (`-F` ou `-FF`) des fichiers ZIP.
 
 ## Usage ou présence dans les collections de la BnF
 Des fichiers ZIP sont présents dans les collections de la BnF - ne serait-ce que parce que ce format est la base de très nombreux autres ([EPUB](EPUB), DOCX, ODS, APK, etc.). En outre, tous les Paquets d'informations produits par des prestataires de numérisation et livrés à la BnF le sont sous forme de conteneurs ZIP.
