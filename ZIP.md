@@ -8,7 +8,7 @@ L'utilisation du format ZIP est massive dans tous les secteurs. Ce format a long
 
 ## Relations à d’autres formats
 
-ZIP a été utilisé comme format conteneur pour de nombreux formats spécialisés : [OpenDocument](https://fr.wikipedia.org/wiki/OpenDocument) Format, [EPUB](EPUB), [Office Open XML](https://fr.wikipedia.org/wiki/Office_Open_XML) - Document, etc.
+ZIP a été utilisé comme format conteneur pour de nombreux formats spécialisés : [OpenDocument Format](https://fr.wikipedia.org/wiki/OpenDocument), [EPUB](EPUB), [Office Open XML](https://fr.wikipedia.org/wiki/Office_Open_XML), [APK](APK), [MUSX](MUS_X) etc.
 
 ## Versions
 Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolutions se sont succédées jusqu'à la version 6.3.9 (juillet 2020). On peut citer les évolutions majeures suivantes :
