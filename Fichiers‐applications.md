@@ -23,6 +23,7 @@ Il est parfois possible, à partir de ces fichiers, de restaurer une version com
 * `$~*` (logiciel du pack Microsoft Office) ;
 * `[nom_du_fichier_maitre]~` (éditeurs de texte GNU/Linux) ;
 * `.~lock.[nom_du_fichier_maitre]#` (LibreOfice) ;
+* `*.bak` (nombreuses applications, voir [cette liste non exhaustive](https://en.wikipedia.org/wiki/Bak_file#Example_applications_using_.bak_files)) ;
 * `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
 
 ## Capture One
