@@ -20,11 +20,16 @@ Ces fichiers sont créés par les applications qui sont en cours de modification
 
 Il est parfois possible, à partir de ces fichiers, de restaurer une version complète du fichier. Néanmoins, la version de sauvegarde peut être antérieure à la dernière version du fichier. Il est donc nécessaire d'analyser la situation avant d'exclure ces fichiers.
 
-* `$~*` (logiciel du pack Microsoft Office) ;
 * `[nom_du_fichier_maitre]~` (éditeurs de texte GNU/Linux) ;
-* `.~lock.[nom_du_fichier_maitre]#` (LibreOfice) ;
 * `*.bak` (nombreuses applications, voir [cette liste non exhaustive](https://en.wikipedia.org/wiki/Bak_file#Example_applications_using_.bak_files)) ;
 * `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
+
+## Verrouillage de fichiers en cours d'édition
+
+Lorsque certaines applications ouvrent des fichiers, elles créent des fichiers temporaires cachés stockant le nom de l'utilisateur·ice (_owner_) qui ouvre actuellement le fichier, ainsi éventuellement que quelques autres informations (date et heure par exemple). Ces fichiers permettent à l'application d'avertir un·e autre utilisateur·ice qui tenterait d'accéder au fichier que celui-ci est verrouillé car actuellement ouvert par quelqu'un d'autre. Ces fichiers sont normalement supprimés lorsque le fichier est fermé, mais ils subsistent souvent. Si le fichier maître est toujours présent dans le dossier et que l'on n'accorde pas d'importance à l'information de son accès ou de sa modification, ces fichiers peuvent être supprimés.
+
+* `$~*` (logiciel du pack Microsoft Office) ;
+* `.~lock.[nom_du_fichier_maitre]#` (LibreOfice).
 
 ## Capture One
 
