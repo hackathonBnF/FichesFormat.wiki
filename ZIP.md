@@ -1,4 +1,4 @@
-# ZIP (conteneur générique) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# ZIP (conteneur générique) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 ZIP est un format de fichier conteneur générique permettant d'empaqueter et, éventuellement, de compresser **sans perte** un ensemble de fichiers. Le format utilise, dans la grande majorité des cas, l'algorithme de compression sans perte _Deflate_, méthode de compression simple et générique qui agit sur la redondance des données.
