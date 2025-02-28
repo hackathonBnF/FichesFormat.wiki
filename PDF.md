@@ -23,7 +23,8 @@ Lien avec langage Postscript ?
 Les variantes / restrictions du format PDF pour des usages spécifiques sont très nombreuses. On en trouvera une description concise sur [cette page](https://pdfa.org/pdf-standards-explained-with-a-focus-on-the-newest/).
 
 _S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici._
-## Contenu / Conteneur
+
+## Contenu
 
 PDF est un format textuel (sauf pour quelques parties binaires). Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
 
@@ -69,7 +70,6 @@ Le format PDF est maintenu par la [PDF Association](https://pdfa.org/), groupeme
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
-Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
 ## Identifiants
 
 Extension(s) : `.pdf`.
@@ -91,8 +91,11 @@ La taille d'une page d'un PDF se trouve dans un _object_ de type _MediaBox_, en 
 ### Modifications incrémentales
 Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). L'outil Apache Tika, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect). Manuellement, il est également possible d'identifier une modification incrémentale en ouvrant le PDF avec un éditeur de texte et en comptant le nombre de marqueurs de fin de fichier (`%%EOF`). Supprimer ce qui suit dans un éditeur hexadécimal permet de restaurer la précédente version du PDF.
 
-### Protections par mot de passe
-La lecture et les autres fonctionnalités d'un PDF peuvent être protégées par mot de passe. _à développer_
+### Sécurité et chiffrement
+
+L'ouverture d'un PDF peut être protégée par mot de passe. Cette protection restreint l'ouverture et la consultation du contenu du fichier ; la protection est variable, de très faible (RC4 40 bits) à très solide (AES-256). Dans ce cas, les outils d'analyse (Apache Tika, JHOVE, veraPDF, etc.) échouent également à analyser le contenu du PDF et renvoient une erreur plus ou moins explicite.
+
+En complément, le format PDF définit un certain nombre d'autorisations protégeant l'impression à basse ou haute définition, l'extraction de contenu pour des besoins d'accessibilité ou non, l'assemblage, le commentaire, le remplissage de formulaire et toute autre modification. La protection des PDF passe par un chiffrement du texte et des flux (_stream objects_) du PDF. Il est possible de connaître les actions interdites sur le fichier grâce à la commande `qpdf --show-encryption`. Un tel chiffrement, contrairement à celui qui conditionne l'ouverture du PDF à l'entrée d'un mot de passe, est souvent aisé à supprimer grâce à la commande `qpdf --decrypt`. Par ailleurs, ces autorisations ne sont qu'indicatives et le choix de les respecter ou non repose sur les logiciels de lecture et édition de PDF.
 
 ### Linéarisation
 
@@ -100,6 +103,9 @@ Les PDF peuvent être « linéarisés » (_linearized_) afin d'optimiser leur tr
 
 ## Métadonnées internes
 Le format PDF peut embarquer des métadonnées internes au format XMP.
+
+Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
+
 ## Outils connus par la BnF
 _On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
 - la caractérisation ;
@@ -115,6 +121,8 @@ Il existe de nombreux logiciels de lecture, mais, bien que tous tentent de resti
 L'outil mupdf dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
 
 [Apache PDFBox](https://pdfbox.apache.org/) dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle.
+
+L'outil de lecture [Sumatra](https://www.sumatrapdfreader.org/free-pdf-reader), disponible exclusivement sur Windows, a l'avantage d'actualiser le PDF en temps réel lorsque le fichier est modifié dans un éditeur en parallèle.
 
 **Attention à ne pas enregistrer un PDF ouvert dans un éditeur de texte : cela modifie généralement les espaces et corrompt la table des offset de chaque `object`.**
 ## Usage ou présence dans les collections de la BnF
