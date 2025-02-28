@@ -3,9 +3,12 @@
 ## Description
 Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Il a été développé par Adobe au début des années 1990 et présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
 
-Une présentation succincte de l'histoire et de l’usage du format, ainsi que de son statut : ouvert, c'est-à-dire **documenté** (CPO-DOC) et **libre d'utilisation** (CPO-LIB), ou propriétaire. On y détaille également d'éventuels intitulés alternatifs sous lesquels est connu le format.
 ## Sociabilité
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
+
+Le format est omniprésent dans tous les secteurs d'activité. Néanmoins, la couverture réelle des outils est généralement beaucoup plus réduite par rapport aux fonctionnalités proposées par les spécifications.
+
+_Mentionner une évaluation à partir des données du web ?_
+
 ## Relations à d’autres formats
 
 Lien avec langage Postscript ?
@@ -25,6 +28,8 @@ _S’il a différentes versions successives ayant un impact significatif sur la 
 ## Contenu
 
 PDF est un format textuel (sauf pour quelques parties binaires). Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
+
+Les PDF issus d'une numérisation peuvent être constitués d'une simple série d'images, une par page, mais les PDF nativement numériques sont le plus souvent beaucoup plus complexes et composés d'une combinaison d'éléments textuels, vectoriels ou matriciels, voire interactifs, superposés.
 
 ### Texte
 
@@ -62,9 +67,8 @@ Certaines de ces fonctionnalités (les formulaires, par exemple) ne sont gérée
 Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_stream_).
 
 ## Organisme de maintenance et documentation de référence
-_Cette section donne l'identifiant du standard / de la norme décrivant le format ou à défaut son site officiel, ainsi que, le cas échéant, de la documentation additionnelle ou des études exhaustives sur le format dans une perspective de préservation à long terme._
 
-Le format PDF est maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante. Il est également normalisé à l'ISO sous l'identifiant [ISO 32000](https://www.iso.org/fr/search.html?q=32000).
+Initialement développé par Adobe, le format PDF est désormais maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante. Depuis 2008, sa spécification est également publiée à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000).
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
