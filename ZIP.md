@@ -24,8 +24,6 @@ Dans l'en-tête du fichier, on trouve deux éléments de métadonnées indiquant
 ## Contenu
 Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera que la commande Unix `unzip -l monfichier.zip` permet de lister tous les fichiers contenus dans un conteneur ZIP_).
 
-Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, est normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
-
 La structure du format, qui spécifie à la fin du ZIP un répertoire central listant les noms de fichiers contenus, est dictée par les contingences de la fin des années 1980, où des contenus volumineux devaient être stockés sur plusieurs disquettes. Ce répertoire permettait d'indiquer sur quelles disquettes le fichier désiré par l'utilisateur·ice était stocké. Cette structure a en outre l'avantage de permettre l'ajout de nouveaux fichiers à un ZIP existant par l'écriture à la suute des enregistrements précédents et la réécriture du répertoire central.
 
 Chaque enregistrement étant compressé séparément, il peut avoir sa propre méthode de compression.
@@ -38,7 +36,7 @@ Wennborg, Hans. « Zip Files: History, Explanation and Implementation » Www.Han
 
 Le format ZIP est toujours maintenu par la société PKWARE qui publie une [_Application note_](https://pkwaredownloads.blob.core.windows.net/pem/APPNOTE.txt) régulièrement révisée comme spécification de ce format.
 
-En outre, le format a fait l'objet d'une normalisation à l'ISO en 2015 sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette spécification est diffusée gratuitement en anglais par l'ISO.
+Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, a été normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html) en 2015. Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
 
 ## Identifiants
 
