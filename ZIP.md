@@ -1,7 +1,9 @@
 # ZIP (conteneur générique) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-ZIP est un format de fichier conteneur générique permettant d'empaqueter et, éventuellement, de compresser **sans perte** un ensemble de fichiers. Le format utilise, dans la grande majorité des cas, la méthode de compression sans perte _Deflate_, méthode de compression simple et générique qui agit sur la redondance des données.
+ZIP est un format de fichier conteneur générique permettant d'empaqueter et, éventuellement, de compresser **sans perte** un ensemble de fichiers. Le format utilise, dans la grande majorité des cas, l'algorithme de compression sans perte _Deflate_, méthode de compression simple et générique qui agit sur la redondance des données.
+
+Le format a été créé en 1989 par [Phil Katz](https://fr.wikipedia.org/wiki/Phil_Katz) pour son logiciel PKZIP.
 
 ## Sociabilité
 L'utilisation du format ZIP est massive dans tous les secteurs. Ce format a longtemps été majoritairement employé par les systèmes Windows, tandis que ceux fondés sur Unix (GNU/Linux et Mac OS) lui préféraient des paquets TAR compressés avec les algorithmes GZIP et BZIP2. Désormais, même les systèmes d'exploitation fondés sur Unix gèrent nativement le format ZIP.
@@ -23,7 +25,13 @@ Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera 
 
 Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, est normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
 
+La structure du format, qui spécifie à la fin du ZIP un répertoire central listant les noms de fichiers contenus, est dictée par les contingences de la fin des années 1980, où des contenus volumineux devaient être stockés sur plusieurs disquettes. Ce répertoire permettait d'indiquer sur quelles disquettes le fichier désiré par l'utilisateur·ice était stocké.
+
 ## Identifiants
+
+Extension : `.zip`
+
+Type MIME : `application/zip`
 
 |  Registre   |   Identifiant    |
 | :-----------| :--------------- |
