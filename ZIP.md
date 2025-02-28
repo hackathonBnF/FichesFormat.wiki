@@ -4,9 +4,10 @@
 ZIP est un format de fichier conteneur générique permettant d'empaqueter et, éventuellement, de compresser **sans perte** un ensemble de fichiers. Le format utilise, dans la grande majorité des cas, l'algorithme de compression sans perte _Deflate_, méthode de compression simple et générique qui agit sur la redondance des données.
 
 Le format a été créé en 1989 par [Phil Katz](https://fr.wikipedia.org/wiki/Phil_Katz) pour son logiciel PKZIP.
+ Dès sa création, sa spécification a été publiée (**CPO-DOC**) et son utilisation a été laissée libre (**CPO-LIB**).
 
 ## Sociabilité
-L'utilisation du format ZIP est massive dans tous les secteurs. Ce format a longtemps été majoritairement employé par les systèmes Windows, tandis que ceux fondés sur Unix (GNU/Linux et Mac OS) lui préféraient des paquets TAR compressés avec les algorithmes GZIP et BZIP2. Désormais, même les systèmes d'exploitation fondés sur Unix gèrent nativement le format ZIP.
+L'utilisation du format ZIP est massive dans tous les secteurs. Ce format a longtemps été majoritairement employé par les systèmes Windows - par un _add-on_ à Windows 98, puis nativement à partir de Windows ME -, tandis que ceux fondés sur Unix (GNU/Linux et Mac OS) lui préféraient des paquets TAR compressés avec les algorithmes GZIP et BZIP2. Désormais, même les systèmes d'exploitation fondés sur Unix gèrent nativement le format ZIP.
 
 ## Relations à d’autres formats
 
@@ -35,7 +36,7 @@ En outre, le format a fait l'objet d'une normalisation à l'ISO en 2015 sous l'i
 
 ## Identifiants
 
-Extension : `.zip`
+Extension : `.zip`, `.ZIP`
 
 Type MIME : `application/zip`
 
