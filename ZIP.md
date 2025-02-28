@@ -15,7 +15,7 @@ ZIP a été utilisé comme format conteneur pour de nombreux formats spécialis�
 
 ## Versions
 Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolutions se sont succédées jusqu'à la version 6.3.9 (juillet 2020). On peut citer les évolutions majeures suivantes :
-* version 4.5 (2001) : documentation d'une version 64 bits ;
+* version 4.5 (2001) : documentation d'une version 64 bits (parfois appelée « Zip64 ») ;
 * version 5.2 (2003) : gestion du chiffrement AES ;
 * version 6.3.0 (2006) : gestion d'UTF-8 pour l'encodage des noms de fichiers.
 
@@ -27,6 +27,12 @@ Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera 
 Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode de compression à _Deflate_ et interdisant le chiffrement, est normalisée à l'ISO sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html). Cette norme est [diffusée gratuitement](https://standards.iso.org/ittf/PubliclyAvailableStandards/c060101_ISO_IEC_21320-1_2015.zip).
 
 La structure du format, qui spécifie à la fin du ZIP un répertoire central listant les noms de fichiers contenus, est dictée par les contingences de la fin des années 1980, où des contenus volumineux devaient être stockés sur plusieurs disquettes. Ce répertoire permettait d'indiquer sur quelles disquettes le fichier désiré par l'utilisateur·ice était stocké. Cette structure a en outre l'avantage de permettre l'ajout de nouveaux fichiers à un ZIP existant par l'écriture à la suute des enregistrements précédents et la réécriture du répertoire central.
+
+Chaque enregistrement étant compressé séparément, il peut avoir sa propre méthode de compression.
+
+Pour plus de détails sur la structure du format et les algorithmes de compression utilisés, on pourra se reporter au billet suivant : 
+
+Wennborg, Hans. « Zip Files: History, Explanation and Implementation » Www.Hanshq.Net, 26 février 2020, disponible sur <https://www.hanshq.net/zip.html>.
 
 ## Organisme de maintenance et documentation de référence
 
@@ -50,7 +56,7 @@ Type MIME : `application/zip`
 ## Caractéristiques techniques
 **Compacité** (CPO-COM) : le format est compatible avec un nombre important de méthodes de compression, mais la méthode _Deflate_ est la plus utilisée. Il est possible de n'utiliser que la fonctionnalité d'empaquetage, sans mettre en œuvre de compression. Cette option est recommandée si les données contenues ont déjà fait l'objet d'une compression. Ainsi est-il inutile de réappliquer une compression _Deflate_ sur des fichiers [MPEG-1/2 layer 3](MP3) qui ont déjà subi une compression mieux adaptée à leur type de contenu audio. En revanche, la volumétrie d'un fichier ZIP contenant des données non compressées (par exemple, fichiers TIFF sans compression, fichiers XML, etc.) sera fortement réduite. Les outils de manipulation ZIP ont pour habitude d'indiquer par l'extension .zipx que la méthode de compression est autre que _Deflate_.
 
-**Robustesse** (CPO-ROB) : le format ZIP embarque une empreinte numérique CRC-32 des fichiers contenus. Cette fonctionnalité permet d'identifier des altérations sur tout ou partie du contenu. Si une méthode de compression a été appliquée, l'empreinte correspond à la version non compressée. Il est donc nécessaire de décompresser les contenus pour contrôler l'intégrité, ce que font généralement les logiciels qui manipulent ZIP. L'option `-T` de la commande `zip` permet de tester l'intégrité du contenu du fichier ZIP. En outre, en cas d'altération du conteneur, une option `-F` ou `--fix` permet d'ignorer les enregistrements corrompus et produit un ZIP valide, donc à nouveau lisible.
+**Robustesse** (CPO-ROB) : le format ZIP embarque une empreinte numérique CRC-32 des fichiers contenus. Cette fonctionnalité permet d'identifier des altérations sur tout ou partie du contenu. Si une méthode de compression a été appliquée, l'empreinte correspond à la version non compressée. Il est donc nécessaire de décompresser les contenus pour contrôler l'intégrité, ce que font généralement les logiciels qui manipulent ZIP. L'option `-T` de la commande `zip` permet de tester l'intégrité du contenu du fichier ZIP. En outre, en cas d'altération du conteneur, une option `-F` / `--fix` permet d'ignorer les enregistrements corrompus et produit un ZIP valide, donc à nouveau lisible (et une option `-FF` si la précédente ne fonctionne pas).
 
 **Mécanismes de protection** (CPO-PRO) : la spécification définit une simple protection par mot de passe (ZipCrypto), connue pour être aisément contournable, puis, à partir de sa version 5.2, elle ajoute la norme [AES](https://fr.wikipedia.org/wiki/Advanced_Encryption_Standard). La protection est réalisée unitairement sur chaque fichier embarqué, ce qui implique qu'un fichier ZIP peut contenir des fichiers protégés et d'autres qui ne le sont pas. En outre, si le contenu du fichier est protégé, le nom du fichier reste lisible.
 
@@ -59,7 +65,7 @@ On notera pour mémoire le risque de sécurité introduit par des fichiers ZIP m
 **simplicité** (CPO-SIM), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 
-Le format ZIP possède un annuaire central (_directory central_) qui permet de conserver l'ensemble des métadonnées associés aux fichiers contenus (nom, longueur, attributs des systèmes de fichiers, CRC32, ...). Il est également possible d'ajouter un commentaire (champ _comment_).
+Le répertoire central permet de conserver l'ensemble des métadonnées associés aux fichiers contenus (nom, longueur, date de modification, CRC32, poids compressé et décompressé, etc.). Il est également possible d'ajouter un commentaire (champ _comment_).
 
 Enfin, un mécanisme d'extension (_extra field_) permet d'ajouter des informations mais rend leur utilisation tributaire d'un logiciel particulier. À titre d'exemple, on peut citer l'extension FWKCS (code 0x4b46) qui ajoute l'empreinte MD5 des fichiers.
 
