@@ -27,6 +27,12 @@ Une restriction du format ZIP, basée sur la version 6.3.3, limitant la méthode
 
 La structure du format, qui spécifie à la fin du ZIP un répertoire central listant les noms de fichiers contenus, est dictée par les contingences de la fin des années 1980, où des contenus volumineux devaient être stockés sur plusieurs disquettes. Ce répertoire permettait d'indiquer sur quelles disquettes le fichier désiré par l'utilisateur·ice était stocké.
 
+## Organisme de maintenance et documentation de référence
+
+Le format ZIP est toujours maintenu par la société PKWARE qui publie une [_Application note_](https://pkwaredownloads.blob.core.windows.net/pem/APPNOTE.txt) régulièrement révisée comme spécification de ce format.
+
+En outre, le format a fait l'objet d'une normalisation à l'ISO en 2015 sous l'identifiant [ISO/IEC 21320-1](https://www.iso.org/fr/standard/60101.html).
+
 ## Identifiants
 
 Extension : `.zip`
