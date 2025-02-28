@@ -1,7 +1,5 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-_De l'info intéressante à exploiter ici : https://www.dpconline.org/events/past-events/preserving-documents-forever-when-is-a-pdf-not-a-pdf_
-
 ## Description
 Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Il a été développé par Adobe au début des années 1990 et présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
 
@@ -78,10 +76,10 @@ Type(s) MIME : `application/pdf`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q](https://www.wikidata.org/wiki/Q)    |
-|   Bibliothèque du Congrès  |    [fdd](https://www.loc.gov/preservation/digital/formats/fdd/fdd.shtml)   |
-| PRONOM        |   [fmt/](https://www.nationalarchives.gov.uk/PRONOM/fmt/)     |
-| Just Solve the File Format Problem      |   [XXX](http://fileformats.archiveteam.org/wiki/)     |
+| Wikidata   |     [Q42332](https://www.wikidata.org/wiki/Q42332) et un item par version du format    |
+|   Bibliothèque du Congrès  |    [fdd000030](https://www.loc.gov/preservation/digital/formats/fdd/fdd000030.shtml) et de nombreux autres pour les versions et variantes du format   |
+| PRONOM        |   Un identifiant par variante et version du format, voir [ce tableau](http://fileformats.archiveteam.org/wiki/PDF#Identifiers)     |
+| Just Solve the File Format Problem      |   [PDF](http://fileformats.archiveteam.org/wiki/PDF)     |
 ## Caractéristiques techniques
 _On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT)._
 
@@ -93,9 +91,9 @@ Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état p
 
 ### Sécurité et chiffrement
 
-L'ouverture d'un PDF peut être protégée par mot de passe. Cette protection restreint l'ouverture et la consultation du contenu du fichier ; la protection est variable, de très faible (RC4 40 bits) à très solide (AES-256). Dans ce cas, les outils d'analyse (Apache Tika, JHOVE, veraPDF, etc.) échouent également à analyser le contenu du PDF et renvoient une erreur plus ou moins explicite.
+L'ouverture d'un PDF peut être protégée par mot de passe, par la définition d'un mot de passe de type _user_. Cette protection restreint l'ouverture et la consultation du contenu du fichier ; la protection est variable, de très faible (RC4 40 bits) à très solide (AES-256). Dans ce cas, les outils d'analyse (Apache Tika, JHOVE, veraPDF, etc.) échouent également à analyser le contenu du PDF et renvoient une erreur plus ou moins explicite.
 
-En complément, le format PDF définit un certain nombre d'autorisations protégeant l'impression à basse ou haute définition, l'extraction de contenu pour des besoins d'accessibilité ou non, l'assemblage, le commentaire, le remplissage de formulaire et toute autre modification. La protection des PDF passe par un chiffrement du texte et des flux (_stream objects_) du PDF. Il est possible de connaître les actions interdites sur le fichier grâce à la commande `qpdf --show-encryption`. Un tel chiffrement, contrairement à celui qui conditionne l'ouverture du PDF à l'entrée d'un mot de passe, est souvent aisé à supprimer grâce à la commande `qpdf --decrypt`. Par ailleurs, ces autorisations ne sont qu'indicatives et le choix de les respecter ou non repose sur les logiciels de lecture et édition de PDF.
+En complément, le format PDF définit un certain nombre d'autorisations protégeant l'impression à basse ou haute définition, l'extraction de contenu pour des besoins d'accessibilité ou non, l'assemblage, le commentaire, le remplissage de formulaire et toute autre modification. La protection des PDF passe par un chiffrement du texte et des flux (_stream objects_) du PDF et la définition d'un mot de passe de type _owner_/_creator_. Il est possible de connaître les actions interdites sur le fichier grâce à la commande `qpdf --show-encryption`. Un tel chiffrement, contrairement à celui qui conditionne l'ouverture du PDF à l'entrée d'un mot de passe, est souvent aisé à supprimer grâce à la commande `qpdf --decrypt`. Par ailleurs, ces autorisations ne sont qu'indicatives et le choix de les respecter ou non repose sur les logiciels de lecture et édition de PDF.
 
 ### Linéarisation
 
