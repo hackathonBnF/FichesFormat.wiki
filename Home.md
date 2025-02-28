@@ -55,7 +55,7 @@
 * Logiciels et jeux vidéo
   * [Android Package (APK)](APK) ![Statut](https://img.shields.io/badge/-validée-success)
 * Formats conteneurs génériques
-  * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [UDF](UDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 * Notation musicale
   * [MUS(X)](MUS_X) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
