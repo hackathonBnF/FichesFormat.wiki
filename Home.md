@@ -15,7 +15,7 @@
   * Documents
     * Étape de publication
       * [PDF](PDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-      * [PDF/A](PDF%20A) ![Statut](https://img.shields.io/badge/-validée-success)
+      * [PDF/A](PDFA) ![Statut](https://img.shields.io/badge/-validée-success)
       * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
       * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
     * Étape de production
