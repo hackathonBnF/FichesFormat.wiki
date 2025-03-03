@@ -108,7 +108,7 @@ En complément, le format PDF définit un certain nombre d'autorisations protég
 
 ### Linéarisation
 
-Les PDF peuvent être « linéarisés » (_linearized_) afin d'optimiser leur transfert par réseau. Un PDF linéarisé peut ainsi être affiché progressivement à l'utilisateur·ice sans attendre son téléchargement complet.
+Les PDF peuvent être « linéarisés » (_linearized_) afin d'optimiser leur transfert par réseau et donc leur visualisation en ligne. Un PDF linéarisé peut ainsi être affiché progressivement à l'utilisateur·ice sans attendre son téléchargement complet.
 
 ## Métadonnées internes
 Le format PDF peut embarquer des métadonnées internes au format XMP.
@@ -128,5 +128,7 @@ L'outil [MuPDF](https://mupdf.com/) dispose d'utilitaires utiles pour obtenir de
 L'outil de lecture [Sumatra](https://www.sumatrapdfreader.org/free-pdf-reader), disponible exclusivement sur Windows, a l'avantage d'actualiser le PDF en temps réel lorsque le fichier est modifié dans un éditeur en parallèle.
 
 **Attention à ne pas enregistrer un PDF ouvert dans un éditeur de texte : cela modifie généralement les espaces et corrompt la table des offset de chaque `object`.**
+
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+
+De très nombreux PDF ont été collectés dans le cadre de l'archivage du web. En outre, le format ou l'une de ses variantes est un format privilégié par la BnF pour l'obtention des versions finalisées des contenus de notation musicale, d'édition numérique et de création graphique.
