@@ -15,15 +15,28 @@ Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/Post
 
 ## Versions
 
-* [PDF/A](PDF A)
-* PDF/E
-* PDF/X
-* PDF/VT
-* PDF/UA
+Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont enrichi et complexifié la structure du format (**CPO-STA**). On notera notamment les versions suivantes, associées à certaines évolutions majeures :
+* 1.0 (novembre 1992) ;
+* 1.1 (novembre 1994) : support d'autres espaces couleur que RGB, la protection par mot de passe et les hyperliens ;
+* 1.2 (novembre 1996) : support des caractères Unicode, les formulaires et les contenus multimédia ;
+* 1.3 (avril 1999) : gestion des profils ICC, de signatures numériques et du chiffrement par l'algorithme RC-4) ;
+* 1.4 (mai 2001) : gestion de code Javascript, de la transparence et du balisage de la structure du texte ;
+* 1.5 (avril 2003) : gestion des calques (_layers_), compression JPEG 2000 ;
+* 1.6 (janvier 2005) : chiffrement AES, encapsulation de fichiers;
+* 1.7 (octobre 2006) : paramétrage par défaut de l'impression;
+* 2.0 (août 2017) : chiffrement AES-256 et améliorations diverses.
 
-Les variantes / restrictions du format PDF pour des usages spécifiques sont très nombreuses. On en trouvera une description concise sur [cette page](https://pdfa.org/pdf-standards-explained-with-a-focus-on-the-newest/).
+On trouve un résumé des principaux points saillants de chaque nouvelle version sur [cette page](https://www.prepressure.com/pdf/basics/version). 
 
-Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont enrichi et complexifié la structure du format (**CPO-STA**). On trouve un résumé des principaux points saillants de chaque nouvelle version sur [cette page](https://www.prepressure.com/pdf/basics/version).
+En outre, plusieurs variantes du format ont été développées pour des usages spécifiques sont nombreuses ; il s'agit toujours de spécialisations intégrant des contraintes supplémentaires adaptées aux besoins de chaque secteur d'activité. On citera notamment :
+
+* [PDF/A](PDF A) pour l'archivage, spécialisation très restreinte aux fonctionnalités ne risquant pas de poser de problème de préservation à long terme ;
+* [PDF/E](https://fr.wikipedia.org/wiki/PDF/E) pour l'ingénierie, spécialisation permettant d'embarquer des modèles 3D (la PDF Association recommande désormais d'utiliser de préférence la norme PDF/A-4e pour ce cas d'usage) ;
+* [PDF/X](https://fr.wikipedia.org/wiki/PDF/X) pour l'impression (« X » pour « exchange ») ;
+* [PDF/UA](https://en.wikipedia.org/wiki/PDF/UA) pour l'accessibilité (« UA » pour « universal accessibility » ;
+* [PDF/R](https://pdfa.org/resource/pdfraster-1-0/) pour le transport et la conservation d'images fixes issues de la numérisation (« R » pour « raster »).
+
+On se reportera à [cette page](https://pdfa.org/pdf-standards-explained-with-a-focus-on-the-newest/) pour une description de ces variantes par la PDF Association.
 
 ## Contenu
 
@@ -133,4 +146,4 @@ L'outil de lecture [Sumatra](https://www.sumatrapdfreader.org/free-pdf-reader), 
 
 ## Usage ou présence dans les collections de la BnF
 
-De très nombreux PDF ont été collectés dans le cadre de l'archivage du web. En outre, le format ou l'une de ses variantes est un format privilégié par la BnF pour l'obtention des versions finalisées des contenus de notation musicale, d'édition numérique et de création graphique.
+De très nombreux PDF ont été collectés dans le cadre de l'archivage du web. En outre, le format ou l'une de ses variantes est un format privilégié par la BnF pour l'obtention des versions finalisées des contenus de notation musicale, d'édition numérique, de cartographie avec ou sans géoréférencement et de création graphique.
