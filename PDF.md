@@ -1,7 +1,7 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format a été commercialisé par Adobe en juin 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
+Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation et l'équipement d'impression. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format a été commercialisé par Adobe en juin 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
 
 ## Sociabilité
 
@@ -66,9 +66,11 @@ Certaines de ces fonctionnalités (les formulaires, par exemple) ne sont gérée
 
 Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_stream_).
 
+Parmi les usages envisagés du PDF, on peut citer l'archivage des courriers électroniques. La PDF Association, en collaboration avec des institutions de conservation, a décrit une spécialisation du PDF répondant à cet usage (voir [l'annonce de cette publication](https://pdfa.org/ea-pdf-archiving-email-using-pdf/)).
+
 ## Organisme de maintenance et documentation de référence
 
-Initialement développé par Adobe, le format PDF est désormais maintenu par la [PDF Association](https://pdfa.org/), groupement d'organisations parmi lesquelles, Adobe, créatrice du format, occupe une place importante. Depuis 2008, sa spécification est également publiée à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000).
+Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »] qui ajoute la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf).
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
