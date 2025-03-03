@@ -26,7 +26,7 @@ Date | Version PDF/A | Version PDF de base | Norme ISO
 2012 | PDF/A-3 | PDF 1.7 (ISO 32000-1) | ISO [19005-3](https://www.iso.org/standard/57229.html)
 2020 | PDF/A-4 | PDF 2.0 (ISO 32000-2) | ISO [19005-4](https://www.iso.org/standard/71832.html) 
 
-Les versions antérieures à PDF/A-4 ne sont pas décpréciées et donc toutes considérées comme en vigueur.
+Du fait de l'objectif de préservation à long terme de PDF/A, ses versions antérieures à PDF/A-4 ne sont pas décpréciées et donc toutes considérées comme en vigueur. Néanmoins, la PDF Association recommande de créer des contenus dans la version du format la plus récente.
 
 ## Contenu
 Les principales restrictions introduites par PDF/A sont les suivantes.
