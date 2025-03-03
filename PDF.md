@@ -1,17 +1,17 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Il a été développé par Adobe au début des années 1990 et présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
+Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format a été commercialisé par Adobe en juin 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
 
 ## Sociabilité
 
-Le format est omniprésent dans tous les secteurs d'activité. Néanmoins, la couverture réelle des outils est généralement beaucoup plus réduite par rapport aux fonctionnalités proposées par les spécifications.
+Le format est omniprésent dans tous les secteurs d'activité. Néanmoins, la couverture réelle des outils est généralement beaucoup plus réduite au regard des fonctionnalités proposées par les spécifications.
 
-_Mentionner une évaluation à partir des données du web ?_
+Selon un comptage réalisé en 2021 sur un échantillon, PDF est le troisième format le plus présent en ligne (Johnson (Duff), « PDF’s popularity online », PDF Association, 10 septembre 2021. Accessible sur https://pdfa.org/pdfs-popul.arity-online/ (consulté le 3 mars 2025)), devant tous les formats d'image.
 
 ## Relations à d’autres formats
 
-Lien avec langage Postscript ?
+Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/PostScript) permettant de décrire une page comprenant des éléments textuels et vectoriels afin de pouvoir les imprimer avec une mise en page constante. Adobe a stoppé les développements de ce langage en 2007, PDF en étant un des successeurs.
 
 ## Versions
 
@@ -23,7 +23,7 @@ Lien avec langage Postscript ?
 
 Les variantes / restrictions du format PDF pour des usages spécifiques sont très nombreuses. On en trouvera une description concise sur [cette page](https://pdfa.org/pdf-standards-explained-with-a-focus-on-the-newest/).
 
-_S’il a différentes versions successives ayant un impact significatif sur la durabilité des données. On évoquera ici le niveau de **stabilité** (CPO-STA) du format. Si le format définit des profils spécifiques (par exemple, "High profile" pour H.264), en particulier s'ils permettent de déduire l'usage prévu du contenu par le créateur, on les détaillera ici._
+Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont enrichi et complexifié la structure du format (**CPO-STA**). On trouve un résumé des principaux points saillants de chaque nouvelle version sur [cette page](https://www.prepressure.com/pdf/basics/version).
 
 ## Contenu
 
@@ -84,8 +84,15 @@ Type(s) MIME : `application/pdf`.
 |   Bibliothèque du Congrès  |    [fdd000030](https://www.loc.gov/preservation/digital/formats/fdd/fdd000030.shtml) et de nombreux autres pour les versions et variantes du format   |
 | PRONOM        |   Un identifiant par variante et version du format, voir [ce tableau](http://fileformats.archiveteam.org/wiki/PDF#Identifiers)     |
 | Just Solve the File Format Problem      |   [PDF](http://fileformats.archiveteam.org/wiki/PDF)     |
+
 ## Caractéristiques techniques
-_On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT)._
+
+Le format PDF est notoirement un format complexe du fait de sa structure, de la diversité des contenus et de la multiplicité des encodages que ces contenus peuvent adopter (**CPO-SIM**). Il s'agit d'un format textuel intégrant des parties binaires sous forme de flux (_streams_). Sa transparence est limitée par un éventuel chiffrement et les couches d'encodage divers des chaînes de caractère et des flux (**CPO-TRA**). Les opérations suivantes peuvent être envisagées dans le but de comprendre la structure et diagnostiquer des problèmes de restittution :
+* Déchiffrement du PDF (par exemple avec la ligne `qpdf --decrypt`) ;
+* Décodage des flux et encodage des flux binaires en hexadécimal avec la ligne de commande `mutool clean -da` ;
+* Production d'une version inspectable et éditable par un éditeur de texte à l'aide de la ligne de commande [`qpdf --qdf`](https://qpdf.readthedocs.io/en/stable/qdf.html).
+
+Les PDF sont souvent relativement compacts car les images embarquées peuvent être compressées [à l'aide de divers algorithmes](#images).
 
 ### Taille de la page
 La taille d'une page d'un PDF se trouve dans un _object_ de type _MediaBox_, en nombre de points (le point étant par défaut 1/72e de pouce ; ainsi, une page A4 dans une résolution de 72 ppp aura souvent pour valeurs 0 0 595 842). Il est possible de spécifier en supplément une taille plus réduite dans un _object_ de type _CropBox_. C'est cette portion, plus réduite, qui sera affichée par un lecteur, les parties marginales restant invisibles. (Cette fonctionnalité permet notamment, pour les PDF à imprimer, de placer des chartes couleur CMJN qui ne seront donc pas visibles dans le produit final.)
@@ -109,18 +116,12 @@ Le format PDF peut embarquer des métadonnées internes au format XMP.
 Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
 
 ## Outils connus par la BnF
-_On citera dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
-
-On mentionnera  si l'une des versions de l'outil est préférable à une autre._
 
 [Un billet du blog Bitsgalore](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools) précédemment cité réunit une liste très complète d'outils pour travailler avec le format PDF.
 
 Il existe de nombreux logiciels de lecture, mais, bien que tous tentent de restituer des documents mal formés, leur tolérance à l'erreur est variable. Un PDF peut donc être illisible avec un lecteur et s'afficher avec un autre. Adobe Reader est le plus complet ; bien qu'il soit distribué gratuitement, il n'est pas libre.
 
-L'outil mupdf dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
+L'outil [MuPDF](https://mupdf.com/) dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
 
 [Apache PDFBox](https://pdfbox.apache.org/) dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle.
 
