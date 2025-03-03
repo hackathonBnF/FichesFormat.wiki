@@ -1,17 +1,23 @@
 # PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 ## Description
-Le format PDF a été développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels, et interactifs dans une mise en page constante quel que soit l'environnement de consultation et l'équipement d'impression. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format a été commercialisé par Adobe en juin 1993. Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF. C'est un format omniprésent mais également très complexe en raison de la multiplicité des contenus qu'il peut embarquer.
+Le format PDF a été intialement développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels et interactifs dans une mise en page constante quel que soit l'environnement de consultation et l'équipement d'impression. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format est commercialisé par Adobe en juin 1993.
+
+Au fil du temps, le format a connu de multiples versions qui ont étendu ses fonctionnalités. En outre, des variantes spécifiques à certains secteurs d'activité l'ont spécialisé pour embarquer des contenus de nature très diverse (cartographie, création graphique, partitions, etc.). Il s'agit donc plutôt d'une famille de formats, mais nous utiliserons par commodité le singulier dans la suite de cette fiche.
+
+Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF.
+
+Du fait de son adoption généralisée, le format PDF est un format incontournable dont il est nécessaire de connaître les multiples usages et complexités, ainsi que la multiplicité des outils logiciels qui le prennent en charge.
 
 ## Sociabilité
 
 Le format est omniprésent dans tous les secteurs d'activité. Néanmoins, la couverture réelle des outils est généralement beaucoup plus réduite au regard des fonctionnalités proposées par les spécifications.
 
-Selon un comptage réalisé en 2021 sur un échantillon, PDF est le troisième format le plus présent en ligne (Johnson (Duff), « PDF’s popularity online », PDF Association, 10 septembre 2021. Accessible sur https://pdfa.org/pdfs-popul.arity-online/ (consulté le 3 mars 2025)), devant tous les formats d'image.
+Selon un comptage réalisé en 2021 sur un échantillon, PDF est le troisième format le plus présent en ligne, devant tous les formats d'image (Johnson (Duff), « PDF’s popularity online », PDF Association, 10 septembre 2021. Accessible sur https://pdfa.org/pdfs-popul.arity-online/ (consulté le 3 mars 2025)).
 
 ## Relations à d’autres formats
 
-Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/PostScript) permettant de décrire une page comprenant des éléments textuels et vectoriels afin de pouvoir les imprimer avec une mise en page constante. Adobe a stoppé les développements de ce langage en 2007, PDF en étant un des successeurs.
+Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/PostScript) permettant de construire une page comprenant des éléments textuels et vectoriels afin de pouvoir les imprimer avec une mise en page constante. Adobe a stoppé les développements de ce langage en 2007, PDF en étant un des successeurs.
 
 ## Versions
 
@@ -19,18 +25,18 @@ Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont
 * 1.0 (novembre 1992) ;
 * 1.1 (novembre 1994) : support d'autres espaces couleur que RGB, la protection par mot de passe et les hyperliens ;
 * 1.2 (novembre 1996) : support des caractères Unicode, les formulaires et les contenus multimédia ;
-* 1.3 (avril 1999) : gestion des profils ICC, de signatures numériques et du chiffrement par l'algorithme RC-4) ;
+* 1.3 (avril 1999) : gestion des profils ICC, de signatures numériques et du chiffrement par l'algorithme RC-4 ;
 * 1.4 (mai 2001) : gestion de code Javascript, de la transparence et du balisage de la structure du texte ;
 * 1.5 (avril 2003) : gestion des calques (_layers_), compression JPEG 2000 ;
-* 1.6 (janvier 2005) : chiffrement AES, encapsulation de fichiers;
-* 1.7 (octobre 2006) : paramétrage par défaut de l'impression;
+* 1.6 (janvier 2005) : chiffrement AES, encapsulation de fichiers ;
+* 1.7 (octobre 2006) : paramétrage par défaut de l'impression ;
 * 2.0 (août 2017) : chiffrement AES-256 et améliorations diverses.
 
 On trouve un résumé des principaux points saillants de chaque nouvelle version sur [cette page](https://www.prepressure.com/pdf/basics/version). 
 
-En outre, plusieurs variantes du format ont été développées pour des usages spécifiques sont nombreuses ; il s'agit toujours de spécialisations intégrant des contraintes supplémentaires adaptées aux besoins de chaque secteur d'activité. On citera notamment :
+En outre, plusieurs variantes du format ont été développées pour des usages spécifiques ; il s'agit toujours de spécialisations intégrant des contraintes supplémentaires adaptées aux besoins de chaque secteur d'activité. On citera notamment :
 
-* [PDF/A](PDF A) pour l'archivage, spécialisation très restreinte aux fonctionnalités ne risquant pas de poser de problème de préservation à long terme ;
+* [PDF/A](PDFA) pour l'archivage, spécialisation très restreinte aux fonctionnalités ne risquant pas de poser de problème de préservation à long terme ;
 * [PDF/E](https://fr.wikipedia.org/wiki/PDF/E) pour l'ingénierie, spécialisation permettant d'embarquer des modèles 3D (la PDF Association recommande désormais d'utiliser de préférence la norme PDF/A-4e pour ce cas d'usage) ;
 * [PDF/X](https://fr.wikipedia.org/wiki/PDF/X) pour l'impression (« X » pour « exchange ») ;
 * [PDF/UA](https://en.wikipedia.org/wiki/PDF/UA) pour l'accessibilité (« UA » pour « universal accessibility » ;
@@ -49,9 +55,9 @@ Les PDF issus d'une numérisation peuvent être constitués d'une simple série 
 Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF. Pour plus de détails, voir le billet de blog « What's so hard about PDF text extraction? », accessible sur https://web.archive.org/web/20230107081641/https://filingdb.com/b/pdf-text-extraction.
 
 ### Polices
-Le PDF peut embarquer en totalité ou partiellement les polices de caractères utilisées dans les éléments textuels. Afin de garantir une restitution fidèle, il est recommandé d'embarquer les polices : si la police choisie n'est pas embarquée et n'est pas disponible sur la machine du lecteur, elle sera remplacée par une police de substitution, ce qui pourra affecter sensiblement la mise en page.
+Le PDF peut embarquer en totalité ou partiellement les polices de caractères utilisées dans les éléments textuels, ce qui est recommandé afin de garantir une restitution fidèle : si la police choisie n'est pas embarquée et n'est pas disponible sur la machine du lecteur, elle sera remplacée par une police de substitution, ce qui pourra affecter sensiblement la mise en page.
 
-Dans le cas où la présence des polices dans le fichier fait craindre une récupération de ces polices, il est possible d'embarquer uniquement le sous-ensemble des caractères effectivement utilisés dans les éléments textuels, ou bien même de vectoriser le texte.
+Dans le cas où la présence des polices dans le fichier fait craindre leur récupération, il est possible d'embarquer uniquement le sous-ensemble des caractères effectivement utilisés dans les éléments textuels, ou bien même de vectoriser le texte.
 
 ### Images
 Les images embarquées dans un PDF peuvent être encodées selon différents algorithmes de compression :
@@ -64,7 +70,7 @@ Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Fil
 
 ### Signature
 
-Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**. _à détailler_
+Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**.
 
 ### Autres contenus
 
@@ -77,13 +83,13 @@ Le PDF peut contenir un très grand nombre de contenus :
 
 Certaines de ces fonctionnalités (les formulaires, par exemple) ne sont gérées correctement que par Adobe Reader.
 
-Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_stream_).
+Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_streams_).
 
 Parmi les usages envisagés du PDF, on peut citer l'archivage des courriers électroniques. La PDF Association, en collaboration avec des institutions de conservation, a décrit une spécialisation du PDF répondant à cet usage (voir [l'annonce de cette publication](https://pdfa.org/ea-pdf-archiving-email-using-pdf/)).
 
 ## Organisme de maintenance et documentation de référence
 
-Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »] qui ajoute la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf).
+Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »](https://web.archive.org/web/20200621050243/https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf) qui ajoute la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf).
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
@@ -113,7 +119,7 @@ Les PDF sont souvent relativement compacts car les images embarquées peuvent ê
 La taille d'une page d'un PDF se trouve dans un _object_ de type _MediaBox_, en nombre de points (le point étant par défaut 1/72e de pouce ; ainsi, une page A4 dans une résolution de 72 ppp aura souvent pour valeurs 0 0 595 842). Il est possible de spécifier en supplément une taille plus réduite dans un _object_ de type _CropBox_. C'est cette portion, plus réduite, qui sera affichée par un lecteur, les parties marginales restant invisibles. (Cette fonctionnalité permet notamment, pour les PDF à imprimer, de placer des chartes couleur CMJN qui ne seront donc pas visibles dans le produit final.)
 
 ### Modifications incrémentales
-Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). L'outil Apache Tika, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect). Manuellement, il est également possible d'identifier une modification incrémentale en ouvrant le PDF avec un éditeur de texte et en comptant le nombre de marqueurs de fin de fichier (`%%EOF`). Supprimer ce qui suit dans un éditeur hexadécimal permet de restaurer la précédente version du PDF.
+Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). Dans ce cas, l'outil enregistre les nouveaux _objects_ ou redéfinit des _objects_ existants à la suite du marqueur de fin de fichier `%%EOF`. De ce fait, supprimer ce qui suit le(s) marqueur(s) `%%EOF` dans un éditeur hexadécimal permet de restaurer la (les) précédente(s) version(s) du PDF. Il est cependant recommandé de le faire avec un outil spécialisé. On peut notamment citer l'outil Apache Tika qui, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect).
 
 ### Sécurité et chiffrement
 
