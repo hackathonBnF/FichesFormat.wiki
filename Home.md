@@ -14,7 +14,7 @@
       * [XML-METS](METS) ![Statut](https://img.shields.io/badge/-validée-success)
   * Documents
     * Étape de publication
-      * [PDF](PDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+      * [PDF](PDF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
       * [PDF/A](PDFA) ![Statut](https://img.shields.io/badge/-validée-success)
       * [EPUB](EPUB) ![Statut](https://img.shields.io/badge/-validée-success)
       * [DAISY Digital Talking Book](DAISY)  ![Statut](https://img.shields.io/badge/-validée-success)
