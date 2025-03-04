@@ -3,7 +3,7 @@
 ## Description
 Le format PDF a été intialement développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels et interactifs dans une mise en page constante quel que soit l'environnement de consultation et l'équipement d'impression. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format est commercialisé par Adobe en juin 1993.
 
-Au fil du temps, le format a connu de multiples versions qui ont étendu ses fonctionnalités. En outre, des variantes spécifiques à certains secteurs d'activité l'ont spécialisé pour embarquer des contenus de nature très diverse (cartographie, création graphique, partitions, etc.). Il s'agit donc plutôt d'une famille de formats, mais nous utiliserons par commodité le singulier dans la suite de cette fiche.
+Au fil du temps, le format a connu de multiples versions qui ont étendu ses fonctionnalités. En outre, des variantes spécifiques à certains secteurs d'activité l'ont spécialisé pour embarquer des contenus de nature très diverse (cartographie, création graphique, correspondance, modèles 3D, etc.). Il s'agit donc plutôt d'une famille de formats, mais nous utiliserons par commodité le singulier dans la suite de cette fiche.
 
 Il s'agit d'un format propriétaire mais Adobe a publié ses spécifications sous forme de plusieurs normes ISO à partir de 2008 (**CPO-DOC**). Bien qu'Adobe ait déposé des brevets logiciels sur le format (**CPO-LIB**), il promeut son utilisation en ne demandant pas de redevance aux applications qui lisent et produisent des fichiers PDF.
 
@@ -17,22 +17,22 @@ Selon un comptage réalisé en 2021 sur un échantillon, PDF est le troisième f
 
 ## Relations à d’autres formats
 
-Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/PostScript) permettant de construire une page comprenant des éléments textuels et vectoriels afin de pouvoir les imprimer avec une mise en page constante. Adobe a stoppé les développements de ce langage en 2007, PDF en étant un des successeurs.
+Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/PostScript) dont la vocation est de construire une page comprenant des éléments textuels et vectoriels afin de pouvoir les imprimer avec une mise en page constante. Adobe a stoppé les développements de ce langage en 2007, PDF en étant un des successeurs.
 
 ## Versions
 
 Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont enrichi et complexifié la structure du format (**CPO-STA**). On notera notamment les versions suivantes, associées à certaines évolutions majeures :
 * 1.0 (1993) ;
-* 1.1 (1996) : support d'autres espaces couleur que RGB, la protection par mot de passe, les contenus multimédia et les hyperliens ;
-* 1.2 (1996) : support du modèle couleur CMJN, de la compression _Deflate_ (ZIP), des caractères Unicode, des formulaires ;
-* 1.3 (2000) : gestion des profils ICC, de signatures numériques, de contenus interactifs Javascript et du chiffrement par l'algorithme RC-4 ;
-* 1.4 (2001) : gestion de la transparence et du balisage de la structure du texte ;
-* 1.5 (2003) : gestion des calques (_layers_), compression JPEG 2000 ;
+* 1.1 (1996) : autres espaces couleur que RGB, protection par mot de passe, contenus multimédia et hyperliens ;
+* 1.2 (1996) : modèle couleur CMJN, compression _Deflate_ (ZIP), caractères Unicode, formulaires ;
+* 1.3 (2000) : profils ICC, signatures numériques, contenus interactifs Javascript, chiffrement par l'algorithme RC-4 ;
+* 1.4 (2001) : transparence, balisage de la structure du texte ;
+* 1.5 (2003) : calques (_layers_), compression JPEG 2000 ;
 * 1.6 (2004) : chiffrement AES, encapsulation de fichiers, contenus 3D au format U3D, filigrane ;
 * 1.7 (2006) : paramétrage par défaut de l'impression, fonctionnalité de caviardage (_redaction_) ;
-* 2.0 (août 2017) : chiffrement AES-256, données de géoréférencement et améliorations diverses.
+* 2.0 (2017/2020) : chiffrement AES-256, données de géoréférencement, améliorations diverses.
 
-On trouve un résumé des principaux points saillants de chaque nouvelle version sur [la _cheatsheet_ sur les bases du PDF](https://pdfa.org/download-area/cheat-sheets/Basics.pdf). 
+On trouve un résumé des principaux points saillants de chaque nouvelle version dans [la _cheatsheet_ sur les bases du PDF](https://pdfa.org/download-area/cheat-sheets/Basics.pdf). 
 
 En outre, plusieurs variantes du format ont été développées pour des usages spécifiques ; il s'agit toujours de spécialisations intégrant des contraintes supplémentaires adaptées aux besoins de chaque secteur d'activité. On citera notamment :
 
@@ -51,7 +51,7 @@ PDF est un format textuel comprenant des parties binaires embarquées dans des _
 Les PDF issus d'une numérisation peuvent être constitués d'une simple série d'images, une par page, mais les PDF nativement numériques sont le plus souvent beaucoup plus complexes et composés d'une combinaison d'éléments textuels, vectoriels ou matriciels, voire interactifs, superposés.
 
 ### Texte
-Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF. Pour plus de détails, voir le billet de blog « What's so hard about PDF text extraction? », accessible sur https://web.archive.org/web/20230107081641/https://filingdb.com/b/pdf-text-extraction.
+Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (forme typographique d'un caractère dans une police donnée) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF. Pour plus de détails, voir le billet de blog « What's so hard about PDF text extraction? », accessible sur https://web.archive.org/web/20230107081641/https://filingdb.com/b/pdf-text-extraction.
 
 Le PDF peut contenir une description arborescente de la structure logique du document, à partir d'un _object_ nommé _Structure Tree Root_ (`StructTreeRoot`). Des pointeurs situés dans cette arborescence font le lien avec les objets décrivant des contenus textuels ou images. La présence de cette description logique est conditionnée à l'intégration de tels éléments à l'étape de création du fichier.
 
@@ -89,7 +89,7 @@ Parmi les usages envisagés du PDF, on peut citer l'archivage des courriers éle
 
 ## Organisme de maintenance et documentation de référence
 
-Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »](https://web.archive.org/web/20200621050243/https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf) qui ajoute notamment l'incorporation de données géoréférencées et la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf). Ces extensions ont été intégrées dans la norme PDF v. 2.0.
+Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »](https://web.archive.org/web/20200621050243/https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf) qui ajoute notamment l'incorporation de données géoréférencées et la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf). Ces extensions ont été intégrées dans la norme PDF v. 2.0.
 
 La PDF Association met gratuitement à disposition la norme ISO 32000-2:2020, correspondant à la version 2.0 de PDF, à [cette adresse](https://www.pdfa-inc.org/product/iso-32000-2-pdf-2-0-bundle-sponsored-access/). Elle propose également de très utiles [_cheatsheets_](https://pdfa.org/resource/pdf-cheat-sheets/), mémentos rappelant de manière concise et rapide les principes de PDF.
 
