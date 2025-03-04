@@ -77,7 +77,7 @@ Le PDF peut contenir un très grand nombre de contenus :
 * Zones de formulaire ;
 * Hyperliens ;
 * Contenus audio et vidéo ;
-* Contenus 3D 
+* Contenus 3D ;
 * Commentaires ;
 * Boutons et éléments interactifs en Javascript.
 
