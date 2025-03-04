@@ -1,4 +1,4 @@
-# PDF ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# PDF ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 Le format PDF a été intialement développé par la société Adobe pour présenter une combinaison d'éléments graphiques, textuels et interactifs dans une mise en page constante quel que soit l'environnement de consultation et l'équipement d'impression. Le format est présenté à la conférence dédiée aux systèmes d'exploitation Windows et OS/2 en janvier 1993 et le premier logiciel produisant ce format est commercialisé par Adobe en juin 1993.
@@ -22,17 +22,17 @@ Le format PDF dérive du [langage Postscript](https://fr.wikipedia.org/wiki/Post
 ## Versions
 
 Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont enrichi et complexifié la structure du format (**CPO-STA**). On notera notamment les versions suivantes, associées à certaines évolutions majeures :
-* 1.0 (novembre 1992) ;
-* 1.1 (novembre 1994) : support d'autres espaces couleur que RGB, la protection par mot de passe et les hyperliens ;
-* 1.2 (novembre 1996) : support des caractères Unicode, les formulaires et les contenus multimédia ;
-* 1.3 (avril 1999) : gestion des profils ICC, de signatures numériques et du chiffrement par l'algorithme RC-4 ;
-* 1.4 (mai 2001) : gestion de code Javascript, de la transparence et du balisage de la structure du texte ;
-* 1.5 (avril 2003) : gestion des calques (_layers_), compression JPEG 2000 ;
-* 1.6 (janvier 2005) : chiffrement AES, encapsulation de fichiers ;
-* 1.7 (octobre 2006) : paramétrage par défaut de l'impression ;
-* 2.0 (août 2017) : chiffrement AES-256 et améliorations diverses.
+* 1.0 (1993) ;
+* 1.1 (1996) : support d'autres espaces couleur que RGB, la protection par mot de passe, les contenus multimédia et les hyperliens ;
+* 1.2 (1996) : support du modèle couleur CMJN, de la compression _Deflate_ (ZIP), des caractères Unicode, des formulaires ;
+* 1.3 (2000) : gestion des profils ICC, de signatures numériques, de contenus interactifs Javascript et du chiffrement par l'algorithme RC-4 ;
+* 1.4 (2001) : gestion de la transparence et du balisage de la structure du texte ;
+* 1.5 (2003) : gestion des calques (_layers_), compression JPEG 2000 ;
+* 1.6 (2004) : chiffrement AES, encapsulation de fichiers, contenus 3D au format U3D, filigrane ;
+* 1.7 (2006) : paramétrage par défaut de l'impression, fonctionnalité de caviardage (_redaction_) ;
+* 2.0 (août 2017) : chiffrement AES-256, données de géoréférencement et améliorations diverses.
 
-On trouve un résumé des principaux points saillants de chaque nouvelle version sur [cette page](https://www.prepressure.com/pdf/basics/version). 
+On trouve un résumé des principaux points saillants de chaque nouvelle version sur [la _cheatsheet_ sur les bases du PDF](https://pdfa.org/download-area/cheat-sheets/Basics.pdf). 
 
 En outre, plusieurs variantes du format ont été développées pour des usages spécifiques ; il s'agit toujours de spécialisations intégrant des contraintes supplémentaires adaptées aux besoins de chaque secteur d'activité. On citera notamment :
 
@@ -46,13 +46,14 @@ On se reportera à [cette page](https://pdfa.org/pdf-standards-explained-with-a-
 
 ## Contenu
 
-PDF est un format textuel (sauf pour quelques parties binaires). Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
+PDF est un format textuel comprenant des parties binaires embarquées dans des _object streams_ dont l'encodage est spécifié dans leur attribut `\Filter`. Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
 
 Les PDF issus d'une numérisation peuvent être constitués d'une simple série d'images, une par page, mais les PDF nativement numériques sont le plus souvent beaucoup plus complexes et composés d'une combinaison d'éléments textuels, vectoriels ou matriciels, voire interactifs, superposés.
 
 ### Texte
-
 Le format PDF peut embarquer du texte, mais il est présent sous forme de glyphes (éléments typographiques) localisés sur la page par des coordonnées. Cette caractéristique rend souvent problématique l'extraction de texte depuis un PDF. Pour plus de détails, voir le billet de blog « What's so hard about PDF text extraction? », accessible sur https://web.archive.org/web/20230107081641/https://filingdb.com/b/pdf-text-extraction.
+
+Le PDF peut contenir une description arborescente de la structure logique du document, à partir d'un _object_ nommé _Structure Tree Root_ (`StructTreeRoot`). Des pointeurs situés dans cette arborescence font le lien avec les objets décrivant des contenus textuels ou images. La présence de cette description logique est conditionnée à l'intégration de tels éléments à l'étape de création du fichier.
 
 ### Polices
 Le PDF peut embarquer en totalité ou partiellement les polices de caractères utilisées dans les éléments textuels, ce qui est recommandé afin de garantir une restitution fidèle : si la police choisie n'est pas embarquée et n'est pas disponible sur la machine du lecteur, elle sera remplacée par une police de substitution, ce qui pourra affecter sensiblement la mise en page.
@@ -69,15 +70,14 @@ Les images embarquées dans un PDF peuvent être encodées selon différents alg
 Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` qui indique le type de compression ; sa valeur est respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
 
 ### Signature
-
 Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**.
 
 ### Autres contenus
-
 Le PDF peut contenir un très grand nombre de contenus :
 * Zones de formulaire ;
 * Hyperliens ;
-* Vidéos ;
+* Contenus audio et vidéo ;
+* Contenus 3D 
 * Commentaires ;
 * Boutons et éléments interactifs en Javascript.
 
@@ -89,7 +89,9 @@ Parmi les usages envisagés du PDF, on peut citer l'archivage des courriers éle
 
 ## Organisme de maintenance et documentation de référence
 
-Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »](https://web.archive.org/web/20200621050243/https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf) qui ajoute la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf).
+Initialement développé par Adobe, le format PDF est dpuis 2008 normalisé à l'ISO sous l'identifiant [ISO 32000-1](https://www.iso.org/fr/search.html?q=32000). Du fait que l'évolution du format est désormais soumise à la révision de la norme ISO, Adobe a depuis cette date proposé des extensions pour ses besoins propres. On mentionnera les suppléments [« extension level 3 »](https://web.archive.org/web/20200621050243/https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/adobe_supplement_iso32000.pdf) qui ajoute notamment l'incorporation de données géoréférencées et la gestion du chiffrement AES-256 et [« extension level 5 »](https://www.adobe.com/content/dam/cc1/en/devnet/pdf/pdfs/adobe_supplement_iso32000_1.pdf). Ces extensions ont été intégrées dans la norme PDF v. 2.0.
+
+La PDF Association met gratuitement à disposition la norme ISO 32000-2:2020, correspondant à la version 2.0 de PDF, à [cette adresse](https://www.pdfa-inc.org/product/iso-32000-2-pdf-2-0-bundle-sponsored-access/). Elle propose également de très utiles [_cheatsheets_](https://pdfa.org/resource/pdf-cheat-sheets/), mémentos rappelant de manière concise et rapide les principes de PDF.
 
 Johann van der Knijff (Bibliothèque royale des Pays-Bas) réunit sur son blog Bitsgalore une documentation conséquente sur les risques de préservation posés par le format PDF. On se référera utilement à [son billet sur l'identification de risques à l'aide des outils JHOVE et veraPDF]().
 
@@ -122,16 +124,15 @@ La taille d'une page d'un PDF se trouve dans un _object_ de type _MediaBox_, en 
 Lorsqu'un PDF a été édité, il est parfois possible de revenir à son état précédent à condition que la modification ait été enregistrée sous forme de modification incrémentale (_incremental update_). Dans ce cas, l'outil enregistre les nouveaux _objects_ ou redéfinit des _objects_ existants à la suite du marqueur de fin de fichier `%%EOF`. De ce fait, supprimer ce qui suit le(s) marqueur(s) `%%EOF` dans un éditeur hexadécimal permet de restaurer la (les) précédente(s) version(s) du PDF. Il est cependant recommandé de le faire avec un outil spécialisé. On peut notamment citer l'outil Apache Tika qui, utilisé avec l'option `-z` peut extraire du PDF la version antérieure, tout comme l'outil [PDFResurrect](https://github.com/enferex/pdfresurrect).
 
 ### Sécurité et chiffrement
-
 L'ouverture d'un PDF peut être protégée par la définition d'un mot de passe de type _user_. Cette protection restreint l'ouverture et la consultation du contenu du fichier ; la protection est variable, de très faible (RC4 40 bits) à très solide (AES-256). Dans ce cas, les outils d'analyse (Apache Tika, JHOVE, veraPDF, etc.) échouent également à analyser le contenu du PDF et renvoient une erreur plus ou moins explicite.
 
 En complément, le format PDF définit un certain nombre d'autorisations protégeant l'impression à basse ou haute définition, l'extraction de contenu pour des besoins d'accessibilité ou non, l'assemblage, le commentaire, le remplissage de formulaire et toute autre modification. La protection des PDF passe par un chiffrement du texte et des flux (_stream objects_) du PDF et la définition d'un mot de passe de type _owner_/_creator_. Il est possible de connaître les actions interdites sur le fichier grâce à la commande `qpdf --show-encryption`. Un tel chiffrement, contrairement à celui qui conditionne l'ouverture du PDF à l'entrée d'un mot de passe, est souvent aisé à supprimer grâce à la commande `qpdf --decrypt`. Par ailleurs, ces autorisations ne sont qu'indicatives et le choix de les respecter ou non repose sur les logiciels de lecture et édition de PDF.
 
 ### Linéarisation
-
 Les PDF peuvent être « linéarisés » (_linearized_) afin d'optimiser leur transfert par réseau et donc leur visualisation en ligne. Un PDF linéarisé peut ainsi être affiché progressivement à l'utilisateur·ice sans attendre son téléchargement complet.
 
 ## Métadonnées internes
+
 Le format PDF peut embarquer des métadonnées internes au format XMP.
 
 Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.com/spreadsheets/d/1eW7R8yACBciNimr16Z2ptC7fs1FlmZMnzdtG_DHBuD4/edit#gid=0) a été proposée par Tyler Thorsted.
@@ -140,13 +141,10 @@ Une [liste de propriétés signifiantes des fichiers PDF](https://docs.google.co
 
 [Un billet du blog Bitsgalore](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools) précédemment cité réunit une liste très complète d'outils pour travailler avec le format PDF.
 
-Il existe de nombreux logiciels de lecture, mais, bien que tous tentent de restituer des documents mal formés, leur tolérance à l'erreur est variable. Un PDF peut donc être illisible avec un lecteur et s'afficher avec un autre. Adobe Reader est le plus complet ; bien qu'il soit distribué gratuitement, il n'est pas libre.
-
-L'outil [MuPDF](https://mupdf.com/) dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
-
-[Apache PDFBox](https://pdfbox.apache.org/) dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle.
-
-L'outil de lecture [Sumatra](https://www.sumatrapdfreader.org/free-pdf-reader), disponible exclusivement sur Windows, a l'avantage d'actualiser le PDF en temps réel lorsque le fichier est modifié dans un éditeur en parallèle.
+* **Lecture** : il existe de nombreux logiciels, mais, bien que tous tentent de restituer des documents mal formés, leur tolérance à l'erreur est variable. Un PDF peut donc être illisible avec un lecteur et s'afficher avec un autre. Adobe Reader est le plus complet ; bien qu'il soit distribué gratuitement, il n'est pas libre. L'outil de lecture [Sumatra](https://www.sumatrapdfreader.org/free-pdf-reader), disponible exclusivement sur Windows, a l'avantage d'actualiser le PDF en temps réel lorsque le fichier est modifié dans un éditeur en parallèle.
+* **Inspection et débogage** : [Apache PDFBox](https://pdfbox.apache.org/) dispose d'une commande `debug` qui permet d'inspecter la structure du PDF et ses objets en en donnant une représentation visuelle parallèle. L'outil [MuPDF](https://mupdf.com/) dispose d'utilitaires utiles pour obtenir des informations sur le PDF, y compris sur ses problèmes de structure (`mutool info <nom_de_fichier>`), recalculer les _offsets_ des objets composant le PDF et leur longueur (`mutool clean <nom_de_fichier>`) et décompresser les flux binaires si l'on souhaite explorer le PDF (`mutool clean -d <nom_de_fichier>`).
+* **Validation** : outre le [module PDF de JHOVE](https://jhove.openpreservation.org/modules/pdf/), de nombreuses bibliothèques et outils en ligne de commande renvoient des erreurs et avertissements utiles à la compréhension d'éventuels problèmes de structure. On en trouvera une liste dans la section « Validation and integrity testing » du [billet de blog de Johan van der Knijff déjà cité](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools). La validation du PDF est une opération complexe et il est de ce fait recommandé de comparer les résultats de plusieurs outils afin d'évaluer la validité des PDF. Une solution simple et apparemment efficace avec [Exiftool](https://exiftool.org/) est proposée dans ce billet de blog : Tunnat (Yvonne), « PDF Validation with ExifTool - quick and not so dirty », Open Preservation Foundation, 4 février 2022. Accessible sur https://openpreservation.org/blogs/pdf-validation-with-exiftool-quick-and-not-so-dirty/ (consulté le 4 novembre 2024).
+* **Caractérisation et extraction de métadonnées** : on se reportera de même au [billet de blog de Johan van der Knijff déjà cité](https://www.bitsgalore.org/2021/09/06/pdf-processing-and-analysis-with-open-source-tools), section « Document information and metadata extraction ».
 
 **Attention à ne pas enregistrer un PDF ouvert dans un éditeur de texte : cela modifie généralement les espaces et corrompt la table des offset de chaque `object`.**
 
