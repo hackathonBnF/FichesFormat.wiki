@@ -69,7 +69,7 @@ Les images embarquées dans un PDF peuvent être encodées selon différents alg
 
 Chaque image, décrite comme un `object` dans le PDF, dispose d'un attribut `Filter` qui indique le type de compression ; sa valeur est respectivement : « CCITTFaxDecode », « JBIG2Decode », « FlateDecode », « LZWDecode », « RunLengthDecode », « DCTDecode », « JPXDecode ».
 
-### Signature
+### Signature numérique
 Le format PDF gère des mécanismes de **signature numérique (CPO-PRO)**.
 
 ### Autres contenus
@@ -110,7 +110,7 @@ Type(s) MIME : `application/pdf`.
 
 ## Caractéristiques techniques
 
-Le format PDF est notoirement un format complexe du fait de sa structure, de la diversité des contenus et de la multiplicité des encodages que ces contenus peuvent adopter (**CPO-SIM**). Il s'agit d'un format textuel intégrant des parties binaires sous forme de flux (_streams_). Sa transparence est limitée par un éventuel chiffrement et les couches d'encodage divers des chaînes de caractère et des flux (**CPO-TRA**). Les opérations suivantes peuvent être envisagées dans le but de comprendre la structure et diagnostiquer des problèmes de restittution :
+Le format PDF est notoirement un format complexe du fait de sa structure, de la diversité des contenus et de la multiplicité des encodages que ces contenus peuvent adopter (**CPO-SIM**). Il s'agit d'un format textuel intégrant des parties binaires sous forme de flux (_streams_). Sa transparence est limitée par un éventuel chiffrement et les couches d'encodage divers des chaînes de caractère et des flux (**CPO-TRA**). Les opérations suivantes peuvent être envisagées dans le but de comprendre la structure et diagnostiquer des problèmes de restitution :
 * Déchiffrement du PDF (par exemple avec la ligne `qpdf --decrypt`) ;
 * Décodage des flux et encodage des flux binaires en hexadécimal avec la ligne de commande `mutool clean -da` ;
 * Production d'une version inspectable et éditable par un éditeur de texte à l'aide de la ligne de commande [`qpdf --qdf`](https://qpdf.readthedocs.io/en/stable/qdf.html).
