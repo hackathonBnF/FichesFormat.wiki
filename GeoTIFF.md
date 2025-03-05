@@ -5,7 +5,7 @@ GeoTIFF est un format cartographique standardisé et ouvert (CPO-LIB) de métado
 
 Développé au début des années 1990, sa version stabilisée date de 1995. Il est devenu un standard de l’Open Geospatial Consortium (OGC) en 2019 (CPO-STA) (CPO-DOC). Il tire parti du caractère ouvert et extensible du format TIFF sur lequel il est fondé.
 
-Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts. D'une part, des images, nativement numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs radiométriques (images) ou sémantiques (bases de données) sur plusieurs bandes. (CPO-EXP)
+Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts. D'une part, des images, nativement numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs colorimétriques (images) ou sémantiques (bases de données) sur plusieurs bandes. (CPO-EXP)
 
 Pour la préservation GeoTIFF propose de bonnes performances sur tous les critères dégagés par la BnF. Néanmoins, suivant les catégories documentaires, des considérations de volumétries peuvent conduire à lui préférer d'autres formats comme JPEG 2000 géoréférencé. 
 
@@ -78,9 +78,9 @@ Le GeoTIFF permet la compression sans perte, notamment par l’algorithme Lempel
 
 Le GeoTIFF est simple. Il s'appuie sur la structure de TIFF et le géoréférencement repose sur des tags peu nombreux. Cependant l'usage d'une compression peut affecter cette simplicité (CPO-SIMP)
 
-Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs locales. Les données sont préservées par les compressions sans perte.(CPO-ROB)
+Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs locales. Les données sont préservées par les compressions sans perte. (CPO-ROB)
 
-Le format GeoTIFF n'intègre pas de mécanismes de protection.(CPO-PRO). 
+Le format GeoTIFF n'intègre pas de mécanismes de protection. (CPO-PRO). 
 
 Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. Tout lecteur d'image TIFF peut donner accès au seul contenu graphique (CPO-TRA). 
 
