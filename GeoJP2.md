@@ -50,7 +50,7 @@ GeoJP2 ne dispose plus de site officiel depuis que LizardTech a été intégré 
 | Just Solve the File Format Problem      |   [GeoJP2](http://fileformats.archiveteam.org/wiki/GeoJP2)     |
 
 ## Caractéristiques techniques
-Le format est simple à mettre œuvre en utilisant la structure du GeoTIFF qui est un des formats d'images géoréférencé le plus répandu (CPO-SIM). Il bénéficie des capacités de compression de JPEG2000 et de sa robustesse (voir cette fiche) (CPO-COM) et (CPO-ROB).   
+Le format est simple à mettre en œuvre en utilisant la structure du GeoTIFF qui est un des formats d'images géoréférencées les plus répandus (CPO-SIM). Il bénéficie des capacités de compression de JPEG2000 et de sa robustesse (voir cette fiche) (CPO-COM) et (CPO-ROB).   
 
 ## Métadonnées internes
 Les métadonnées géographiques fournies par le GeoTIFF sont très expressives pour un géoréférencement simple. Cependant le format n'est pas adapté pour décrire des relations spatiales plus complexes (mosaïques, 3D au delà de l'altitude). 
