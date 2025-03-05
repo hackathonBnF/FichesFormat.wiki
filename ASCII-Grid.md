@@ -68,8 +68,8 @@ Type(s) MIME : text/plain
 | :------------| :------------- |
 | Wikidata   |     [Q27349828](https://www.wikidata.org/wiki/Q27349828)    |
 |   Bibliothèque du Congrès  |    [fdd000421](https://www.loc.gov/preservation/digital/formats/fdd/fdd000421.shtml)   |
-| PRONOM        |   [fmt/](-)     |
-| Just Solve the File Format Problem      |   [XXX](-)     |
+| PRONOM        |   (-)     |
+| Just Solve the File Format Problem      |   (-)     |
 ## Caractéristiques techniques
 ASCII Grid n'est pas un format compact, l'encodage textuel le rend plus volumineux que ses concurrents binaires comme GeoTIFF ou NetCDF. De plus il n'existe pas de mécanisme de compression intégré (CPO-COM).
 
