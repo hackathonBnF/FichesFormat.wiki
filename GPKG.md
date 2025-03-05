@@ -73,7 +73,7 @@ Les spécifications sont maintenues par l'OGC. Tous les états sont disponibles 
 ## Identifiants
 Extension(s) : .gpkg
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME : application/octet-stream et application/geopackage+sqlite3
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
