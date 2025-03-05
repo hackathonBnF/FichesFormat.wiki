@@ -47,7 +47,7 @@ S'il est pertinent de détailler la structure interne du format (en-tête, « b
 
 L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
 
-Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans le répertoire `word/media`. Néanmoins, leur nom de fichier originel n'est pas préservé.
+Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans un répertoire `word/media` ou `word/embeddings`. Néanmoins, leur nom de fichier originel n'est pas préservé.
 
 ## Organisme de maintenance et documentation de référence
 
@@ -65,9 +65,9 @@ Type(s) MIME : `application/vnd.openxmlformats-officedocument.wordprocessingml.d
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
-| Wikidata   |     [Q54834310](https://www.wikidata.org/wiki/Q54834310)    |
-|   Bibliothèque du Congrès  |    [fdd000400](https://www.loc.gov/preservation/digital/formats/fdd/fdd000400.shtml)   |
-| PRONOM        |   [fmt/1827](https://www.nationalarchives.gov.uk/PRONOM/fmt/1827)     |
+| Wikidata   |     [Q3033641](https://www.wikidata.org/wiki/Q3033641) (entrée générale)<br/>[Q26207818](https://www.wikidata.org/wiki/Q26207818) (strict)   |
+|   Bibliothèque du Congrès  |    [fdd000400](https://www.loc.gov/preservation/digital/formats/fdd/fdd000400.shtml) (strict)<br/>[fdd000397](https://www.loc.gov/preservation/digital/formats/fdd/fdd000397.shtml) (transitoire) |
+| PRONOM        |   [fmt/412](https://www.nationalarchives.gov.uk/PRONOM/fmt/412) (entrée globale)<br/>[fmt/1827](https://www.nationalarchives.gov.uk/PRONOM/fmt/1827) (strict)    |
 | Just Solve the File Format Problem      |   [DOCX](http://fileformats.archiveteam.org/wiki/DOCX)     |
 
 ## Caractéristiques techniques
