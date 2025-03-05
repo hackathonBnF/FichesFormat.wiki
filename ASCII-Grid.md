@@ -8,7 +8,7 @@ Le format vise le transfert de données grâce à l'encodage ASCII. Simple et st
 Pour la préservation ses handicaps sont la compacité et la robustesse. Ses avantages sont la simplicité, la stabilité et la transparence.     
 
 ## Sociabilité
-Le format ASCII Grid est utilisé pour la diffusion des modèles numériques de terrain, par exemple ceux  de l'IGN française, du Service Hydrographique et Océanographique de la Marine (bathymétrie), d'Ordnance Survey (Royaume-Uni) ou, par le passé, de l'USGS (Etats-Unis). Il est néanmoins de plus en plus éclipsé par l'usage d'autres formats, notamment le GeoTIFF. 
+Le format ASCII Grid est utilisé pour la diffusion des modèles numériques de terrain, par exemple ceux  de l'IGN français, du Service Hydrographique et Océanographique de la Marine (bathymétrie), d'Ordnance Survey (Royaume-Uni) ou, par le passé, de l'USGS (Etats-Unis). Il est néanmoins de plus en plus éclipsé par l'usage d'autres formats, notamment le GeoTIFF. 
 
 En préservation numérique, le format n'est pas cité dans la recension de l'OPF ni dans les formats recommandés par la LoC [(qui le documente)](https://www.loc.gov/preservation/digital/formats/fdd/fdd000421.shtml). Le format d'archivage de l'IGN française pour son MNT est le BIL (Band Interleaved by Line) 32 bits flottant, ASCII Grid étant beaucoup plus volumineux. (CPO-SOC)  
 
