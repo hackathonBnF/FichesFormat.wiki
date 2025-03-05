@@ -55,7 +55,7 @@ nodata_value -32768
 Interprétation : la grille contient 480 colonnes, 450 lignes, le coin inférieur gauche a pour coordonnées (378923, 4072345), les cellules mesurent 30 unités et la valeur -32768 dans une cellule représente une absence de valeur.  
 
 ## Organisme de maintenance et documentation de référence
-La spécification est diffusée par Esri sur [son site](https://desktop.arcgis.com/fr/arcmap/latest/manage-data/raster-and-images/esri-ascii-raster-format.htm). présent dans IA en anglais mais pb d'affichage. 
+La spécification est diffusée par Esri sur [son site](https://desktop.arcgis.com/fr/arcmap/latest/manage-data/raster-and-images/esri-ascii-raster-format.htm). 
 
 La structure très simple du fichier est également décrite sur [Wikipedia](https://web.archive.org/web/20240712040517/https://en.wikipedia.org/wiki/Esri_grid) ou le [site de la LoC](http://web.archive.org/web/20240625100635/https://www.loc.gov/preservation/digital/formats/fdd/fdd000421.shtml). Le squelette donné dans la section "contenu" ci-dessus, tiré des spécifications d'Esri, en est un résumé. 
 
