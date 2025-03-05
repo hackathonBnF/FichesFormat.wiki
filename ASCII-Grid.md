@@ -62,7 +62,7 @@ La structure très simple du fichier est également décrite sur [Wikipedia](htt
 ## Identifiants
 Extension(s) : .asc 
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME : text/plain
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
