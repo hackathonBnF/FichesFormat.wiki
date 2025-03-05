@@ -3,14 +3,14 @@
 ## Description
 Le Shapefile, Esri Shapefile ou SHP est un format cartographique vectoriel et binaire développé par Esri pour son Système d'information géographique [ArcView GIS](https://en.wikipedia.org/wiki/ArcView_3.x) version 2.x [en 1994](https://gisuser.com/2007/06/esri-arcinfo-arcgis-arcview-25-years-in-the-making-a-time-line/). Esri en publie une spécification stable, ouverte et libre d'utilisation. (CPO-DOC) (CPO-LIB) (CPO-STAB). 
 
-Le format est largement adopté à tous les stades du cycle de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets et certaines géométries complexes. Il connaît aussi des limitations de volume (2 Go pour .shp et .dbf), nombre d'attributs (25) et pour le nombre de caractères des noms (10) et des textes (250). (CPO-EXP)  
+Le format est largement adopté à tous les étapes de production de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets et certaines géométries complexes. Il connaît aussi des limitations de volume (2 Go pour .shp et .dbf), nombre d'attributs (25) et pour le nombre de caractères des noms (10) et des textes (250). (CPO-EXP)  
 
 Pour la préservation ses handicaps sont la compacité, l'expressivité et la robustesse. Ses avantages sont la sociabilité, la simplicité et la stabilité.     
 
 ## Sociabilité
-Le Shapefile, malgré l'apparition régulière de concurrents, demeure massivement utilisé à travers le monde pour constituer des bases de données géographiques de toutes thématiques. Les agences nationales de cartographie, même si elles proposent souvent des formats alternatifs, continuent à diffuser leurs produits en Shapefile, par exemple les bases topographiques de l'IGN française, du BKG allemand ou de l'OFTS suisse. Le format est également utilisé pour fournir des métadonnées géographiques d'autres types de documents (images, bases matricielles). 
+Le Shapefile, malgré l'apparition régulière de concurrents, demeure massivement utilisé à travers le monde pour constituer des bases de données géographiques de toutes thématiques. Les agences nationales de cartographie, même si elles proposent souvent des formats alternatifs, continuent à diffuser leurs produits en Shapefile, par exemple les bases topographiques de l'IGN français, du BKG allemand ou de l'OFTS suisse. Le format est également utilisé pour fournir des métadonnées géographiques d'autres types de documents (images, bases matricielles). 
 
-En préservation numérique, le SHP est accepté par dix institutions répondantes à [l'enquête de l'OPF sur les formats recommandés](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/). Il est l'un des quatre formats cartographiques vectoriels préféré par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN française qui dispose de son propre format. (CPO-SOC)  
+En préservation numérique, le SHP est accepté par dix institutions répondantes à [l'enquête de l'OPF sur les formats recommandés](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/). Il est l'un des quatre formats cartographiques vectoriels préféré par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN français qui dispose de son propre format. (CPO-SOC)  
 
 Le format est pris en charge par les principaux Systèmes d'information géographique, notamment QGIS et ARCGIS. Il est lu par [la bibliothèque GDAL](https://gdal.org/en/latest/drivers/vector/shapefile.html) (CPO-OUT)
 
@@ -70,7 +70,7 @@ La spécification est publiée par Esri sur son site et [archivée](https://web.
 ## Identifiants
 Extension(s) : .shp, .shx, .dbf
 
-Type(s) MIME : si la fiche décrit un format de fichiers (et non un format de flux, audio ou vidéo en particulier), on indique ici le(s) types MIME, en signalant leur caractère officiel (inscrit à l'IANA) ou non.
+Type(s) MIME : application/vnd.shp ; application/vnd.shx ; application/vnd.dbf
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
