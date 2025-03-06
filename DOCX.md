@@ -1,12 +1,8 @@
 # Format textuel Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
-_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
-
-Une source non officielle mais pas inintéressante : https://linuxfr.org/news/une-histoire-de-formats-il-n-y-a-pas-que-la-taille-qui-compte
-
 ## Description
 
-Le format de traitement de texte Office Open XML (OOXML), également nommé « DOCX » selon son extension la plus courante a été créé en 2007 par Microsoft en remplacement de son format binaire DOC, le plus utilisé en bureautique dans les années 1990, mais non normalisé et jugé trop lourd en termes de stockage d’information. Outre son contenu textuel formaté, le format peut contenir une grande diversité de contenus (images, tableaux, graphiques, hyperliens, etc.).
+Le format de traitement de texte Office Open XML (OOXML), également nommé « DOCX » selon son extension la plus courante, est une des déclinaisons des formats OOXML pour les documents de traitement de texte. Les formats OOXML ont été créés en 2007 par Microsoft en remplacement de leur équivalent binaire comme formats de production de leur suite bureautique Microsoft Office. Outre son contenu textuel formaté, le format peut contenir une grande diversité de contenus (images, tableaux, graphiques, hyperliens, etc.).
 
 Le format est documenté par la norme ISO/IEC DIS 29500 depuis 2008. Ce processus de normalisation est une réponse de Microsoft à l’adoption par l’ISO en 2006 du format de fichier bureautique ouvert OpenDocument Format. La reconnaissance officielle d’OOXML a fait l’objet de vifs débats portant sur la difficulté de la transposer à d’autres suites bureautiques et, donc, sur les limites de son ouverture.
 
@@ -22,7 +18,7 @@ En 2016, la version 2.0 du Référentiel général d'interopérabilité (RGI), d
 
 Le format est une spécialisation du format [ZIP](ZIP). Tous les outils permettant d'exploiter des fichiers ZIP fonctionnent donc sur DOCX - il est possible de vérifier l'intégrité des composants du DOCX avec la commande `zip -T`, d'afficher la structure interne du fichier avec la commande `unzip -l`, etc.
 
-Le format remplace, à partir de la version du pack Office 2007, le format binaire non documenté DOC.
+Le format remplace, à partir de la version du pack Office 2007, le format binaire non documenté DOC, le plus utilisé en bureautique dans les années 1990, mais non normalisé et jugé trop lourd en termes de stockage d’information.
 
 Les fichiers XML contenus dans un fichier DOCX sont fondés sur la syntaxe [WordprocessingML](http://fileformats.archiveteam.org/wiki/WordProcessingML). Le logiciel Word peut, depuis sa version 2003, enregistrer des documents dans ce format XML seul, mais ce dernier est limité dans l'expressivité et les contenus qu'il peut embarquer. On se reportera à [cette section de la fiche Wikipedia anglophone traitant de « Microsoft Office XML Formats »](https://en.wikipedia.org/wiki/Microsoft_Office_XML_formats#Limitations_and_differences_with_Office_Open_XML) afin d'avoir une vue des différences avec le format conteneur DOCX.
 
@@ -30,15 +26,21 @@ Les fichiers XML contenus dans un fichier DOCX sont fondés sur la syntaxe [Word
 
 Il existe deux versions de DOCX : 
 * La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La version transitoire permet une rétrocompatibilité avec le format DOC. C'est la version la plus répandue des deux.
-* La version suivante, dite « stricte », suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible par Microsoft Office 2010, mais sans lui être intégrée. Elle est intégrée aux suites bureautiques de Microsoft depuis Office 2013, mais la version transitoire demeure le format par défaut du DOCX, si la version stricte n’est pas spécifiée par l’utilisateur.
+* La version suivante, dite « stricte », a été intégrée progressivement à partir d'Office 2010. Elle suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible par Microsoft Office 2010, mais sans lui être intégrée. Elle est intégrée aux suites bureautiques de Microsoft depuis Office 2013, mais la version transitoire demeure le format par défaut du DOCX, si la version stricte n’est pas spécifiée par l’utilisateur.
 
 La cohabitation des différentes versions de DOCX à travers différentes versions de la suite Microsoft Office (au sein desquelles le degré d’implémentation de la norme varie) a pu contraindre à des conversions de format provoquant une perte de métadonnées. A pu également être constatée une corruption des fichiers lors de leurs échanges entre certaines versions de Microsoft Office et des logiciels libres suivant la norme stricte (par exemple entre Office 2010 et LibreOffice).
 
 ## Contenu
 
+### Anatomie
+
 Le format est composé de plusieurs fichiers structurés selon la syntaxe XML et compressés sous forme d’un unique conteneur [ZIP](ZIP). Les fichiers représentent le contenu, le style, les paramètres du texte, etc. L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
 
-Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans un répertoire `word/media` ou `word/embeddings`. Néanmoins, leur nom de fichier originel n'est pas préservé.
+### Contenus embarqués (image, son, vidéo, fichier arbitraire)
+Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans un répertoire `word/media` ou `word/embeddings`. Néanmoins, leur nom de fichier originel n'est pas préservé. Certains de ces fichiers étant conservés sous une forme binaire d'[objet OLE](https://en.wikipedia.org/wiki/Object_Linking_and_Embedding), il est nécessaire d'utiliser un outil comme [Apache Tika](https://tika.apache.org/) pour en extraire une version utilisable.
+
+### Polices
+Le format peut embarquer ou non les polices utilisées si on le paramètre dans ce but (Fichier > Options > Enregistrement > Préserver la fidélité lors du partage du document). En l'absence des polices utilisées sur l'équipement de lecture, la mise en page voire la lisibilité peuvent être fortement altérées.
 
 ## Organisme de maintenance et documentation de référence
 
@@ -68,7 +70,10 @@ La taille d’un fichier .docx peut techniquement aller jusqu'à 512 Mo, mais el
 
 ### Modification et sauvegarde automatiques
 
-Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les fichiers ouverts dans ce logiciel, dont les fichiers DOCX, sont ré-enregistrés automatiquement, même sans action de l'utilisateur·ice. Ce comportement peut poser des problèmes car la date de dernière modification associée au fichier et l'empreinte numérique sont alors altérées (comme indiqué [dans la section Métadonnées](#métadonnées-internes), les formats de traitement de texte DOC et DOCX enregistrent sous forme de métadonnées internes le temps d'édition et le nombre de révisions, ce qui implique une modification du fichier au bout d'un certain temps de « lecture », même sans modification volontaire). Pour éviter ces comportements, on peut paramétrer la sauvegarde automatique via Fichiers > Options > Enregistrement, ou bien obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
+Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les fichiers ouverts dans ce logiciel, dont les fichiers DOCX, sont ré-enregistrés automatiquement, même sans action de l'utilisateur·ice. Ce comportement peut poser des problèmes car la date de dernière modification associée au fichier et l'empreinte numérique sont alors altérées (comme indiqué [dans la section Métadonnées](#métadonnées-internes), les formats de traitement de texte DOC et DOCX enregistrent sous forme de métadonnées internes le temps d'édition et le nombre de révisions, ce qui implique une modification du fichier au bout d'un certain temps de « lecture », même sans modification volontaire). Pour éviter ces comportements, il est possible d'appliquer une ou plusieurs des solutions suivantes :
+* Mettre le fichier / le dossier en lecture seule (clic droit > Propriétés > Lecture seule)
+* Paramétrer la sauvegarde automatique via Fichiers > Options > Enregistrement
+* Obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
 
 ## Métadonnées internes
 
@@ -79,15 +84,10 @@ Les fichiers DOCX conservent, comme leur ancêtre DOC, des métadonnées telles 
 Les métadonnées techniques indiquent seulement la version du pack Office utilisé sans spécification sur le format précis d’enregistrement du fichier (norme OOXML transitoire ou « stricte »).
 
 ## Outils connus par la BnF
-_On cite dans cette section les outils que la BnF considère comme particulièrement utiles pour réaliser :
-- la caractérisation ;
-- la validation du format ;
-- et, le cas échéant, la production ou la migration.
 
-On précise si l'une des versions de l'outil est préférable à une autre._
-
-* Exploration : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
-* L'outil [Apache Tika](https://tika.apache.org/) est capable d'extraire les propriétés des fichiers DOCX avec l'option `-m`, le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
+* **Exploration** : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
+* **Caractérisation** : [Exiftool](https://exiftool.org[) est capable d'analyser les propriétés des fichiers DOCX, totu comme [Apache Tika](https://tika.apache.org/) avec l'option `-m` ;
+* **Extraction** : [Apache Tika](https://tika.apache.org/) est capable d'extraire le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
 
 ## Usage ou présence dans les collections de la BnF
 Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
