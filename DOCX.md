@@ -1,26 +1,21 @@
-# Traitement de texte Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Format textuel Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
 
 _Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
 
-Une source non officielle mais pas inintéressante : https://linuxfr.org/news/une-histoire-de-formats-il-n-y-a-pas-que-la-taille-qui-compte#fnref5
+Une source non officielle mais pas inintéressante : https://linuxfr.org/news/une-histoire-de-formats-il-n-y-a-pas-que-la-taille-qui-compte
 
 ## Description
 
-Le format de traitement de texte Office Open XML (OOXML), également nommé « DOCX » selon son extension la plus courante a été créé en 2007 par Microsoft en remplacement de son format binaire DOC, le plus utilisé en bureautique dans les années 1990, mais non normalisé et jugé trop lourd en termes de stockage d’information.
-* La norme OOXML est une réponse de Microsoft à l’adoption par l’ISO en 2006 d’un format de fichier bureautique ouvert OpenDocument. La reconnaissance officielle d’OOXML comme norme ISO en 2008 (ISO/IEC DIS 29500) a fait l’objet de vifs débats portant sur la difficulté de la transposer à d’autres suites bureautiques et, donc, sur les limites de son ouverture ;
-* Le plus souvent, un fichier .docx contient principalement des données sous forme de texte formaté, mais il peut aussi contenir des images, des tableaux, des graphiques, des hyperliens, etc. 
-* Il est composé de plusieurs fichiers structurés selon le langage XML et compressés sous forme d’un unique conteneur [ZIP](ZIP). Les fichiers représentent le contenu, le style, les paramètres du texte, etc. ;
-* Un fichier DOCX s’ouvre principalement en utilisant le logiciel Microsoft Word, mais il est réputé compatible avec d’autres applications : Google Docs, OpenOffice, LibreOffice, etc., même si cette compatibilité fait débat.
+Le format de traitement de texte Office Open XML (OOXML), également nommé « DOCX » selon son extension la plus courante a été créé en 2007 par Microsoft en remplacement de son format binaire DOC, le plus utilisé en bureautique dans les années 1990, mais non normalisé et jugé trop lourd en termes de stockage d’information. Outre son contenu textuel formaté, le format peut contenir une grande diversité de contenus (images, tableaux, graphiques, hyperliens, etc.).
+
+Le format est documenté par la norme ISO/IEC DIS 29500 depuis 2008. Ce processus de normalisation est une réponse de Microsoft à l’adoption par l’ISO en 2006 du format de fichier bureautique ouvert OpenDocument Format. La reconnaissance officielle d’OOXML a fait l’objet de vifs débats portant sur la difficulté de la transposer à d’autres suites bureautiques et, donc, sur les limites de son ouverture.
 
 Du fait de sa structure XML, le format DOCX permet une plus grande facilité de récupération des données par rapport à son prédécesseur DOC : ainsi, même si un document est partiellement corrompu, le contenu non corrompu est potentiellement récupérable. Sa compression facilite par ailleurs le stockage et le partage. Par ailleurs, reposant sur un standard réputé relativement ouvert, il est censé être accessible et modifiable par la plupart des logiciels en dehors de son producteur Microsoft.
 
-## Qualité et caractéristiques du flux
-
-**Dans le cas d'un format de flux ou « codec »**, on mentionne ici les caractéristiques minimales et maximales de qualité permises par le format (profondeur et fréquence d'échantillonnage, nombre de canaux, etc.).
-
 ## Sociabilité
 
-Microsoft Office est actuellement la suite bureautique la plus connue et la plus utilisée dans le monde.
+Microsoft Office est actuellement la suite bureautique la plus connue et la plus utilisée dans le monde. Outre le logiciel Microsoft Word, d’autres applications déclarent le gérer : Google Docs, OpenOffice, LibreOffice, etc., même si cette compatibilité fait débat.
+
 En 2016, la version 2.0 du Référentiel général d'interopérabilité (RGI), décrivant les normes et bonnes pratiques communes aux administrations publiques françaises dans le domaine informatique, assigne au format OOXML le statut « en observation ». Cela signifie que « son application est à prendre avec précaution ».
 
 ## Relations à d’autres formats
@@ -34,27 +29,22 @@ Les fichiers XML contenus dans un fichier DOCX sont fondés sur la syntaxe [Word
 ## Versions
 
 Il existe deux versions de DOCX : 
-* La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La version transitoire permet une rétrocompatibilité avec le format DOC ; 
+* La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La version transitoire permet une rétrocompatibilité avec le format DOC. C'est la version la plus répandue des deux.
 * La version suivante, dite « stricte », suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible par Microsoft Office 2010, mais sans lui être intégrée. Elle est intégrée aux suites bureautiques de Microsoft depuis Office 2013, mais la version transitoire demeure le format par défaut du DOCX, si la version stricte n’est pas spécifiée par l’utilisateur.
 
 La cohabitation des différentes versions de DOCX à travers différentes versions de la suite Microsoft Office (au sein desquelles le degré d’implémentation de la norme varie) a pu contraindre à des conversions de format provoquant une perte de métadonnées. A pu également être constatée une corruption des fichiers lors de leurs échanges entre certaines versions de Microsoft Office et des logiciels libres suivant la norme stricte (par exemple entre Office 2010 et LibreOffice).
 
 ## Contenu
 
-_On détaille ici la nature des **contenus additionnels embarqués** (CPO-ADD) et leurs usages. La section en lien [Métadonnées internes](#Métadonnées) fournit plus de détails sur ce type de contenu précis. On précise les formats ou « codecs » embarqués des différents flux de données.
-
-S'il est pertinent de détailler la structure interne du format (en-tête, « blocs » ou sections, élément final, etc.), il est recommandé de l'aborder dans cette section._
-
-L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
+Le format est composé de plusieurs fichiers structurés selon la syntaxe XML et compressés sous forme d’un unique conteneur [ZIP](ZIP). Les fichiers représentent le contenu, le style, les paramètres du texte, etc. L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
 
 Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans un répertoire `word/media` ou `word/embeddings`. Néanmoins, leur nom de fichier originel n'est pas préservé.
 
 ## Organisme de maintenance et documentation de référence
 
-DOCX suite une norme développée par un unique éditeur de logiciels propriétaires : Microsoft. 
-Le statut de norme internationale adoptée par l’ISO garantit cependant qu’il s’agit d’une norme dûment documentée et librement utilisable en dehors des logiciels de Microsoft.
+Les formats Office Open XML sont normalisés à l'ISO sous l'identifiant ISO/IEC 29500. Cette norme est développée par un unique éditeur de logiciels propriétaires : Microsoft. Le statut de norme internationale adoptée par l’ISO garantit cependant qu’il s’agit d’une norme dûment documentée et librement utilisable en dehors des logiciels de Microsoft.
 
-[Certains experts](https://numericoach.net/Incompatibilites-et-incoherences-du) ont cependant fait remarquer que les spécifications de la norme OOXML sont anormalement complexes par rapport aux autres normes, car OOXML obéit à la logique et à l’histoire propre de son développeur. Du fait de cette complexité, il n’est pas complètement garanti que OOXML puisse être parfaitement et intégralement implémentée en dehors de Microsoft sans implémenter également des parties de la suite Microsoft Office elle-même. D’autant moins que la norme contient des références à des technologies propriétaires ainsi que des marques commerciales.
+[Certains experts](https://numericoach.net/Incompatibilites-et-incoherences-du) ont cependant fait remarquer que les spécifications de la norme OOXML sont anormalement complexes par rapport aux autres normes (le document de la version ISO/IEC 29500-1:2016 fait plus de cinq mille pages !), car OOXML obéit à la logique et à l’histoire propre de son développeur. Du fait de cette complexité, il n’est pas complètement garanti que OOXML puisse être parfaitement et intégralement implémentée en dehors de Microsoft sans implémenter également des parties de la suite Microsoft Office elle-même. D’autant moins que la norme contient des références à des technologies propriétaires ainsi que des marques commerciales.
 
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
@@ -72,16 +62,19 @@ Type(s) MIME : `application/vnd.openxmlformats-officedocument.wordprocessingml.d
 
 ## Caractéristiques techniques
 
-À l’instar des fichiers ODF, le DOCX est un fichier compressé qui en contient plusieurs. 
+### Poids maximal
+
 La taille d’un fichier .docx peut techniquement aller jusqu'à 512 Mo, mais elle est souvent limitée d’abord par les ressources du système d’exploitation.
 
-On décrira ici les caractéristiques techniques ayant un impact sur la durabilité des données, en particulier sur les critères de **compacité** (CPO-COM, notamment le ou les algorithme(s) de compression disponibles), **simplicité** (CPO-SIM), **mécanismes de protection** (CPO-PRO), **robustesse** (CPO-ROB), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
+### Modification et sauvegarde automatiques
+
+Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les fichiers ouverts dans ce logiciel, dont les fichiers DOCX, sont ré-enregistrés automatiquement, même sans action de l'utilisateur·ice. Ce comportement peut poser des problèmes car la date de dernière modification associée au fichier et l'empreinte numérique sont alors altérées (comme indiqué [dans la section Métadonnées](#métadonnées-internes), les formats de traitement de texte DOC et DOCX enregistrent sous forme de métadonnées internes le temps d'édition et le nombre de révisions, ce qui implique une modification du fichier au bout d'un certain temps de « lecture », même sans modification volontaire). Pour éviter ces comportements, on peut paramétrer la sauvegarde automatique via Fichiers > Options > Enregistrement, ou bien obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
 
 ## Métadonnées internes
 
 _Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées._
 
-Les fichiers DOCX conservent, comme leur ancêtre DOC, des métadonnées telles que le temps d'édition et le nombre d'enregistrements successifs.
+Les fichiers DOCX conservent, comme leur ancêtre DOC, des métadonnées telles que le temps d'édition et le nombre d'enregistrements successifs. Ces métadonnées peuvent être consultées par un simple clic droit sur le fichier (Propriétés > Détails) ou être extraites par un outil tel qu'[Exiftool](https://exiftool.org/).
 
 Les métadonnées techniques indiquent seulement la version du pack Office utilisé sans spécification sur le format précis d’enregistrement du fichier (norme OOXML transitoire ou « stricte »).
 
@@ -93,7 +86,7 @@ _On cite dans cette section les outils que la BnF considère comme particulière
 
 On précise si l'une des versions de l'outil est préférable à une autre._
 
-* Exploration : les gestionnaires d'archives tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
+* Exploration : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
 * L'outil [Apache Tika](https://tika.apache.org/) est capable d'extraire les propriétés des fichiers DOCX avec l'option `-m`, le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
 
 ## Usage ou présence dans les collections de la BnF
