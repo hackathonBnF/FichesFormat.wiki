@@ -51,7 +51,6 @@ Les formats Office Open XML sont également normalisés à l'ISO sous l'identifi
 [Certains experts](https://numericoach.net/Incompatibilites-et-incoherences-du) ont cependant fait remarquer que les spécifications de la norme OOXML sont anormalement complexes par rapport aux autres normes (le document de la version ISO/IEC 29500-1:2016 fait plus de cinq mille pages !), car OOXML obéit à la logique et à l’histoire propre de son développeur. Du fait de cette complexité, il n’est pas complètement garanti que OOXML puisse être parfaitement et intégralement implémentée en dehors de Microsoft sans implémenter également des parties de la suite Microsoft Office elle-même. D’autant moins que la norme contient des références à des technologies propriétaires ainsi que des marques commerciales.
 
 ## Identifiants
-On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
 Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx`/`.dotm` (modèle destiné à embarquer des styles).
 
