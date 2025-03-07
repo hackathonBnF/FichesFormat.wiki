@@ -46,7 +46,7 @@ On se reportera à [cette page](https://pdfa.org/pdf-standards-explained-with-a-
 
 ## Contenu
 
-PDF est un format textuel comprenant des parties binaires embarquées dans des _object streams_ dont l'encodage est spécifié dans leur attribut `\Filter`. Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
+La structure du PDF est textuelle, mais le format comprend également des parties binaires embarquées dans des _object streams_ dont l'encodage est spécifié dans leur attribut `\Filter`. Pour en savoir plus, voir [la présentation d'Ange Albertini sur l'anatomie d'un PDF](https://speakerdeck.com/ange/lets-write-a-pdf-file?slide=4).
 
 Les PDF issus d'une numérisation peuvent être constitués d'une simple série d'images, une par page, mais les PDF nativement numériques sont le plus souvent beaucoup plus complexes et composés d'une combinaison d'éléments textuels, vectoriels ou matriciels, voire interactifs, superposés.
 
