@@ -22,7 +22,7 @@ Le format, introduit en 1989, est relativement **stable** (CPO-STA). Des évolut
 Dans l'en-tête du fichier, on trouve deux éléments de métadonnées indiquant la version du logiciel qui a créé le fichier (_version made by_) et celle minimale pour en réaliser l'extraction (_version needed to extract_).
 
 ## Contenu
-Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera que la commande Unix `unzip -l monfichier.zip` permet de lister tous les fichiers contenus dans un conteneur ZIP_).
+Le format ZIP peut empaqueter des fichiers de n'importe quel format (_on notera que la commande Unix `unzip -l monfichier.zip` permet de lister tous les fichiers contenus dans un conteneur ZIP_). Une particularité du format ZIP est qu'il peut embarquer des fichiers ayant strictement le même chemin, ce qui peut poser des problèmes à l'extraction.
 
 La structure du format, qui spécifie à la fin du ZIP un répertoire central listant les noms de fichiers contenus, est dictée par les contingences de la fin des années 1980, où des contenus volumineux devaient être stockés sur plusieurs disquettes. Ce répertoire permettait d'indiquer sur quelles disquettes le fichier désiré par l'utilisateur·ice était stocké. Cette structure a en outre l'avantage de permettre l'ajout de nouveaux fichiers à un ZIP existant par l'écriture à la suute des enregistrements précédents et la réécriture du répertoire central.
 
@@ -60,7 +60,6 @@ Type MIME : `application/zip`
 
 On notera pour mémoire le risque de sécurité introduit par des fichiers ZIP malveillants : des [bombes de décompression](https://fr.wikipedia.org/wiki/Bombe_de_d%C3%A9compression) dont la volumétrie est très réduite mais qui, une fois décompressées, occupent un espace considérable, ce qui peut geler les systèmes.
 
-**simplicité** (CPO-SIM), **transparence** (CPO-TRA) et **indépendance / autonomie** (CPO-AUT).
 ## Métadonnées internes
 
 Le répertoire central permet de conserver l'ensemble des métadonnées associés aux fichiers contenus (nom, longueur, date de modification, CRC32, poids compressé et décompressé, etc.). Il est également possible d'ajouter un commentaire (champ _comment_) à un niveau global et au niveau de chaque fichier contenu.
