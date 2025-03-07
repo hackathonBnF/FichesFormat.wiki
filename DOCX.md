@@ -91,8 +91,6 @@ Un fichier DOCX peut être utilisé pour embarquer une feuille de styles. La str
 
 ## Métadonnées internes
 
-_Lorsque le format peut embarquer des métadonnées internes, qu'elles soient descriptives, de provenance ou techniques, on signale dans cette section le type d’information et le formalisme de ces métadonnées._
-
 Les fichiers DOCX conservent, comme leur ancêtre DOC, des métadonnées telles que le temps d'édition et le nombre d'enregistrements successifs. Ces métadonnées peuvent être consultées par un simple clic droit sur le fichier (Propriétés > Détails) ou être extraites par un outil tel qu'[Exiftool](https://exiftool.org/).
 
 Les métadonnées techniques indiquent seulement la version du pack Office utilisé sans spécification sur le format précis d’enregistrement du fichier (norme OOXML transitoire ou « stricte »).
