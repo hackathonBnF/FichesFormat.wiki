@@ -1,10 +1,8 @@
-# Universal Disk Format (UDF) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-
-_Note : les termes en **gras** sont ceux des critères de préservation mentionnés dans le document général de recommandations._
+# Universal Disk Format (UDF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
-UDF (Universal Disk Format) est un système de fichiers ouvert (CPO-LIB) utilisé pour porter les fichiers sur des supports optiques (CD, DVD, Bluray, etc.), qu'ils soient inscriptibles (CD-R par exemple), réinscriptibles, ou non (disques pressés). Il peut également être utilisé sur d'autres type de supports tels que les mémoires flash (clé USB) ou même disques durs.
+UDF (_Universal Disk Format_) est un système de fichiers ouvert (**CPO-LIB**) utilisé pour porter les fichiers sur des supports optiques (CD, DVD, Blu-ray, etc.), qu'ils soient inscriptibles (CD-R par exemple), réinscriptibles, ou non (disques pressés). Il peut également être utilisé sur d'autres type de supports tels que les mémoires flash (clés USB) ou même disques durs.
 
 Il est conçu un système interopérable et est de fait très bien supporté par la quasi totalité des systèmes d'exploitation.
 
@@ -13,17 +11,13 @@ UDF est un sous-ensemble de la norme [ISO/IEC&nbsp;13346](https://www.iso.org/fr
 ## Sociabilité
 UDF est notamment le système de fichiers officiel utilisé pour les DVD Vidéos et Audio.
 
-UDF est un système de fichiers supporté par de nombreux systèmes d'exploitation : AIX, AmigaOS, BeOS/magnussoft/ZETA/Haiku, OS/2, FreeBSD, Linux kernel (2.6.0-2.6.25, 2.6.26 et suivant, Mac OS (8.1-8.5, 8.6, 9, X 10.0-10.3,10.5 et suivant), NetBSD, OpenBSD, Solaris, DOS, FreeDOS, [Windows](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/d4bc551b-7aaf-4b4f-ba0e-3a75e7c528f0?redirectedfrom=MSDN) (3.11, 95, 98, Me, 2000, XP, Server 2003, Vista, 7 et suivant).
-
-[Tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format) (Wikipédia)
+UDF est un système de fichiers supporté par de nombreux systèmes d'exploitation : AIX, AmigaOS, BeOS/magnussoft/ZETA/Haiku, OS/2, FreeBSD, Linux kernel (2.6.0-2.6.25, 2.6.26 et suivants, Mac OS (8.1-8.5, 8.6, 9, X 10.0-10.3,10.5 et suivants), NetBSD, OpenBSD, Solaris, DOS, FreeDOS, [Windows](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-fscc/d4bc551b-7aaf-4b4f-ba0e-3a75e7c528f0?redirectedfrom=MSDN) (3.11, 95, 98, Me, 2000, XP, Server 2003, Vista, 7 et suivants). Voir à ce propos le [tableau des systèmes d'exploitation compatibles UDF](https://en.wikipedia.org/wiki/Universal_Disk_Format) sur la Wikipedia anglophone.
 
 Concernant le support matériel, tous les lecteurs de DVD Vidéo savent utiliser UDF.
-(**Sources/Vérifier**)
 
-Une évaluation du niveau d’adoption du format (CPO-SOC), de sa(ses) **communauté(s) d'utilisateurs** et du niveau de support logiciel et matériel (CPO-OUT).
 ## Relations à d’autres formats
 
-UDF partage une partie de sa structure avec le système de fichiers ISO-9660 (volume descriptor). Dans sa version 1.5, il définit le format UDF Bridge qui permet d'incorporer un système de fichiers ISO-9660 qui partage ses données avec le système de fichiers UDF présent sur le même support. Concrètement cela permet d'utiliser le support à la fois en tant que système UDF et en tant que système ISO-9660 pour les systèmes qui ne le supportent pas.
+UDF partage une partie de sa structure avec le système de fichiers ISO-9660 (volume descriptor). Dans sa version 1.5, il définit le format UDF Bridge qui permet d'incorporer un système de fichiers ISO-9660 partageant ses données avec le système de fichiers UDF présent sur le même support. Concrètement cela permet d'utiliser le support à la fois en tant que système UDF et en tant que système ISO-9660 pour les systèmes qui ne le supportent pas.
 
 Presque tous les disques DVD-Vidéo utilisent le format **UDF Bridge**, qui est une combinaison des systèmes de fichiers DVD **MicroUDF** (un sous-ensemble d'UDF 1.02) et ISO 9660. Le format UDF Bridge offre une compatibilité descendante pour les systèmes d'exploitation qui ne prennent en charge que la norme ISO 9660. Tous les lecteurs DVD lisent le système de fichiers UDF d'un disque DVD-Vidéo et ignorent le système de fichiers ISO 9660. Les DVD-Vidéos doivent respecter la version 1.02 de la spécification (qui n'est pas remise en cause par UDF Bridge).
 
@@ -41,11 +35,11 @@ Presque tous les disques DVD-Vidéo utilisent le format **UDF Bridge**, qui est 
 | [2.60](http://www.osta.org/specs/pdf/udf260.pdf)   | 01-03-2005 |   Ajout de la méthode Pseudo OverWrite pour les lecteurs prenant en charge la capacité de pseudo-écriture sur des supports enregistrables séquentiellement. Compatibilité en lecture seule avec les implémentations UDF 2.50. (Certains Blu-ray utilisent ce format).   |
 | [Secure UDF](http://www.osta.org/specs/pdf/SecureUDF_1_00.pdf)   | 26-02-2002 | Permet de garantir que les informations sensibles sont dissimulées aux utilisateurs.    |
 
-Le format est stable (CPO-STA), n'ayant pas évolué depuis 2005.
+Le format est stable (**CPO-STA**), n'ayant pas évolué depuis 2005.
 
-## Contenu (pour un format conteneur) / Conteneur (pour un format de flux ou « codec »)
+## Contenu
 
-En tant que système de fichiers, UDF ne restreint pas la nature du contenu. Pour un usage de type DVD-Vidéo, la spécification liste en revanche des répertoires et fichiers obligatoires (répertoire VIDEO_TS et fichier VIDEO_TS.IFO). Il reste possible d'y ajouter toute sorte de fichiers (CPO-ADD).
+En tant que système de fichiers, UDF ne restreint pas la nature du contenu. Pour un usage de type DVD-Vidéo, la spécification liste en revanche des répertoires et fichiers obligatoires (répertoire VIDEO_TS et fichier VIDEO_TS.IFO). Il reste possible d'y ajouter toute sorte de fichiers (**CPO-ADD**).
 
 La spécification UDF décrit le paramétrage du système de fichier et son organisation vis-à-vis des supports physiques, mais ne s'attarde pas sur le contenu lui-même, qui peut faire l'objet de sa propre spécification comme pour les DVD-Vidéo et Audio.
 
@@ -120,7 +114,7 @@ En tant que système de fichiers, les seules métadonnées descriptives sont év
 
 ## Outils connus par la BnF
 
-La commande mkisofs, de la suite [schilytools](https://codeberg.org/schilytools/schilytools) (anciennement connu sous le nom cdrtools) est préférée pour produire une image au format UDF par rapport à l'outil genisoimage car il dispose d'options spécifiques pour les DVD Vidéos.
+La commande `mkisofs`, de la suite [schilytools](https://codeberg.org/schilytools/schilytools) (anciennement connu sous le nom [cdrtools](https://en.wikipedia.org/wiki/Cdrtools)) est préférée pour produire une image au format UDF par rapport à l'outil [`genisoimage`](https://manpages.debian.org/bookworm/genisoimage/genisoimage.1.en.html) car elle dispose d'options spécifiques pour les DVD Vidéos.
 
 L'outil [isolyzer](https://github.com/KBNLresearch/isolyzer) est capable de vérifier l'intégrité d'images disques ISO ou UDF et d'extraire des métadonnées techniques de ces dernières.
 
