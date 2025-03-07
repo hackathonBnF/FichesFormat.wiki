@@ -55,7 +55,7 @@ On indiquera dans cette section le(s) identifiant(s) correspondant au format dan
 
 Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx`/`.dotm` (modèle destiné à embarquer des styles).
 
-|  Tyoe   |   Extension    |   Type MIME    |
+|  Type   |   Extension    |   Type MIME    |
 | :------------| :------------- | :------------- |
 |  Document Word  |      `.docx`  |  `application/vnd.openxmlformats-officedocument.wordprocessingml.document`  |
 |  Modèle Word  |      `.dotx`  |  `application/vnd.openxmlformats-officedocument.wordprocessingml.template`  |
