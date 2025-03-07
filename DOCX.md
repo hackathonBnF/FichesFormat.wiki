@@ -1,4 +1,4 @@
-# Format textuel Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+# Format textuel Office Open XML (DOCX) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
@@ -10,7 +10,7 @@ Du fait de sa structure XML, le format DOCX permet une plus grande facilité de 
 
 ## Sociabilité
 
-Microsoft Office est actuellement la suite bureautique la plus connue et la plus utilisée dans le monde. Outre le logiciel Microsoft Word, d’autres applications déclarent le gérer : Google Docs, OpenOffice, LibreOffice, etc., même si cette compatibilité fait débat.
+Microsoft Office est actuellement la suite bureautique la plus connue et la plus utilisée dans le monde. Outre le logiciel Microsoft Word, d’autres applications déclarent le gérer, au moins partiellement : Google Docs, OpenOffice, LibreOffice, etc., même si cette compatibilité fait débat.
 
 En 2016, la version 2.0 du Référentiel général d'interopérabilité (RGI), décrivant les normes et bonnes pratiques communes aux administrations publiques françaises dans le domaine informatique, assigne au format OOXML le statut « en observation ». Cela signifie que « son application est à prendre avec précaution ».
 
@@ -26,7 +26,7 @@ Les fichiers XML contenus dans un fichier DOCX sont fondés sur la syntaxe [Word
 
 Il existe deux variantes de DOCX : 
 * La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La variante transitoire permet une rétrocompatibilité avec le format DOC, et l'importance accordée à cette dernière caractéristique a amené certains éditeurs de solutions logicielles à la préférer. Elle est de ce fait la variante la plus répandue.
-* La variante suivante, dite « stricte », a été intégrée progressivement à partir d'Office 2010. Elle suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible mais non productible par Microsoft Office 2010. Les versions de Microsoft Word depuis Office 2013 sont capables de la produire, bien que la version transitoire demeure le format par défaut du DOCX, si ce comportement n'est pas paramétré par l’utilisateur.
+* La variante suivante, dite « stricte », a été intégrée progressivement à partir d'Office 2010. Elle suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec les versions de Word antérieures à 2010, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible mais non productible par Microsoft Office 2010. Les versions de Microsoft Word depuis Office 2013 sont capables de la produire, bien que la version transitoire demeure le format par défaut de Word, si ce comportement n'est pas reparamétré par l’utilisateur (Fichiers > Options > Enregistrement > Document Open XML Strict).
 
 La cohabitation des différentes variantes de DOCX à travers différentes versions de la suite Microsoft Office (au sein desquelles le degré d’implémentation de la norme varie) a pu contraindre à des conversions de format provoquant une perte de métadonnées. A pu également être constatée une corruption des fichiers lors de leurs échanges entre certaines versions de Microsoft Office et des logiciels libres suivant la norme stricte (par exemple entre Office 2010 et LibreOffice).
 
@@ -34,7 +34,7 @@ La cohabitation des différentes variantes de DOCX à travers différentes versi
 
 ### Anatomie
 
-Le format est composé de plusieurs fichiers structurés selon la syntaxe XML et compressés sous forme d’un unique conteneur [ZIP](ZIP). Les fichiers représentent le contenu, le style, les paramètres du texte, etc. L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
+Le format est composé de plusieurs fichiers structurés selon la syntaxe XML et compressés avec l'algorithme _Deflate_ sous forme d’un unique conteneur [ZIP](ZIP). Les fichiers représentent le contenu, le style, les paramètres du texte, etc. Le contenu textuel principal du DOCX se trouve dans le fichier `word/document.xml`. L'anatomie d'un fichier DOCX est décrite à [cette page](http://officeopenxml.com/anatomyofOOXML.php). On trouvera également une information sur la structure de base des fichiers WordprocessingML à [cette adresse](https://learn.microsoft.com/fr-fr/office/open-xml/word/structure-of-a-wordprocessingml-document).
 
 ### Contenus embarqués (image, son, vidéo, fichier arbitraire)
 Il est possible d'inclure dans un fichier DOCX des contenus de nature diverse : images ([JPEG](JFIF), [TIFF](TIFF), PNG, SVG, etc.), documents [PDF](PDF), fichiers bureautiques du pack Microsoft Office éditables directement depuis le fichier DOCX (PPTX, XLSX, etc.), vidéos, et de manière générale tout fichier quel que soit son format. Ces fichiers sont accessibles en ouvrant le fichier DOCX avec un gestionnaire de fichiers conteneurs, dans un répertoire `word/media` ou `word/embeddings`. Néanmoins, leur nom de fichier originel n'est pas préservé. Certains de ces fichiers étant conservés sous une forme binaire d'[objet OLE](https://en.wikipedia.org/wiki/Object_Linking_and_Embedding), il est nécessaire d'utiliser un outil comme [Apache Tika](https://tika.apache.org/) pour en extraire une version utilisable.
@@ -53,9 +53,14 @@ Les formats Office Open XML sont également normalisés à l'ISO sous l'identifi
 ## Identifiants
 On indiquera dans cette section le(s) identifiant(s) correspondant au format dans les registres de formats [_Sustainability of Digital Formats_](https://www.loc.gov/preservation/digital/formats/)  de la Bibliothèque du Congrès, [Wikidata](https://www.wikidata.org/), [PRONOM](http://www.nationalarchives.gov.uk/PRONOM/) de _The National Archives_ et le wiki [_Just Solve the File Format Problem_](http://fileformats.archiveteam.org).
 
-Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx` (fichier destiné à embarquer des styles).
+Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx`/`.dotm` (modèle destiné à embarquer des styles).
 
-Type(s) MIME : `application/vnd.openxmlformats-officedocument.wordprocessingml.document`
+|  Tyoe   |   Extension    |   Type MIME    |
+| :------------| :------------- | :------------- |
+|  Document Word  |      `.docx`  |  `application/vnd.openxmlformats-officedocument.wordprocessingml.document`  |
+|  Modèle Word  |      `.dotx`  |  `application/vnd.openxmlformats-officedocument.wordprocessingml.template`  |
+|  Document Word prenant en charge les macros  |      `.docm`  |  `application/vnd.ms-word.document.macroenabled.12`  |
+|  Modèle Word prenant en charge les macros  |      `.dotm`  |  `application/vnd.ms-word.template.macroenabled.12`  |
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -79,7 +84,11 @@ Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les
 
 ### Macros embarquées
 
-Les documents OOXML peuvent embarquer des macros, petits programmes définissant un ensemble d'actions automatisables. Les macros peuvent être définies par une interaction de l'utilisateur·ice avec l'interface par le biais du clavier et de la sours, ou être créées/modifiées directement dans l'interface Développeur à l'aide du langage de programmation [Visual Basic](https://fr.wikipedia.org/wiki/Visual_Basic). Les fichiers textuels OOXML dont les macros sont autorisées portent l'extension `.dotm`. En cas d'enregistrement dans un format autre que `.dotm`, les macros sont généralement perdues.
+Les documents OOXML peuvent embarquer des macros, petits programmes définissant un ensemble d'actions automatisables. Les macros peuvent être définies par une interaction de l'utilisateur·ice avec l'interface par le biais du clavier et de la sours, ou être créées/modifiées directement dans l'interface Développeur à l'aide du langage de programmation [Visual Basic](https://fr.wikipedia.org/wiki/Visual_Basic). Les fichiers textuels OOXML dont les macros sont autorisées portent l'extension `.dotm`. En cas d'enregistrement dans un format autre que `.dotm`, les macros sont généralement perdues. Cette fonctionnalité a été largement utilisée pour créer des virus, aussi les outils de cybersécurité tels que [oletools](https://www.decalage.info/python/oletools) peuvent-ils servir à identifier des risques de préservation liés aux macros ou à l'appel de contenus externes.
+
+### Fichier de styles
+
+Un fichier DOCX peut être utilisé pour embarquer une feuille de styles. La structure d'un tel fichier ne diffère pas de celui d'un fichier DOCX habituel mais l'usage attendu du fichier est marqué par l'extension `.dotx` ou `.dotm` (« t » pour _template_).
 
 ## Métadonnées internes
 
@@ -91,9 +100,10 @@ Les métadonnées techniques indiquent seulement la version du pack Office utili
 
 ## Outils connus par la BnF
 
-* **Exploration** : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu.
+* **Exploration** : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu ;
 * **Caractérisation** : [Exiftool](https://exiftool.org[) est capable d'analyser les propriétés des fichiers DOCX, totu comme [Apache Tika](https://tika.apache.org/) avec l'option `-m` ;
 * **Extraction** : [Apache Tika](https://tika.apache.org/) est capable d'extraire le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
 
 ## Usage ou présence dans les collections de la BnF
-Cette section décrit le ou les usage(s) majoritaire(s) du format à la BnF, et signale dans quels cas des fichiers de ce format ont intégré les collections de l'établissement.
+
+Des fichiers DOCX sont versés au titre des dons et acquisitions nativement numériques, en particulier dans le cas de fonds d'archives numériques. Par ailleurs, on en trouve également dans les archives du web.
