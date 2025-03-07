@@ -24,11 +24,11 @@ Les fichiers XML contenus dans un fichier DOCX sont fondés sur la syntaxe [Word
 
 ## Versions
 
-Il existe deux versions de DOCX : 
-* La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La version transitoire permet une rétrocompatibilité avec le format DOC. C'est la version la plus répandue des deux.
-* La version suivante, dite « stricte », a été intégrée progressivement à partir d'Office 2010. Elle suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible par Microsoft Office 2010, mais sans lui être intégrée. Elle est intégrée aux suites bureautiques de Microsoft depuis Office 2013, mais la version transitoire demeure le format par défaut du DOCX, si la version stricte n’est pas spécifiée par l’utilisateur.
+Il existe deux variantes de DOCX : 
+* La première dite « transitoire », intégrée à partir de Office 2007, n’est pas compatible avec la norme ISO/IEC DIS 29500 car cette dernière, adoptée seulement en 2008, fit l’objet de plusieurs corrections à la demande de l’ISO. La variante transitoire permet une rétrocompatibilité avec le format DOC, et l'importance accordée à cette dernière caractéristique a amené certains éditeurs de solutions logicielles à la préférer. Elle est de ce fait la variante la plus répandue.
+* La variante suivante, dite « stricte », a été intégrée progressivement à partir d'Office 2010. Elle suit intégralement la norme ISO. Elle n’est pas rétrocompatible avec le format DOC, sinon à installer un convertisseur proposé par Microsoft. Elle est lisible mais non productible par Microsoft Office 2010. Les versions de Microsoft Word depuis Office 2013 sont capables de la produire, bien que la version transitoire demeure le format par défaut du DOCX, si ce comportement n'est pas paramétré par l’utilisateur.
 
-La cohabitation des différentes versions de DOCX à travers différentes versions de la suite Microsoft Office (au sein desquelles le degré d’implémentation de la norme varie) a pu contraindre à des conversions de format provoquant une perte de métadonnées. A pu également être constatée une corruption des fichiers lors de leurs échanges entre certaines versions de Microsoft Office et des logiciels libres suivant la norme stricte (par exemple entre Office 2010 et LibreOffice).
+La cohabitation des différentes variantes de DOCX à travers différentes versions de la suite Microsoft Office (au sein desquelles le degré d’implémentation de la norme varie) a pu contraindre à des conversions de format provoquant une perte de métadonnées. A pu également être constatée une corruption des fichiers lors de leurs échanges entre certaines versions de Microsoft Office et des logiciels libres suivant la norme stricte (par exemple entre Office 2010 et LibreOffice).
 
 ## Contenu
 
@@ -44,7 +44,9 @@ Le format peut embarquer ou non les polices utilisées si on le paramètre dans 
 
 ## Organisme de maintenance et documentation de référence
 
-Les formats Office Open XML sont normalisés à l'ISO sous l'identifiant ISO/IEC 29500. Cette norme est développée par un unique éditeur de logiciels propriétaires : Microsoft. Le statut de norme internationale adoptée par l’ISO garantit cependant qu’il s’agit d’une norme dûment documentée et librement utilisable en dehors des logiciels de Microsoft.
+En 2006, les formats OOXML ont été normaisés par la _European association for standardizing information and communication systems_ (ECMA) sous l'identifiant ECMA-376. Cette organisation diffuse les spécifications gratuitement sur [cette page](https://ecma-international.org/publications-and-standards/standards/ecma-376/).
+
+Les formats Office Open XML sont également normalisés à l'ISO sous l'identifiant ISO/IEC 29500. Cette norme est développée par un unique éditeur de logiciels propriétaires : Microsoft. Le statut de norme internationale adoptée par l’ISO garantit cependant qu’il s’agit d’une norme dûment documentée et librement utilisable en dehors des logiciels de Microsoft.
 
 [Certains experts](https://numericoach.net/Incompatibilites-et-incoherences-du) ont cependant fait remarquer que les spécifications de la norme OOXML sont anormalement complexes par rapport aux autres normes (le document de la version ISO/IEC 29500-1:2016 fait plus de cinq mille pages !), car OOXML obéit à la logique et à l’histoire propre de son développeur. Du fait de cette complexité, il n’est pas complètement garanti que OOXML puisse être parfaitement et intégralement implémentée en dehors de Microsoft sans implémenter également des parties de la suite Microsoft Office elle-même. D’autant moins que la norme contient des références à des technologies propriétaires ainsi que des marques commerciales.
 
@@ -59,7 +61,7 @@ Type(s) MIME : `application/vnd.openxmlformats-officedocument.wordprocessingml.d
 | :------------| :------------- |
 | Wikidata   |     [Q3033641](https://www.wikidata.org/wiki/Q3033641) (entrée générale)<br/>[Q26207818](https://www.wikidata.org/wiki/Q26207818) (strict)   |
 |   Bibliothèque du Congrès  |    [fdd000400](https://www.loc.gov/preservation/digital/formats/fdd/fdd000400.shtml) (strict)<br/>[fdd000397](https://www.loc.gov/preservation/digital/formats/fdd/fdd000397.shtml) (transitoire) |
-| PRONOM        |   [fmt/412](https://www.nationalarchives.gov.uk/PRONOM/fmt/412) (entrée globale)<br/>[fmt/1827](https://www.nationalarchives.gov.uk/PRONOM/fmt/1827) (strict)    |
+| PRONOM        |   [fmt/412](https://www.nationalarchives.gov.uk/PRONOM/fmt/412) (entrée globale, PUID renvoyé de fait pour les DOCX _transitional_)<br/>[fmt/1827](https://www.nationalarchives.gov.uk/PRONOM/fmt/1827) (strict)<br/>[fmt/523](https://www.nationalarchives.gov.uk/PRONOM/fmt/523) (DOCM avec macros)    |
 | Just Solve the File Format Problem      |   [DOCX](http://fileformats.archiveteam.org/wiki/DOCX)     |
 
 ## Caractéristiques techniques
@@ -74,6 +76,10 @@ Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les
 * Mettre le fichier / le dossier en lecture seule (clic droit > Propriétés > Lecture seule)
 * Paramétrer la sauvegarde automatique via Fichiers > Options > Enregistrement
 * Obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
+
+### Macros embarquées
+
+Les documents OOXML peuvent embarquer des macros, petits programmes définissant un ensemble d'actions automatisables. Les macros peuvent être définies par une interaction de l'utilisateur·ice avec l'interface par le biais du clavier et de la sours, ou être créées/modifiées directement dans l'interface Développeur à l'aide du langage de programmation [Visual Basic](https://fr.wikipedia.org/wiki/Visual_Basic). Les fichiers textuels OOXML dont les macros sont autorisées portent l'extension `.dotm`. En cas d'enregistrement dans un format autre que `.dotm`, les macros sont généralement perdues.
 
 ## Métadonnées internes
 
