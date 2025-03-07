@@ -98,7 +98,7 @@ Les métadonnées techniques indiquent seulement la version du pack Office utili
 ## Outils connus par la BnF
 
 * **Exploration** : les gestionnaires de fichiers conteneurs tels que 7-Zip peuvent ouvrir les fichiers DOCX comme des fichiers ZIP et accéder à leur contenu ;
-* **Caractérisation** : [Exiftool](https://exiftool.org[) est capable d'analyser les propriétés des fichiers DOCX, totu comme [Apache Tika](https://tika.apache.org/) avec l'option `-m` ;
+* **Caractérisation** : [Exiftool](https://exiftool.org[) est capable d'analyser les propriétés des fichiers DOCX, tout comme [Apache Tika](https://tika.apache.org/) avec l'option `-m` ;
 * **Extraction** : [Apache Tika](https://tika.apache.org/) est capable d'extraire le texte avec l'option `-t` et les fichiers inclus (images, mais aussi tout fichier encapsulé) avec l'option `-z` (Tika fournit à cette occasion le type MIME des éléments extraits).
 
 ## Usage ou présence dans les collections de la BnF
