@@ -16,7 +16,7 @@ Les formats MUS et MUSX sont des formats de composition musicale très répandus
 
 Jusqu'à l'annonce de son remplacement par Dorico en 2024, Finale était l'un des trois logiciels de composition musicale les plus couramment utilisés par les compositeur·ice·s.
 
-Aucune institution ayant répondu à l'enquête de l'_Open Preservation Foundation_ sur les politiques de formats ne les identifie comme des formats préférés ou acceptés, mais la Bibliothèque du Congrès indique qu'elle possède plusieurs milliers de ces fichiers dans ses collections
+Aucune institution ayant répondu à l'enquête de l'_Open Preservation Foundation_ sur les politiques de formats ne les identifie comme des formats préférés ou acceptés, mais la Bibliothèque du Congrès indique qu'elle possède plusieurs milliers de ces fichiers dans ses collections.
 
 ## Relations à d’autres formats
 
@@ -26,11 +26,11 @@ Le format `.musx` est une spécialisation du format [ZIP](ZIP).
 
 Le 25 août 2024 a été annoncée par l'éditeur MakeMusic la fin de maintenance du produit Finale : MakeMusic encourage alors les utilisateurs de Finale à migrer sur la solution concurrente Dorico dont la licence fait momentanément l'objet d'une promotion commerciale partenaire. Cette migration doit être réalisée par le biais d'exports de données au format [MusicXML](https://www.w3.org/2021/06/musicxml40/), lesquels sont ensuite réimportés par l'utilisateur·ice dans Dorico.
 
-Le format Enigma Transportable File est un format d'export ayant une structure textuel permettant à l'origine l'interopérabilité entre projets produits par les versions Mac et Windows du logiciel. Le format Finale Performance Assessment (`.fpa`) a également été un format d'export de Finale dans une perspective de diffusion sur le web. Ces deux formats ont été dépréciés en 2007.
+Le format Enigma Transportable File est un format d'export ayant une structure textuelle permettant à l'origine l'interopérabilité entre projets produits par les versions Mac et Windows du logiciel. Le format Finale Performance Assessment (`.fpa`) a également été un format d'export de Finale dans une perspective de diffusion sur le web. Ces deux formats ont été dépréciés en 2007.
 
 ## Versions
 
-Plusieurs versions successives du format MUS, liées aux versions du logiciel, existent. Le registre PRONOM distingue en effet les versions 1, 2 et 3 et suivantes. A partir de la version 3.5, le logiciel dispose d'une version pour le système d'exploitation Windows. De ce fait, les dernières versions de Finale ne peuvent convertir vers MusicXML que les fichiers .mus (à partir de la version 3.5) et non les fichiers produits par les premières versions de Finale pour Macintosh.
+Plusieurs versions successives du format MUS, liées aux versions du logiciel, existent. Le registre PRONOM distingue en effet les versions 1, 2 et 3 et suivantes. A partir de la version 3.5, le logiciel dispose d'une version pour le système d'exploitation Windows. De ce fait, les dernières versions de Finale ne peuvent convertir vers MusicXML que les fichiers MUS (à partir de la version 3.5) et non les fichiers produits par les premières versions de Finale pour Macintosh.
 
 ## Organisme de maintenance et documentation de référence
 
