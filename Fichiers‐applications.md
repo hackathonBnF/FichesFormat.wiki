@@ -53,3 +53,7 @@ Et : "Adobe Systems Incorporated a créé le fichier Adobe Bridge Cabinet (BRIDG
 Mixer les 2 descriptions ?
 
 Informations absentes de Wikidata et Pronom, les 2 extraits sont issus de :  file-extension.org et https://www.fileviewpro.com/fr/file-extension-bridgesort/
+
+## Finale
+
+_Exploiter la page http://www.finalemusic.fr/Finale2k14_Help/win/Content/Finale/Finale_File_Extensions.htm._
