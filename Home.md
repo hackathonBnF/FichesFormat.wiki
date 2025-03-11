@@ -60,7 +60,7 @@
   * [ZIP](ZIP) ![Statut](https://img.shields.io/badge/-à_valider-blue)
   * [UDF](UDF) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Notation musicale
-  * [MUS(X)](MUS_X) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [MUS(X)](MUS_X) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 * Formats de métadonnées
   * Formats de métadonnées internes
     * [IPTC](IPTC-Photo-Metadata-Standard) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
