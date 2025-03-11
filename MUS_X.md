@@ -1,4 +1,4 @@
-# Formats MUS / MUSX ![Statut](https://img.shields.io/badge/-à_valider-blue)
+# MUS / MUSX ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
 
