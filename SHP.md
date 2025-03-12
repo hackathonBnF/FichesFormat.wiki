@@ -85,7 +85,7 @@ Le Shapefile a une structure [simple](https://mastodon.social/@EvenRouault/11319
 
 Les fichiers non-obligatoires du Shapefile sont très souvent utilisés pour fournir des informations cartographiques fondamentales comme la projection. (CPO-AUT)
 
-Le Shapefile ne dispose d'aucune fonctionnalité native pour protéger les données (CPO-PRO). Il ne comporte pas de fonction pour garantir l'intégrité des données, ignorer des sections corrompues pou parer la perte d'un fichier constitutif. (CPO-ROB)
+Le Shapefile ne dispose d'aucune fonctionnalité native pour protéger les données (CPO-PRO). Il ne comporte pas de fonction pour garantir l'intégrité des données, ignorer des sections corrompues ou parer la perte d'un fichier constitutif. (CPO-ROB)
 
 ## Métadonnées internes
 En-têtes du .shp et du .shx (identiques) : codé sur 100 octets, contient la taille du fichier, le type de géométries utilisées et les coordonnées minimales et maximales en X, Y et Z. 
