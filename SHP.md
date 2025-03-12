@@ -33,13 +33,13 @@ Esri publie [une spécification](https://www.esri.com/content/dam/esrisites/site
 
 Dans un Shapefile tous les fichiers possèdent le même nom et une extension différente. 
 
-**1. Fichiers obligatoires dans un Shapefile :**
+**1. Fichiers obligatoires dans un Shapefile**
 
 * **.shp** : le fichier "principal" ("main file") qui contient les géométries des objets ;
 * **.dbf** : le fichier dBASE, une table qui stocke les informations attributaires dans le même ordre que les géométries, ordre qui assure la correspondance entre attributs et géométries (la sémantique des objets) ;
 * **.shx** : le fichier d'index des géométries qui contient les positions exactes de chaque géométrie dans le .shp et permet d'y accéder rapidement. 
 
-**2. Fichiers facultatifs dans un Shapefile:**
+**2. Fichiers facultatifs dans un Shapefile**
 
 _**Métadonnées :**_
 
@@ -56,7 +56,7 @@ _**Index spatiaux :**_
 * **.ixs et .mxs** : index de géocodage et optimisation de recherches spatiales ;
 * **.qix** : un index spatial basé sur un quadtree pour diviser les géométries en fonction de leur position géographique. Généré notamment par GDAL. 
 
-_**Index attributaires**_ 
+_**Index attributaires :**_ 
 
 * **.atx** : un index attributaire pour optimiser les recherches dans le fichier `.dbf` ;
 * **.ain et .aih** : index attributaires liés à un champ actif particulier dans le `.dbf`. 
@@ -67,9 +67,9 @@ La spécification est publiée par Esri sur son site et [archivée](https://web.
 
 ## Identifiants
 
-Extension(s) : `.shp`, `.shx`, `.dbf`
+Extensions : `.shp`, `.shx`, `.dbf`
 
-Type(s) MIME : `application/vnd.shp` ; `application/vnd.shx` ; `application/vnd.dbf`
+Types MIME : `application/vnd.shp` ; `application/vnd.shx` ; `application/vnd.dbf`
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
@@ -98,7 +98,7 @@ Les seules métadonnées internes des fichiers obligatoires ne permettent pas d'
 
 ## Outils connus par la BnF
 
-* **Caractérisation** : OGR avec la commande `ogrinfo -al -so monFichier.shp` donne des informations sur une une couche en analysant les fichiers liés au `.shp` pointé. `-al` donne des informations détaillées sans extraire toutes les coordonnées des objets (`-so`).
+* **Caractérisation** : OGR avec la commande `ogrinfo -al -so monFichier.shp` donne des informations sur une couche en analysant les fichiers liés au `.shp` pointé. `-al` donne des informations détaillées sans extraire toutes les coordonnées des objets (`-so`).
 
 Il est possible d'exécuter la même opération dans un répertoire contenant plusieurs couches (une par sous-dossier) avec la commande : 
 
