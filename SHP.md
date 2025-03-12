@@ -45,7 +45,7 @@ _**Métadonnées :**_
 
 - **.cpg** : encodage des caractères  
 
-Les fichiers .lyr (layer file), de symbologie (sémiologie graphique), qui peuvent être associés à un répertoire Shapefile  ne ressortent pas du format lui-même mais sont issus du SIG ArcGis (aussi lus par QGIS). 
+Les fichiers .lyr (layer file), de symbologie (sémiologie graphique), qui peuvent être associés à un répertoire Shapefile  ne font pas partie du format lui-même mais sont issus du SIG ArcGis (aussi lus par QGIS). 
 
 _**Index spatiaux :**_
 
