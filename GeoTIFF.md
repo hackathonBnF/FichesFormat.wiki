@@ -3,18 +3,18 @@
 ## Description
 GeoTIFF est un format cartographique standardisé et ouvert (CPO-LIB) de métadonnées géographiques embarquées dans un fichier [TIFF](https://github.com/hackathonBnF/FichesFormat/wiki/TIFF) 6.0 conforme. 
 
-Développé au début des années 1990, sa version stabilisée date de 1995. Il est devenu un standard de l’Open Geospatial Consortium (OGC) en 2019 (CPO-STA) (CPO-DOC). Il tire parti du caractère ouvert et extensible du format TIFF sur lequel il est fondé.
+Développé au début des années 1990, sa version stabilisée date de 1995. Il est devenu un standard de l’Open Geospatial Consortium (OGC) en 2019 (**CPO-STA**, **CPO-DOC**). Il tire parti du caractère ouvert et extensible du format TIFF sur lequel il est fondé.
 
-Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts. D'une part, des images, nativement numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs colorimétriques (images) ou sémantiques (bases de données) sur plusieurs bandes. (CPO-EXP)
+Le format GeoTIFF est utilisé pour constituer des documents cartographiques de types distincts. D'une part, des images, nativement numériques (cartes statiques) et issues de la télédétection (notamment orthophotographies). D'autre part, des bases de données géographiques, pour représenter les phénomènes continus en topographie (modèles d’élévation), sciences de la terre, de l’environnement, économie, sciences sociales et démographie. Il peut encoder leurs valeurs colorimétriques (images) ou sémantiques (bases de données) sur plusieurs bandes (**CPO-EXP**).
 
 Pour la préservation GeoTIFF propose de bonnes performances sur tous les critères dégagés par la BnF. Néanmoins, suivant les catégories documentaires, des considérations de volumétries peuvent conduire à lui préférer d'autres formats comme JPEG 2000 géoréférencé. 
 
 ## Sociabilité
 Le GeoTIFF est un format de publication très répandu parmi les agences nationales de cartographie (IGN et SHOM en France, BGK, USGS) pour les cartes statiques. Pour la diffusion des orthophotographies, l’IGN espagnole, Ordnance Survey et l’OFTS utilisent un sous-type du GeoTIFF, le _Cloud optimized GeoTIFF_. L’IGN a annoncé en 2024 que GeoTIFF serait utilisé pour [diffuser ses modèles d’élévation issus du LIDAR. ](https://geoservices.ign.fr/actualites/202409-premiers-modeles-numeriques-lidar-hd). Il est déjà utilisé par le BKG et l'USGS à cette fin. GeoTIFF est également le support de nombreuses bases thématiques, comme celle de la [démographie européenne](https://www.eea.europa.eu/data-and-maps/data/population-density-disaggregated-with-corine-land-cover-2000-2/population-density-grid-geotiff-format), ou de l'occupation des sols [Corine Land Cover](https://land.copernicus.eu/en/products/corine-land-cover/clc2018).   
 
-GeoTIFF est le format choisi par l’IGN pour l’archivage de ses cartes statiques. Il est également le seul format matriciel cartographique à bénéficier d’un large consensus dans la communauté de préservation comme le montre un [sondage international de l’OPF (2023).](https://openpreservation.org/resources/member-groups/international-comparison-of-recommended-file-formats/) Il est le seul format préféré par la LoC pour tous les documents matriciels géoréférencés. Cependant, compte tenu des nombreux usages documentaires du GeoTIFF, cette préférence pour le format n’indique pas les cas précis dans lesquels les institutions concernées le plébiscitent. (CPO-SOC)
+GeoTIFF est le format choisi par l’IGN pour l’archivage de ses cartes statiques. Il est également le seul format matriciel cartographique à bénéficier d’un large consensus dans la communauté de préservation comme le montre un [sondage international de l’OPF (2023).](https://openpreservation.org/resources/member-groups/international-comparison-of-recommended-file-formats/) Il est le seul format préféré par la LoC pour tous les documents matriciels géoréférencés. Cependant, compte tenu des nombreux usages documentaires du GeoTIFF, cette préférence pour le format n’indique pas les cas précis dans lesquels les institutions concernées le plébiscitent (**CPO-SOC**).
 
-Enfin le GeoTIFF est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. La bibliothèque GDAL permet de le lire.(CPO-OUT)
+Enfin le GeoTIFF est pris en charge par les systèmes d’information géographique dominant le marché, QGIS et ARCGIS. La bibliothèque GDAL permet de le lire (**CPO-OUT**).
 
 ## Relations à d’autres formats
 Le format est une spécialisation du format [TIFF](https://github.com/hackathonBnF/FichesFormat/wiki/TIFF) 6.0.
@@ -73,16 +73,18 @@ Type MIME: `image/tiff`
 | Bibliothèque du Congrès  |    [fdd000279](https://www.loc.gov/preservation/digital/formats/fdd/fdd000279.shtml)   |
 | PRONOM     |  [fmt/155](https://www.nationalarchives.gov.uk/PRONOM/fmt/155) _L'entrée est signalée comme peu détaillée._    |
 | Just Solve the File Format Problem  |   [GeoTIFF](http://fileformats.archiveteam.org/wiki/GeoTIFF)     |
+
 ## Caractéristiques techniques
-Le GeoTIFF permet la compression sans perte, notamment par l’algorithme Lempel-Ziv-Welch (LZW), souvent utilisé par les agences nationales de cartographie. Avec compression il atteint des volumes proches du JPEG 2000 standard qui peut lui même être encore optimisé, [voir pages 5-9 du document de l'IGN sur le JPEG 2000](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf) (CPO-COMP).
 
-Le GeoTIFF est simple. Il s'appuie sur la structure de TIFF et le géoréférencement repose sur des tags peu nombreux. Cependant l'usage d'une compression peut affecter cette simplicité (CPO-SIMP)
+Le GeoTIFF permet la compression sans perte, notamment par l’algorithme Lempel-Ziv-Welch (LZW), souvent utilisé par les agences nationales de cartographie. Avec compression il atteint des volumes proches du JPEG 2000 standard qui peut lui même être encore optimisé, [voir pages 5-9 du document de l'IGN sur le JPEG 2000](https://geoservices.ign.fr/sites/default/files/2023-11/DT_JPEG2000.pdf) (**CPO-COMP**).
 
-Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs locales. Les données sont préservées par les compressions sans perte. (CPO-ROB)
+Le GeoTIFF est simple. Il s'appuie sur la structure de TIFF et le géoréférencement repose sur des tags peu nombreux. Cependant l'usage d'une compression peut affecter cette simplicité (**CPO-SIM**).
 
-Le format GeoTIFF n'intègre pas de mécanismes de protection. (CPO-PRO). 
+Le GeoTIFF est robuste. La structure en tags le rend robuste face à des erreurs locales. Les données sont préservées par les compressions sans perte (**CPO-ROB**).
 
-Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. Tout lecteur d'image TIFF peut donner accès au seul contenu graphique (CPO-TRA). 
+Le format GeoTIFF n'intègre pas de mécanismes de protection (**CPO-PRO**).
+
+Même s'il s'agit d'un format binaire, GeoTIFF est supporté par beaucoup d'outils capables de donner accès à sa structure. Tout lecteur d'image TIFF peut donner accès au seul contenu graphique (**CPO-TRA**).
 
 La bibliothèque logicielle GDAL citée plus bas publie [un corpus d'exemples de fichiers GeoTIFF](https://download.osgeo.org/geotiff/samples/).
 
