@@ -67,11 +67,11 @@
   * Formats de métadonnées techniques de caractérisation
 * Contenus cartographiques
   * [GeoTIFF](GeoTIFF) ![Statut](https://img.shields.io/badge/-à_valider-blue) 
-  * [GeoJP2](GeoJP2) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [ASCII Grid](ASCII-Grid) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
-  * [Shapefile (SHP)](SHP) ![Statut](https://img.shields.io/badge/-en_cours-yellow)  
-  * [S-57 (ENC)](S57) ![Statut](https://img.shields.io/badge/-en_cours-yellow) 
-  * [GeoPackage (GPKG)](GPKG) ![Statut](https://img.shields.io/badge/-en_cours-yellow)
+  * [GeoJP2](GeoJP2) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [ASCII Grid](ASCII-Grid) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [Shapefile (SHP)](SHP) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [S-57 (ENC)](S57) ![Statut](https://img.shields.io/badge/-à_valider-blue)
+  * [GeoPackage (GPKG)](GPKG) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 * Fichiers susceptibles d'être ignorés
   * [Fichiers système](Fichiers-systeme) ![Statut](https://img.shields.io/badge/-validée-success)
