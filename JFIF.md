@@ -19,9 +19,9 @@ Eric Hamilton, _JPEG File Interchange Format version 1.02_, 1er septembre 1992. 
 La méthode de compression JPEG est décrite par les normes [ISO/IEC 10918](https://www.iso.org/fr/standard/18902.html) et [ISO/IEC 14495](https://www.iso.org/fr/standard/22397.html) (compression sans perte).
 ## Identifiants
 
-Extension : les extensions les plus courantes sont .jpeg et .jpg, mais on trouve également .jfif, .jpe et .jif.
+Extension : les extensions les plus courantes sont `.jpeg` et `.jpg`, mais on trouve également `.jfif`, `.jpe` et `.jif`.
 
-Type MIME : image/jpeg.
+Type MIME : `image/jpeg`.
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
