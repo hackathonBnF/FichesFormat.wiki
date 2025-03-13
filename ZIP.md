@@ -73,4 +73,4 @@ Bien que l'outil WinZip ait été longtemps hégémonique, il existe désormais 
 La commande Unix [`zip`](https://linux.die.net/man/3/zip) permet de créer, d'extraire, d'éditer, de tester (option `-T`) et de corriger (`-F` ou `-FF`) des fichiers ZIP.
 
 ## Usage ou présence dans les collections de la BnF
-Des fichiers ZIP sont présents dans les collections de la BnF - ne serait-ce que parce que ce format est la base de très nombreux autres ([EPUB](EPUB), DOCX, ODS, APK, etc.). En outre, tous les Paquets d'informations produits par des prestataires de numérisation et livrés à la BnF le sont sous forme de conteneurs ZIP.
+Des fichiers ZIP sont présents dans les collections de la BnF - ne serait-ce que parce que ce format est la base de très nombreux autres ([EPUB](EPUB), [[DOCX]], ODS, [[APK]], etc.). En outre, tous les Paquets d'informations produits par des prestataires de numérisation et livrés à la BnF le sont sous forme de conteneurs ZIP.
