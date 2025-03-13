@@ -47,6 +47,10 @@ On peut trouver également&nbsp;:
 
 ## Identifiants
 
+Extensions : `.odt`, `.fodt` (version sous forme d'XML seul), `.ott` (modèle de document).
+
+Types MIME : `application/vnd.oasis.opendocument.text`, `application/vnd.oasis.opendocument.text-template` (modèle de document).
+
 |  Registre                          | Identifiant    |
 | :----------------------------------| :------------- |
 | Wikidata                           | [Q27203100](https://www.wikidata.org/wiki/Q27203100) (v. 1.0) [Q27203404](https://www.wikidata.org/wiki/Q27203404) (v. 1.1) [Q27203601](https://www.wikidata.org/wiki/Q27203601) (v. 1.2)   |
