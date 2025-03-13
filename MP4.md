@@ -54,7 +54,9 @@ Un [résumé conséquent de chaque partie de la norme MPEG-4](https://mpeg.chiar
 
 ## Identifiants
 
-L’extension de fichier officielle est **.mp4**. D'autres extensions de fichiers sont également utilisées, telles que .m4v, .m4p (pour « protected », protégé par DRM), .m4b (pour « book », livres audio Apple), .m4e, .m4r (pour « ringtone », sonnerie de téléphone) ou .m4a (pour « audio », contenu audio seul).
+Extension : `.mp4`. D'autres extensions de fichiers sont également utilisées, telles que .m4v, .m4p (pour « protected », protégé par DRM), .m4b (pour « book », livres audio Apple), .m4e, .m4r (pour « ringtone », sonnerie de téléphone) ou .m4a (pour « audio », contenu audio seul).
+
+Types MIME : `video/mp4` (contenu vidéo avec ou sans audio), `audio/mp4` (contenu audio seul).
 
 |  Registre   |   Identifiant    |
 | :------------| :------------- |
