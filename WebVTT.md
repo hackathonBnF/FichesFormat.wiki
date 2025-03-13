@@ -54,7 +54,7 @@ La balise `<v>` permet de spécifier la voix et la balise `<lang>` la langue, no
 
 ## Organisme de maintenance et documentation de référence
 
-Le format est maintenu par le W3C qui publie sa [recommendation](https://www.w3.org/TR/webvtt1/).
+Le format est maintenu par le W3C qui publie sa [recommandation](https://www.w3.org/TR/webvtt1/).
 
 ## Identifiants
 
