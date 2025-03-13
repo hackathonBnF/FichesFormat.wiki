@@ -23,7 +23,7 @@ Directement inspiré du format [MOV](MOV) d'Apple, qui a permis l'élaboration d
 
 En tant que format conteneur pour les contenus multimédia, il peut embarquer un grand nombre de codecs audio et vidéo mais aussi textuels (pour les sous-titres). On peut citer notamment :
 - vidéo : H.265, [H.264](H264) ou MPEG-4 Part 2 ;
-- son : [AAC](AAC), MPEG-4 Part 3 ou [MP3](MP3) ;
+- son : [[AAC]], MPEG-4 Part 3 ou [[MP3]] ;
 - sous-titres : [MPEG-4 Timed Text](https://fr.wikipedia.org/wiki/MPEG-4_Partie_17).
 ## Versions
 
