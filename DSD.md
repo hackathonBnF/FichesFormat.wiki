@@ -54,7 +54,7 @@ Type MIME : `audio/x-dsf` ou `audio/x-dff` selon la variante.
 | :------------| :------------- |
 | Wikidata   |     [Q1227499](https://www.wikidata.org/wiki/Q1227499) pour DSD   |
 |   Bibliothèque du Congrès  |    [fdd000245](https://www.loc.gov/preservation/digital/formats/fdd/fdd000245.shtml) pour le format de fichier DSDIFF<br>[fdd000230](https://www.loc.gov/preservation/digital/formats/fdd/fdd000230.shtml) pour le format de flux audio DSD  |
-| PRONOM        |    |
+| PRONOM        |  [fmt/1817](https://www.nationalarchives.gov.uk/PRONOM/fmt/1817) (DSF)<br/>[fmt/1818](https://www.nationalarchives.gov.uk/PRONOM/fmt/1818) (DFF)<br/> |
 | Just Solve the File Format Problem      |   [DSD](http://fileformats.archiveteam.org/wiki/DSD)     |
 ## Caractéristiques techniques
 
