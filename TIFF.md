@@ -10,7 +10,7 @@ Outre les images binarisées et en niveaux de gris, le format TIFF gère de mult
 Ce format bien éprouvé est un standard _de facto_ pour la conservation de masters images, à la fois par les professionnels de l'image et les institutions mémorielles pour leurs campagnes de numérisation. Son niveau de support logiciel et matériel est très haut. Puisqu'il n'est pas un format de diffusion, sa prise en charge par les navigateurs est limitée.
 ## Relations à d’autres formats
 Plusieurs variantes (extensions ou restrictions) du format TIFF ont été définies pour pallier des limitations du format (la taille maximale des fichiers est de 4 Go, et ces derniers ne peuvent embarquer nativement des coordonnées géographiques). On citera notamment les variantes ouvertes suivantes (il existe également des variantes propriétaires) :
-* GeoTIFF pour les images géoréférencées ;
+* [[GeoTIFF]] pour les images géoréférencées ;
 * BigTIFF pour les images de plus de 4 Go ;
 * TIFF/EP (_TIFF/Electronic Photography_), format brut pour les photographies numériques.
 ## Versions
