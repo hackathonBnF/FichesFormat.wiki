@@ -52,7 +52,7 @@ On trouvera une description de l'anatomie de l'EPUB 3 [à l'adresse suivante](ht
 
 EPUB 3 peut intégrer les formats suivants [(_W3C core media types_)](https://www.w3.org/publishing/epub32/epub-spec.html#sec-core-media-types) :
 * images : GIF, [JPEG](JFIF), PNG, SVG ;
-* audio : [MPEG-1/2 layer III](MP3), MP4 AAC ;
+* audio : [MPEG-1/2 layer III](MP3), [[AAC]] ;
 * vidéo : [H.264](H264) ;
 * polices : TTF, OTF, WOFF, WOFF2.
 
