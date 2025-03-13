@@ -13,9 +13,15 @@ Enfin, il a été adopté par Europeana dans le cadre du projet [Europeana Newsp
 Les fichiers METS sont des fichiers XML.
 
 Dans son usage d'encodage de l'OLR, les spécifications d'Europeana et de la BnF ont fait le choix d'articuler METS et [XML-ALTO](ALTO) : le fichier METS décrit dans sa carte de structure (élément `<structMap>`) des contenus intellectuels et fait référence à des éléments XML de l'ALTO qui décrivent des zones d'une page et donnent leur localisation dans les fichiers images.
+
 ## Versions
+
 Depuis sa création en 2001, le format METS n'a pas subi de révision majeure. Les évolutions successives (au 13 mai 2020, la version en cours est la 1.12.1) ont été mineures et rétrocompatibles (tous les fichiers METS produits depuis la naissance du format sont donc valides au regard de la version actuelle).
+
+Le 18 novembre 2022, le _METS Editorial Board_ [annonce une version 2](https://www.loc.gov/standards/mets/news111822.html) et sollicite les retours de sa communauté d'utilisateur·ice·s sur les évolutions proposées et le schéma XML révisé. Le groupe annonce continuer à maintenir la version 1.
+
 ## Contenu
+
 Les sections de métadonnées du format METS (métadonnées descriptives `<dmdSec>`, de provenance `<digiprovMD>`, de droits `<rightsMD>`, techniques `<techMD>` et de source `<sourceMD>`) sont extensibles : on peut y placer des métadonnées dans n'importe quel format XML, voire dans un format non XML comme du MARC ISO 2709. En particulier, il a été pensé en complémentarité directe avec d'autres standards développés par la communauté des bibliothèques numériques :
 * pour les métadonnées de description du contenu intellectuel : [Dublin Core](https://dublincore.org/), [EAD](https://www.loc.gov/ead/), [MODS](http://www.loc.gov/standards/mods/) ;
 * pour les métadonnées de préservation (techniques et de provenance) : [PREMIS](http://www.loc.gov/standards/premis/) ;
