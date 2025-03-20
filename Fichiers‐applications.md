@@ -22,7 +22,9 @@ Il est parfois possible, à partir de ces fichiers, de restaurer une version com
 
 * `[nom_du_fichier_maitre]~` (éditeurs de texte GNU/Linux) ;
 * `*.bak` (nombreuses applications, voir [cette liste non exhaustive](https://en.wikipedia.org/wiki/Bak_file#Example_applications_using_.bak_files)) ;
-* `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)).
+* `.[nom_du_fichier_maitre].swp` ([VI](https://fr.wikipedia.org/wiki/Vi), [VIM](https://fr.wikipedia.org/wiki/Vim)) ;
+* `*.wbk` (Microsoft Word) ;
+* `*.asd` (Microsoft Word), pour _Auto Saved Document_ : ces fichiers de sauvegarde automatique réalisée par défaut toutes les dix minutes par Word sont des fichiers [ZIP](ZIP) contenant un fichier `WordDocument` à la racine, qui contient le contenu textuel du fichier. Word peut les rouvrir et récupérer le contenu du fichier [DOCX](DOCX) d'origine. Voir pour plus d'informations [cette page de la documentation Microsoft](https://support.microsoft.com/en-us/topic/how-word-creates-and-recovers-the-autorecover-files-a33ec235-9d68-cf62-e66a-6a740cf51821).
 
 ## Verrouillage de fichiers en cours d'édition
 
