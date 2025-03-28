@@ -76,7 +76,7 @@ La taille d’un fichier .docx peut techniquement aller jusqu'à 512 Mo, mais el
 
 ### Modifications involontaires
 
-Les fichiers ouverts dans le logiciel Word, dont les fichiers DOCX, sont souvent modifiés, même sans action consciente de l'utilisateur·ice. Ce comportement pose des problèmes car la date de dernière modification associée au fichier, l'empreinte numérique voire les personnes associées (« auteur », « dernière modification par ») peuvent alors être altérées. Pour éviter ces comportements, il est possible d'appliquer une des solutions suivantes :
+Les fichiers ouverts dans le logiciel Word, dont les fichiers DOCX, sont souvent modifiés, même sans action consciente de l'utilisateur·ice. Ce comportement pose des problèmes car la date de dernière modification associée au fichier, l'empreinte numérique voire les personnes associées (« auteur », « dernière modification par ») peuvent alors être altérées. Pour éviter ces comportements lors de l'ouverture d'un fichier Word en vue d'une simple visualisation, il est recommandé d'appliquer une des solutions suivantes :
 * Mettre le fichier / le dossier en lecture seule (clic droit > Propriétés > Lecture seule)
 * Obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
 
