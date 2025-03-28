@@ -74,11 +74,10 @@ Extensions : `.docx`, `.docm` (permettant d'embarquer des macros), `.dotx`/`.dot
 
 La taille d’un fichier .docx peut techniquement aller jusqu'à 512 Mo, mais elle est souvent limitée d’abord par les ressources du système d’exploitation.
 
-### Modification et sauvegarde automatiques
+### Modifications involontaires
 
-Du fait des procédures de sauvegarde automatisée mises en œuvre par Word, les fichiers ouverts dans ce logiciel, dont les fichiers DOCX, sont ré-enregistrés automatiquement, même sans action de l'utilisateur·ice. Ce comportement peut poser des problèmes car la date de dernière modification associée au fichier et l'empreinte numérique sont alors altérées (comme indiqué [dans la section Métadonnées](#métadonnées-internes), les formats de traitement de texte DOC et DOCX enregistrent sous forme de métadonnées internes le temps d'édition et le nombre de révisions, ce qui implique une modification du fichier au bout d'un certain temps de « lecture », même sans modification volontaire). Pour éviter ces comportements, il est possible d'appliquer une ou plusieurs des solutions suivantes :
+Les fichiers ouverts dans le logiciel Word, dont les fichiers DOCX, sont souvent modifiés, même sans action consciente de l'utilisateur·ice. Ce comportement pose des problèmes car la date de dernière modification associée au fichier, l'empreinte numérique voire les personnes associées (« auteur », « dernière modification par ») peuvent alors être altérées. Pour éviter ces comportements, il est possible d'appliquer une des solutions suivantes :
 * Mettre le fichier / le dossier en lecture seule (clic droit > Propriétés > Lecture seule)
-* Paramétrer la sauvegarde automatique via Fichiers > Options > Enregistrement
 * Obliger Word à n'ouvrir les fichiers qu'en mode lecture seule via Fichiers > Options > Centre de gestion de la confidentialité > Paramètres du centre de gestion de la confidentialité > Paramètres de blocage des fichiers.
 
 ### Macros embarquées
