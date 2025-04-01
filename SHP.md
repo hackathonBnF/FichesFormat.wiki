@@ -15,7 +15,7 @@ Le format connaît des limitations de volume (2 Go pour `.shp` et `.dbf`), nombr
 
 Le Shapefile, malgré l'apparition régulière de concurrents, demeure massivement utilisé à travers le monde pour constituer des bases de données géographiques de toutes thématiques. Les agences nationales de cartographie, même si elles proposent souvent des formats alternatifs, continuent à diffuser leurs produits en Shapefile, par exemple les bases topographiques de l'IGN français, du BKG allemand ou de l'OFTS suisse. Le format est également utilisé pour fournir des métadonnées géographiques d'autres types de documents (images, bases matricielles). 
 
-En préservation numérique, le SHP est accepté par dix institutions répondant à [l'enquête de l'OPF sur les formats recommandés](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/). Il est l'un des quatre formats cartographiques vectoriels préféré par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN français qui dispose de son propre format (**CPO-SOC**).
+En préservation numérique, le SHP est accepté par dix institutions répondant à [l'enquête de l'OPF sur les formats recommandés](https://openpreservation.org/news/new-community-resource-international-comparison-of-recommended-file-formats/). Il est l'un des quatre formats cartographiques vectoriels préférés par la Bibliothèque du congrès. Il n'est en revanche pas le format d'archivage de l'IGN français qui dispose de son propre format (**CPO-SOC**).
 
 Le format est pris en charge par les principaux systèmes d'information géographique, notamment QGIS et ARCGIS. Il est lu par [la bibliothèque GDAL](https://gdal.org/en/latest/drivers/vector/shapefile.html) (**CPO-OUT**).
 
@@ -82,7 +82,7 @@ Types MIME : `application/vnd.shp` ; `application/vnd.shx` ; `application/vnd.db
 
 Quand les jeux de données dépassent plusieurs Mo, le Shapefile est beaucoup [moins compact que ses concurrents Geopackage et GeoJSON](https://si.ecrins-parcnational.com/blog/2020-02-geojson-shapefile-geopackage.html). Il est plus performant sur les jeux de données de quelques Ko (**CPO-COM**).
 
-Le Shapefile a une structure [simple](https://mastodon.social/@EvenRouault/113197863764227212) avec des spécifications courtes. La segmentation des Shapefile facilite l'identification des ses composants mais la pluralité des fichiers induit un risque dans le transfert de l'information. De plus le Shapefile est un format binaire dépendant de logiciels SIG pour son interprétation (**CPO-SIM**, **CPO-TRA**).
+Le Shapefile a une structure [simple](https://mastodon.social/@EvenRouault/113197863764227212) avec des spécifications courtes. La segmentation des Shapefile facilite l'identification de ses composants mais la pluralité des fichiers induit un risque dans le transfert de l'information. De plus le Shapefile est un format binaire dépendant de logiciels SIG pour son interprétation (**CPO-SIM**, **CPO-TRA**).
 
 Les fichiers non obligatoires du Shapefile sont très souvent utilisés pour fournir des informations cartographiques fondamentales comme la projection (**CPO-AUT**).
 
