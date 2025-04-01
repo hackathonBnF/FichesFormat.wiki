@@ -99,7 +99,7 @@ Son utilisation requiert obligatoirement une table gpkg_metadata_reference qui a
 
 * **Caractérisation** : OGR, les outils SQLite (comme DB Browser for SQLite), QGIS et le logiciel payant FME. 
 * **Validation** : le PDAOK (géoportail néerlandais) a développé un [GeoPackage validator](https://github.com/PDOK/geopackage-validator) qui [peut s'adapter aux exigences d'autres organisations](https://github.com/PDOK/geopackage-validator/issues/115#issuecomment-1529488733).
-* **Édition** : l'édition et la production de fichiers GeoPackage est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG) ou d'outils SQLite. La bibliothèque _open source_ [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GPKG. Cependant, un éditeur de texte peut aussi en permettre l'édition. 
+* **Édition** : l'édition et la production de fichiers GeoPackage est faite à partir de [systèmes d'information géographique](https://fr.wikipedia.org/wiki/Liste_des_logiciels_SIG) ou d'outils SQLite. La bibliothèque _open source_ [GDAL](https://gdal.org/) gère également l'ensemble des formats matriciels ou vectoriels géographiques, dont GPKG. 
 
 ## Usage ou présence dans les collections de la BnF
 
