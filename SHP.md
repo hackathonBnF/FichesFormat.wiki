@@ -1,7 +1,7 @@
 # Shapefile (SHP) ![Statut](https://img.shields.io/badge/-à_valider-blue)
 
 ## Description
-Le Shapefile, Esri Shapefile ou SHP est un format cartographique vectoriel et binaire développé par Esri pour son système d'information géographique [ArcView GIS](https://en.wikipedia.org/wiki/ArcView_3.x) version 2.x [en 1994](https://gisuser.com/2007/06/esri-arcinfo-arcgis-arcview-25-years-in-the-making-a-time-line/). Esri en publie une spécification stable, ouverte et libre d'utilisation. (**CPO-DOC**, **CPO-LIB**, **CPO-STA**). 
+Le Shapefile, Esri Shapefile ou SHP est un format cartographique vectoriel et binaire développé par Esri pour son système d'information géographique [ArcView GIS](https://en.wikipedia.org/wiki/ArcView_3.x) version 2.x [en 1994](https://gisuser.com/2007/06/esri-arcinfo-arcgis-arcview-25-years-in-the-making-a-time-line/). Esri en publie une spécification stable et ouverte. (**CPO-DOC**, **CPO-LIB**, **CPO-STA**). 
 
 Le format est largement adopté à toutes les étapes de production de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets et certaines géométries complexes.
 
