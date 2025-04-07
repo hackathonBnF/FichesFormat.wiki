@@ -5,7 +5,7 @@ Le Shapefile, Esri Shapefile ou SHP est un format cartographique vectoriel et bi
 
 Le format est largement adopté à toutes les étapes de production de la donnée. Il permet de constituer des bases et jeux de données géographiques associant des valeurs sémantiques à des points, des lignes et des polygones. Il ne décrit cependant pas la topologie des objets et certaines géométries complexes.
 
-Pour la préservation ses handicaps sont la compacité, l'expressivité et la robustesse. Ses avantages sont la sociabilité, la simplicité et la stabilité.     
+Pour la préservation ses handicaps sont le manque de compacité, d'expressivité et de robustesse. Ses avantages sont la sociabilité, la simplicité et la stabilité.     
 
 ## Qualité et caractéristiques du flux
 
