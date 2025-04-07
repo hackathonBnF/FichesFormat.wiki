@@ -5,7 +5,7 @@ ASCII Grid ou Esri ArcInfo ASCII Grid est la variante ASCII du format matriciel 
 
 Le format vise le transfert de données grâce à l'encodage ASCII. Simple et stable, il décrit une matrice sous forme textuelle. ASCII Grid nécessite néanmoins l'usage de fichiers externes complémentaires pour compenser les limites des métadonnées internes. Il permet de constituer des bases de données géographiques matricielles mais ne peut décrire qu'une seule couche de données (bande), interdisant des valeurs sémantiques multiples pour les cellules (**CPO-EXP**).
 
-Pour la préservation ses handicaps sont la compacité et la robustesse. Ses avantages sont la simplicité, la stabilité et la transparence.     
+Pour la préservation ses handicaps sont le manque de compacité et de robustesse. Ses avantages sont la simplicité, la stabilité et la transparence.     
 
 ## Sociabilité
 
