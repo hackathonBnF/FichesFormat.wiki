@@ -29,7 +29,7 @@ Les versions successives de PDF ont ajouté de nouvelles fonctionnalités et ont
 * 1.4 (2001) : transparence, balisage de la structure du texte ;
 * 1.5 (2003) : calques (_layers_), compression JPEG 2000 ;
 * 1.6 (2004) : chiffrement AES, encapsulation de fichiers, contenus 3D au format U3D, filigrane ;
-* 1.7 (2006) : paramétrage par défaut de l'impression, fonctionnalité de caviardage (_redaction_) ;
+* 1.7 (2006) : paramétrage par défaut de l'impression, fonctionnalité de caviardage (_redaction_), portfolios ;
 * 2.0 (2017/2020) : chiffrement AES-256, données de géoréférencement, améliorations diverses.
 
 On trouve un résumé des principaux points saillants de chaque nouvelle version dans [la _cheatsheet_ sur les bases du PDF](https://pdfa.org/download-area/cheat-sheets/Basics.pdf). 
@@ -83,7 +83,7 @@ Le PDF peut contenir un très grand nombre de contenus :
 
 Certaines de ces fonctionnalités (les formulaires, par exemple) ne sont gérées correctement que par Adobe Reader.
 
-Les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers, mais même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_streams_).
+Depuis la version 1.7, les PDF de type « portfolio » sont des conteneurs arbitraires embarquant toutes sortes de fichiers. Néanmoins, même dans le cas d'un PDF « standard », il est possible d'embarquer des flux de toute nature dans des _objects_ contenant des flux (_streams_).
 
 Parmi les usages envisagés du PDF, on peut citer l'archivage des courriers électroniques. La PDF Association, en collaboration avec des institutions de conservation, a décrit une spécialisation du PDF répondant à cet usage (voir [l'annonce de cette publication](https://pdfa.org/ea-pdf-archiving-email-using-pdf/)).
 
