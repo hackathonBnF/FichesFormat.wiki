@@ -9,6 +9,8 @@ Ce format est reconnu par la plupart des logiciels libres d'édition bureautique
 En France, le format OpenDocument est le seul format recommandé comme format bureautique par le [référentiel général d'interopérabilité](https://numerique.gouv.fr/uploads/Referentiel_General_Interoperabilite_V2.pdf) depuis sa version 2.0 validée le 2 décembre 2015.
 
 Un très grand nombre d'institutions de conservation (Bibliothèque et Archives Canada, _National Archives and Records Administration_ aux États-Unis, etc.) le mentionnent comme format préféré pour le contenu textuel.
+
+En outre, des institutions telles que l'OTAN, l'Union européenne, le gouvernement britannique, etc., l'acceptent voire l'exigent comme format préféré pour les documents bureautiques.
 ## Relations à d’autres formats
 
 Attention de ne pas confondre les formats OpenDocument avec le format bureautique de Microsoft&nbsp;: [Office Open XML](https://fr.wikipedia.org/wiki/Office_Open_XML), tous les deux étant des normes ISO.
@@ -23,7 +25,8 @@ Il s'agit d'un format ouvert et [normalisé par OASIS (Organization for the Adva
 |1.0    |01/05/2005|19/07/2006 |
 |1.1    |02/02/2007|11/07/2013 |
 |1.2    |29/09/2011|19/06/2015 |
-|1.3    |en cours  |N/A        |
+|1.3    |23/06/2021|N/A        |
+|1.4    |03/12/2025|N/A        |
 
 La _British Library_ a réalisé une évaluation de ce format pour la préservation à long terme, accessible sur https://wiki.dpconline.org/images/c/c6/ODT_Assessment-v1.pdf.
 ## Contenu
@@ -78,6 +81,7 @@ Le format ODF permet d'embarquer des métadonnées internes dans le fichier meta
 * De multiples outils d'**édition** existent, mais le formatage peut différer de l'un à l'autre (ainsi, [Microsoft signale](https://docs.microsoft.com/en-us/previous-versions/office/office-2013-resource-kit/dd797428(v=office.15)?redirectedfrom=MSDN) que « Le formatage peut être perdu lorsque les utilisateurs enregistrent et ouvrent des fichiers .odt »).
 * La conversion de ou vers ODT est une opération délicate ; il arrive que certaines fonctionnalités soient perdues ou mal rendues (les marques de révision notamment sont souvent mal traitées).
 * L'outil [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), développé par [The Document Foundation](https://www.documentfoundation.org/), **valide** les fichiers ODF et dispose d'une [version en ligne](https://odfvalidator.org/). Il en existe d'autres, mais aucun ne propose une couverture complète du format.
+* Un outil du même nom, [ODF Validator](https://odf.openpreservation.org/), en ligne de commande, est actuellement développé par l'[Open Preservation Foundation](https://openpreservation.org/).
 * [Tika](https://tika.apache.org/) permet une extraction des métadonnées internes au format [XMP](https://www.adobe.com/products/xmp.html) et du contenu textuel.
 
 ## Usage ou présence dans les collections de la BnF
